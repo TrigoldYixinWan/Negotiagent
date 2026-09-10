@@ -55,11 +55,11 @@ export async function GET(request: Request) {
       .prepare('SELECT * FROM documents WHERE id = ? LIMIT 1')
       .bind(id)
       .first<DocumentRow>();
-    if (!row) return json({ error: '未找到该文档。' }, { status: 404 });
+    if (!row) return json({ error: 'Document not found.' }, { status: 404 });
 
     if (url.searchParams.get('download') === '1') {
       const object = await files.get(row.object_key);
-      if (!object) return json({ error: '原始文件不存在。' }, { status: 404 });
+      if (!object) return json({ error: 'The original file is unavailable.' }, { status: 404 });
       return new Response(object.body, {
         headers: {
           'content-type': row.mime_type,
@@ -86,17 +86,17 @@ export async function POST(request: Request) {
     typeof extractedTextValue === 'string' ? extractedTextValue.trim() : '';
 
   if (!(file instanceof File)) {
-    return json({ error: '请选择要上传的文档。' }, { status: 400 });
+    return json({ error: 'Select a document to upload.' }, { status: 400 });
   }
   const extension = file.name.split('.').pop()?.toLowerCase() ?? '';
   if (!(extension in supportedTypes)) {
-    return json({ error: '仅支持 PDF、TXT 和 MD 文档。' }, { status: 415 });
+    return json({ error: 'Only PDF, TXT, and MD documents are supported.' }, { status: 415 });
   }
   if (file.size > 15 * 1024 * 1024) {
-    return json({ error: '单个文件不能超过 15 MB。' }, { status: 413 });
+    return json({ error: 'Each file must be 15 MB or smaller.' }, { status: 413 });
   }
   if (!extractedText) {
-    return json({ error: '没有提取到可检索文本，请检查文档内容。' }, { status: 422 });
+    return json({ error: 'No searchable text was extracted. Check the document contents.' }, { status: 422 });
   }
 
   const id = crypto.randomUUID();
@@ -163,26 +163,26 @@ export async function PATCH(request: Request) {
   const { db } = getBindings();
   const body = (await request.json()) as { id?: string; enabled?: boolean };
   if (!body.id || typeof body.enabled !== 'boolean') {
-    return json({ error: '缺少文档状态。' }, { status: 400 });
+    return json({ error: 'Document status is required.' }, { status: 400 });
   }
   const result = await db
     .prepare('UPDATE documents SET enabled = ?, updated_at = ? WHERE id = ?')
     .bind(body.enabled ? 1 : 0, Date.now(), body.id)
     .run();
-  if (!result.meta.changes) return json({ error: '未找到该文档。' }, { status: 404 });
+  if (!result.meta.changes) return json({ error: 'Document not found.' }, { status: 404 });
   return json({ id: body.id, enabled: body.enabled });
 }
 
 export async function DELETE(request: Request) {
   const { db, files } = getBindings();
   const id = new URL(request.url).searchParams.get('id');
-  if (!id) return json({ error: '缺少文档编号。' }, { status: 400 });
+  if (!id) return json({ error: 'Document ID is required.' }, { status: 400 });
 
   const row = await db
     .prepare('SELECT object_key FROM documents WHERE id = ? LIMIT 1')
     .bind(id)
     .first<{ object_key: string }>();
-  if (!row) return json({ error: '未找到该文档。' }, { status: 404 });
+  if (!row) return json({ error: 'Document not found.' }, { status: 404 });
 
   await db.prepare('DELETE FROM documents WHERE id = ?').bind(id).run();
   await files.delete(row.object_key);

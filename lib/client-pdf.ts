@@ -1,0 +1,29 @@
+'use client';
+
+export async function extractDocumentText(file: File) {
+  const extension = file.name.split('.').pop()?.toLowerCase();
+  if (extension === 'txt' || extension === 'md') return file.text();
+  if (extension !== 'pdf') throw new Error('Only PDF, TXT, and MD files are supported.');
+
+  const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
+  pdfjs.GlobalWorkerOptions.workerSrc = new URL(
+    'pdfjs-dist/legacy/build/pdf.worker.min.mjs',
+    import.meta.url,
+  ).toString();
+  const pdf = await pdfjs.getDocument({
+    data: new Uint8Array(await file.arrayBuffer()),
+  }).promise;
+  const pages: string[] = [];
+
+  for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
+    const page = await pdf.getPage(pageNumber);
+    const content = await page.getTextContent();
+    const text = content.items
+      .map((item) => ('str' in item ? item.str : ''))
+      .join(' ')
+      .trim();
+    pages.push(`[Page ${pageNumber}]\n${text}`);
+  }
+
+  return pages.join('\n\n');
+}

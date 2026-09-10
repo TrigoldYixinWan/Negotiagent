@@ -1,0 +1,44 @@
+import { Archive, Files, MessageSquareText } from 'lucide-react';
+
+export function WorkspaceHeader({ active }: { active: 'documents' | 'assistant' }) {
+  return (
+    <header className="flex min-h-16 flex-wrap items-center gap-3 border-b border-border bg-card px-4 py-3 lg:px-6">
+      <a href="/documents" className="flex min-w-0 items-center gap-3" aria-label="Accord Desk home">
+        <div className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
+          <Archive className="size-4.5" aria-hidden="true" />
+        </div>
+        <div className="min-w-0">
+          <p className="truncate font-semibold tracking-tight">Accord Desk</p>
+          <p className="hidden text-xs text-muted-foreground sm:block">Negotiation intelligence</p>
+        </div>
+      </a>
+
+      <nav className="ml-auto flex items-center rounded-xl bg-muted p-1" aria-label="Primary navigation">
+        <a
+          href="/documents"
+          aria-current={active === 'documents' ? 'page' : undefined}
+          className={`flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium transition-colors ${
+            active === 'documents'
+              ? 'bg-card text-foreground shadow-sm'
+              : 'text-muted-foreground hover:text-foreground'
+          }`}
+        >
+          <Files className="size-4" aria-hidden="true" />
+          Documents
+        </a>
+        <a
+          href="/assistant"
+          aria-current={active === 'assistant' ? 'page' : undefined}
+          className={`flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium transition-colors ${
+            active === 'assistant'
+              ? 'bg-card text-foreground shadow-sm'
+              : 'text-muted-foreground hover:text-foreground'
+          }`}
+        >
+          <MessageSquareText className="size-4" aria-hidden="true" />
+          Assistant
+        </a>
+      </nav>
+    </header>
+  );
+}

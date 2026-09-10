@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: '磋商库 · 谈判资料中枢',
-  description: '集中管理谈判资料，通过 RAG 检索与 AI 问答快速定位条款、报价与风险。',
+  title: 'Accord Desk | Negotiation Intelligence',
+  description:
+    'Manage negotiation evidence, control retrieval scope, and prepare sourced positions with an AI assistant.',
 };
 
 export default function RootLayout({
@@ -23,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN">
+    <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
