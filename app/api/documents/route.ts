@@ -21,6 +21,7 @@ type DocumentRow = {
 
 const supportedTypes: Record<string, string> = {
   pdf: 'application/pdf',
+  docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
   txt: 'text/plain',
   md: 'text/markdown',
 };
@@ -103,7 +104,10 @@ export async function POST(request: Request) {
   }
   const extension = file.name.split('.').pop()?.toLowerCase() ?? '';
   if (!(extension in supportedTypes)) {
-    return json({ error: 'Only PDF, TXT, and MD documents are supported.' }, { status: 415 });
+    return json(
+      { error: 'Only PDF, DOCX, TXT, and MD documents are supported.' },
+      { status: 415 },
+    );
   }
   if (file.size > 15 * 1024 * 1024) {
     return json({ error: 'Each file must be 15 MB or smaller.' }, { status: 413 });

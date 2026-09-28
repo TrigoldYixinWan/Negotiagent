@@ -23,6 +23,13 @@ const allowedOrigins = new Set(
 
 let mutationQueue = Promise.resolve();
 
+const supportedTypes = {
+  pdf: 'application/pdf',
+  docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  txt: 'text/plain',
+  md: 'text/markdown',
+};
+
 function publicDocument(document, includeText = false) {
   return {
     id: document.id,
@@ -298,8 +305,11 @@ async function handleRequest(request, response) {
       throw Object.assign(new Error('Each file must be between 1 byte and 15 MB.'), { statusCode: 413 });
     }
     const extension = name.split('.').pop()?.toLowerCase() || '';
-    if (!['pdf', 'txt', 'md'].includes(extension)) {
-      throw Object.assign(new Error('Only PDF, TXT, and MD documents are supported.'), { statusCode: 415 });
+    if (!(extension in supportedTypes)) {
+      throw Object.assign(
+        new Error('Only PDF, DOCX, TXT, and MD documents are supported.'),
+        { statusCode: 415 },
+      );
     }
     const document = await mutate(async () => {
       const index = await loadIndex();
@@ -313,7 +323,7 @@ async function handleRequest(request, response) {
         id,
         name,
         fileType: extension.toUpperCase(),
-        mimeType: String(body.mimeType || 'application/octet-stream'),
+        mimeType: String(body.mimeType || supportedTypes[extension]),
         sizeBytes: content.length,
         enabled: true,
         visibility,

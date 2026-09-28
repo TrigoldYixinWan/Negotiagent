@@ -324,7 +324,7 @@ export default function DocumentsPage() {
       <input
         ref={fileInputRef}
         type="file"
-        accept=".pdf,.txt,.md,application/pdf,text/plain,text/markdown"
+        accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown"
         multiple
         className="hidden"
         onChange={(event) => void uploadFiles(event.target.files)}
@@ -511,7 +511,9 @@ export default function DocumentsPage() {
               <div className="flex min-h-[520px] items-center justify-center p-8 text-center">
                 <div>
                   <FileText className="mx-auto size-7 text-muted-foreground" />
-                  <p className="mt-3 text-sm text-muted-foreground">Upload a document to begin.</p>
+                  <p className="mt-3 text-sm text-muted-foreground">
+                    Upload a PDF, DOCX, TXT, or MD document to begin.
+                  </p>
                 </div>
               </div>
             )}
