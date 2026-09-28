@@ -1,0 +1,1 @@
+ALTER TABLE `live_sessions` ADD `chat_sequence` integer DEFAULT 0 NOT NULL;

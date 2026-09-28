@@ -1,0 +1,1 @@
+ALTER TABLE `live_sessions` ADD `event_sequence` integer DEFAULT 1 NOT NULL;

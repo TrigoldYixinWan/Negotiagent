@@ -1,9 +1,14 @@
-import { Archive, Files, MessageSquareText } from 'lucide-react';
+import { Archive, Files, MessageSquareText, RadioTower } from 'lucide-react';
+import Link from 'next/link';
 
-export function WorkspaceHeader({ active }: { active: 'documents' | 'assistant' }) {
+export function WorkspaceHeader({
+  active,
+}: {
+  active: 'documents' | 'assistant' | 'session';
+}) {
   return (
     <header className="flex min-h-16 flex-wrap items-center gap-3 border-b border-border bg-card px-4 py-3 lg:px-6">
-      <a href="/documents" className="flex min-w-0 items-center gap-3" aria-label="Accord Desk home">
+      <Link href="/documents" className="flex min-w-0 items-center gap-3" aria-label="Accord Desk home">
         <div className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
           <Archive className="size-4.5" aria-hidden="true" />
         </div>
@@ -11,10 +16,10 @@ export function WorkspaceHeader({ active }: { active: 'documents' | 'assistant' 
           <p className="truncate font-semibold tracking-tight">Accord Desk</p>
           <p className="hidden text-xs text-muted-foreground sm:block">Negotiation intelligence</p>
         </div>
-      </a>
+      </Link>
 
       <nav className="ml-auto flex items-center rounded-xl bg-muted p-1" aria-label="Primary navigation">
-        <a
+        <Link
           href="/documents"
           aria-current={active === 'documents' ? 'page' : undefined}
           className={`flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium transition-colors ${
@@ -25,8 +30,8 @@ export function WorkspaceHeader({ active }: { active: 'documents' | 'assistant' 
         >
           <Files className="size-4" aria-hidden="true" />
           Documents
-        </a>
-        <a
+        </Link>
+        <Link
           href="/assistant"
           aria-current={active === 'assistant' ? 'page' : undefined}
           className={`flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium transition-colors ${
@@ -37,7 +42,19 @@ export function WorkspaceHeader({ active }: { active: 'documents' | 'assistant' 
         >
           <MessageSquareText className="size-4" aria-hidden="true" />
           Assistant
-        </a>
+        </Link>
+        <Link
+          href="/session"
+          aria-current={active === 'session' ? 'page' : undefined}
+          className={`flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium transition-colors ${
+            active === 'session'
+              ? 'bg-card text-foreground shadow-sm'
+              : 'text-muted-foreground hover:text-foreground'
+          }`}
+        >
+          <RadioTower className="size-4" aria-hidden="true" />
+          Live Session
+        </Link>
       </nav>
     </header>
   );
