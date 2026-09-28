@@ -8,6 +8,7 @@ type ChatBody = {
   schema?: string;
   documentIds?: string[];
   referenceSources?: ChunkRow[];
+  skipStoredDocuments?: boolean;
   apiUrl?: string;
   apiKey?: string;
   model?: string;
@@ -103,6 +104,7 @@ export async function POST(request: Request) {
     INNER JOIN documents d ON d.id = c.document_id
     WHERE d.enabled = 1`;
   const bindings: string[] = [];
+  if (body.skipStoredDocuments) sql += ' AND 1 = 0';
   const ids = (body.documentIds ?? []).filter(Boolean).slice(0, 50);
   if (ids.length) {
     sql += ` AND d.id IN (${ids.map(() => '?').join(',')})`;

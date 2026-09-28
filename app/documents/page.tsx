@@ -46,8 +46,15 @@ import {
 } from '@/components/ui/select';
 import { Switch } from '@/components/ui/switch';
 import { extractDocumentText } from '@/lib/client-pdf';
-import { demoDocuments } from '@/lib/demo-data';
 import type { DocumentItem, DocumentVisibility } from '@/lib/document-types';
+import {
+  detectLocalWorkspace,
+  fileToBase64,
+  getDocumentsEndpoint,
+  readWorkspaceMode,
+  saveWorkspaceMode,
+  type WorkspaceMode,
+} from '@/lib/workspace-client';
 
 type DocumentsResponse = { documents: DocumentItem[] };
 type DocumentResponse = { document: DocumentItem; error?: string };
@@ -60,8 +67,13 @@ function formatBytes(bytes: number) {
 }
 
 export default function DocumentsPage() {
-  const [documents, setDocuments] = useState<DocumentItem[]>(demoDocuments);
-  const [selectedId, setSelectedId] = useState(demoDocuments[0].id);
+  const [documents, setDocuments] = useState<DocumentItem[]>([]);
+  const [selectedId, setSelectedId] = useState('');
+  const [workspaceMode, setWorkspaceMode] = useState<WorkspaceMode>('cloud');
+  const [localWorkspace, setLocalWorkspace] = useState<{
+    root: string;
+    name: string;
+  } | null>(null);
   const [search, setSearch] = useState('');
   const [uploading, setUploading] = useState(false);
   const [uploadVisibility, setUploadVisibility] =
@@ -86,28 +98,52 @@ export default function DocumentsPage() {
   const activeCount = documents.filter((document) => document.enabled).length;
 
   useEffect(() => {
-    fetch('/api/documents')
-      .then((response) => response.json() as Promise<DocumentsResponse>)
-      .then((data) => {
-        if (data.documents.length) {
-          setDocuments(data.documents);
-          setSelectedId(data.documents[0].id);
-        }
-      })
-      .catch(() => {
-        setNotice({
-          title: 'Reference workspace active',
-          detail: 'Live storage is unavailable, so the reference evidence remains visible.',
-        });
-      });
+    async function initializeWorkspace() {
+      let preferred = readWorkspaceMode();
+      try {
+        setLocalWorkspace(await detectLocalWorkspace());
+      } catch {
+        if (preferred === 'local') preferred = 'cloud';
+      }
+      setWorkspaceMode(preferred);
+      saveWorkspaceMode(preferred);
+      await loadDocuments(preferred);
+    }
+    void initializeWorkspace();
   }, []);
+
+  async function loadDocuments(mode: WorkspaceMode) {
+    try {
+      const response = await fetch(getDocumentsEndpoint(mode));
+      const data = (await response.json()) as DocumentsResponse & ErrorResponse;
+      if (!response.ok) throw new Error(data.error ?? 'Unable to load documents.');
+      setDocuments(data.documents);
+      setSelectedId(data.documents[0]?.id ?? '');
+    } catch (error) {
+      setDocuments([]);
+      setSelectedId('');
+      setNotice({
+        title: 'Workspace unavailable',
+        detail: error instanceof Error ? error.message : 'Unable to load documents.',
+        error: true,
+      });
+    }
+  }
+
+  async function changeWorkspace(mode: WorkspaceMode) {
+    setWorkspaceMode(mode);
+    saveWorkspaceMode(mode);
+    setDocuments([]);
+    setSelectedId('');
+    await loadDocuments(mode);
+  }
 
   async function selectDocument(document: DocumentItem) {
     setSelectedId(document.id);
     if (document.extractedText || document.isDemo) return;
     try {
       const response = await fetch(
-        `/api/documents?id=${encodeURIComponent(document.id)}`,
+        `${getDocumentsEndpoint(workspaceMode)}?id=${encodeURIComponent(document.id)}`,
       );
       const data = (await response.json()) as DocumentResponse;
       if (!response.ok) throw new Error(data.error ?? 'Unable to open document.');
@@ -133,13 +169,28 @@ export default function DocumentsPage() {
     for (const file of Array.from(files)) {
       try {
         const text = await extractDocumentText(file);
-        const form = new FormData();
-        form.set('file', file);
-        form.set('extractedText', text);
-        form.set('visibility', uploadVisibility);
-        const response = await fetch('/api/documents', {
+        let body: FormData | string;
+        let headers: HeadersInit | undefined;
+        if (workspaceMode === 'local') {
+          body = JSON.stringify({
+            name: file.name,
+            mimeType: file.type,
+            extractedText: text,
+            visibility: uploadVisibility,
+            contentBase64: await fileToBase64(file),
+          });
+          headers = { 'content-type': 'application/json' };
+        } else {
+          const form = new FormData();
+          form.set('file', file);
+          form.set('extractedText', text);
+          form.set('visibility', uploadVisibility);
+          body = form;
+        }
+        const response = await fetch(getDocumentsEndpoint(workspaceMode), {
           method: 'POST',
-          body: form,
+          headers,
+          body,
         });
         const data = (await response.json()) as DocumentResponse;
         if (!response.ok) throw new Error(data.error ?? 'Upload failed.');
@@ -175,9 +226,7 @@ export default function DocumentsPage() {
         item.id === document.id ? { ...item, enabled } : item,
       ),
     );
-    if (document.isDemo) return;
-
-    const response = await fetch('/api/documents', {
+    const response = await fetch(getDocumentsEndpoint(workspaceMode), {
       method: 'PATCH',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ id: document.id, enabled }),
@@ -202,20 +251,18 @@ export default function DocumentsPage() {
     const target = deleteTarget;
     setDeleteTarget(null);
 
-    if (!target.isDemo) {
-      const response = await fetch(
-        `/api/documents?id=${encodeURIComponent(target.id)}`,
-        { method: 'DELETE' },
-      );
-      if (!response.ok) {
-        const data = (await response.json()) as ErrorResponse;
-        setNotice({
-          title: 'Delete failed',
-          detail: data.error ?? 'Please try again.',
-          error: true,
-        });
-        return;
-      }
+    const response = await fetch(
+      `${getDocumentsEndpoint(workspaceMode)}?id=${encodeURIComponent(target.id)}`,
+      { method: 'DELETE' },
+    );
+    if (!response.ok) {
+      const data = (await response.json()) as ErrorResponse;
+      setNotice({
+        title: 'Delete failed',
+        detail: data.error ?? 'Please try again.',
+        error: true,
+      });
+      return;
     }
 
     setDocuments((items) => {
@@ -259,10 +306,25 @@ export default function DocumentsPage() {
           <div>
             <h1 className="text-lg font-semibold">Documents</h1>
             <p className="text-sm text-muted-foreground">
+              {workspaceMode === 'local' ? localWorkspace?.root || 'Local root' : 'Cloud storage'} ·{' '}
               {documents.length} files · {activeCount} active in RAG
             </p>
           </div>
-          <div className="ml-auto flex w-full gap-2 sm:w-auto">
+          <div className="ml-auto flex w-full flex-wrap gap-2 sm:w-auto">
+            <Select
+              value={workspaceMode}
+              onValueChange={(value) => void changeWorkspace(value as WorkspaceMode)}
+            >
+              <SelectTrigger className="h-9 w-40" aria-label="Storage workspace">
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent align="end">
+                <SelectItem value="cloud">Cloud storage</SelectItem>
+                <SelectItem value="local" disabled={!localWorkspace}>
+                  Local root
+                </SelectItem>
+              </SelectContent>
+            </Select>
             <div className="relative min-w-0 flex-1 sm:w-64">
               <Search className="pointer-events-none absolute left-3 top-2.5 size-4 text-muted-foreground" />
               <Input
@@ -360,15 +422,17 @@ export default function DocumentsPage() {
                       <MoreHorizontal className="size-4" />
                     </DropdownMenuTrigger>
                     <DropdownMenuContent align="end">
-                      {!selected.isDemo && (
-                        <DropdownMenuItem
-                          render={<a href={`/api/documents?id=${encodeURIComponent(selected.id)}&download=1`} />}
-                        >
-                          <Download className="size-4" />
-                          Download original
-                        </DropdownMenuItem>
-                      )}
-                      {!selected.isDemo && <DropdownMenuSeparator />}
+                      <DropdownMenuItem
+                        render={
+                          <a
+                            href={`${getDocumentsEndpoint(workspaceMode)}?id=${encodeURIComponent(selected.id)}&download=1`}
+                          />
+                        }
+                      >
+                        <Download className="size-4" />
+                        Download original
+                      </DropdownMenuItem>
+                      <DropdownMenuSeparator />
                       <DropdownMenuItem variant="destructive" onClick={() => setDeleteTarget(selected)}>
                         <Trash2 className="size-4" />
                         Delete document

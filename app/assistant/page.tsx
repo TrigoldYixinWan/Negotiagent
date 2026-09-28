@@ -28,8 +28,22 @@ import {
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { demoDocuments, demoSources } from '@/lib/demo-data';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select';
 import type { ChatMessage, DocumentItem, RagSource } from '@/lib/document-types';
+import {
+  detectLocalWorkspace,
+  getDocumentsEndpoint,
+  getLocalWorkspaceBase,
+  readWorkspaceMode,
+  saveWorkspaceMode,
+  type WorkspaceMode,
+} from '@/lib/workspace-client';
 
 type DocumentsResponse = { documents: DocumentItem[] };
 type StatusResponse = { configured: boolean; model: string | null };
@@ -130,7 +144,12 @@ const STANDARD_SCHEMA = JSON.stringify(
 );
 
 export default function AssistantPage() {
-  const [documents, setDocuments] = useState<DocumentItem[]>(demoDocuments);
+  const [documents, setDocuments] = useState<DocumentItem[]>([]);
+  const [workspaceMode, setWorkspaceMode] = useState<WorkspaceMode>('cloud');
+  const [localWorkspace, setLocalWorkspace] = useState<{
+    root: string;
+    name: string;
+  } | null>(null);
   const [schema, setSchema] = useState('');
   const [question, setQuestion] = useState('');
   const [messages, setMessages] = useState<ChatMessage[]>([]);
@@ -154,34 +173,53 @@ export default function AssistantPage() {
   );
 
   const enabledDocuments = documents.filter((document) => document.enabled);
-  const hasRealDocuments = documents.some((document) => !document.isDemo);
 
   useEffect(() => {
     const savedSchema = window.localStorage.getItem(SCHEMA_STORAGE_KEY);
     if (savedSchema) setSchema(savedSchema);
 
-    Promise.all([
-      fetch('/api/documents').then(
-        (response) => response.json() as Promise<DocumentsResponse>,
-      ),
-      fetch('/api/chat').then(
-        (response) => response.json() as Promise<StatusResponse>,
-      ),
-    ])
-      .then(([documentData, chatData]) => {
-        if (documentData.documents.length) setDocuments(documentData.documents);
-        setModelStatus({
-          configured: Boolean(chatData.configured),
-          model: chatData.model ?? '',
-        });
-      })
-      .catch(() => {
-        setNotice({
-          title: 'Reference workspace active',
-          detail: 'Live storage is unavailable, so the reference evidence remains active.',
-        });
-      });
+    async function initializeWorkspace() {
+      let preferred = readWorkspaceMode();
+      try {
+        setLocalWorkspace(await detectLocalWorkspace());
+      } catch {
+        if (preferred === 'local') preferred = 'cloud';
+      }
+      setWorkspaceMode(preferred);
+      saveWorkspaceMode(preferred);
+      await Promise.all([loadDocuments(preferred), loadModelStatus()]);
+    }
+    void initializeWorkspace();
   }, []);
+
+  async function loadDocuments(mode: WorkspaceMode) {
+    const response = await fetch(getDocumentsEndpoint(mode));
+    const data = (await response.json()) as DocumentsResponse & { error?: string };
+    if (!response.ok) throw new Error(data.error ?? 'Unable to load documents.');
+    setDocuments(data.documents);
+  }
+
+  async function loadModelStatus() {
+    const response = await fetch('/api/chat');
+    const data = (await response.json()) as StatusResponse;
+    setModelStatus({ configured: Boolean(data.configured), model: data.model ?? '' });
+  }
+
+  async function changeWorkspace(mode: WorkspaceMode) {
+    setWorkspaceMode(mode);
+    saveWorkspaceMode(mode);
+    setMessages([]);
+    setDocuments([]);
+    try {
+      await loadDocuments(mode);
+    } catch (error) {
+      setNotice({
+        title: 'Workspace unavailable',
+        detail: error instanceof Error ? error.message : 'Unable to load documents.',
+        error: true,
+      });
+    }
+  }
 
   function updateSchema(value: string) {
     setSchema(value);
@@ -199,16 +237,37 @@ export default function AssistantPage() {
     setLoading(true);
 
     try {
+      let referenceSources: RagSource[] | undefined;
+      if (workspaceMode === 'local') {
+        const searchResponse = await fetch(`${getLocalWorkspaceBase()}/search`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            query,
+            documentIds: enabledDocuments.map((document) => document.id),
+          }),
+        });
+        const searchData = (await searchResponse.json()) as {
+          sources?: RagSource[];
+          error?: string;
+        };
+        if (!searchResponse.ok) {
+          throw new Error(searchData.error ?? 'Local RAG search failed.');
+        }
+        referenceSources = searchData.sources ?? [];
+      }
       const response = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
           query,
           schema: schema.trim() || undefined,
-          documentIds: enabledDocuments
-            .filter((document) => !document.isDemo)
-            .map((document) => document.id),
-          referenceSources: hasRealDocuments ? undefined : demoSources,
+          documentIds:
+            workspaceMode === 'cloud'
+              ? enabledDocuments.map((document) => document.id)
+              : [],
+          referenceSources,
+          skipStoredDocuments: workspaceMode === 'local',
           apiUrl: modelSettings.apiKey ? modelSettings.apiUrl : undefined,
           apiKey: modelSettings.apiKey || undefined,
           model: modelSettings.apiKey ? modelSettings.model : undefined,
@@ -316,7 +375,21 @@ export default function AssistantPage() {
       )}
 
       <div className="mx-auto max-w-5xl space-y-4 px-4 py-5 lg:px-6 lg:py-7">
-        <div className="flex items-center justify-end">
+        <div className="flex flex-wrap items-center justify-end gap-2">
+          <Select
+            value={workspaceMode}
+            onValueChange={(value) => void changeWorkspace(value as WorkspaceMode)}
+          >
+            <SelectTrigger className="h-9 w-40" aria-label="RAG workspace">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent align="end">
+              <SelectItem value="cloud">Cloud storage</SelectItem>
+              <SelectItem value="local" disabled={!localWorkspace}>
+                Local root
+              </SelectItem>
+            </SelectContent>
+          </Select>
           <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
             <Settings2 className="size-4" />
             API settings
