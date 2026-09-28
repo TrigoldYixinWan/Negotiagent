@@ -149,6 +149,7 @@ export default function AssistantPage() {
   const [localWorkspace, setLocalWorkspace] = useState<{
     root: string;
     name: string;
+    allowedRoot: string;
   } | null>(null);
   const [schema, setSchema] = useState('');
   const [question, setQuestion] = useState('');

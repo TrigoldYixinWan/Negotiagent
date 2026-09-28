@@ -5,10 +5,15 @@ import { basename, isAbsolute, join, relative, resolve } from 'node:path';
 
 const port = Number.parseInt(process.env.NEGOTIATION_WORKSPACE_PORT || '8787', 10);
 const host = process.env.NEGOTIATION_WORKSPACE_HOST || '127.0.0.1';
-const configuredRoot = process.env.NEGOTIATION_WORKSPACE_ROOT || join(process.cwd(), 'local-data');
-const root = resolve(configuredRoot);
-const metadataDirectory = join(root, '.accord-desk');
-const indexPath = join(metadataDirectory, 'index.json');
+const allowedRoot = resolve(
+  process.env.NEGOTIATION_WORKSPACE_ALLOWED_ROOT ||
+    process.env.NEGOTIATION_WORKSPACE_ROOT ||
+    join(process.cwd(), 'local-data'),
+);
+const configuredRoot =
+  process.env.NEGOTIATION_WORKSPACE_ROOT || join(allowedRoot, 'default');
+let root = resolve(configuredRoot);
+const selectedRootPath = join(allowedRoot, '.accord-desk-workspace.json');
 const allowedOrigins = new Set(
   (process.env.NEGOTIATION_WORKSPACE_ORIGINS || 'http://localhost:3000,http://127.0.0.1:3000')
     .split(',')
@@ -74,6 +79,8 @@ async function readJson(request, limit = 24 * 1024 * 1024) {
 }
 
 async function ensureWorkspace() {
+  const metadataDirectory = join(root, '.accord-desk');
+  const indexPath = join(metadataDirectory, 'index.json');
   await mkdir(metadataDirectory, { recursive: true });
   try {
     await stat(indexPath);
@@ -84,10 +91,13 @@ async function ensureWorkspace() {
 
 async function loadIndex() {
   await ensureWorkspace();
+  const indexPath = join(root, '.accord-desk', 'index.json');
   return JSON.parse(await readFile(indexPath, 'utf8'));
 }
 
 async function saveIndex(index) {
+  const metadataDirectory = join(root, '.accord-desk');
+  const indexPath = join(metadataDirectory, 'index.json');
   await mkdir(metadataDirectory, { recursive: true });
   const temporaryPath = `${indexPath}.${randomUUID()}.tmp`;
   await writeFile(temporaryPath, JSON.stringify(index, null, 2), 'utf8');
@@ -112,6 +122,48 @@ function assertInsideRoot(path) {
   if (pathRelativeToRoot.startsWith('..') || isAbsolute(pathRelativeToRoot)) {
     throw new Error('Resolved path leaves the configured workspace root.');
   }
+}
+
+function resolveWorkspaceRoot(value) {
+  if (typeof value !== 'string' || !isAbsolute(value.trim())) {
+    throw Object.assign(new Error('Enter an absolute server directory path.'), {
+      statusCode: 400,
+    });
+  }
+  const requestedRoot = resolve(value.trim());
+  const pathRelativeToAllowedRoot = relative(allowedRoot, requestedRoot);
+  if (
+    pathRelativeToAllowedRoot.startsWith('..') ||
+    isAbsolute(pathRelativeToAllowedRoot)
+  ) {
+    throw Object.assign(
+      new Error(`The directory must be inside the allowed root: ${allowedRoot}`),
+      { statusCode: 403 },
+    );
+  }
+  return requestedRoot;
+}
+
+resolveWorkspaceRoot(root);
+
+async function loadWorkspaceSelection() {
+  try {
+    const selection = JSON.parse(await readFile(selectedRootPath, 'utf8'));
+    root = resolveWorkspaceRoot(selection.root);
+  } catch (error) {
+    if (error?.code !== 'ENOENT') {
+      process.stderr.write(
+        `Ignoring an invalid saved workspace selection: ${error instanceof Error ? error.message : String(error)}\n`,
+      );
+    }
+  }
+}
+
+async function saveWorkspaceSelection() {
+  await mkdir(allowedRoot, { recursive: true });
+  const temporaryPath = `${selectedRootPath}.${randomUUID()}.tmp`;
+  await writeFile(temporaryPath, JSON.stringify({ root }, null, 2), 'utf8');
+  await rename(temporaryPath, selectedRootPath);
 }
 
 function chunkText(text, targetSize = 900, overlap = 140) {
@@ -179,7 +231,25 @@ async function handleRequest(request, response) {
   const url = new URL(request.url, `http://${request.headers.host || 'localhost'}`);
   if (url.pathname === '/api/workspace' && request.method === 'GET') {
     await ensureWorkspace();
-    sendJson(response, 200, { name: basename(root), root });
+    sendJson(response, 200, { name: basename(root), root, allowedRoot });
+    return;
+  }
+
+  if (url.pathname === '/api/workspace' && request.method === 'POST') {
+    const body = await readJson(request, 32 * 1024);
+    const workspace = await mutate(async () => {
+      const previousRoot = root;
+      root = resolveWorkspaceRoot(body.root);
+      try {
+        await ensureWorkspace();
+        await saveWorkspaceSelection();
+      } catch (error) {
+        root = previousRoot;
+        throw error;
+      }
+      return { name: basename(root), root, allowedRoot };
+    });
+    sendJson(response, 200, workspace);
     return;
   }
 
@@ -323,6 +393,7 @@ async function handleRequest(request, response) {
   sendJson(response, 404, { error: 'Route not found.' });
 }
 
+await loadWorkspaceSelection();
 await ensureWorkspace();
 
 createServer((request, response) => {
@@ -333,5 +404,7 @@ createServer((request, response) => {
     });
   });
 }).listen(port, host, () => {
-  process.stdout.write(`Accord Desk local workspace\nRoot: ${root}\nAPI: http://${host}:${port}/api\n`);
+  process.stdout.write(
+    `Accord Desk local workspace\nRoot: ${root}\nAllowed root: ${allowedRoot}\nAPI: http://${host}:${port}/api\n`,
+  );
 });

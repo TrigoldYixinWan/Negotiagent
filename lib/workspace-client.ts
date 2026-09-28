@@ -18,7 +18,27 @@ export async function detectLocalWorkspace() {
     signal: AbortSignal.timeout(1200),
   });
   if (!response.ok) throw new Error('Local workspace service is unavailable.');
-  return (await response.json()) as { root: string; name: string };
+  return (await response.json()) as {
+    root: string;
+    name: string;
+    allowedRoot: string;
+  };
+}
+
+export async function setLocalWorkspaceRoot(root: string) {
+  const response = await fetch(`${getLocalWorkspaceBase()}/workspace`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ root }),
+  });
+  const data = (await response.json()) as {
+    root?: string;
+    name?: string;
+    allowedRoot?: string;
+    error?: string;
+  };
+  if (!response.ok) throw new Error(data.error ?? 'Unable to use this folder.');
+  return data as { root: string; name: string; allowedRoot: string };
 }
 
 export function readWorkspaceMode(): WorkspaceMode {

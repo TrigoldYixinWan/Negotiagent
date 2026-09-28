@@ -5,6 +5,7 @@ import {
   CheckCircle2,
   Download,
   FileText,
+  FolderCog,
   Globe2,
   Loader2,
   LockKeyhole,
@@ -27,6 +28,14 @@ import {
 } from '@/components/ui/alert-dialog';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -53,6 +62,7 @@ import {
   getDocumentsEndpoint,
   readWorkspaceMode,
   saveWorkspaceMode,
+  setLocalWorkspaceRoot,
   type WorkspaceMode,
 } from '@/lib/workspace-client';
 
@@ -73,7 +83,11 @@ export default function DocumentsPage() {
   const [localWorkspace, setLocalWorkspace] = useState<{
     root: string;
     name: string;
+    allowedRoot: string;
   } | null>(null);
+  const [workspaceDialogOpen, setWorkspaceDialogOpen] = useState(false);
+  const [workspacePath, setWorkspacePath] = useState('');
+  const [workspaceChanging, setWorkspaceChanging] = useState(false);
   const [search, setSearch] = useState('');
   const [uploading, setUploading] = useState(false);
   const [uploadVisibility, setUploadVisibility] =
@@ -101,7 +115,9 @@ export default function DocumentsPage() {
     async function initializeWorkspace() {
       let preferred = readWorkspaceMode();
       try {
-        setLocalWorkspace(await detectLocalWorkspace());
+        const workspace = await detectLocalWorkspace();
+        setLocalWorkspace(workspace);
+        setWorkspacePath(workspace.root);
       } catch {
         if (preferred === 'local') preferred = 'cloud';
       }
@@ -136,6 +152,32 @@ export default function DocumentsPage() {
     setDocuments([]);
     setSelectedId('');
     await loadDocuments(mode);
+  }
+
+  async function applyLocalWorkspace() {
+    setWorkspaceChanging(true);
+    setNotice(null);
+    try {
+      const workspace = await setLocalWorkspaceRoot(workspacePath);
+      setLocalWorkspace(workspace);
+      setWorkspacePath(workspace.root);
+      setWorkspaceMode('local');
+      saveWorkspaceMode('local');
+      await loadDocuments('local');
+      setWorkspaceDialogOpen(false);
+      setNotice({
+        title: 'Local folder selected',
+        detail: `Uploads and retrieval now use ${workspace.root}.`,
+      });
+    } catch (error) {
+      setNotice({
+        title: 'Folder unavailable',
+        detail: error instanceof Error ? error.message : 'Unable to use this folder.',
+        error: true,
+      });
+    } finally {
+      setWorkspaceChanging(false);
+    }
   }
 
   async function selectDocument(document: DocumentItem) {
@@ -325,6 +367,18 @@ export default function DocumentsPage() {
                 </SelectItem>
               </SelectContent>
             </Select>
+            {workspaceMode === 'local' && localWorkspace && (
+              <Button
+                variant="outline"
+                onClick={() => {
+                  setWorkspacePath(localWorkspace.root);
+                  setWorkspaceDialogOpen(true);
+                }}
+              >
+                <FolderCog className="size-4" />
+                Choose folder
+              </Button>
+            )}
             <div className="relative min-w-0 flex-1 sm:w-64">
               <Search className="pointer-events-none absolute left-3 top-2.5 size-4 text-muted-foreground" />
               <Input
@@ -481,6 +535,43 @@ export default function DocumentsPage() {
           </AlertDialogFooter>
         </AlertDialogContent>
       </AlertDialog>
+
+      <Dialog open={workspaceDialogOpen} onOpenChange={setWorkspaceDialogOpen}>
+        <DialogContent>
+          <DialogHeader>
+            <DialogTitle>Choose local storage folder</DialogTitle>
+            <DialogDescription>
+              Enter an absolute directory on the machine running the local workspace service.
+              The directory is created when it does not exist.
+            </DialogDescription>
+          </DialogHeader>
+          <div className="space-y-2 py-2">
+            <Label htmlFor="workspace-path">Server directory</Label>
+            <Input
+              id="workspace-path"
+              value={workspacePath}
+              onChange={(event) => setWorkspacePath(event.target.value)}
+              placeholder="D:\\NegotiationWorkspaces\\Matter-001"
+              autoComplete="off"
+            />
+            <p className="break-all text-xs text-muted-foreground">
+              Allowed root: {localWorkspace?.allowedRoot}
+            </p>
+          </div>
+          <DialogFooter>
+            <Button variant="outline" onClick={() => setWorkspaceDialogOpen(false)}>
+              Cancel
+            </Button>
+            <Button
+              onClick={() => void applyLocalWorkspace()}
+              disabled={workspaceChanging || !workspacePath.trim()}
+            >
+              {workspaceChanging && <Loader2 className="size-4 animate-spin" />}
+              Use folder
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
     </main>
   );
 }
