@@ -29,12 +29,15 @@ import {
   ThumbsDown,
   ThumbsUp,
   UserRound,
+  WandSparkles,
 } from 'lucide-react';
 import { WorkspaceHeader } from '@/components/workspace-header';
 import {
   FeedbackSentence,
   type FeedbackGesture,
 } from '@/components/session/feedback-sentence';
+import { GroundedSentence } from '@/components/session/grounded-sentence';
+import { PreparationShell } from '@/components/session/preparation-shell';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -80,7 +83,7 @@ type Notice = {
 
 type ChatResult = {
   message: LiveChatMessage;
-  contextStrategy: 'bulk';
+  contextStrategy: 'bulk' | 'prepared-brief';
   documentCount: number;
   retrievalUsed: boolean;
   sources: RagSource[];
@@ -88,7 +91,7 @@ type ChatResult = {
 };
 
 type PatchAction = {
-  action: 'feedback' | 'goal' | 'stage' | 'mode' | 'technique';
+  action: 'feedback' | 'goal' | 'stage' | 'mode' | 'technique' | 'prepare';
   nodeId?: string;
   attitude?: NodeAttitude;
   checked?: boolean;
@@ -96,6 +99,9 @@ type PatchAction = {
   mode?: SessionMode;
   techniqueId?: string;
   gesture?: FeedbackGesture;
+  apiUrl?: string;
+  apiKey?: string;
+  model?: string;
 };
 
 type TechniqueGroup = {
@@ -104,6 +110,112 @@ type TechniqueGroup = {
   summary: InteractionNode;
   guidance: InteractionNode[];
 };
+
+type PreparationRecord = {
+  status?: unknown;
+  id?: unknown;
+  runId?: unknown;
+  runIndex?: unknown;
+  runNumber?: unknown;
+  segment?: unknown;
+  segmentId?: unknown;
+  segmentNumber?: unknown;
+  negotiationSegmentId?: unknown;
+  error?: unknown;
+  message?: unknown;
+};
+
+type PreparationSnapshot = Omit<LiveSessionSnapshot, 'session'> & {
+  session: LiveSessionSnapshot['session'] & {
+    preparation?: unknown;
+  };
+  preparationStatus?: unknown;
+  preparationRun?: unknown;
+};
+
+type PreparationInfo = {
+  reported: boolean;
+  state: 'not_started' | 'preparing' | 'ready' | 'failed';
+  runId: string | null;
+  segmentId: string;
+  error: string | null;
+};
+
+function scalarLabel(value: unknown) {
+  return typeof value === 'string' || typeof value === 'number'
+    ? String(value).trim()
+    : '';
+}
+
+function recordValue(value: unknown): PreparationRecord | null {
+  return value && typeof value === 'object'
+    ? (value as PreparationRecord)
+    : null;
+}
+
+function preparationInfo(snapshot: PreparationSnapshot | null): PreparationInfo {
+  if (!snapshot) {
+    return {
+      reported: false,
+      state: 'not_started',
+      runId: null,
+      segmentId: 'pending',
+      error: null,
+    };
+  }
+
+  const sessionPreparation = recordValue(snapshot.session.preparation);
+  const rootRun = recordValue(snapshot.preparationRun);
+  const record = rootRun || sessionPreparation;
+  const rawStatus = scalarLabel(
+    snapshot.preparationStatus ?? record?.status,
+  ).toLowerCase();
+  const reported =
+    snapshot.preparationStatus !== undefined ||
+    snapshot.preparationRun !== undefined ||
+    snapshot.session.preparation !== undefined;
+
+  let state: PreparationInfo['state'] = 'not_started';
+  if (
+    ['ready', 'prepared', 'complete', 'completed', 'success', 'succeeded'].includes(
+      rawStatus,
+    )
+  ) {
+    state = 'ready';
+  } else if (
+    ['preparing', 'running', 'pending', 'queued', 'in_progress'].includes(rawStatus)
+  ) {
+    state = 'preparing';
+  } else if (['failed', 'error'].includes(rawStatus)) {
+    state = 'failed';
+  }
+
+  const rawRun =
+    scalarLabel(record?.runId) ||
+    scalarLabel(snapshot.session.currentPreparationRunId) ||
+    scalarLabel(record?.runIndex) ||
+    scalarLabel(record?.runNumber) ||
+    scalarLabel(record?.id) ||
+    (record ? '' : scalarLabel(snapshot.preparationRun));
+  const rawSegment =
+    scalarLabel(record?.segmentNumber) ||
+    scalarLabel(record?.segmentId) ||
+    scalarLabel(record?.negotiationSegmentId) ||
+    scalarLabel(record?.segment);
+  const error =
+    scalarLabel(record?.error) ||
+    scalarLabel(record?.message) ||
+    scalarLabel(snapshot.session.preparationError) ||
+    null;
+
+  return {
+    reported,
+    state,
+    runId: rawRun || null,
+    segmentId: rawSegment || snapshot.session.id.slice(0, 8),
+    error,
+  };
+}
 
 async function readJson<T>(response: Response) {
   const data = (await response.json()) as T & { error?: string };
@@ -139,9 +251,12 @@ function latestTechnique(snapshot: LiveSessionSnapshot | null) {
 }
 
 export default function LiveSessionPage() {
-  const [snapshot, setSnapshot] = useState<LiveSessionSnapshot | null>(null);
+  const [snapshot, setSnapshot] = useState<PreparationSnapshot | null>(null);
   const [initializing, setInitializing] = useState(true);
   const [creating, setCreating] = useState(false);
+  const [preparing, setPreparing] = useState(false);
+  const [preparedFallback, setPreparedFallback] = useState(false);
+  const [preparationError, setPreparationError] = useState<string | null>(null);
   const [notice, setNotice] = useState<Notice | null>(null);
   const [question, setQuestion] = useState('');
   const [chatLoading, setChatLoading] = useState(false);
@@ -158,6 +273,7 @@ export default function LiveSessionPage() {
     model: 'gpt-4.1-mini',
   });
   const chatEndRef = useRef<HTMLDivElement>(null);
+  const activeSessionIdRef = useRef<string | null>(null);
 
   const createSession = useCallback(async (title = 'Live negotiation session') => {
     const response = await fetch('/api/live-session', {
@@ -165,10 +281,13 @@ export default function LiveSessionPage() {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ title }),
     });
-    const next = await readJson<LiveSessionSnapshot>(response);
+    const next = await readJson<PreparationSnapshot>(response);
     window.localStorage.setItem(SESSION_STORAGE_KEY, next.session.id);
+    activeSessionIdRef.current = next.session.id;
     setSnapshot(next);
     setOpenTechnique(latestTechnique(next));
+    setPreparedFallback(false);
+    setPreparationError(null);
     return next;
   }, []);
 
@@ -177,7 +296,8 @@ export default function LiveSessionPage() {
       `/api/live-session?sessionId=${encodeURIComponent(sessionId)}`,
       { cache: 'no-store' },
     );
-    const next = await readJson<LiveSessionSnapshot>(response);
+    const next = await readJson<PreparationSnapshot>(response);
+    activeSessionIdRef.current = next.session.id;
     setSnapshot(next);
     setOpenTechnique(latestTechnique(next));
     return next;
@@ -239,7 +359,7 @@ export default function LiveSessionPage() {
           clientEventId: crypto.randomUUID(),
         }),
       });
-      return readJson<LiveSessionSnapshot>(response);
+      return readJson<PreparationSnapshot>(response);
     },
     [snapshot],
   );
@@ -318,6 +438,17 @@ export default function LiveSessionPage() {
   );
   const activeStage = snapshot?.session.activeStage || PROCESS_STAGES[0].id;
   const mode = snapshot?.session.mode || 'smart';
+  const preparation = preparationInfo(snapshot);
+  const preparationIsRunning =
+    preparing || preparation.state === 'preparing';
+  const preparationIsReady =
+    (preparation.state === 'ready' || preparedFallback) &&
+    !preparationIsRunning;
+  const visiblePreparationError =
+    preparationError ||
+    (preparation.state === 'failed'
+      ? preparation.error || 'The preparation run did not complete.'
+      : null);
 
   async function changeMode(nextMode: SessionMode) {
     if (!snapshot || nextMode === mode) return;
@@ -406,13 +537,74 @@ export default function LiveSessionPage() {
     }
   }
 
+  async function prepareNegotiation() {
+    if (!snapshot || mode !== 'smart' || preparing) return;
+    const preparedSessionId = snapshot.session.id;
+    setPreparing(true);
+    setPreparedFallback(false);
+    setPreparationError(null);
+    setNotice(null);
+    setChatContext(null);
+    setOpenTechnique(null);
+    try {
+      const next = await patchSession({
+        action: 'prepare',
+        apiUrl: modelSettings.apiKey ? modelSettings.apiUrl : undefined,
+        apiKey: modelSettings.apiKey || undefined,
+        model: modelSettings.apiKey ? modelSettings.model : undefined,
+      });
+      if (activeSessionIdRef.current !== preparedSessionId) return;
+      const nextPreparation = preparationInfo(next);
+      setSnapshot(next);
+      setOpenTechnique(latestTechnique(next));
+
+      if (!nextPreparation.reported) {
+        setPreparedFallback(true);
+      }
+      if (nextPreparation.state === 'failed') {
+        setPreparationError(
+          nextPreparation.error || 'The preparation run did not complete.',
+        );
+        return;
+      }
+      if (nextPreparation.state !== 'preparing') {
+        setNotice({
+          title: 'Negotiation prepared',
+          detail: `${next.preparationRun?.documentCount ?? 0} labeled document${next.preparationRun?.documentCount === 1 ? '' : 's'} coordinated into run ${nextPreparation.runId || 'ready'}.`,
+        });
+      }
+    } catch (error) {
+      if (activeSessionIdRef.current !== preparedSessionId) return;
+      const detail =
+        error instanceof Error ? error.message : 'Unable to prepare the negotiation.';
+      try {
+        await restoreSession(snapshot.session.id);
+      } catch {
+        // Keep the last local snapshot when the status refresh is unavailable.
+      }
+      setPreparationError(detail);
+      setNotice({
+        title: 'Preparation failed',
+        detail,
+        error: true,
+      });
+    } finally {
+      if (activeSessionIdRef.current === preparedSessionId) {
+        setPreparing(false);
+      }
+    }
+  }
+
   async function startNewSession() {
+    if (creating || preparationIsRunning || chatLoading) return;
     setCreating(true);
     setNotice(null);
     try {
       await createSession();
       setQuestion('');
       setChatContext(null);
+      setPreparing(false);
+      setChatLoading(false);
       setNotice({
         title: 'New live session ready',
         detail: 'A fresh interaction trajectory is now being recorded.',
@@ -430,13 +622,15 @@ export default function LiveSessionPage() {
 
   async function sendQuestion(event: React.SyntheticEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!snapshot || mode !== 'smart' || chatLoading) return;
+    if (!snapshot || mode !== 'smart' || !preparationIsReady || chatLoading) return;
     const query = question.trim();
     if (!query) return;
+    const questionSessionId = snapshot.session.id;
 
     const temporaryMessage: LiveChatMessage = {
       id: `pending-${crypto.randomUUID()}`,
-      sessionId: snapshot.session.id,
+      sessionId: questionSessionId,
+      preparationRunId: snapshot.session.currentPreparationRunId,
       turnIndex:
         Math.max(-1, ...snapshot.chatMessages.map((message) => message.turnIndex)) + 1,
       role: 'user',
@@ -456,7 +650,7 @@ export default function LiveSessionPage() {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
-          sessionId: snapshot.session.id,
+          sessionId: questionSessionId,
           query,
           currentStage: activeStage,
           checkedGoals: checkedGoals.map((node) => node.content),
@@ -468,13 +662,14 @@ export default function LiveSessionPage() {
         }),
       });
       const result = await readJson<ChatResult>(response);
+      if (activeSessionIdRef.current !== questionSessionId) return;
       setChatContext({
         documentCount: result.documentCount,
         retrievalUsed: result.retrievalUsed,
       });
 
       try {
-        await restoreSession(snapshot.session.id);
+        await restoreSession(questionSessionId);
         if (result.sources.length) {
           setSnapshot((current) =>
             current
@@ -500,6 +695,7 @@ export default function LiveSessionPage() {
         );
       }
     } catch (error) {
+      if (activeSessionIdRef.current !== questionSessionId) return;
       setSnapshot((current) =>
         current
           ? {
@@ -517,7 +713,9 @@ export default function LiveSessionPage() {
         error: true,
       });
     } finally {
-      setChatLoading(false);
+      if (activeSessionIdRef.current === questionSessionId) {
+        setChatLoading(false);
+      }
     }
   }
 
@@ -596,6 +794,28 @@ export default function LiveSessionPage() {
               <Badge variant="outline" className="max-w-full font-mono text-[11px] font-normal">
                 {snapshot.session.id.slice(0, 12)}
               </Badge>
+              <Badge variant="outline" className="max-w-full font-mono text-[11px] font-normal">
+                Segment {preparation.segmentId}
+              </Badge>
+              <Badge
+                variant={preparationIsReady ? 'secondary' : 'outline'}
+                className="max-w-full font-mono text-[11px] font-normal"
+              >
+                Run {preparation.runId?.slice(0, 12) || 'pending'}
+              </Badge>
+              {preparationIsReady && snapshot.preparationRun && (
+                <>
+                  <Badge variant="outline" className="text-[11px] font-normal">
+                    {snapshot.preparationRun.documentCount} labeled document
+                    {snapshot.preparationRun.documentCount === 1 ? '' : 's'}
+                  </Badge>
+                  <Badge variant="outline" className="text-[11px] font-normal">
+                    {snapshot.preparationRun.fallbackUsed
+                      ? 'Guided fallback'
+                      : snapshot.preparationRun.model || 'Server model'}
+                  </Badge>
+                </>
+              )}
             </div>
             <h1 className="mt-2 text-xl font-semibold tracking-tight">
               {snapshot.session.title}
@@ -639,7 +859,26 @@ export default function LiveSessionPage() {
                 Professional
               </button>
             </div>
-            <Button variant="outline" size="sm" onClick={() => void startNewSession()} disabled={creating}>
+            {mode === 'smart' && preparationIsReady && (
+              <Button
+                size="sm"
+                onClick={() => void prepareNegotiation()}
+                disabled={preparing}
+              >
+                {preparing ? (
+                  <Loader2 className="size-4 animate-spin" />
+                ) : (
+                  <WandSparkles className="size-4" />
+                )}
+                Prepare New Negotiation
+              </Button>
+            )}
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => void startNewSession()}
+              disabled={creating || preparationIsRunning || chatLoading}
+            >
               {creating ? <Loader2 className="size-4 animate-spin" /> : <Plus className="size-4" />}
               New session
             </Button>
@@ -678,6 +917,15 @@ export default function LiveSessionPage() {
               </Button>
             </CardContent>
           </Card>
+        ) : !preparationIsReady ? (
+          <PreparationShell
+            preparing={preparationIsRunning}
+            error={visiblePreparationError}
+            segmentId={preparation.segmentId}
+            runId={preparation.runId?.slice(0, 12) || null}
+            onPrepare={() => void prepareNegotiation()}
+            onOpenSettings={() => setSettingsOpen(true)}
+          />
         ) : (
           <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_370px] 2xl:grid-cols-[minmax(0,1fr)_390px]">
             <div className="min-w-0 space-y-4">
@@ -745,7 +993,11 @@ export default function LiveSessionPage() {
                             </button>
                             {node && (
                               <div className="mt-3 rounded-lg bg-muted/45 p-2.5 text-xs leading-5 text-foreground/80">
-                                <FeedbackSentence node={node} onFeedback={handleFeedback} />
+                                <GroundedSentence
+                                  node={node}
+                                  onFeedback={handleFeedback}
+                                  onSource={setSelectedSource}
+                                />
                               </div>
                             )}
                           </div>
@@ -797,7 +1049,11 @@ export default function LiveSessionPage() {
                             {active && <Flag className="size-3.5 text-primary" />}
                           </div>
                           <div className="mt-2 text-sm leading-6 text-foreground/80">
-                            <FeedbackSentence node={node} onFeedback={handleFeedback} />
+                            <GroundedSentence
+                              node={node}
+                              onFeedback={handleFeedback}
+                              onSource={setSelectedSource}
+                            />
                           </div>
                         </div>
                       );
@@ -837,7 +1093,11 @@ export default function LiveSessionPage() {
                             className="mt-1"
                           />
                           <div className={cn('text-sm leading-6', checked && 'text-foreground/70')}>
-                            <FeedbackSentence node={node} onFeedback={handleFeedback} />
+                            <GroundedSentence
+                              node={node}
+                              onFeedback={handleFeedback}
+                              onSource={setSelectedSource}
+                            />
                           </div>
                         </div>
                       );
@@ -883,9 +1143,10 @@ export default function LiveSessionPage() {
                             />
                           </Button>
                           <div className="mt-3 text-sm leading-6 text-foreground/80">
-                            <FeedbackSentence
+                            <GroundedSentence
                               node={technique.summary}
                               onFeedback={handleFeedback}
+                              onSource={setSelectedSource}
                             />
                           </div>
                         </div>
@@ -893,7 +1154,11 @@ export default function LiveSessionPage() {
                           <div className="space-y-2 border-t border-border px-3.5 py-3 text-sm leading-6">
                             {technique.guidance.map((node) => (
                               <div key={node.id} className="rounded-lg bg-card p-2.5">
-                                <FeedbackSentence node={node} onFeedback={handleFeedback} />
+                                <GroundedSentence
+                                  node={node}
+                                  onFeedback={handleFeedback}
+                                  onSource={setSelectedSource}
+                                />
                               </div>
                             ))}
                           </div>
@@ -914,7 +1179,11 @@ export default function LiveSessionPage() {
                   <div className="min-w-0">
                     <p className="text-sm font-semibold">Live negotiation agent</p>
                     <p className="truncate text-xs text-muted-foreground">
-                      Bulk context · {chatContext ? `${chatContext.documentCount} documents` : 'ready'}
+                      Prepared dossier ·{' '}
+                      {chatContext?.documentCount ??
+                        snapshot.preparationRun?.documentCount ??
+                        0}{' '}
+                      documents
                     </p>
                   </div>
                   <Button
@@ -1011,7 +1280,7 @@ export default function LiveSessionPage() {
                     {chatLoading && (
                       <div className="flex items-center gap-2 text-xs text-muted-foreground">
                         <Loader2 className="size-3.5 animate-spin" />
-                        Reading the active document set…
+                        Reading the prepared brief and source index…
                       </div>
                     )}
                     <div ref={chatEndRef} />
@@ -1022,7 +1291,7 @@ export default function LiveSessionPage() {
                   {chatContext && (
                     <div className="mb-2 flex items-center gap-2 text-[11px] text-muted-foreground">
                       <Badge variant="outline" className="h-5 px-1.5 text-[10px] font-normal">
-                        Bulk read
+                        Prepared brief
                       </Badge>
                       {chatContext.retrievalUsed ? 'Indexed source lookup used' : 'No indexed lookup needed'}
                     </div>
@@ -1137,8 +1406,8 @@ export default function LiveSessionPage() {
                 setNotice({
                   title: 'API settings applied',
                   detail: modelSettings.apiKey
-                    ? `New Smart-mode questions will use ${modelSettings.model}.`
-                    : 'The server-managed model will be used for new Smart-mode questions.',
+                    ? `New preparation runs and Smart-mode questions will use ${modelSettings.model}.`
+                    : 'The server-managed model will be used for preparation and Smart-mode questions.',
                 });
               }}
             >

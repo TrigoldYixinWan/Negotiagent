@@ -1,17 +1,30 @@
 import { getBindings } from '@/db/bindings';
-import { PROCESS_STAGES, SEED_NODES, type NodeAttitude } from '@/lib/live-session';
+import { PreparationScopeError } from '@/lib/bulk-context';
+import type { RagSource } from '@/lib/document-types';
+import {
+  PROCESS_STAGES,
+  type NodeAttitude,
+  type PreparedModuleItem,
+  type PreparationStatus,
+} from '@/lib/live-session';
 import {
   appendInteractionEvent,
   loadLiveSessionSnapshot,
+  splitIntoSentences,
   storagePrefix,
   syncLiveSessionFolder,
 } from '@/lib/live-session-server';
+import {
+  buildNegotiationPreparation,
+  type NegotiationPreparationResult,
+} from '@/lib/negotiation-preparation';
+import { LlmConfigError } from '@/lib/llm-config';
 
 export const runtime = 'edge';
 
 type UpdateBody = {
   sessionId?: string;
-  action?: 'feedback' | 'goal' | 'stage' | 'mode' | 'technique';
+  action?: 'feedback' | 'goal' | 'stage' | 'mode' | 'technique' | 'prepare';
   nodeId?: string;
   attitude?: NodeAttitude;
   gesture?: 'ctrl_left' | 'ctrl_right';
@@ -20,6 +33,9 @@ type UpdateBody = {
   mode?: 'smart' | 'professional';
   techniqueId?: string;
   clientEventId?: string;
+  apiUrl?: string;
+  apiKey?: string;
+  model?: string;
 };
 
 type StoredNode = {
@@ -29,7 +45,17 @@ type StoredNode = {
   path: string;
   position: number;
   turnIndex: number | null;
+  preparationRunId: string | null;
   metadataJson: string;
+};
+
+type StoredSession = {
+  id: string;
+  mode: 'smart' | 'professional';
+  activeStage: string;
+  preparationStatus: PreparationStatus;
+  currentPreparationRunId: string | null;
+  preparationStartedAt: number | null;
 };
 
 function json(data: unknown, init?: ResponseInit) {
@@ -42,6 +68,12 @@ function safeMetadata(value: string) {
   } catch {
     return {};
   }
+}
+
+function safePreparationError(error: unknown) {
+  if (error instanceof PreparationScopeError) return error.message;
+  if (error instanceof Error) return error.message.slice(0, 500);
+  return 'Negotiation preparation failed.';
 }
 
 async function existingClientEvent(
@@ -58,6 +90,146 @@ async function existingClientEvent(
     .bind(sessionId, clientEventId)
     .first<{ id: string }>();
   return Boolean(row);
+}
+
+function firstSentence(item: PreparedModuleItem, fallback: string) {
+  return splitIntoSentences(item.sentences.join(' '))[0] || fallback;
+}
+
+function sourcesForItem(
+  result: NegotiationPreparationResult,
+  key: keyof NegotiationPreparationResult['moduleSources'],
+  item: PreparedModuleItem,
+) {
+  const available = result.moduleSources[key];
+  return item.sourceNumbers
+    .map((number) => available[number - 1])
+    .filter((source): source is RagSource => Boolean(source));
+}
+
+function preparedNodeStatements(
+  db: D1Database,
+  input: {
+    sessionId: string;
+    runId: string;
+    runIndex: number;
+    result: NegotiationPreparationResult;
+    now: number;
+  },
+) {
+  const statements: D1PreparedStatement[] = [];
+  const addNode = (node: {
+    kind: string;
+    key: string;
+    path: string;
+    position: number;
+    content: string;
+    metadata: Record<string, unknown>;
+  }) => {
+    statements.push(
+      db
+        .prepare(
+          `INSERT INTO interaction_nodes
+           (id, session_id, parent_node_id, preparation_run_id, turn_index,
+            lane, kind, node_key, path, position, content, attitude,
+            metadata_json, created_at, updated_at)
+           VALUES (?, ?, NULL, ?, NULL, 'workspace', ?, ?, ?, ?, ?, 'neutral', ?, ?, ?)`,
+        )
+        .bind(
+          crypto.randomUUID(),
+          input.sessionId,
+          input.runId,
+          node.kind,
+          `preparation.${input.runId}.${node.key}`,
+          node.path,
+          node.position,
+          node.content,
+          JSON.stringify({
+            ...node.metadata,
+            preparationRunId: input.runId,
+            runIndex: input.runIndex,
+            promptVersion: input.result.promptVersion,
+          }),
+          input.now,
+          input.now,
+        ),
+    );
+  };
+
+  PROCESS_STAGES.forEach((stage, index) => {
+    const item = input.result.modules.process[index];
+    addNode({
+      kind: 'process',
+      key: `process.${stage.id}`,
+      path: `workspace.preparation.${input.runIndex}.process.${String(index + 1).padStart(2, '0')}`,
+      position: 10 + index * 10,
+      content: firstSentence(item, `Review the ${stage.label.toLowerCase()} stage.`),
+      metadata: {
+        stageId: stage.id,
+        stageIndex: index,
+        label: item.label,
+        sources: sourcesForItem(input.result, 'process', item),
+      },
+    });
+  });
+
+  input.result.modules.agenda.forEach((item, index) => {
+    addNode({
+      kind: 'agenda',
+      key: `agenda.${item.id}`,
+      path: `workspace.preparation.${input.runIndex}.agenda.${String(index + 1).padStart(2, '0')}`,
+      position: 110 + index * 10,
+      content: firstSentence(item, 'Review this agenda item before proceeding.'),
+      metadata: {
+        time: item.time || `00:${String(index * 15).padStart(2, '0')}`,
+        label: item.label,
+        stageId: item.stageId || PROCESS_STAGES[Math.min(index + 1, 4)].id,
+        sources: sourcesForItem(input.result, 'agenda', item),
+      },
+    });
+  });
+
+  input.result.modules.goals.forEach((item, index) => {
+    addNode({
+      kind: 'goal',
+      key: `goal.${item.id}`,
+      path: `workspace.preparation.${input.runIndex}.goals.${String(index + 1).padStart(2, '0')}`,
+      position: 210 + index * 10,
+      content: firstSentence(item, 'Confirm this negotiation outcome.'),
+      metadata: {
+        checked: false,
+        label: item.label,
+        sources: sourcesForItem(input.result, 'goals', item),
+      },
+    });
+  });
+
+  input.result.modules.techniques.forEach((item, index) => {
+    const sentences = splitIntoSentences(item.sentences.join(' '));
+    const sources = sourcesForItem(input.result, 'techniques', item);
+    addNode({
+      kind: 'technique_summary',
+      key: `technique.${item.id}.summary`,
+      path: `workspace.preparation.${input.runIndex}.techniques.${item.id}.summary`,
+      position: 310 + index * 10,
+      content: sentences[0] || `Use ${item.label.toLowerCase()} deliberately.`,
+      metadata: { techniqueId: item.id, label: item.label, sources },
+    });
+    (sentences.slice(1, 3).length
+      ? sentences.slice(1, 3)
+      : ['Pause, test the response, and update the next move from observed evidence.']
+    ).forEach((content, guidanceIndex) => {
+      addNode({
+        kind: 'technique_guidance',
+        key: `technique.${item.id}.guidance.${String(guidanceIndex + 1).padStart(2, '0')}`,
+        path: `workspace.preparation.${input.runIndex}.techniques.${item.id}.guidance.${String(guidanceIndex + 1).padStart(2, '0')}`,
+        position: 311 + index * 10 + guidanceIndex,
+        content,
+        metadata: { techniqueId: item.id, sources },
+      });
+    });
+  });
+  return statements;
 }
 
 export async function GET(request: Request) {
@@ -92,48 +264,31 @@ export async function POST(request: Request) {
   const title = body.title?.trim().slice(0, 120) || 'Live negotiation session';
   const sessionId = crypto.randomUUID();
   const now = Date.now();
-  const seedStatements = SEED_NODES.map((node) =>
-    db
-      .prepare(
-        `INSERT INTO interaction_nodes
-         (id, session_id, parent_node_id, turn_index, lane, kind, node_key,
-          path, position, content, attitude, metadata_json, created_at, updated_at)
-         VALUES (?, ?, NULL, NULL, 'workspace', ?, ?, ?, ?, ?, 'neutral', ?, ?, ?)`,
-      )
-      .bind(
-        crypto.randomUUID(),
-        sessionId,
-        node.kind,
-        node.nodeKey,
-        node.path,
-        node.position,
-        node.content,
-        JSON.stringify(node.metadata),
-        now,
-        now,
-      ),
-  );
 
   await db.batch([
     db
       .prepare(
         `INSERT INTO live_sessions
-         (id, title, mode, active_stage, created_at, updated_at)
-         VALUES (?, ?, 'smart', 'prepare', ?, ?)`,
+         (id, title, mode, active_stage, preparation_status, created_at, updated_at)
+         VALUES (?, ?, 'smart', 'prepare', 'unprepared', ?, ?)`,
       )
       .bind(sessionId, title, now, now),
-    ...seedStatements,
     db
       .prepare(
         `INSERT INTO interaction_events
-         (id, session_id, node_id, client_event_id, event_type, value, sequence, created_at)
-         VALUES (?, ?, NULL, ?, 'session_created', ?, 1, ?)`,
+         (id, session_id, node_id, preparation_run_id, client_event_id,
+          event_type, value, sequence, created_at)
+         VALUES (?, ?, NULL, NULL, ?, 'session_created', ?, 1, ?)`,
       )
       .bind(
         crypto.randomUUID(),
         sessionId,
         crypto.randomUUID(),
-        JSON.stringify({ mode: 'smart', activeStage: 'prepare' }),
+        JSON.stringify({
+          message: 'Live session created. Preparation has not started.',
+          mode: 'smart',
+          activeStage: 'prepare',
+        }),
         now,
       ),
   ]);
@@ -143,7 +298,7 @@ export async function POST(request: Request) {
 }
 
 export async function PATCH(request: Request) {
-  const { db, files } = getBindings();
+  const { db, files, runtime } = getBindings();
   const body = (await request.json()) as UpdateBody;
   const sessionId = body.sessionId?.trim();
   if (!sessionId || !body.action) {
@@ -154,9 +309,15 @@ export async function PATCH(request: Request) {
   }
 
   const session = await db
-    .prepare('SELECT id, mode, active_stage AS activeStage FROM live_sessions WHERE id = ? LIMIT 1')
+    .prepare(
+      `SELECT id, mode, active_stage AS activeStage,
+       preparation_status AS preparationStatus,
+       current_preparation_run_id AS currentPreparationRunId,
+       preparation_started_at AS preparationStartedAt
+       FROM live_sessions WHERE id = ? LIMIT 1`,
+    )
     .bind(sessionId)
-    .first<{ id: string; mode: string; activeStage: string }>();
+    .first<StoredSession>();
   if (!session) return json({ error: 'Live session not found.' }, { status: 404 });
 
   if (await existingClientEvent(db, sessionId, body.clientEventId)) {
@@ -164,6 +325,207 @@ export async function PATCH(request: Request) {
   }
 
   const now = Date.now();
+
+  if (body.action === 'prepare') {
+    if (session.mode !== 'smart') {
+      return json(
+        { error: 'Return to Smart mode before preparing a negotiation.' },
+        { status: 409 },
+      );
+    }
+    const staleBefore = now - 5 * 60_000;
+    if (
+      session.preparationStatus === 'preparing' &&
+      (session.preparationStartedAt || now) >= staleBefore
+    ) {
+      return json(
+        {
+          error: 'A negotiation preparation run is already in progress.',
+          activeRunId: session.currentPreparationRunId,
+        },
+        { status: 409, headers: { 'retry-after': '2' } },
+      );
+    }
+    if (
+      session.preparationStatus === 'preparing' &&
+      session.currentPreparationRunId
+    ) {
+      await db
+        .prepare(
+          `UPDATE live_session_preparations
+           SET status = 'failed', error = ?, completed_at = ?
+           WHERE id = ? AND status = 'preparing'`,
+        )
+        .bind('The preparation run expired before completion.', now, session.currentPreparationRunId)
+        .run();
+    }
+
+    const runId = crypto.randomUUID();
+    const claim = await db
+      .prepare(
+        `UPDATE live_sessions
+         SET preparation_status = 'preparing', current_preparation_run_id = ?,
+             preparation_run_index = preparation_run_index + 1,
+             preparation_started_at = ?, preparation_completed_at = NULL,
+             preparation_error = NULL, active_stage = 'prepare', updated_at = ?
+         WHERE id = ? AND
+           (preparation_status != 'preparing' OR preparation_started_at < ?)
+         RETURNING preparation_run_index AS runIndex`,
+      )
+      .bind(runId, now, now, sessionId, staleBefore)
+      .first<{ runIndex: number }>();
+    if (!claim) {
+      return json(
+        { error: 'A negotiation preparation run is already in progress.' },
+        { status: 409, headers: { 'retry-after': '2' } },
+      );
+    }
+    const runIndex = Number(claim.runIndex);
+    const segmentId = `negotiation-${String(runIndex).padStart(3, '0')}`;
+    try {
+      await db
+        .prepare(
+          `INSERT INTO live_session_preparations
+           (id, session_id, segment_id, run_index, client_event_id, status,
+            fallback_used, document_count, source_character_count,
+            context_manifest_json, brief_json, modules_json, source_index_json,
+            created_at)
+           VALUES (?, ?, ?, ?, ?, 'preparing', 0, 0, 0, '[]', '{}', '{}', '[]', ?)`,
+        )
+        .bind(runId, sessionId, segmentId, runIndex, body.clientEventId ?? null, now)
+        .run();
+      await appendInteractionEvent(db, {
+        sessionId,
+        preparationRunId: runId,
+        clientEventId: body.clientEventId,
+        eventType: 'negotiation_segment_started',
+        value: {
+          message: `Negotiation segment ${segmentId} started. Subsequent like and dislike events belong to this segment.`,
+          runId,
+          runIndex,
+          segmentId,
+        },
+        createdAt: now,
+      });
+
+      const result = await buildNegotiationPreparation(db, runtime, {
+        apiUrl: body.apiUrl,
+        apiKey: body.apiKey,
+        model: body.model,
+      });
+      const completedAt = Date.now();
+      const statements = preparedNodeStatements(db, {
+        sessionId,
+        runId,
+        runIndex,
+        result,
+        now: completedAt,
+      });
+      await db.batch([
+        ...statements,
+        db
+          .prepare(
+            `UPDATE live_session_preparations
+             SET status = 'prepared', model = ?, fallback_used = ?,
+                 document_count = ?, source_character_count = ?,
+                 context_manifest_json = ?, brief_json = ?, modules_json = ?,
+                 source_index_json = ?, error = NULL, completed_at = ?
+             WHERE id = ?`,
+          )
+          .bind(
+            result.model,
+            result.fallbackUsed ? 1 : 0,
+            result.corpus.documents.length,
+            result.corpus.sourceCharacterCount,
+            JSON.stringify(result.corpus.manifest),
+            JSON.stringify(result.brief),
+            JSON.stringify(result.modules),
+            JSON.stringify(result.sources),
+            completedAt,
+            runId,
+          ),
+        db
+          .prepare(
+            `UPDATE live_sessions
+             SET preparation_status = 'prepared', preparation_completed_at = ?,
+                 preparation_error = NULL, updated_at = ?
+             WHERE id = ? AND current_preparation_run_id = ?`,
+          )
+          .bind(completedAt, completedAt, sessionId, runId),
+      ]);
+      await appendInteractionEvent(db, {
+        sessionId,
+        preparationRunId: runId,
+        clientEventId: body.clientEventId
+          ? `${body.clientEventId}:prepared`
+          : undefined,
+        eventType: 'negotiation_prepared',
+        value: {
+          message: `Negotiation segment ${segmentId} is ready.`,
+          runId,
+          runIndex,
+          segmentId,
+          documentCount: result.corpus.documents.length,
+          sourceCharacterCount: result.corpus.sourceCharacterCount,
+          batchCount: result.corpus.batches.length,
+          model: result.model,
+          fallbackUsed: result.fallbackUsed,
+          promptVersion: result.promptVersion,
+        },
+        createdAt: completedAt,
+      });
+      await syncLiveSessionFolder(db, files, sessionId).catch(() => undefined);
+      return json(await loadLiveSessionSnapshot(db, sessionId));
+    } catch (error) {
+      const failedAt = Date.now();
+      const message = safePreparationError(error);
+      await db.batch([
+        db
+          .prepare(
+            `UPDATE live_session_preparations
+             SET status = 'failed', error = ?, completed_at = ? WHERE id = ?`,
+          )
+          .bind(message, failedAt, runId),
+        db
+          .prepare(
+            `UPDATE live_sessions
+             SET preparation_status = 'failed', preparation_completed_at = ?,
+                 preparation_error = ?, updated_at = ?
+             WHERE id = ? AND current_preparation_run_id = ?`,
+          )
+          .bind(failedAt, message, failedAt, sessionId, runId),
+      ]);
+      await appendInteractionEvent(db, {
+        sessionId,
+        preparationRunId: runId,
+        clientEventId: body.clientEventId ? `${body.clientEventId}:failed` : undefined,
+        eventType: 'negotiation_preparation_failed',
+        value: { message, runId, runIndex, segmentId },
+        createdAt: failedAt,
+      });
+      await syncLiveSessionFolder(db, files, sessionId).catch(() => undefined);
+      return json(
+        { error: message },
+        {
+          status:
+            error instanceof PreparationScopeError ||
+            error instanceof LlmConfigError
+              ? error.statusCode
+              : 502,
+        },
+      );
+    }
+  }
+
+  if (
+    ['feedback', 'goal', 'stage', 'technique'].includes(body.action) &&
+    session.preparationStatus !== 'prepared'
+  ) {
+    return json(
+      { error: 'Prepare the negotiation before interacting with session content.' },
+      { status: 409 },
+    );
+  }
 
   if (body.action === 'feedback') {
     if (!body.nodeId || !['ctrl_left', 'ctrl_right'].includes(body.gesture ?? '')) {
@@ -175,10 +537,11 @@ export async function PATCH(request: Request) {
     const node = await db
       .prepare(
         `SELECT id, kind, attitude, path, position, turn_index AS turnIndex,
-         metadata_json AS metadataJson
-         FROM interaction_nodes WHERE id = ? AND session_id = ? LIMIT 1`,
+         preparation_run_id AS preparationRunId, metadata_json AS metadataJson
+         FROM interaction_nodes
+         WHERE id = ? AND session_id = ? AND preparation_run_id = ? LIMIT 1`,
       )
-      .bind(body.nodeId, sessionId)
+      .bind(body.nodeId, sessionId, session.currentPreparationRunId || '')
       .first<StoredNode>();
     if (!node) return json({ error: 'Interactive sentence not found.' }, { status: 404 });
 
@@ -203,6 +566,7 @@ export async function PATCH(request: Request) {
     await appendInteractionEvent(db, {
       sessionId,
       nodeId: node.id,
+      preparationRunId: node.preparationRunId,
       clientEventId: body.clientEventId,
       eventType: 'feedback_changed',
       value: {
@@ -212,6 +576,7 @@ export async function PATCH(request: Request) {
         path: node.path,
         position: node.position,
         turnIndex: node.turnIndex,
+        preparationRunId: node.preparationRunId,
       },
       createdAt: now,
     });
@@ -222,10 +587,11 @@ export async function PATCH(request: Request) {
     const node = await db
       .prepare(
         `SELECT id, kind, attitude, path, position, turn_index AS turnIndex,
-         metadata_json AS metadataJson
-         FROM interaction_nodes WHERE id = ? AND session_id = ? LIMIT 1`,
+         preparation_run_id AS preparationRunId, metadata_json AS metadataJson
+         FROM interaction_nodes
+         WHERE id = ? AND session_id = ? AND preparation_run_id = ? LIMIT 1`,
       )
-      .bind(body.nodeId, sessionId)
+      .bind(body.nodeId, sessionId, session.currentPreparationRunId || '')
       .first<StoredNode>();
     if (!node || node.kind !== 'goal') {
       return json({ error: 'Goal node not found.' }, { status: 404 });
@@ -238,9 +604,14 @@ export async function PATCH(request: Request) {
     await appendInteractionEvent(db, {
       sessionId,
       nodeId: node.id,
+      preparationRunId: node.preparationRunId,
       clientEventId: body.clientEventId,
       eventType: 'goal_toggled',
-      value: { checked: body.checked, path: node.path },
+      value: {
+        checked: body.checked,
+        path: node.path,
+        preparationRunId: node.preparationRunId,
+      },
       createdAt: now,
     });
   } else if (body.action === 'stage') {
@@ -249,9 +620,11 @@ export async function PATCH(request: Request) {
     const stageNode = await db
       .prepare(
         `SELECT id FROM interaction_nodes
-         WHERE session_id = ? AND node_key = ? LIMIT 1`,
+         WHERE session_id = ? AND preparation_run_id = ?
+         AND kind = 'process' AND json_extract(metadata_json, '$.stageId') = ?
+         LIMIT 1`,
       )
-      .bind(sessionId, `process.${stage.id}`)
+      .bind(sessionId, session.currentPreparationRunId || '', stage.id)
       .first<{ id: string }>();
     await db
       .prepare('UPDATE live_sessions SET active_stage = ?, updated_at = ? WHERE id = ?')
@@ -260,9 +633,14 @@ export async function PATCH(request: Request) {
     await appendInteractionEvent(db, {
       sessionId,
       nodeId: stageNode?.id,
+      preparationRunId: session.currentPreparationRunId,
       clientEventId: body.clientEventId,
       eventType: 'agenda_navigated',
-      value: { from: session.activeStage, to: stage.id },
+      value: {
+        from: session.activeStage,
+        to: stage.id,
+        preparationRunId: session.currentPreparationRunId,
+      },
       createdAt: now,
     });
   } else if (body.action === 'mode') {
@@ -275,6 +653,7 @@ export async function PATCH(request: Request) {
       .run();
     await appendInteractionEvent(db, {
       sessionId,
+      preparationRunId: session.currentPreparationRunId,
       clientEventId: body.clientEventId,
       eventType: 'mode_changed',
       value: { from: session.mode, to: body.mode },
@@ -286,9 +665,11 @@ export async function PATCH(request: Request) {
       ? await db
           .prepare(
             `SELECT id FROM interaction_nodes
-             WHERE session_id = ? AND node_key = ? LIMIT 1`,
+             WHERE session_id = ? AND preparation_run_id = ?
+             AND kind = 'technique_summary'
+             AND json_extract(metadata_json, '$.techniqueId') = ? LIMIT 1`,
           )
-          .bind(sessionId, `technique.${techniqueId}.summary`)
+          .bind(sessionId, session.currentPreparationRunId || '', techniqueId)
           .first<{ id: string }>()
       : null;
     if (techniqueId && !techniqueNode) {
@@ -297,9 +678,10 @@ export async function PATCH(request: Request) {
     await appendInteractionEvent(db, {
       sessionId,
       nodeId: techniqueNode?.id,
+      preparationRunId: session.currentPreparationRunId,
       clientEventId: body.clientEventId,
       eventType: techniqueId ? 'technique_opened' : 'technique_closed',
-      value: { techniqueId },
+      value: { techniqueId, preparationRunId: session.currentPreparationRunId },
       createdAt: now,
     });
   }

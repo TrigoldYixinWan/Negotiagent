@@ -1,4 +1,5 @@
 import type { DocumentVisibility, RagSource } from './document-types';
+import type { PreparationManifestItem } from './live-session';
 import { rankChunks } from './rag';
 
 type DocumentRow = {
@@ -8,6 +9,49 @@ type DocumentRow = {
   extractedText: string;
   updatedAt: number;
 };
+
+export type PreparationDocument = DocumentRow;
+
+export type PreparationDocumentSelection = {
+  documentIds?: string[];
+  visibilities?: DocumentVisibility[];
+};
+
+export type PreparationDocumentBatch = {
+  batchIndex: number;
+  content: string;
+  documentIds: string[];
+  characterCount: number;
+};
+
+export type PreparationCorpus = {
+  documents: PreparationDocument[];
+  batches: PreparationDocumentBatch[];
+  manifest: PreparationManifestItem[];
+  sourceCharacterCount: number;
+  selection: {
+    scope: 'enabled_documents';
+    documentIds: string[];
+    visibilities: DocumentVisibility[];
+    labels: ['visibility', 'enabled'];
+  };
+};
+
+export class PreparationScopeError extends Error {
+  statusCode: number;
+
+  constructor(message: string, statusCode = 400) {
+    super(message);
+    this.name = 'PreparationScopeError';
+    this.statusCode = statusCode;
+  }
+}
+
+const PREPARATION_PAGE_SIZE = 8;
+const PREPARATION_CHUNK_CHARACTERS = 12_000;
+const PREPARATION_BATCH_CHARACTERS = 36_000;
+const MAX_PREPARATION_DOCUMENTS = 120;
+const MAX_PREPARATION_CHARACTERS = 600_000;
 
 type ChunkRow = {
   documentId: string;
@@ -92,19 +136,197 @@ export async function loadBulkDocumentContext(db: D1Database) {
   } satisfies BulkContextResult;
 }
 
+function normalizedPreparationSelection(
+  selection: PreparationDocumentSelection,
+) {
+  const documentIds = [...new Set(selection.documentIds ?? [])]
+    .filter((value): value is string => typeof value === 'string')
+    .map((value) => value.trim())
+    .filter(Boolean)
+    .slice(0, 80);
+  const visibilities = [...new Set(selection.visibilities ?? [])].filter(
+    (value): value is DocumentVisibility =>
+      value === 'public' || value === 'only_me',
+  );
+  return {
+    documentIds,
+    visibilities:
+      visibilities.length > 0
+        ? visibilities
+        : (['public', 'only_me'] as DocumentVisibility[]),
+  };
+}
+
+function completeDocumentParts(document: PreparationDocument) {
+  if (!document.extractedText.length) return [''];
+  const parts: string[] = [];
+  for (
+    let offset = 0;
+    offset < document.extractedText.length;
+    offset += PREPARATION_CHUNK_CHARACTERS
+  ) {
+    parts.push(
+      document.extractedText.slice(offset, offset + PREPARATION_CHUNK_CHARACTERS),
+    );
+  }
+  return parts;
+}
+
+function buildPreparationBatches(documents: PreparationDocument[]) {
+  const batches: PreparationDocumentBatch[] = [];
+  let pieces: string[] = [];
+  let documentIds = new Set<string>();
+  let characterCount = 0;
+
+  const flush = () => {
+    if (!pieces.length) return;
+    batches.push({
+      batchIndex: batches.length,
+      content: pieces.join('\n\n'),
+      documentIds: [...documentIds],
+      characterCount,
+    });
+    pieces = [];
+    documentIds = new Set<string>();
+    characterCount = 0;
+  };
+
+  documents.forEach((document, documentIndex) => {
+    const parts = completeDocumentParts(document);
+    parts.forEach((part, partIndex) => {
+      const label =
+        document.visibility === 'public'
+          ? 'PUBLIC'
+          : 'ONLY ME — owner-exclusive';
+      const piece = `[Document ${documentIndex + 1}; ID ${document.id}; ${label}; Part ${partIndex + 1}/${parts.length}] ${document.name}\n${part}`;
+      if (
+        pieces.length &&
+        characterCount + piece.length > PREPARATION_BATCH_CHARACTERS
+      ) {
+        flush();
+      }
+      pieces.push(piece);
+      documentIds.add(document.id);
+      characterCount += piece.length;
+    });
+  });
+  flush();
+  return batches;
+}
+
+export async function loadPreparationCorpus(
+  db: D1Database,
+  requestedSelection: PreparationDocumentSelection = {},
+): Promise<PreparationCorpus> {
+  const selection = normalizedPreparationSelection(requestedSelection);
+  const documents: PreparationDocument[] = [];
+  let sourceCharacterCount = 0;
+  let afterId = '';
+
+  while (true) {
+    const conditions = ['enabled = 1', 'id > ?'];
+    const bindings: string[] = [afterId];
+    if (selection.documentIds.length) {
+      conditions.push(
+        `id IN (${selection.documentIds.map(() => '?').join(',')})`,
+      );
+      bindings.push(...selection.documentIds);
+    }
+    conditions.push(
+      `visibility IN (${selection.visibilities.map(() => '?').join(',')})`,
+    );
+    bindings.push(...selection.visibilities);
+    const page = await db
+      .prepare(
+        `SELECT id, name, visibility, extracted_text AS extractedText,
+         updated_at AS updatedAt
+         FROM documents
+         WHERE ${conditions.join(' AND ')}
+         ORDER BY id ASC LIMIT ${PREPARATION_PAGE_SIZE}`,
+      )
+      .bind(...bindings)
+      .all<DocumentRow>();
+    if (!page.results.length) break;
+
+    for (const document of page.results) {
+      sourceCharacterCount += document.extractedText.length;
+      if (documents.length + 1 > MAX_PREPARATION_DOCUMENTS) {
+        throw new PreparationScopeError(
+          `Preparation includes more than ${MAX_PREPARATION_DOCUMENTS} enabled documents. Select a smaller document set and try again.`,
+          413,
+        );
+      }
+      if (sourceCharacterCount > MAX_PREPARATION_CHARACTERS) {
+        throw new PreparationScopeError(
+          `Preparation source text exceeds ${MAX_PREPARATION_CHARACTERS.toLocaleString('en-US')} characters. Select fewer documents so every selected document can be processed completely.`,
+          413,
+        );
+      }
+      documents.push(document);
+    }
+    afterId = page.results[page.results.length - 1].id;
+    if (page.results.length < PREPARATION_PAGE_SIZE) break;
+  }
+
+  const manifest = documents.map((document) => ({
+    id: document.id,
+    name: document.name,
+    visibility: document.visibility,
+    updatedAt: document.updatedAt,
+    sourceCharacters: document.extractedText.length,
+    chunkCount: Math.max(
+      1,
+      Math.ceil(document.extractedText.length / PREPARATION_CHUNK_CHARACTERS),
+    ),
+    processedCharacters: document.extractedText.length,
+  }));
+  return {
+    documents,
+    batches: buildPreparationBatches(documents),
+    manifest,
+    sourceCharacterCount,
+    selection: {
+      scope: 'enabled_documents',
+      documentIds: selection.documentIds,
+      visibilities: selection.visibilities,
+      labels: ['visibility', 'enabled'],
+    },
+  };
+}
+
 export async function retrieveOriginalSources(
   db: D1Database,
   query: string,
+  options: { documentIds?: string[]; limit?: number } = {},
 ): Promise<RagSource[]> {
-  const result = await db
-    .prepare(
-      `SELECT c.document_id AS documentId, d.name AS documentName,
-       d.visibility AS visibility, c.position AS position, c.content AS content
-       FROM document_chunks c
-       INNER JOIN documents d ON d.id = c.document_id
-       WHERE d.enabled = 1
-       ORDER BY d.updated_at DESC, c.position ASC LIMIT 1200`,
-    )
-    .all<ChunkRow>();
-  return rankChunks(query, result.results, 6);
+  const documentIds = [...new Set(options.documentIds ?? [])].filter(Boolean);
+  const groups = documentIds.length
+    ? Array.from(
+        { length: Math.ceil(documentIds.length / 80) },
+        (_, index) => documentIds.slice(index * 80, index * 80 + 80),
+      )
+    : [[]];
+  const rows: ChunkRow[] = [];
+  for (const group of groups) {
+    const documentFilter = group.length
+      ? ` AND d.id IN (${group.map(() => '?').join(',')})`
+      : '';
+    const result = await db
+      .prepare(
+        `SELECT c.document_id AS documentId, d.name AS documentName,
+         d.visibility AS visibility, c.position AS position, c.content AS content
+         FROM document_chunks c
+         INNER JOIN documents d ON d.id = c.document_id
+         WHERE d.enabled = 1${documentFilter}
+         ORDER BY d.updated_at DESC, c.position ASC LIMIT 1200`,
+      )
+      .bind(...group)
+      .all<ChunkRow>();
+    rows.push(...result.results);
+  }
+  return rankChunks(
+    query,
+    rows,
+    Math.max(1, Math.min(options.limit ?? 6, 12)),
+  );
 }

@@ -1,4 +1,5 @@
 import { getBindings } from '@/db/bindings';
+import { LlmConfigError, resolveLlmConfig, type LlmConfig } from '@/lib/llm-config';
 import { rankChunks } from '@/lib/rag';
 
 export const runtime = 'edge';
@@ -22,20 +23,8 @@ type ChunkRow = {
   visibility: 'public' | 'only_me';
 };
 
-function configuredEndpoint(body: ChatBody, runtime: Cloudflare.Env) {
-  const apiUrl = body.apiUrl?.trim() || runtime.LLM_API_URL?.trim();
-  const apiKey = body.apiKey?.trim() || runtime.LLM_API_KEY?.trim();
-  const model = body.model?.trim() || runtime.LLM_MODEL?.trim() || 'gpt-4.1-mini';
-  if (!apiUrl || !apiKey) return null;
-  const parsed = new URL(apiUrl);
-  if (parsed.protocol !== 'https:' && parsed.hostname !== 'localhost') {
-    throw new Error('The model endpoint must use HTTPS.');
-  }
-  return { apiUrl: parsed.toString(), apiKey, model };
-}
-
 async function callLlm(
-  config: NonNullable<ReturnType<typeof configuredEndpoint>>,
+  config: LlmConfig,
   query: string,
   context: string,
   schema: string,
@@ -97,6 +86,16 @@ export async function POST(request: Request) {
     );
   }
 
+  let config: LlmConfig | null;
+  try {
+    config = resolveLlmConfig(body, runtime);
+  } catch (error) {
+    if (error instanceof LlmConfigError) {
+      return Response.json({ error: error.message }, { status: error.statusCode });
+    }
+    throw error;
+  }
+
   let sql = `SELECT c.document_id AS documentId, d.name AS documentName,
     d.visibility AS visibility,
     c.position AS position, c.content AS content
@@ -142,7 +141,6 @@ export async function POST(request: Request) {
     )
     .join('\n\n');
 
-  const config = configuredEndpoint(body, runtime);
   if (!config) {
     return Response.json({
       answer: `Retrieved ${sources.length} relevant source${sources.length === 1 ? '' : 's'}. No external model is configured, so here is the most relevant passage:\n\n${sources[0].content}`,

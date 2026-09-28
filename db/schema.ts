@@ -61,10 +61,63 @@ export const liveSessions = sqliteTable(
     activeStage: text('active_stage').notNull().default('prepare'),
     eventSequence: integer('event_sequence').notNull().default(1),
     chatSequence: integer('chat_sequence').notNull().default(0),
+    preparationStatus: text('preparation_status', {
+      enum: ['unprepared', 'preparing', 'prepared', 'failed'],
+    })
+      .notNull()
+      .default('unprepared'),
+    currentPreparationRunId: text('current_preparation_run_id'),
+    preparationRunIndex: integer('preparation_run_index').notNull().default(0),
+    preparationStartedAt: integer('preparation_started_at'),
+    preparationCompletedAt: integer('preparation_completed_at'),
+    preparationError: text('preparation_error'),
     createdAt: integer('created_at').notNull(),
     updatedAt: integer('updated_at').notNull(),
   },
   (table) => [index('idx_live_sessions_updated').on(table.updatedAt)],
+);
+
+export const liveSessionPreparations = sqliteTable(
+  'live_session_preparations',
+  {
+    id: text('id').primaryKey(),
+    sessionId: text('session_id')
+      .notNull()
+      .references(() => liveSessions.id, { onDelete: 'cascade' }),
+    segmentId: text('segment_id').notNull(),
+    runIndex: integer('run_index').notNull(),
+    clientEventId: text('client_event_id'),
+    status: text('status', { enum: ['preparing', 'prepared', 'failed'] })
+      .notNull()
+      .default('preparing'),
+    model: text('model'),
+    fallbackUsed: integer('fallback_used', { mode: 'boolean' })
+      .notNull()
+      .default(false),
+    documentCount: integer('document_count').notNull().default(0),
+    sourceCharacterCount: integer('source_character_count').notNull().default(0),
+    contextManifestJson: text('context_manifest_json').notNull().default('[]'),
+    briefJson: text('brief_json').notNull().default('{}'),
+    modulesJson: text('modules_json').notNull().default('{}'),
+    sourceIndexJson: text('source_index_json').notNull().default('[]'),
+    error: text('error'),
+    createdAt: integer('created_at').notNull(),
+    completedAt: integer('completed_at'),
+  },
+  (table) => [
+    uniqueIndex('idx_live_preparations_session_run').on(
+      table.sessionId,
+      table.runIndex,
+    ),
+    uniqueIndex('idx_live_preparations_session_client_event').on(
+      table.sessionId,
+      table.clientEventId,
+    ),
+    index('idx_live_preparations_session_created').on(
+      table.sessionId,
+      table.createdAt,
+    ),
+  ],
 );
 
 export const interactionNodes = sqliteTable(
@@ -78,6 +131,7 @@ export const interactionNodes = sqliteTable(
       (): AnySQLiteColumn => interactionNodes.id,
       { onDelete: 'cascade' },
     ),
+    preparationRunId: text('preparation_run_id'),
     turnIndex: integer('turn_index'),
     lane: text('lane', { enum: ['workspace', 'chat'] }).notNull(),
     kind: text('kind').notNull(),
@@ -107,6 +161,11 @@ export const interactionNodes = sqliteTable(
       table.turnIndex,
       table.position,
     ),
+    index('idx_interaction_nodes_session_preparation').on(
+      table.sessionId,
+      table.preparationRunId,
+      table.position,
+    ),
   ],
 );
 
@@ -120,6 +179,7 @@ export const interactionEvents = sqliteTable(
     nodeId: text('node_id').references(() => interactionNodes.id, {
       onDelete: 'set null',
     }),
+    preparationRunId: text('preparation_run_id'),
     clientEventId: text('client_event_id'),
     eventType: text('event_type').notNull(),
     value: text('value').notNull(),
@@ -135,6 +195,11 @@ export const interactionEvents = sqliteTable(
       table.sessionId,
       table.clientEventId,
     ),
+    index('idx_interaction_events_session_preparation').on(
+      table.sessionId,
+      table.preparationRunId,
+      table.sequence,
+    ),
   ],
 );
 
@@ -145,6 +210,7 @@ export const liveChatMessages = sqliteTable(
     sessionId: text('session_id')
       .notNull()
       .references(() => liveSessions.id, { onDelete: 'cascade' }),
+    preparationRunId: text('preparation_run_id'),
     turnIndex: integer('turn_index').notNull(),
     role: text('role', { enum: ['user', 'assistant'] }).notNull(),
     content: text('content').notNull(),
@@ -155,6 +221,11 @@ export const liveChatMessages = sqliteTable(
       table.sessionId,
       table.turnIndex,
       table.role,
+    ),
+    index('idx_live_chat_session_preparation').on(
+      table.sessionId,
+      table.preparationRunId,
+      table.turnIndex,
     ),
   ],
 );

@@ -3,12 +3,81 @@ import type { DocumentVisibility, RagSource } from './document-types';
 export type SessionMode = 'smart' | 'professional';
 export type NodeAttitude = 'neutral' | 'like' | 'dislike';
 export type NodeLane = 'workspace' | 'chat';
+export type PreparationStatus =
+  | 'unprepared'
+  | 'preparing'
+  | 'prepared'
+  | 'failed';
+
+export type PreparationManifestItem = {
+  id: string;
+  name: string;
+  visibility: DocumentVisibility;
+  updatedAt: number;
+  sourceCharacters: number;
+  chunkCount: number;
+  processedCharacters: number;
+};
+
+export type NegotiationBrief = {
+  executiveSummary: string[];
+  parties: string[];
+  objectives: string[];
+  interests: string[];
+  constraints: string[];
+  leverage: string[];
+  alternatives: string[];
+  risks: string[];
+  evidenceGaps: string[];
+};
+
+export type PreparedModuleItem = {
+  id: string;
+  label: string;
+  stageId?: string;
+  time?: string;
+  sentences: string[];
+  sourceNumbers: number[];
+};
+
+export type PreparedModules = {
+  process: PreparedModuleItem[];
+  agenda: PreparedModuleItem[];
+  goals: PreparedModuleItem[];
+  techniques: PreparedModuleItem[];
+};
+
+export type PreparationRun = {
+  runId: string;
+  segmentId: string;
+  runIndex: number;
+  status: Exclude<PreparationStatus, 'unprepared'>;
+  clientEventId: string | null;
+  model: string | null;
+  fallbackUsed: boolean;
+  documentCount: number;
+  sourceCharacterCount: number;
+  contextManifest: PreparationManifestItem[];
+  brief: NegotiationBrief | null;
+  modules: PreparedModules | null;
+  sources: RagSource[];
+  error: string | null;
+  startedAt: number;
+  completedAt: number | null;
+};
 
 export type LiveSession = {
   id: string;
   title: string;
   mode: SessionMode;
   activeStage: string;
+  preparationStatus: PreparationStatus;
+  currentPreparationRunId: string | null;
+  preparationRunIndex: number;
+  preparationStartedAt: number | null;
+  preparationCompletedAt: number | null;
+  preparationError: string | null;
+  preparation: PreparationRun | null;
   storagePrefix: string;
   createdAt: number;
   updatedAt: number;
@@ -18,6 +87,7 @@ export type InteractionNode = {
   id: string;
   sessionId: string;
   parentNodeId: string | null;
+  preparationRunId: string | null;
   turnIndex: number | null;
   lane: NodeLane;
   kind: string;
@@ -35,6 +105,7 @@ export type InteractionEvent = {
   id: string;
   sessionId: string;
   nodeId: string | null;
+  preparationRunId: string | null;
   clientEventId: string | null;
   eventType: string;
   value: string;
@@ -45,6 +116,7 @@ export type InteractionEvent = {
 export type LiveChatMessage = {
   id: string;
   sessionId: string;
+  preparationRunId: string | null;
   turnIndex: number;
   role: 'user' | 'assistant';
   content: string;
@@ -55,6 +127,9 @@ export type LiveChatMessage = {
 
 export type LiveSessionSnapshot = {
   session: LiveSession;
+  preparationStatus: PreparationStatus;
+  preparationRun: PreparationRun | null;
+  preparationHistory: PreparationRun[];
   nodes: InteractionNode[];
   events: InteractionEvent[];
   chatMessages: LiveChatMessage[];
