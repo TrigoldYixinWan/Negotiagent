@@ -3,6 +3,7 @@ export type RagSource = {
   documentName: string;
   position: number;
   content: string;
+  visibility: 'public' | 'only_me';
   score: number;
 };
 

@@ -12,6 +12,7 @@ export const demoDocuments: DocumentItem[] = [
     enabled: true,
     chunkCount: 4,
     status: 'ready',
+    visibility: 'only_me',
     createdAt: now - 42 * 60 * 1000,
     updatedAt: now - 42 * 60 * 1000,
     category: 'Primary stakeholder',
@@ -29,6 +30,7 @@ export const demoDocuments: DocumentItem[] = [
     enabled: true,
     chunkCount: 4,
     status: 'ready',
+    visibility: 'only_me',
     createdAt: now - 64 * 60 * 1000,
     updatedAt: now - 64 * 60 * 1000,
     category: 'Detained staff',
@@ -46,6 +48,7 @@ export const demoDocuments: DocumentItem[] = [
     enabled: true,
     chunkCount: 5,
     status: 'ready',
+    visibility: 'only_me',
     createdAt: now - 2 * 60 * 60 * 1000,
     updatedAt: now - 2 * 60 * 60 * 1000,
     category: 'Donor position',
@@ -63,6 +66,7 @@ export const demoDocuments: DocumentItem[] = [
     enabled: true,
     chunkCount: 4,
     status: 'ready',
+    visibility: 'only_me',
     createdAt: now - 3 * 60 * 60 * 1000,
     updatedAt: now - 3 * 60 * 60 * 1000,
     category: 'Community needs',
@@ -80,6 +84,7 @@ export const demoDocuments: DocumentItem[] = [
     enabled: true,
     chunkCount: 4,
     status: 'ready',
+    visibility: 'only_me',
     createdAt: now - 4 * 60 * 60 * 1000,
     updatedAt: now - 4 * 60 * 60 * 1000,
     category: 'Security claims',
@@ -97,6 +102,7 @@ export const demoDocuments: DocumentItem[] = [
     enabled: true,
     chunkCount: 3,
     status: 'ready',
+    visibility: 'only_me',
     createdAt: now - 5 * 60 * 60 * 1000,
     updatedAt: now - 5 * 60 * 60 * 1000,
     category: 'Security incident',
@@ -114,6 +120,7 @@ export const demoSources: RagSource[] = [
     position: 2,
     content:
       "HfA follows a strict no-ransom policy. The head surgeon urges a negotiated middle ground before the labor dispute becomes an unambiguous hostage crisis.",
+    visibility: 'only_me',
     score: 9.6,
   },
   {
@@ -122,6 +129,7 @@ export const demoSources: RagSource[] = [
     position: 1,
     content:
       'The council requests restored hospital activity, a response to guard-family compensation claims, and reinforced local capacity for the measles outbreak.',
+    visibility: 'only_me',
     score: 9.3,
   },
   {
@@ -130,6 +138,7 @@ export const demoSources: RagSource[] = [
     position: 3,
     content:
       'The ambassador may seek special funds for minimum health services and the measles response, while recommending repatriation and alternative surgeons.',
+    visibility: 'only_me',
     score: 9.0,
   },
   {
@@ -138,6 +147,7 @@ export const demoSources: RagSource[] = [
     position: 1,
     content:
       "Widows seek support and recognition for guards killed protecting the hospital. Representatives defer the staff-release decision to tribal leaders.",
+    visibility: 'only_me',
     score: 8.7,
   },
 ];

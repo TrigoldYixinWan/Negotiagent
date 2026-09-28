@@ -1,3 +1,5 @@
+export type DocumentVisibility = 'public' | 'only_me';
+
 export type DocumentItem = {
   id: string;
   name: string;
@@ -7,6 +9,7 @@ export type DocumentItem = {
   enabled: boolean;
   chunkCount: number;
   status: string;
+  visibility: DocumentVisibility;
   createdAt: number;
   updatedAt: number;
   preview: string;
@@ -20,6 +23,7 @@ export type RagSource = {
   documentName: string;
   position: number;
   content: string;
+  visibility: DocumentVisibility;
   score: number;
 };
 

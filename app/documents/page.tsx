@@ -5,7 +5,9 @@ import {
   CheckCircle2,
   Download,
   FileText,
+  Globe2,
   Loader2,
+  LockKeyhole,
   MoreHorizontal,
   Search,
   Trash2,
@@ -35,10 +37,17 @@ import {
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { ScrollArea } from '@/components/ui/scroll-area';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select';
 import { Switch } from '@/components/ui/switch';
 import { extractDocumentText } from '@/lib/client-pdf';
 import { demoDocuments } from '@/lib/demo-data';
-import type { DocumentItem } from '@/lib/document-types';
+import type { DocumentItem, DocumentVisibility } from '@/lib/document-types';
 
 type DocumentsResponse = { documents: DocumentItem[] };
 type DocumentResponse = { document: DocumentItem; error?: string };
@@ -55,6 +64,8 @@ export default function DocumentsPage() {
   const [selectedId, setSelectedId] = useState(demoDocuments[0].id);
   const [search, setSearch] = useState('');
   const [uploading, setUploading] = useState(false);
+  const [uploadVisibility, setUploadVisibility] =
+    useState<DocumentVisibility>('only_me');
   const [notice, setNotice] = useState<{
     title: string;
     detail: string;
@@ -125,6 +136,7 @@ export default function DocumentsPage() {
         const form = new FormData();
         form.set('file', file);
         form.set('extractedText', text);
+        form.set('visibility', uploadVisibility);
         const response = await fetch('/api/documents', {
           method: 'POST',
           body: form,
@@ -150,7 +162,7 @@ export default function DocumentsPage() {
       title: failures.length ? 'Some files were not added' : 'Evidence added',
       detail: failures.length
         ? failures.join(' ')
-        : `${uploaded.length} document${uploaded.length === 1 ? '' : 's'} stored and indexed.`,
+        : `${uploaded.length} document${uploaded.length === 1 ? '' : 's'} stored as ${uploadVisibility === 'public' ? 'Public' : 'Only me'} and indexed.`,
       error: failures.length > 0,
     });
     setUploading(false);
@@ -260,6 +272,26 @@ export default function DocumentsPage() {
                 className="pl-9"
               />
             </div>
+            <Select
+              value={uploadVisibility}
+              onValueChange={(value) =>
+                setUploadVisibility(value as DocumentVisibility)
+              }
+            >
+              <SelectTrigger className="h-9 w-32" aria-label="Upload visibility">
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent align="end">
+                <SelectItem value="only_me">
+                  <LockKeyhole className="size-4" />
+                  Only me
+                </SelectItem>
+                <SelectItem value="public">
+                  <Globe2 className="size-4" />
+                  Public
+                </SelectItem>
+              </SelectContent>
+            </Select>
             <Button onClick={() => fileInputRef.current?.click()} disabled={uploading}>
               {uploading ? <Loader2 className="size-4 animate-spin" /> : <Upload className="size-4" />}
               {uploading ? 'Indexing…' : 'Upload'}
@@ -284,7 +316,8 @@ export default function DocumentsPage() {
                     <div className="min-w-0 flex-1">
                       <p className="line-clamp-2 text-sm font-medium leading-5">{item.name}</p>
                       <p className="mt-1 text-xs text-muted-foreground">
-                        {item.fileType} · {item.enabled ? 'RAG on' : 'RAG off'}
+                        {item.fileType} · {item.enabled ? 'RAG on' : 'RAG off'} ·{' '}
+                        {item.visibility === 'public' ? 'Public' : 'Only me'}
                       </p>
                     </div>
                   </button>
@@ -306,6 +339,14 @@ export default function DocumentsPage() {
                       {formatBytes(selected.sizeBytes)} · {selected.chunkCount} chunks
                     </p>
                   </div>
+                  <Badge variant={selected.visibility === 'public' ? 'outline' : 'secondary'}>
+                    {selected.visibility === 'public' ? (
+                      <Globe2 className="size-3" />
+                    ) : (
+                      <LockKeyhole className="size-3" />
+                    )}
+                    {selected.visibility === 'public' ? 'Public' : 'Only me'}
+                  </Badge>
                   <div className="flex items-center gap-2">
                     <Label htmlFor={`rag-${selected.id}`} className="text-sm">Use in RAG</Label>
                     <Switch

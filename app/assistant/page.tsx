@@ -5,7 +5,9 @@ import {
   Braces,
   CheckCircle2,
   FileText,
+  Globe2,
   Loader2,
+  LockKeyhole,
   RotateCcw,
   Send,
   Settings2,
@@ -407,6 +409,13 @@ export default function AssistantPage() {
                             >
                               <FileText className="size-3" />
                               Source {index + 1}
+                              <span className="text-muted-foreground">·</span>
+                              {source.visibility === 'public' ? (
+                                <Globe2 className="size-3" />
+                              ) : (
+                                <LockKeyhole className="size-3" />
+                              )}
+                              {source.visibility === 'public' ? 'Public' : 'Only me'}
                             </button>
                           ))}
                         </div>
@@ -460,6 +469,8 @@ export default function AssistantPage() {
             <DialogTitle>{selectedSource?.documentName ?? 'Source passage'}</DialogTitle>
             <DialogDescription>
               Chunk {(selectedSource?.position ?? 0) + 1} · Match score {selectedSource?.score ?? 0}
+              {' · '}
+              {selectedSource?.visibility === 'public' ? 'Public' : 'Only me'}
             </DialogDescription>
           </DialogHeader>
           <blockquote className="max-h-[55vh] overflow-y-auto whitespace-pre-wrap rounded-xl border border-border bg-secondary/60 p-4 text-sm leading-7">

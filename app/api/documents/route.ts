@@ -14,6 +14,7 @@ type DocumentRow = {
   enabled: number;
   chunk_count: number;
   status: string;
+  visibility: 'public' | 'only_me';
   created_at: number;
   updated_at: number;
 };
@@ -38,6 +39,7 @@ function toPublicDocument(row: DocumentRow, includeText = false) {
     enabled: Boolean(row.enabled),
     chunkCount: row.chunk_count,
     status: row.status,
+    visibility: row.visibility,
     createdAt: row.created_at,
     updatedAt: row.updated_at,
     preview: row.extracted_text.slice(0, 320),
@@ -82,11 +84,22 @@ export async function POST(request: Request) {
   const form = await request.formData();
   const file = form.get('file');
   const extractedTextValue = form.get('extractedText');
+  const visibilityValue = form.get('visibility');
   const extractedText =
     typeof extractedTextValue === 'string' ? extractedTextValue.trim() : '';
+  const visibility =
+    visibilityValue === 'public' || visibilityValue === 'only_me'
+      ? visibilityValue
+      : null;
 
   if (!(file instanceof File)) {
     return json({ error: 'Select a document to upload.' }, { status: 400 });
+  }
+  if (!visibility) {
+    return json(
+      { error: 'Choose Public or Only me before uploading.' },
+      { status: 400 },
+    );
   }
   const extension = file.name.split('.').pop()?.toLowerCase() ?? '';
   if (!(extension in supportedTypes)) {
@@ -115,7 +128,7 @@ export async function POST(request: Request) {
 
   await files.put(objectKey, file, {
     httpMetadata: { contentType: mimeType },
-    customMetadata: { originalName: safeName },
+    customMetadata: { originalName: safeName, visibility },
   });
 
   try {
@@ -123,8 +136,8 @@ export async function POST(request: Request) {
       db
         .prepare(
           `INSERT INTO documents
-          (id, name, file_type, mime_type, size_bytes, object_key, extracted_text, enabled, chunk_count, status, created_at, updated_at)
-          VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?, 'ready', ?, ?)`,
+          (id, name, file_type, mime_type, size_bytes, object_key, extracted_text, enabled, chunk_count, status, visibility, created_at, updated_at)
+          VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?, 'ready', ?, ?, ?)`,
         )
         .bind(
           id,
@@ -135,6 +148,7 @@ export async function POST(request: Request) {
           objectKey,
           extractedText,
           chunks.length,
+          visibility,
           now,
           now,
         ),

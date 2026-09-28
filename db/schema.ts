@@ -13,6 +13,9 @@ export const documents = sqliteTable(
     enabled: integer('enabled', { mode: 'boolean' }).notNull().default(true),
     chunkCount: integer('chunk_count').notNull().default(0),
     status: text('status').notNull().default('ready'),
+    visibility: text('visibility', { enum: ['public', 'only_me'] })
+      .notNull()
+      .default('only_me'),
     createdAt: integer('created_at').notNull(),
     updatedAt: integer('updated_at').notNull(),
   },

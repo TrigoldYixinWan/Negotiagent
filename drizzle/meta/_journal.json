@@ -8,6 +8,13 @@
       "when": 1789012242291,
       "tag": "0000_flimsy_hellion",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1790563638449,
+      "tag": "0001_clear_terror",
+      "breakpoints": true
     }
   ]
 }
