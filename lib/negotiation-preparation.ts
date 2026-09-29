@@ -1,7 +1,10 @@
 import {
+  buildPreparationCorpusFromDocuments,
   loadPreparationCorpus,
   PreparationScopeError,
   retrieveOriginalSources,
+  retrieveOriginalSourcesFromCorpus,
+  type PreparationDocument,
   type PreparationCorpus,
 } from './bulk-context';
 import type { RagSource } from './document-types';
@@ -19,6 +22,8 @@ type PreparationModelInput = {
   apiUrl?: string;
   apiKey?: string;
   model?: string;
+  workspaceMode?: 'cloud' | 'local';
+  workspaceDocuments?: PreparationDocument[];
 };
 
 type BatchAnalysis = {
@@ -107,12 +112,16 @@ async function callModel(
       choices?: { message?: { content?: string } }[];
       output_text?: string;
     };
-    const content = data.choices?.[0]?.message?.content || data.output_text || '';
-    if (!content.trim()) throw new Error('The model endpoint returned an empty response.');
+    const content =
+      data.choices?.[0]?.message?.content || data.output_text || '';
+    if (!content.trim())
+      throw new Error('The model endpoint returned an empty response.');
     return content.trim();
   } catch (error) {
     if (error instanceof Error && error.name === 'AbortError') {
-      throw new Error('The model endpoint timed out during negotiation preparation.');
+      throw new Error(
+        'The model endpoint timed out during negotiation preparation.',
+      );
     }
     throw error;
   } finally {
@@ -147,7 +156,9 @@ function cleanStrings(value: unknown, limit = 12, length = 500) {
     .slice(0, limit);
 }
 
-function normalizedBrief(value: Record<string, unknown> | null): NegotiationBrief {
+function normalizedBrief(
+  value: Record<string, unknown> | null,
+): NegotiationBrief {
   return {
     executiveSummary: cleanStrings(value?.executiveSummary, 8, 700),
     parties: cleanStrings(value?.parties),
@@ -285,7 +296,9 @@ function fallbackModules(): PreparedModules {
         label: 'Opening alignment',
         stageId: 'open',
         time: '00:00',
-        sentences: ['Confirm participants, authority, purpose, and the working agenda.'],
+        sentences: [
+          'Confirm participants, authority, purpose, and the working agenda.',
+        ],
         sourceNumbers: [],
       },
       {
@@ -293,7 +306,9 @@ function fallbackModules(): PreparedModules {
         label: 'Information exchange',
         stageId: 'explore',
         time: '00:10',
-        sentences: ['Surface interests, constraints, assumptions, and missing evidence.'],
+        sentences: [
+          'Surface interests, constraints, assumptions, and missing evidence.',
+        ],
         sourceNumbers: [],
       },
       {
@@ -301,7 +316,9 @@ function fallbackModules(): PreparedModules {
         label: 'Option design',
         stageId: 'package',
         time: '00:30',
-        sentences: ['Build conditional packages and test trade-offs without premature commitment.'],
+        sentences: [
+          'Build conditional packages and test trade-offs without premature commitment.',
+        ],
         sourceNumbers: [],
       },
       {
@@ -309,7 +326,9 @@ function fallbackModules(): PreparedModules {
         label: 'Decision and close',
         stageId: 'close',
         time: '00:50',
-        sentences: ['Confirm decisions, owners, deadlines, contingencies, and unresolved items.'],
+        sentences: [
+          'Confirm decisions, owners, deadlines, contingencies, and unresolved items.',
+        ],
         sourceNumbers: [],
       },
     ],
@@ -323,25 +342,33 @@ function fallbackModules(): PreparedModules {
       {
         id: 'interests',
         label: 'Interests',
-        sentences: ["Identify the counterpart's priority interests and constraints."],
+        sentences: [
+          "Identify the counterpart's priority interests and constraints.",
+        ],
         sourceNumbers: [],
       },
       {
         id: 'limits',
         label: 'Limits',
-        sentences: ['Protect the reservation point, alternatives, and private disclosure boundaries.'],
+        sentences: [
+          'Protect the reservation point, alternatives, and private disclosure boundaries.',
+        ],
         sourceNumbers: [],
       },
       {
         id: 'options',
         label: 'Options',
-        sentences: ['Create at least two conditional packages before discussing final terms.'],
+        sentences: [
+          'Create at least two conditional packages before discussing final terms.',
+        ],
         sourceNumbers: [],
       },
       {
         id: 'record',
         label: 'Record',
-        sentences: ['Capture each commitment with an owner, deadline, and contingency.'],
+        sentences: [
+          'Capture each commitment with an owner, deadline, and contingency.',
+        ],
         sourceNumbers: [],
       },
     ],
@@ -479,11 +506,14 @@ async function generateModule(
   };
   const content = await callModel(config, {
     maxTokens: 1_500,
-    system:
-      `You are the ${key} specialist in a coordinated negotiation preparation team. Use the shared brief for coordination and the indexed original passages for factual grounding. Do not introduce dossier-specific claims without a source. ONLY ME evidence may guide the owner but must never be recommended for disclosure. Return JSON only as {"items": [...]}. ${counts[key]} Source numbers are the one-based source labels below. Do not provide chain-of-thought.`,
+    system: `You are the ${key} specialist in a coordinated negotiation preparation team. Use the shared brief for coordination and the indexed original passages for factual grounding. Do not introduce dossier-specific claims without a source. ONLY ME evidence may guide the owner but must never be recommended for disclosure. Return JSON only as {"items": [...]}. ${counts[key]} Source numbers are the one-based source labels below. Do not provide chain-of-thought.`,
     user: `Prompt version: ${PREPARATION_PROMPT_VERSION}\nShared negotiation brief:\n${JSON.stringify(brief)}\n\nOriginal indexed passages:\n${formatSources(sources)}`,
   });
-  return normalizeItems(parseJsonObject(content)?.items, fallbacks, sources.length);
+  return normalizeItems(
+    parseJsonObject(content)?.items,
+    fallbacks,
+    sources.length,
+  );
 }
 
 function uniqueSources(groups: RagSource[][]) {
@@ -501,7 +531,10 @@ export async function buildNegotiationPreparation(
   runtime: Cloudflare.Env,
   input: PreparationModelInput,
 ): Promise<NegotiationPreparationResult> {
-  const corpus = await loadPreparationCorpus(db);
+  const localWorkspace = input.workspaceMode === 'local';
+  const corpus = localWorkspace
+    ? buildPreparationCorpusFromDocuments(input.workspaceDocuments)
+    : await loadPreparationCorpus(db);
   if (!corpus.documents.length) {
     throw new PreparationScopeError(
       'Enable at least one Public or Only me document before preparing the negotiation.',
@@ -515,10 +548,14 @@ export async function buildNegotiationPreparation(
     await Promise.all(
       (Object.keys(MODULE_QUERIES) as ModuleKey[]).map(async (key) => [
         key,
-        await retrieveOriginalSources(db, MODULE_QUERIES[key], {
-          documentIds: corpus.documents.map((document) => document.id),
-          limit: 8,
-        }),
+        localWorkspace
+          ? retrieveOriginalSourcesFromCorpus(corpus, MODULE_QUERIES[key], {
+              limit: 8,
+            })
+          : await retrieveOriginalSources(db, MODULE_QUERIES[key], {
+              documentIds: corpus.documents.map((document) => document.id),
+              limit: 8,
+            }),
       ]),
     ),
   ) as Record<ModuleKey, RagSource[]>;
@@ -527,10 +564,13 @@ export async function buildNegotiationPreparation(
     const analyses = await analyzeBatches(config, corpus);
     brief = await synthesizeBrief(config, analyses);
     const generated = await Promise.all(
-      (Object.keys(MODULE_QUERIES) as ModuleKey[]).map(async (key) => [
-        key,
-        await generateModule(config, key, brief, moduleSources[key]),
-      ] as const),
+      (Object.keys(MODULE_QUERIES) as ModuleKey[]).map(
+        async (key) =>
+          [
+            key,
+            await generateModule(config, key, brief, moduleSources[key]),
+          ] as const,
+      ),
     );
     modules = Object.fromEntries(generated) as PreparedModules;
   }

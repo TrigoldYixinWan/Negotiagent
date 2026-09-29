@@ -3,9 +3,17 @@ import {
   queryNeedsSourceRetrieval,
   retrieveOriginalSources,
 } from '@/lib/bulk-context';
-import type { PreparationManifestItem, PreparationStatus } from '@/lib/live-session';
+import type {
+  PreparationManifestItem,
+  PreparationStatus,
+} from '@/lib/live-session';
+import type { RagSource } from '@/lib/document-types';
 import type { LiveChatMessage, LiveSessionSnapshot } from '@/lib/live-session';
-import { LlmConfigError, resolveLlmConfig, type LlmConfig } from '@/lib/llm-config';
+import {
+  LlmConfigError,
+  resolveLlmConfig,
+  type LlmConfig,
+} from '@/lib/llm-config';
 import {
   loadLiveSessionSnapshot,
   nextChatTurnIndex,
@@ -26,6 +34,7 @@ type ChatBody = {
   apiUrl?: string;
   apiKey?: string;
   model?: string;
+  referenceSources?: RagSource[];
 };
 
 type PreparedContextRow = {
@@ -92,7 +101,11 @@ async function callLiveModel(
   return data.choices?.[0]?.message?.content || data.output_text || '';
 }
 
-function fallbackAnswer(stage: string, documentCount: number, retrievalUsed: boolean) {
+function fallbackAnswer(
+  stage: string,
+  documentCount: number,
+  retrievalUsed: boolean,
+) {
   const stageGuidance: Record<string, string> = {
     prepare:
       'Clarify the mandate, reservation point, BATNA, and missing evidence before choosing a move.',
@@ -124,12 +137,39 @@ function formatSourceContext(
     .join('\n\n');
 }
 
+function sanitizedReferenceSources(value: unknown): RagSource[] {
+  if (!Array.isArray(value)) return [];
+  return value.slice(0, 12).flatMap((item) => {
+    if (!item || typeof item !== 'object') return [];
+    const source = item as Record<string, unknown>;
+    if (
+      typeof source.documentId !== 'string' ||
+      typeof source.documentName !== 'string' ||
+      typeof source.content !== 'string' ||
+      (source.visibility !== 'public' && source.visibility !== 'only_me')
+    ) {
+      return [];
+    }
+    return [
+      {
+        documentId: source.documentId.slice(0, 160),
+        documentName: source.documentName.slice(0, 240),
+        position: Math.max(0, Number(source.position) || 0),
+        content: source.content.slice(0, 4_000),
+        visibility: source.visibility,
+        score: Number(source.score) || 0,
+      },
+    ];
+  });
+}
+
 function responseForMessage(
   snapshot: LiveSessionSnapshot,
   message: LiveChatMessage,
   extra: Record<string, unknown>,
 ) {
-  const restored = snapshot.chatMessages.find((item) => item.id === message.id) ?? message;
+  const restored =
+    snapshot.chatMessages.find((item) => item.id === message.id) ?? message;
   return { message: restored, ...extra };
 }
 
@@ -151,7 +191,10 @@ export async function POST(request: Request) {
     );
   }
   if (body.clientEventId && body.clientEventId.length > 160) {
-    return Response.json({ error: 'Client event ID is too long.' }, { status: 400 });
+    return Response.json(
+      { error: 'Client event ID is too long.' },
+      { status: 400 },
+    );
   }
 
   let modelConfig: LlmConfig | null;
@@ -159,7 +202,10 @@ export async function POST(request: Request) {
     modelConfig = resolveLlmConfig(body, runtime);
   } catch (error) {
     if (error instanceof LlmConfigError) {
-      return Response.json({ error: error.message }, { status: error.statusCode });
+      return Response.json(
+        { error: error.message },
+        { status: error.statusCode },
+      );
     }
     throw error;
   }
@@ -235,7 +281,8 @@ export async function POST(request: Request) {
       const value = JSON.parse(existing.value) as { turnIndex?: number };
       const snapshot = await loadLiveSessionSnapshot(db, sessionId);
       const message = snapshot?.chatMessages.find(
-        (item) => item.turnIndex === value.turnIndex && item.role === 'assistant',
+        (item) =>
+          item.turnIndex === value.turnIndex && item.role === 'assistant',
       );
       if (snapshot && message) {
         return Response.json(
@@ -340,15 +387,38 @@ export async function POST(request: Request) {
     .bind(sessionId, session.currentPreparationRunId, userMessageId)
     .all<{ role: 'user' | 'assistant'; content: string }>();
   const retrievalUsed = queryNeedsSourceRetrieval(query);
+  const preparedWorkspaceMode = preparationManifest.some(
+    (document) => document.workspaceMode === 'local',
+  )
+    ? 'local'
+    : 'cloud';
+  const preparedDocuments = new Map(
+    preparationManifest.map((document) => [document.id, document]),
+  );
   const sources = retrievalUsed
-    ? await retrieveOriginalSources(db, query, {
-        documentIds: preparationManifest.map((document) => document.id),
-      })
+    ? preparedWorkspaceMode === 'local'
+      ? sanitizedReferenceSources(body.referenceSources)
+          .filter((source) => {
+            const document = preparedDocuments.get(source.documentId);
+            return document?.visibility === source.visibility;
+          })
+          .map((source) => ({
+            ...source,
+            documentName:
+              preparedDocuments.get(source.documentId)?.name ??
+              source.documentName,
+          }))
+      : await retrieveOriginalSources(db, query, {
+          documentIds: preparationManifest.map((document) => document.id),
+        })
     : [];
   const history = historyResult.results
     .slice()
     .reverse()
-    .map((message) => `${message.role === 'user' ? 'User' : 'Agent'}: ${message.content}`)
+    .map(
+      (message) =>
+        `${message.role === 'user' ? 'User' : 'Agent'}: ${message.content}`,
+    )
     .join('\n');
 
   let answer = '';
@@ -369,12 +439,19 @@ export async function POST(request: Request) {
         })
       : fallbackAnswer(stage, preparedContext.documentCount, retrievalUsed);
   } catch (error) {
-    modelError = error instanceof Error ? error.message : 'The model request failed.';
-    answer = fallbackAnswer(stage, preparedContext.documentCount, retrievalUsed);
+    modelError =
+      error instanceof Error ? error.message : 'The model request failed.';
+    answer = fallbackAnswer(
+      stage,
+      preparedContext.documentCount,
+      retrievalUsed,
+    );
   }
   const sentences = splitIntoSentences(answer);
   if (!sentences.length) {
-    sentences.push('No live guidance was returned, so pause and verify the next decision before proceeding.');
+    sentences.push(
+      'No live guidance was returned, so pause and verify the next decision before proceeding.',
+    );
   }
 
   const assistantMessageId = crypto.randomUUID();
@@ -471,7 +548,9 @@ export async function POST(request: Request) {
         sessionId,
         assistantMessageId,
         session.currentPreparationRunId,
-        body.clientEventId ? `${body.clientEventId}:response` : crypto.randomUUID(),
+        body.clientEventId
+          ? `${body.clientEventId}:response`
+          : crypto.randomUUID(),
         JSON.stringify({
           turnIndex,
           messageId: assistantMessageId,
@@ -491,9 +570,14 @@ export async function POST(request: Request) {
 
   await syncLiveSessionFolder(db, files, sessionId).catch(() => undefined);
   const snapshot = await loadLiveSessionSnapshot(db, sessionId);
-  const message = snapshot?.chatMessages.find((item) => item.id === assistantMessageId);
+  const message = snapshot?.chatMessages.find(
+    (item) => item.id === assistantMessageId,
+  );
   if (!snapshot || !message) {
-    return Response.json({ error: 'The live response could not be restored.' }, { status: 500 });
+    return Response.json(
+      { error: 'The live response could not be restored.' },
+      { status: 500 },
+    );
   }
   message.sources = sources;
   return Response.json(

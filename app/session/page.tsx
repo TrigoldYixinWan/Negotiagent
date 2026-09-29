@@ -1,12 +1,6 @@
 'use client';
 
-import {
-  useCallback,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-} from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity,
   Bot,
@@ -60,6 +54,13 @@ import {
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { ScrollArea } from '@/components/ui/scroll-area';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select';
 import { cn } from '@/lib/utils';
 import {
   PROCESS_STAGES,
@@ -70,6 +71,15 @@ import {
   type SessionMode,
 } from '@/lib/live-session';
 import type { RagSource } from '@/lib/document-types';
+import {
+  loadEnabledLocalPreparationDocuments,
+  queryNeedsLocalSourceRetrieval,
+  readWorkspaceMode,
+  saveWorkspaceMode,
+  searchLocalWorkspace,
+  type LocalPreparationDocument,
+  type WorkspaceMode,
+} from '@/lib/workspace-client';
 
 const SESSION_STORAGE_KEY = 'accord-desk-live-session-id';
 const API_URL_STORAGE_KEY = 'accord-desk-live-api-url';
@@ -102,6 +112,8 @@ type PatchAction = {
   apiUrl?: string;
   apiKey?: string;
   model?: string;
+  workspaceMode?: WorkspaceMode;
+  workspaceDocuments?: LocalPreparationDocument[];
 };
 
 type TechniqueGroup = {
@@ -153,7 +165,9 @@ function recordValue(value: unknown): PreparationRecord | null {
     : null;
 }
 
-function preparationInfo(snapshot: PreparationSnapshot | null): PreparationInfo {
+function preparationInfo(
+  snapshot: PreparationSnapshot | null,
+): PreparationInfo {
   if (!snapshot) {
     return {
       reported: false,
@@ -177,13 +191,20 @@ function preparationInfo(snapshot: PreparationSnapshot | null): PreparationInfo 
 
   let state: PreparationInfo['state'] = 'not_started';
   if (
-    ['ready', 'prepared', 'complete', 'completed', 'success', 'succeeded'].includes(
-      rawStatus,
-    )
+    [
+      'ready',
+      'prepared',
+      'complete',
+      'completed',
+      'success',
+      'succeeded',
+    ].includes(rawStatus)
   ) {
     state = 'ready';
   } else if (
-    ['preparing', 'running', 'pending', 'queued', 'in_progress'].includes(rawStatus)
+    ['preparing', 'running', 'pending', 'queued', 'in_progress'].includes(
+      rawStatus,
+    )
   ) {
     state = 'preparing';
   } else if (['failed', 'error'].includes(rawStatus)) {
@@ -220,7 +241,9 @@ function preparationInfo(snapshot: PreparationSnapshot | null): PreparationInfo 
 async function readJson<T>(response: Response) {
   const data = (await response.json()) as T & { error?: string };
   if (!response.ok) {
-    throw new Error(data.error || `The request failed with status ${response.status}.`);
+    throw new Error(
+      data.error || `The request failed with status ${response.status}.`,
+    );
   }
   return data;
 }
@@ -246,7 +269,9 @@ function latestTechnique(snapshot: LiveSessionSnapshot | null) {
     const value = JSON.parse(event.value) as { techniqueId?: string };
     return value.techniqueId?.trim() || null;
   } catch {
-    return event.value === 'none' || event.value === 'closed' ? null : event.value;
+    return event.value === 'none' || event.value === 'closed'
+      ? null
+      : event.value;
   }
 }
 
@@ -261,6 +286,7 @@ export default function LiveSessionPage() {
   const [question, setQuestion] = useState('');
   const [chatLoading, setChatLoading] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [workspaceMode, setWorkspaceMode] = useState<WorkspaceMode>('cloud');
   const [selectedSource, setSelectedSource] = useState<RagSource | null>(null);
   const [openTechnique, setOpenTechnique] = useState<string | null>(null);
   const [chatContext, setChatContext] = useState<{
@@ -275,21 +301,24 @@ export default function LiveSessionPage() {
   const chatEndRef = useRef<HTMLDivElement>(null);
   const activeSessionIdRef = useRef<string | null>(null);
 
-  const createSession = useCallback(async (title = 'Live negotiation session') => {
-    const response = await fetch('/api/live-session', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ title }),
-    });
-    const next = await readJson<PreparationSnapshot>(response);
-    window.localStorage.setItem(SESSION_STORAGE_KEY, next.session.id);
-    activeSessionIdRef.current = next.session.id;
-    setSnapshot(next);
-    setOpenTechnique(latestTechnique(next));
-    setPreparedFallback(false);
-    setPreparationError(null);
-    return next;
-  }, []);
+  const createSession = useCallback(
+    async (title = 'Live negotiation session') => {
+      const response = await fetch('/api/live-session', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ title }),
+      });
+      const next = await readJson<PreparationSnapshot>(response);
+      window.localStorage.setItem(SESSION_STORAGE_KEY, next.session.id);
+      activeSessionIdRef.current = next.session.id;
+      setSnapshot(next);
+      setOpenTechnique(latestTechnique(next));
+      setPreparedFallback(false);
+      setPreparationError(null);
+      return next;
+    },
+    [],
+  );
 
   const restoreSession = useCallback(async (sessionId: string) => {
     const response = await fetch(
@@ -308,6 +337,7 @@ export default function LiveSessionPage() {
     async function initialize() {
       const storedUrl = window.localStorage.getItem(API_URL_STORAGE_KEY);
       const storedModel = window.localStorage.getItem(MODEL_STORAGE_KEY);
+      setWorkspaceMode(readWorkspaceMode());
       setModelSettings((current) => ({
         ...current,
         apiUrl: storedUrl || current.apiUrl,
@@ -330,7 +360,9 @@ export default function LiveSessionPage() {
         setNotice({
           title: 'Live session unavailable',
           detail:
-            error instanceof Error ? error.message : 'Unable to initialize the session.',
+            error instanceof Error
+              ? error.message
+              : 'Unable to initialize the session.',
           error: true,
         });
       } finally {
@@ -439,8 +471,7 @@ export default function LiveSessionPage() {
   const activeStage = snapshot?.session.activeStage || PROCESS_STAGES[0].id;
   const mode = snapshot?.session.mode || 'smart';
   const preparation = preparationInfo(snapshot);
-  const preparationIsRunning =
-    preparing || preparation.state === 'preparing';
+  const preparationIsRunning = preparing || preparation.state === 'preparing';
   const preparationIsReady =
     (preparation.state === 'ready' || preparedFallback) &&
     !preparationIsRunning;
@@ -547,11 +578,19 @@ export default function LiveSessionPage() {
     setChatContext(null);
     setOpenTechnique(null);
     try {
+      const activeWorkspaceMode = readWorkspaceMode();
+      setWorkspaceMode(activeWorkspaceMode);
+      const workspaceDocuments =
+        activeWorkspaceMode === 'local'
+          ? await loadEnabledLocalPreparationDocuments()
+          : undefined;
       const next = await patchSession({
         action: 'prepare',
         apiUrl: modelSettings.apiKey ? modelSettings.apiUrl : undefined,
         apiKey: modelSettings.apiKey || undefined,
         model: modelSettings.apiKey ? modelSettings.model : undefined,
+        workspaceMode: activeWorkspaceMode,
+        workspaceDocuments,
       });
       if (activeSessionIdRef.current !== preparedSessionId) return;
       const nextPreparation = preparationInfo(next);
@@ -576,7 +615,9 @@ export default function LiveSessionPage() {
     } catch (error) {
       if (activeSessionIdRef.current !== preparedSessionId) return;
       const detail =
-        error instanceof Error ? error.message : 'Unable to prepare the negotiation.';
+        error instanceof Error
+          ? error.message
+          : 'Unable to prepare the negotiation.';
       try {
         await restoreSession(snapshot.session.id);
       } catch {
@@ -593,6 +634,18 @@ export default function LiveSessionPage() {
         setPreparing(false);
       }
     }
+  }
+
+  function changeDocumentWorkspace(nextMode: WorkspaceMode) {
+    setWorkspaceMode(nextMode);
+    saveWorkspaceMode(nextMode);
+    setNotice({
+      title: 'Document workspace changed',
+      detail:
+        nextMode === 'local'
+          ? 'The next preparation run will read enabled documents from the selected local root.'
+          : 'The next preparation run will read enabled documents from cloud storage.',
+    });
   }
 
   async function startNewSession() {
@@ -622,7 +675,8 @@ export default function LiveSessionPage() {
 
   async function sendQuestion(event: React.SyntheticEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!snapshot || mode !== 'smart' || !preparationIsReady || chatLoading) return;
+    if (!snapshot || mode !== 'smart' || !preparationIsReady || chatLoading)
+      return;
     const query = question.trim();
     if (!query) return;
     const questionSessionId = snapshot.session.id;
@@ -632,7 +686,10 @@ export default function LiveSessionPage() {
       sessionId: questionSessionId,
       preparationRunId: snapshot.session.currentPreparationRunId,
       turnIndex:
-        Math.max(-1, ...snapshot.chatMessages.map((message) => message.turnIndex)) + 1,
+        Math.max(
+          -1,
+          ...snapshot.chatMessages.map((message) => message.turnIndex),
+        ) + 1,
       role: 'user',
       content: query,
       createdAt: Date.now(),
@@ -646,6 +703,21 @@ export default function LiveSessionPage() {
     });
 
     try {
+      const activeWorkspaceMode = readWorkspaceMode();
+      setWorkspaceMode(activeWorkspaceMode);
+      const preparedWorkspaceMode =
+        snapshot.preparationRun?.contextManifest[0]?.workspaceMode ??
+        activeWorkspaceMode;
+      const referenceSources =
+        preparedWorkspaceMode === 'local' &&
+        queryNeedsLocalSourceRetrieval(query)
+          ? await searchLocalWorkspace(
+              query,
+              snapshot.preparationRun?.contextManifest.map(
+                (document) => document.id,
+              ) ?? [],
+            )
+          : undefined;
       const response = await fetch('/api/live-session/chat', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
@@ -659,6 +731,7 @@ export default function LiveSessionPage() {
           apiUrl: modelSettings.apiKey ? modelSettings.apiUrl : undefined,
           apiKey: modelSettings.apiKey || undefined,
           model: modelSettings.apiKey ? modelSettings.model : undefined,
+          referenceSources,
         }),
       });
       const result = await readJson<ChatResult>(response);
@@ -740,11 +813,20 @@ export default function LiveSessionPage() {
             <CardHeader>
               <CircleAlert className="mx-auto size-7 text-destructive" />
               <CardTitle>Live session unavailable</CardTitle>
-              <CardDescription>Reconnect to the session service to continue</CardDescription>
+              <CardDescription>
+                Reconnect to the session service to continue
+              </CardDescription>
             </CardHeader>
             <CardContent>
-              <Button onClick={() => void startNewSession()} disabled={creating}>
-                {creating ? <Loader2 className="size-4 animate-spin" /> : <Plus className="size-4" />}
+              <Button
+                onClick={() => void startNewSession()}
+                disabled={creating}
+              >
+                {creating ? (
+                  <Loader2 className="size-4 animate-spin" />
+                ) : (
+                  <Plus className="size-4" />
+                )}
                 Create session
               </Button>
             </CardContent>
@@ -791,10 +873,16 @@ export default function LiveSessionPage() {
                 <Activity className="size-3" />
                 Recording trajectory
               </Badge>
-              <Badge variant="outline" className="max-w-full font-mono text-[11px] font-normal">
+              <Badge
+                variant="outline"
+                className="max-w-full font-mono text-[11px] font-normal"
+              >
                 {snapshot.session.id.slice(0, 12)}
               </Badge>
-              <Badge variant="outline" className="max-w-full font-mono text-[11px] font-normal">
+              <Badge
+                variant="outline"
+                className="max-w-full font-mono text-[11px] font-normal"
+              >
                 Segment {preparation.segmentId}
               </Badge>
               <Badge
@@ -821,7 +909,8 @@ export default function LiveSessionPage() {
               {snapshot.session.title}
             </h1>
             <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
-              Live negotiation guidance, context tracking, and sentence-level feedback
+              Live negotiation guidance, context tracking, and sentence-level
+              feedback
             </p>
           </div>
 
@@ -879,13 +968,39 @@ export default function LiveSessionPage() {
               onClick={() => void startNewSession()}
               disabled={creating || preparationIsRunning || chatLoading}
             >
-              {creating ? <Loader2 className="size-4 animate-spin" /> : <Plus className="size-4" />}
+              {creating ? (
+                <Loader2 className="size-4 animate-spin" />
+              ) : (
+                <Plus className="size-4" />
+              )}
               New session
             </Button>
           </div>
         </header>
 
         <div className="mb-4 flex flex-wrap items-center gap-x-5 gap-y-2 rounded-xl border border-border bg-card px-3.5 py-2.5 text-xs text-muted-foreground shadow-sm">
+          <span className="flex items-center gap-1.5">
+            <FileSearch className="size-3.5 text-primary" />
+            Preparation source
+          </span>
+          <Select
+            value={workspaceMode}
+            onValueChange={(value) =>
+              changeDocumentWorkspace(value as WorkspaceMode)
+            }
+            disabled={preparationIsRunning}
+          >
+            <SelectTrigger
+              className="h-7 w-36 border-0 bg-muted px-2 text-xs shadow-none"
+              aria-label="Preparation document workspace"
+            >
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="cloud">Cloud documents</SelectItem>
+              <SelectItem value="local">Local root</SelectItem>
+            </SelectContent>
+          </Select>
           <span className="flex items-center gap-1.5">
             <ThumbsUp className="size-3.5 text-primary" />
             Ctrl + left click to like
@@ -911,7 +1026,10 @@ export default function LiveSessionPage() {
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <Button variant="outline" onClick={() => void changeMode('smart')}>
+              <Button
+                variant="outline"
+                onClick={() => void changeMode('smart')}
+              >
                 <Sparkles className="size-4" />
                 Return to Smart mode
               </Button>
@@ -937,10 +1055,13 @@ export default function LiveSessionPage() {
                     </div>
                     <div>
                       <CardTitle>Negotiation process</CardTitle>
-                      <CardDescription>Current location and next decision point</CardDescription>
+                      <CardDescription>
+                        Current location and next decision point
+                      </CardDescription>
                     </div>
                     <Badge className="ml-auto" variant="secondary">
-                      {PROCESS_STAGES.find((stage) => stage.id === activeStage)?.label || 'Prepare'}
+                      {PROCESS_STAGES.find((stage) => stage.id === activeStage)
+                        ?.label || 'Prepare'}
                     </Badge>
                   </div>
                 </CardHeader>
@@ -949,7 +1070,8 @@ export default function LiveSessionPage() {
                     <div className="grid min-w-[820px] grid-cols-5 gap-2 pt-3">
                       {PROCESS_STAGES.map((stage, index) => {
                         const node = processNodes.find(
-                          (item) => metadataString(item, 'stageId') === stage.id,
+                          (item) =>
+                            metadataString(item, 'stageId') === stage.id,
                         );
                         const active = activeStage === stage.id;
                         const activeIndex = PROCESS_STAGES.findIndex(
@@ -982,9 +1104,18 @@ export default function LiveSessionPage() {
                                       : 'border-border bg-card text-muted-foreground',
                                 )}
                               >
-                                {complete ? <CheckCircle2 className="size-4" /> : index + 1}
+                                {complete ? (
+                                  <CheckCircle2 className="size-4" />
+                                ) : (
+                                  index + 1
+                                )}
                               </span>
-                              <span className={cn('mt-2 text-sm font-medium', active && 'text-primary')}>
+                              <span
+                                className={cn(
+                                  'mt-2 text-sm font-medium',
+                                  active && 'text-primary',
+                                )}
+                              >
                                 {stage.label}
                               </span>
                               <span className="mt-0.5 text-[11px] text-muted-foreground">
@@ -1017,7 +1148,9 @@ export default function LiveSessionPage() {
                       </div>
                       <div>
                         <CardTitle>Agenda and navigation</CardTitle>
-                        <CardDescription>Move the live context with the conversation</CardDescription>
+                        <CardDescription>
+                          Move the live context with the conversation
+                        </CardDescription>
                       </div>
                     </div>
                   </CardHeader>
@@ -1030,7 +1163,9 @@ export default function LiveSessionPage() {
                           key={node.id}
                           className={cn(
                             'rounded-xl border p-3 transition-colors',
-                            active ? 'border-primary/35 bg-primary/[0.045]' : 'border-border',
+                            active
+                              ? 'border-primary/35 bg-primary/[0.045]'
+                              : 'border-border',
                           )}
                         >
                           <div className="flex items-center gap-2">
@@ -1046,7 +1181,9 @@ export default function LiveSessionPage() {
                                 {metadataString(node, 'label')}
                               </span>
                             </button>
-                            {active && <Flag className="size-3.5 text-primary" />}
+                            {active && (
+                              <Flag className="size-3.5 text-primary" />
+                            )}
                           </div>
                           <div className="mt-2 text-sm leading-6 text-foreground/80">
                             <GroundedSentence
@@ -1083,16 +1220,29 @@ export default function LiveSessionPage() {
                           key={node.id}
                           className={cn(
                             'flex items-start gap-3 rounded-xl border p-3 transition-colors',
-                            checked ? 'border-primary/25 bg-primary/[0.035]' : 'border-border',
+                            checked
+                              ? 'border-primary/25 bg-primary/[0.035]'
+                              : 'border-border',
                           )}
                         >
                           <Checkbox
                             checked={checked}
-                            onCheckedChange={(value) => void toggleGoal(node, value === true)}
-                            aria-label={checked ? 'Mark goal incomplete' : 'Mark goal complete'}
+                            onCheckedChange={(value) =>
+                              void toggleGoal(node, value === true)
+                            }
+                            aria-label={
+                              checked
+                                ? 'Mark goal incomplete'
+                                : 'Mark goal complete'
+                            }
                             className="mt-1"
                           />
-                          <div className={cn('text-sm leading-6', checked && 'text-foreground/70')}>
+                          <div
+                            className={cn(
+                              'text-sm leading-6',
+                              checked && 'text-foreground/70',
+                            )}
+                          >
                             <GroundedSentence
                               node={node}
                               onFeedback={handleFeedback}
@@ -1114,7 +1264,9 @@ export default function LiveSessionPage() {
                     </div>
                     <div>
                       <CardTitle>Technique guidance</CardTitle>
-                      <CardDescription>Open one coaching card for the current moment</CardDescription>
+                      <CardDescription>
+                        Open one coaching card for the current moment
+                      </CardDescription>
                     </div>
                   </div>
                 </CardHeader>
@@ -1126,7 +1278,9 @@ export default function LiveSessionPage() {
                         key={technique.id}
                         className={cn(
                           'rounded-xl border transition-colors',
-                          open ? 'border-primary/35 bg-primary/[0.035]' : 'border-border',
+                          open
+                            ? 'border-primary/35 bg-primary/[0.035]'
+                            : 'border-border',
                         )}
                       >
                         <div className="p-3.5">
@@ -1139,7 +1293,10 @@ export default function LiveSessionPage() {
                           >
                             {technique.label}
                             <ChevronDown
-                              className={cn('size-4 transition-transform', open && 'rotate-180')}
+                              className={cn(
+                                'size-4 transition-transform',
+                                open && 'rotate-180',
+                              )}
                             />
                           </Button>
                           <div className="mt-3 text-sm leading-6 text-foreground/80">
@@ -1153,7 +1310,10 @@ export default function LiveSessionPage() {
                         {open && (
                           <div className="space-y-2 border-t border-border px-3.5 py-3 text-sm leading-6">
                             {technique.guidance.map((node) => (
-                              <div key={node.id} className="rounded-lg bg-card p-2.5">
+                              <div
+                                key={node.id}
+                                className="rounded-lg bg-card p-2.5"
+                              >
                                 <GroundedSentence
                                   node={node}
                                   onFeedback={handleFeedback}
@@ -1177,7 +1337,9 @@ export default function LiveSessionPage() {
                     <Bot className="size-4" />
                   </div>
                   <div className="min-w-0">
-                    <p className="text-sm font-semibold">Live negotiation agent</p>
+                    <p className="text-sm font-semibold">
+                      Live negotiation agent
+                    </p>
                     <p className="truncate text-xs text-muted-foreground">
                       Prepared dossier ·{' '}
                       {chatContext?.documentCount ??
@@ -1203,7 +1365,9 @@ export default function LiveSessionPage() {
                       <div className="flex min-h-52 items-center justify-center text-center">
                         <div>
                           <MessageSquareText className="mx-auto size-6 text-muted-foreground" />
-                          <p className="mt-3 text-sm font-medium">Context-aware side channel</p>
+                          <p className="mt-3 text-sm font-medium">
+                            Context-aware side channel
+                          </p>
                           <p className="mt-1 text-xs text-muted-foreground">
                             Questions, tactical checks, and evidence lookup
                           </p>
@@ -1232,7 +1396,12 @@ export default function LiveSessionPage() {
                             <Bot className="size-3.5" />
                           )}
                         </div>
-                        <div className={cn('min-w-0 max-w-[84%]', message.role === 'user' && 'text-right')}>
+                        <div
+                          className={cn(
+                            'min-w-0 max-w-[84%]',
+                            message.role === 'user' && 'text-right',
+                          )}
+                        >
                           <div
                             className={cn(
                               'rounded-2xl px-3.5 py-2.5 text-left text-sm leading-6',
@@ -1242,21 +1411,29 @@ export default function LiveSessionPage() {
                             )}
                           >
                             {message.role === 'user' ? (
-                              <p className="whitespace-pre-wrap">{message.content}</p>
+                              <p className="whitespace-pre-wrap">
+                                {message.content}
+                              </p>
                             ) : (
                               <div className="space-y-2">
                                 {message.sentences.map((node) => (
                                   <p key={node.id}>
-                                    <FeedbackSentence node={node} onFeedback={handleFeedback} />
+                                    <FeedbackSentence
+                                      node={node}
+                                      onFeedback={handleFeedback}
+                                    />
                                   </p>
                                 ))}
                                 {!message.sentences.length && (
-                                  <span className="text-muted-foreground">Response content unavailable</span>
+                                  <span className="text-muted-foreground">
+                                    Response content unavailable
+                                  </span>
                                 )}
                               </div>
                             )}
                           </div>
-                          {message.role === 'assistant' && message.sources?.length ? (
+                          {message.role === 'assistant' &&
+                          message.sources?.length ? (
                             <div className="mt-2 flex flex-wrap gap-1.5">
                               {message.sources.map((source, index) => (
                                 <button
@@ -1290,10 +1467,15 @@ export default function LiveSessionPage() {
                 <div className="border-t border-border p-3">
                   {chatContext && (
                     <div className="mb-2 flex items-center gap-2 text-[11px] text-muted-foreground">
-                      <Badge variant="outline" className="h-5 px-1.5 text-[10px] font-normal">
+                      <Badge
+                        variant="outline"
+                        className="h-5 px-1.5 text-[10px] font-normal"
+                      >
                         Prepared brief
                       </Badge>
-                      {chatContext.retrievalUsed ? 'Indexed source lookup used' : 'No indexed lookup needed'}
+                      {chatContext.retrievalUsed
+                        ? 'Indexed source lookup used'
+                        : 'No indexed lookup needed'}
                     </div>
                   )}
                   <form
@@ -1347,7 +1529,8 @@ export default function LiveSessionPage() {
           <DialogHeader>
             <DialogTitle>Live agent API settings</DialogTitle>
             <DialogDescription>
-              Optional request-level credentials override the server-managed model configuration.
+              Optional request-level credentials override the server-managed
+              model configuration.
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-4 py-2">
@@ -1400,8 +1583,14 @@ export default function LiveSessionPage() {
             </Button>
             <Button
               onClick={() => {
-                window.localStorage.setItem(API_URL_STORAGE_KEY, modelSettings.apiUrl);
-                window.localStorage.setItem(MODEL_STORAGE_KEY, modelSettings.model);
+                window.localStorage.setItem(
+                  API_URL_STORAGE_KEY,
+                  modelSettings.apiUrl,
+                );
+                window.localStorage.setItem(
+                  MODEL_STORAGE_KEY,
+                  modelSettings.model,
+                );
                 setSettingsOpen(false);
                 setNotice({
                   title: 'API settings applied',
@@ -1417,17 +1606,24 @@ export default function LiveSessionPage() {
         </DialogContent>
       </Dialog>
 
-      <Dialog open={Boolean(selectedSource)} onOpenChange={(open) => !open && setSelectedSource(null)}>
+      <Dialog
+        open={Boolean(selectedSource)}
+        onOpenChange={(open) => !open && setSelectedSource(null)}
+      >
         <DialogContent className="max-h-[80vh] overflow-hidden sm:max-w-2xl">
           <DialogHeader>
-            <DialogTitle>{selectedSource?.documentName || 'Source'}</DialogTitle>
+            <DialogTitle>
+              {selectedSource?.documentName || 'Source'}
+            </DialogTitle>
             <DialogDescription>
               Chunk {(selectedSource?.position ?? 0) + 1} ·{' '}
               {selectedSource?.visibility === 'public' ? 'Public' : 'Only me'}
             </DialogDescription>
           </DialogHeader>
           <ScrollArea className="max-h-[55vh] rounded-xl border border-border bg-muted/35 p-4">
-            <p className="whitespace-pre-wrap text-sm leading-7">{selectedSource?.content}</p>
+            <p className="whitespace-pre-wrap text-sm leading-7">
+              {selectedSource?.content}
+            </p>
           </ScrollArea>
           <DialogFooter>
             <Button variant="outline" onClick={() => setSelectedSource(null)}>

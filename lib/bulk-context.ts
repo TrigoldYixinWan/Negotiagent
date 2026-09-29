@@ -1,6 +1,6 @@
 import type { DocumentVisibility, RagSource } from './document-types';
 import type { PreparationManifestItem } from './live-session';
-import { rankChunks } from './rag';
+import { chunkText, rankChunks } from './rag';
 
 type DocumentRow = {
   id: string;
@@ -99,7 +99,10 @@ export async function loadBulkDocumentContext(db: D1Database) {
   const documents = result.results;
   const totalBudget = 90_000;
   const perDocumentBudget = documents.length
-    ? Math.max(1_200, Math.min(14_000, Math.floor(totalBudget / documents.length)))
+    ? Math.max(
+        1_200,
+        Math.min(14_000, Math.floor(totalBudget / documents.length)),
+      )
     : 0;
   const manifest = documents.map((document) => {
     const includedCharacters = Math.min(
@@ -166,7 +169,10 @@ function completeDocumentParts(document: PreparationDocument) {
     offset += PREPARATION_CHUNK_CHARACTERS
   ) {
     parts.push(
-      document.extractedText.slice(offset, offset + PREPARATION_CHUNK_CHARACTERS),
+      document.extractedText.slice(
+        offset,
+        offset + PREPARATION_CHUNK_CHARACTERS,
+      ),
     );
   }
   return parts;
@@ -214,13 +220,132 @@ function buildPreparationBatches(documents: PreparationDocument[]) {
   return batches;
 }
 
+function createPreparationCorpus(
+  documents: PreparationDocument[],
+  selection: ReturnType<typeof normalizedPreparationSelection>,
+  workspaceMode: 'cloud' | 'local',
+): PreparationCorpus {
+  let sourceCharacterCount = 0;
+  if (documents.length > MAX_PREPARATION_DOCUMENTS) {
+    throw new PreparationScopeError(
+      `Preparation includes more than ${MAX_PREPARATION_DOCUMENTS} enabled documents. Select a smaller document set and try again.`,
+      413,
+    );
+  }
+  for (const document of documents) {
+    sourceCharacterCount += document.extractedText.length;
+    if (sourceCharacterCount > MAX_PREPARATION_CHARACTERS) {
+      throw new PreparationScopeError(
+        `Preparation source text exceeds ${MAX_PREPARATION_CHARACTERS.toLocaleString('en-US')} characters. Select fewer documents so every selected document can be processed completely.`,
+        413,
+      );
+    }
+  }
+  const manifest = documents.map((document) => ({
+    id: document.id,
+    name: document.name,
+    visibility: document.visibility,
+    updatedAt: document.updatedAt,
+    sourceCharacters: document.extractedText.length,
+    chunkCount: Math.max(
+      1,
+      Math.ceil(document.extractedText.length / PREPARATION_CHUNK_CHARACTERS),
+    ),
+    processedCharacters: document.extractedText.length,
+    workspaceMode,
+  }));
+  return {
+    documents,
+    batches: buildPreparationBatches(documents),
+    manifest,
+    sourceCharacterCount,
+    selection: {
+      scope: 'enabled_documents',
+      documentIds: selection.documentIds,
+      visibilities: selection.visibilities,
+      labels: ['visibility', 'enabled'],
+    },
+  };
+}
+
+export function buildPreparationCorpusFromDocuments(
+  input: unknown,
+  requestedSelection: PreparationDocumentSelection = {},
+) {
+  if (!Array.isArray(input)) {
+    throw new PreparationScopeError(
+      'Local workspace documents must be an array.',
+    );
+  }
+  if (input.length > MAX_PREPARATION_DOCUMENTS) {
+    throw new PreparationScopeError(
+      `Preparation includes more than ${MAX_PREPARATION_DOCUMENTS} enabled documents. Select a smaller document set and try again.`,
+      413,
+    );
+  }
+  const selection = normalizedPreparationSelection(requestedSelection);
+  const selectedIds = new Set(selection.documentIds);
+  const selectedVisibilities = new Set(selection.visibilities);
+  const seen = new Set<string>();
+  const documents = input
+    .map((value, index) => {
+      if (!value || typeof value !== 'object') {
+        throw new PreparationScopeError(
+          `Local workspace document ${index + 1} is invalid.`,
+        );
+      }
+      const record = value as Record<string, unknown>;
+      const id = typeof record.id === 'string' ? record.id.trim() : '';
+      const name = typeof record.name === 'string' ? record.name.trim() : '';
+      const extractedText =
+        typeof record.extractedText === 'string'
+          ? record.extractedText.trim()
+          : '';
+      const visibility = record.visibility;
+      const updatedAt = Number(record.updatedAt);
+      if (!id || !name || !extractedText) {
+        throw new PreparationScopeError(
+          `Local workspace document ${index + 1} is missing its ID, name, or extracted text.`,
+        );
+      }
+      if (id.length > 160 || name.length > 240) {
+        throw new PreparationScopeError(
+          `Local workspace document ${index + 1} has an ID or name that is too long.`,
+        );
+      }
+      if (visibility !== 'public' && visibility !== 'only_me') {
+        throw new PreparationScopeError(
+          `Local workspace document ${index + 1} has an invalid visibility label.`,
+        );
+      }
+      if (seen.has(id)) {
+        throw new PreparationScopeError(
+          `Local workspace document ID ${id} is duplicated.`,
+        );
+      }
+      seen.add(id);
+      return {
+        id,
+        name,
+        visibility,
+        extractedText,
+        updatedAt: Number.isFinite(updatedAt) ? updatedAt : Date.now(),
+      } satisfies PreparationDocument;
+    })
+    .filter(
+      (document) =>
+        (!selectedIds.size || selectedIds.has(document.id)) &&
+        selectedVisibilities.has(document.visibility),
+    );
+  return createPreparationCorpus(documents, selection, 'local');
+}
+
 export async function loadPreparationCorpus(
   db: D1Database,
   requestedSelection: PreparationDocumentSelection = {},
 ): Promise<PreparationCorpus> {
   const selection = normalizedPreparationSelection(requestedSelection);
   const documents: PreparationDocument[] = [];
-  let sourceCharacterCount = 0;
   let afterId = '';
 
   while (true) {
@@ -249,16 +374,9 @@ export async function loadPreparationCorpus(
     if (!page.results.length) break;
 
     for (const document of page.results) {
-      sourceCharacterCount += document.extractedText.length;
       if (documents.length + 1 > MAX_PREPARATION_DOCUMENTS) {
         throw new PreparationScopeError(
           `Preparation includes more than ${MAX_PREPARATION_DOCUMENTS} enabled documents. Select a smaller document set and try again.`,
-          413,
-        );
-      }
-      if (sourceCharacterCount > MAX_PREPARATION_CHARACTERS) {
-        throw new PreparationScopeError(
-          `Preparation source text exceeds ${MAX_PREPARATION_CHARACTERS.toLocaleString('en-US')} characters. Select fewer documents so every selected document can be processed completely.`,
           413,
         );
       }
@@ -268,30 +386,27 @@ export async function loadPreparationCorpus(
     if (page.results.length < PREPARATION_PAGE_SIZE) break;
   }
 
-  const manifest = documents.map((document) => ({
-    id: document.id,
-    name: document.name,
-    visibility: document.visibility,
-    updatedAt: document.updatedAt,
-    sourceCharacters: document.extractedText.length,
-    chunkCount: Math.max(
-      1,
-      Math.ceil(document.extractedText.length / PREPARATION_CHUNK_CHARACTERS),
-    ),
-    processedCharacters: document.extractedText.length,
-  }));
-  return {
-    documents,
-    batches: buildPreparationBatches(documents),
-    manifest,
-    sourceCharacterCount,
-    selection: {
-      scope: 'enabled_documents',
-      documentIds: selection.documentIds,
-      visibilities: selection.visibilities,
-      labels: ['visibility', 'enabled'],
-    },
-  };
+  return createPreparationCorpus(documents, selection, 'cloud');
+}
+
+export function retrieveOriginalSourcesFromCorpus(
+  corpus: PreparationCorpus,
+  query: string,
+  options: { documentIds?: string[]; limit?: number } = {},
+) {
+  const documentIds = new Set(options.documentIds ?? []);
+  const rows = corpus.documents
+    .filter((document) => !documentIds.size || documentIds.has(document.id))
+    .flatMap((document) =>
+      chunkText(document.extractedText).map((content, position) => ({
+        documentId: document.id,
+        documentName: document.name,
+        visibility: document.visibility,
+        position,
+        content,
+      })),
+    );
+  return rankChunks(query, rows, Math.max(1, Math.min(options.limit ?? 6, 12)));
 }
 
 export async function retrieveOriginalSources(
@@ -301,9 +416,8 @@ export async function retrieveOriginalSources(
 ): Promise<RagSource[]> {
   const documentIds = [...new Set(options.documentIds ?? [])].filter(Boolean);
   const groups = documentIds.length
-    ? Array.from(
-        { length: Math.ceil(documentIds.length / 80) },
-        (_, index) => documentIds.slice(index * 80, index * 80 + 80),
+    ? Array.from({ length: Math.ceil(documentIds.length / 80) }, (_, index) =>
+        documentIds.slice(index * 80, index * 80 + 80),
       )
     : [[]];
   const rows: ChunkRow[] = [];
@@ -324,9 +438,5 @@ export async function retrieveOriginalSources(
       .all<ChunkRow>();
     rows.push(...result.results);
   }
-  return rankChunks(
-    query,
-    rows,
-    Math.max(1, Math.min(options.limit ?? 6, 12)),
-  );
+  return rankChunks(query, rows, Math.max(1, Math.min(options.limit ?? 6, 12)));
 }

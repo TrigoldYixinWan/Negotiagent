@@ -1,5 +1,6 @@
 import { getBindings } from '@/db/bindings';
 import { PreparationScopeError } from '@/lib/bulk-context';
+import type { PreparationDocument } from '@/lib/bulk-context';
 import type { RagSource } from '@/lib/document-types';
 import {
   PROCESS_STAGES,
@@ -36,6 +37,8 @@ type UpdateBody = {
   apiUrl?: string;
   apiKey?: string;
   model?: string;
+  workspaceMode?: 'cloud' | 'local';
+  workspaceDocuments?: PreparationDocument[];
 };
 
 type StoredNode = {
@@ -163,7 +166,10 @@ function preparedNodeStatements(
       key: `process.${stage.id}`,
       path: `workspace.preparation.${input.runIndex}.process.${String(index + 1).padStart(2, '0')}`,
       position: 10 + index * 10,
-      content: firstSentence(item, `Review the ${stage.label.toLowerCase()} stage.`),
+      content: firstSentence(
+        item,
+        `Review the ${stage.label.toLowerCase()} stage.`,
+      ),
       metadata: {
         stageId: stage.id,
         stageIndex: index,
@@ -179,7 +185,10 @@ function preparedNodeStatements(
       key: `agenda.${item.id}`,
       path: `workspace.preparation.${input.runIndex}.agenda.${String(index + 1).padStart(2, '0')}`,
       position: 110 + index * 10,
-      content: firstSentence(item, 'Review this agenda item before proceeding.'),
+      content: firstSentence(
+        item,
+        'Review this agenda item before proceeding.',
+      ),
       metadata: {
         time: item.time || `00:${String(index * 15).padStart(2, '0')}`,
         label: item.label,
@@ -217,7 +226,9 @@ function preparedNodeStatements(
     });
     (sentences.slice(1, 3).length
       ? sentences.slice(1, 3)
-      : ['Pause, test the response, and update the next move from observed evidence.']
+      : [
+          'Pause, test the response, and update the next move from observed evidence.',
+        ]
     ).forEach((content, guidanceIndex) => {
       addNode({
         kind: 'technique_guidance',
@@ -244,8 +255,11 @@ export async function GET(request: Request) {
     if (!['session', 'trajectory', 'chat'].includes(artifact)) {
       return json({ error: 'Unknown session artifact.' }, { status: 400 });
     }
-    const object = await files.get(`${storagePrefix(sessionId)}/${artifact}.json`);
-    if (!object) return json({ error: 'Session artifact not found.' }, { status: 404 });
+    const object = await files.get(
+      `${storagePrefix(sessionId)}/${artifact}.json`,
+    );
+    if (!object)
+      return json({ error: 'Session artifact not found.' }, { status: 404 });
     return new Response(object.body, {
       headers: {
         'content-type': 'application/json; charset=utf-8',
@@ -254,7 +268,8 @@ export async function GET(request: Request) {
     });
   }
   const snapshot = await loadLiveSessionSnapshot(db, sessionId);
-  if (!snapshot) return json({ error: 'Live session not found.' }, { status: 404 });
+  if (!snapshot)
+    return json({ error: 'Live session not found.' }, { status: 404 });
   return json(snapshot);
 }
 
@@ -302,7 +317,10 @@ export async function PATCH(request: Request) {
   const body = (await request.json()) as UpdateBody;
   const sessionId = body.sessionId?.trim();
   if (!sessionId || !body.action) {
-    return json({ error: 'Session ID and update action are required.' }, { status: 400 });
+    return json(
+      { error: 'Session ID and update action are required.' },
+      { status: 400 },
+    );
   }
   if (body.clientEventId && body.clientEventId.length > 160) {
     return json({ error: 'Client event ID is too long.' }, { status: 400 });
@@ -318,7 +336,8 @@ export async function PATCH(request: Request) {
     )
     .bind(sessionId)
     .first<StoredSession>();
-  if (!session) return json({ error: 'Live session not found.' }, { status: 404 });
+  if (!session)
+    return json({ error: 'Live session not found.' }, { status: 404 });
 
   if (await existingClientEvent(db, sessionId, body.clientEventId)) {
     return json(await loadLiveSessionSnapshot(db, sessionId));
@@ -356,7 +375,11 @@ export async function PATCH(request: Request) {
            SET status = 'failed', error = ?, completed_at = ?
            WHERE id = ? AND status = 'preparing'`,
         )
-        .bind('The preparation run expired before completion.', now, session.currentPreparationRunId)
+        .bind(
+          'The preparation run expired before completion.',
+          now,
+          session.currentPreparationRunId,
+        )
         .run();
     }
 
@@ -392,7 +415,14 @@ export async function PATCH(request: Request) {
             created_at)
            VALUES (?, ?, ?, ?, ?, 'preparing', 0, 0, 0, '[]', '{}', '{}', '[]', ?)`,
         )
-        .bind(runId, sessionId, segmentId, runIndex, body.clientEventId ?? null, now)
+        .bind(
+          runId,
+          sessionId,
+          segmentId,
+          runIndex,
+          body.clientEventId ?? null,
+          now,
+        )
         .run();
       await appendInteractionEvent(db, {
         sessionId,
@@ -412,6 +442,8 @@ export async function PATCH(request: Request) {
         apiUrl: body.apiUrl,
         apiKey: body.apiKey,
         model: body.model,
+        workspaceMode: body.workspaceMode,
+        workspaceDocuments: body.workspaceDocuments,
       });
       const completedAt = Date.now();
       const statements = preparedNodeStatements(db, {
@@ -471,6 +503,7 @@ export async function PATCH(request: Request) {
           model: result.model,
           fallbackUsed: result.fallbackUsed,
           promptVersion: result.promptVersion,
+          workspaceMode: body.workspaceMode === 'local' ? 'local' : 'cloud',
         },
         createdAt: completedAt,
       });
@@ -498,7 +531,9 @@ export async function PATCH(request: Request) {
       await appendInteractionEvent(db, {
         sessionId,
         preparationRunId: runId,
-        clientEventId: body.clientEventId ? `${body.clientEventId}:failed` : undefined,
+        clientEventId: body.clientEventId
+          ? `${body.clientEventId}:failed`
+          : undefined,
         eventType: 'negotiation_preparation_failed',
         value: { message, runId, runIndex, segmentId },
         createdAt: failedAt,
@@ -522,13 +557,19 @@ export async function PATCH(request: Request) {
     session.preparationStatus !== 'prepared'
   ) {
     return json(
-      { error: 'Prepare the negotiation before interacting with session content.' },
+      {
+        error:
+          'Prepare the negotiation before interacting with session content.',
+      },
       { status: 409 },
     );
   }
 
   if (body.action === 'feedback') {
-    if (!body.nodeId || !['ctrl_left', 'ctrl_right'].includes(body.gesture ?? '')) {
+    if (
+      !body.nodeId ||
+      !['ctrl_left', 'ctrl_right'].includes(body.gesture ?? '')
+    ) {
       return json(
         { error: 'A sentence node and Ctrl gesture are required.' },
         { status: 400 },
@@ -543,7 +584,11 @@ export async function PATCH(request: Request) {
       )
       .bind(body.nodeId, sessionId, session.currentPreparationRunId || '')
       .first<StoredNode>();
-    if (!node) return json({ error: 'Interactive sentence not found.' }, { status: 404 });
+    if (!node)
+      return json(
+        { error: 'Interactive sentence not found.' },
+        { status: 404 },
+      );
 
     const target: NodeAttitude =
       body.gesture === 'ctrl_left'
@@ -560,7 +605,9 @@ export async function PATCH(request: Request) {
       );
     }
     await db
-      .prepare('UPDATE interaction_nodes SET attitude = ?, updated_at = ? WHERE id = ?')
+      .prepare(
+        'UPDATE interaction_nodes SET attitude = ?, updated_at = ? WHERE id = ?',
+      )
       .bind(target, now, node.id)
       .run();
     await appendInteractionEvent(db, {
@@ -582,7 +629,10 @@ export async function PATCH(request: Request) {
     });
   } else if (body.action === 'goal') {
     if (!body.nodeId || typeof body.checked !== 'boolean') {
-      return json({ error: 'A goal node and checked state are required.' }, { status: 400 });
+      return json(
+        { error: 'A goal node and checked state are required.' },
+        { status: 400 },
+      );
     }
     const node = await db
       .prepare(
@@ -596,9 +646,14 @@ export async function PATCH(request: Request) {
     if (!node || node.kind !== 'goal') {
       return json({ error: 'Goal node not found.' }, { status: 404 });
     }
-    const metadata = { ...safeMetadata(node.metadataJson), checked: body.checked };
+    const metadata = {
+      ...safeMetadata(node.metadataJson),
+      checked: body.checked,
+    };
     await db
-      .prepare('UPDATE interaction_nodes SET metadata_json = ?, updated_at = ? WHERE id = ?')
+      .prepare(
+        'UPDATE interaction_nodes SET metadata_json = ?, updated_at = ? WHERE id = ?',
+      )
       .bind(JSON.stringify(metadata), now, node.id)
       .run();
     await appendInteractionEvent(db, {
@@ -616,7 +671,11 @@ export async function PATCH(request: Request) {
     });
   } else if (body.action === 'stage') {
     const stage = PROCESS_STAGES.find((item) => item.id === body.stageId);
-    if (!stage) return json({ error: 'Select a valid negotiation stage.' }, { status: 400 });
+    if (!stage)
+      return json(
+        { error: 'Select a valid negotiation stage.' },
+        { status: 400 },
+      );
     const stageNode = await db
       .prepare(
         `SELECT id FROM interaction_nodes
@@ -627,7 +686,9 @@ export async function PATCH(request: Request) {
       .bind(sessionId, session.currentPreparationRunId || '', stage.id)
       .first<{ id: string }>();
     await db
-      .prepare('UPDATE live_sessions SET active_stage = ?, updated_at = ? WHERE id = ?')
+      .prepare(
+        'UPDATE live_sessions SET active_stage = ?, updated_at = ? WHERE id = ?',
+      )
       .bind(stage.id, now, sessionId)
       .run();
     await appendInteractionEvent(db, {
@@ -645,7 +706,10 @@ export async function PATCH(request: Request) {
     });
   } else if (body.action === 'mode') {
     if (!body.mode || !['smart', 'professional'].includes(body.mode)) {
-      return json({ error: 'Select Smart or Professional mode.' }, { status: 400 });
+      return json(
+        { error: 'Select Smart or Professional mode.' },
+        { status: 400 },
+      );
     }
     await db
       .prepare('UPDATE live_sessions SET mode = ?, updated_at = ? WHERE id = ?')

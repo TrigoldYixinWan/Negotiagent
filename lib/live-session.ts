@@ -17,6 +17,7 @@ export type PreparationManifestItem = {
   sourceCharacters: number;
   chunkCount: number;
   processedCharacters: number;
+  workspaceMode?: 'cloud' | 'local';
 };
 
 export type NegotiationBrief = {
@@ -139,7 +140,12 @@ export type SeedNode = {
   nodeKey: string;
   path: string;
   position: number;
-  kind: 'process' | 'agenda' | 'goal' | 'technique_summary' | 'technique_guidance';
+  kind:
+    | 'process'
+    | 'agenda'
+    | 'goal'
+    | 'technique_summary'
+    | 'technique_guidance';
   content: string;
   metadata: Record<string, string | number | boolean>;
 };
@@ -203,7 +209,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.agenda.01',
     position: 110,
     kind: 'agenda',
-    content: 'Confirm participants, authority, purpose, and the working agenda.',
+    content:
+      'Confirm participants, authority, purpose, and the working agenda.',
     metadata: { time: '00:00', label: 'Opening alignment', stageId: 'open' },
   },
   {
@@ -211,8 +218,13 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.agenda.02',
     position: 120,
     kind: 'agenda',
-    content: 'Surface interests, constraints, assumptions, and missing evidence.',
-    metadata: { time: '00:10', label: 'Information exchange', stageId: 'explore' },
+    content:
+      'Surface interests, constraints, assumptions, and missing evidence.',
+    metadata: {
+      time: '00:10',
+      label: 'Information exchange',
+      stageId: 'explore',
+    },
   },
   {
     nodeKey: 'agenda.design',
@@ -259,7 +271,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.goals.04',
     position: 240,
     kind: 'goal',
-    content: 'Generate at least two package options before discussing final numbers.',
+    content:
+      'Generate at least two package options before discussing final numbers.',
     metadata: { checked: false },
   },
   {
@@ -275,7 +288,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.questions.summary',
     position: 310,
     kind: 'technique_summary',
-    content: 'Use calibrated questions to uncover constraints without inviting a defensive yes-or-no response.',
+    content:
+      'Use calibrated questions to uncover constraints without inviting a defensive yes-or-no response.',
     metadata: { techniqueId: 'questions', label: 'Calibrated questions' },
   },
   {
@@ -283,7 +297,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.questions.guidance.01',
     position: 311,
     kind: 'technique_guidance',
-    content: 'Begin with what or how, then leave enough silence for the counterpart to explain.',
+    content:
+      'Begin with what or how, then leave enough silence for the counterpart to explain.',
     metadata: { techniqueId: 'questions' },
   },
   {
@@ -291,7 +306,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.label.summary',
     position: 320,
     kind: 'technique_summary',
-    content: 'Label a likely interest or concern, then ask the counterpart to correct the label.',
+    content:
+      'Label a likely interest or concern, then ask the counterpart to correct the label.',
     metadata: { techniqueId: 'label', label: 'Label and verify' },
   },
   {
@@ -299,7 +315,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.label.guidance.01',
     position: 321,
     kind: 'technique_guidance',
-    content: 'Use tentative language such as it sounds like, and treat any correction as useful evidence.',
+    content:
+      'Use tentative language such as it sounds like, and treat any correction as useful evidence.',
     metadata: { techniqueId: 'label' },
   },
   {
@@ -307,7 +324,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.trade.summary',
     position: 330,
     kind: 'technique_summary',
-    content: 'Make every movement conditional so that value is exchanged rather than given away.',
+    content:
+      'Make every movement conditional so that value is exchanged rather than given away.',
     metadata: { techniqueId: 'trade', label: 'Conditional trading' },
   },
   {
@@ -315,7 +333,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.trade.guidance.01',
     position: 331,
     kind: 'technique_guidance',
-    content: 'Frame the proposal as if you can provide one item, then you would need a specific return item.',
+    content:
+      'Frame the proposal as if you can provide one item, then you would need a specific return item.',
     metadata: { techniqueId: 'trade' },
   },
   {
@@ -323,7 +342,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.summary.summary',
     position: 340,
     kind: 'technique_summary',
-    content: 'Summarize the current understanding and invite a precise correction before moving forward.',
+    content:
+      'Summarize the current understanding and invite a precise correction before moving forward.',
     metadata: { techniqueId: 'summary', label: 'Summarize and test' },
   },
   {
@@ -331,7 +351,8 @@ export const SEED_NODES: SeedNode[] = [
     path: 'workspace.techniques.summary.guidance.01',
     position: 341,
     kind: 'technique_guidance',
-    content: 'Separate agreed facts, open assumptions, unresolved issues, and the next decision in the recap.',
+    content:
+      'Separate agreed facts, open assumptions, unresolved issues, and the next decision in the recap.',
     metadata: { techniqueId: 'summary' },
   },
 ];
