@@ -1,0 +1,17 @@
+{
+  "theme": "base",
+  "flowchart": {
+    "htmlLabels": true,
+    "rankSpacing": 45,
+    "wrappingWidth": 360,
+    "nodeSpacing": 45,
+    "curve": "basis"
+  },
+  "themeVariables": {
+    "lineColor": "#667085",
+    "fontSize": "17px",
+    "primaryTextColor": "#243247",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "edgeLabelBackground": "#ffffff"
+  }
+}

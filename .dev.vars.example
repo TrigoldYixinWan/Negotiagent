@@ -1,0 +1,8 @@
+# Copy to .dev.vars for local development. Generate distinct random tokens (at least 32 characters).
+SANDBOX_ENABLED="false"
+SANDBOX_RESEARCH_TOKEN=""
+SANDBOX_OPTIMIZER_TOKEN=""
+# Real mode reuses the existing model configuration; mock mode needs no API credentials.
+LLM_API_URL=""
+LLM_API_KEY=""
+LLM_MODEL=""

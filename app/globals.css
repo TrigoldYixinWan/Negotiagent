@@ -49,7 +49,9 @@
 }
 
 body {
-  font-family: var(--font-geist-sans), "Microsoft YaHei", "PingFang SC", Arial, Helvetica, sans-serif;
+  font-family:
+    var(--font-geist-sans), 'Microsoft YaHei', 'PingFang SC', Arial, Helvetica,
+    sans-serif;
 }
 
 :root {
@@ -105,7 +107,7 @@ body {
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(0.34 0.03 219);
   --input: oklch(0.38 0.035 218);
-  --ring: oklch(0.68 0.10 207);
+  --ring: oklch(0.68 0.1 207);
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);

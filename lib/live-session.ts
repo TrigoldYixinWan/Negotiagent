@@ -1,7 +1,7 @@
 import type { DocumentVisibility, RagSource } from './document-types';
+import type { AssistantGraph, DocumentChunk } from './negotiation-graph';
 
 export type SessionMode = 'smart' | 'professional';
-export type NodeAttitude = 'neutral' | 'like' | 'dislike';
 export type NodeLane = 'workspace' | 'chat';
 export type PreparationStatus =
   | 'unprepared'
@@ -22,6 +22,18 @@ export type PreparationManifestItem = {
 
 export type NegotiationBrief = {
   executiveSummary: string[];
+  publicSituation: string[];
+  ownerPosition: string[];
+  disclosureBoundaries: string[];
+  issuePlan: Array<{
+    issue: string;
+    priority: number;
+    publicBasis: string;
+    ownerGoal: string;
+    stage: string;
+    nextAction: string;
+    disclosure: string;
+  }>;
   parties: string[];
   objectives: string[];
   interests: string[];
@@ -96,7 +108,6 @@ export type InteractionNode = {
   path: string;
   position: number;
   content: string;
-  attitude: NodeAttitude;
   metadata: Record<string, unknown>;
   createdAt: number;
   updatedAt: number;
@@ -127,6 +138,8 @@ export type LiveChatMessage = {
 };
 
 export type LiveSessionSnapshot = {
+  assistantGraph?: AssistantGraph | null;
+  assistantSources?: DocumentChunk[];
   session: LiveSession;
   preparationStatus: PreparationStatus;
   preparationRun: PreparationRun | null;

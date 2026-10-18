@@ -95,7 +95,9 @@ export const liveSessionPreparations = sqliteTable(
       .notNull()
       .default(false),
     documentCount: integer('document_count').notNull().default(0),
-    sourceCharacterCount: integer('source_character_count').notNull().default(0),
+    sourceCharacterCount: integer('source_character_count')
+      .notNull()
+      .default(0),
     contextManifestJson: text('context_manifest_json').notNull().default('[]'),
     briefJson: text('brief_json').notNull().default('{}'),
     modulesJson: text('modules_json').notNull().default('{}'),
@@ -139,6 +141,7 @@ export const interactionNodes = sqliteTable(
     path: text('path').notNull(),
     position: integer('position').notNull(),
     content: text('content').notNull(),
+    // Legacy column retained to preserve existing records; no current feature reads or writes it.
     attitude: text('attitude', { enum: ['neutral', 'like', 'dislike'] })
       .notNull()
       .default('neutral'),
@@ -229,3 +232,63 @@ export const liveChatMessages = sqliteTable(
     ),
   ],
 );
+
+// Research tables are accessed only through the protected Sandbox repository.
+export const sandboxCases = sqliteTable(
+  'sandbox_cases',
+  {
+    id: text('id').primaryKey(),
+    scenarioId: text('scenario_id').notNull(),
+    sessionId: text('session_id').notNull(),
+    split: text('split', {
+      enum: [
+        'preference_train',
+        'critic_validation',
+        'sandbox_dev',
+        'final_test',
+      ],
+    }).notNull(),
+    snapshotJson: text('snapshot_json').notNull(),
+  },
+  (table) => [index('idx_sandbox_case_split').on(table.split)],
+);
+export const sandboxFutureDialogue = sqliteTable('sandbox_future_dialogue', {
+  caseId: text('case_id')
+    .primaryKey()
+    .references(() => sandboxCases.id),
+  payloadJson: text('payload_json').notNull(),
+});
+export const sandboxRecords = sqliteTable(
+  'sandbox_records',
+  {
+    id: text('id').primaryKey(),
+    kind: text('kind', {
+      enum: ['task', 'preference', 'memory', 'cache'],
+    }).notNull(),
+    payloadJson: text('payload_json').notNull(),
+  },
+  (table) => [index('idx_sandbox_record_kind').on(table.kind)],
+);
+export const sandboxReferences = sqliteTable('sandbox_references', {
+  id: text('id').primaryKey(),
+  caseId: text('case_id')
+    .notNull()
+    .references(() => sandboxCases.id),
+  contentHash: text('content_hash').notNull(),
+  payloadJson: text('payload_json').notNull(),
+});
+export const sandboxRuns = sqliteTable('sandbox_runs', {
+  id: text('id').primaryKey(),
+  referenceId: text('reference_id')
+    .notNull()
+    .references(() => sandboxReferences.id),
+  manifestJson: text('manifest_json').notNull(),
+  reportJson: text('report_json').notNull(),
+  feedbackJson: text('feedback_json').notNull(),
+});
+export const sessionAssistantGraphs = sqliteTable('session_assistant_graphs', {
+  preparationRunId: text('preparation_run_id')
+    .primaryKey()
+    .references(() => liveSessionPreparations.id),
+  graphJson: text('graph_json').notNull(),
+});

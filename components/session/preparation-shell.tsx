@@ -5,10 +5,8 @@ import {
   Clock3,
   FileStack,
   GitBranch,
-  Lightbulb,
   Loader2,
   Settings2,
-  Target,
   WandSparkles,
 } from 'lucide-react';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
@@ -95,8 +93,18 @@ export function PreparationShell({
               </div>
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
-                  <CardTitle className="text-lg">Negotiation preparation</CardTitle>
-                  <Badge variant={error ? 'destructive' : preparing ? 'secondary' : 'outline'}>
+                  <CardTitle className="text-lg">
+                    Negotiation preparation
+                  </CardTitle>
+                  <Badge
+                    variant={
+                      error
+                        ? 'destructive'
+                        : preparing
+                          ? 'secondary'
+                          : 'outline'
+                    }
+                  >
                     {error
                       ? 'Preparation failed'
                       : preparing
@@ -105,7 +113,8 @@ export function PreparationShell({
                   </Badge>
                 </div>
                 <CardDescription className="mt-1 max-w-2xl leading-5">
-                  Batch-analyze every enabled Public or Only me document, then build a coordinated process, agenda, goals, techniques, and agent context
+                  Read enabled Public and Only me documents to prepare topics,
+                  argument outlines, and context for your discussion.
                 </CardDescription>
                 <div className="mt-3 flex flex-wrap gap-2 font-mono text-[10px] text-muted-foreground">
                   <span className="rounded-md border border-border bg-card/80 px-2 py-1">
@@ -138,12 +147,17 @@ export function PreparationShell({
                 ) : (
                   <WandSparkles className="size-4" />
                 )}
-                {preparing ? 'Preparing Negotiation…' : 'Prepare for Negotiation'}
+                {preparing
+                  ? 'Preparing Negotiation…'
+                  : 'Prepare for Negotiation'}
               </Button>
             </div>
           </CardContent>
           {preparing && (
-            <div className="h-1 overflow-hidden bg-primary/10" aria-label="Preparation in progress">
+            <div
+              className="h-1 overflow-hidden bg-primary/10"
+              aria-label="Preparation in progress"
+            >
               <div className="h-full w-1/2 animate-pulse rounded-full bg-primary" />
             </div>
           )}
@@ -157,12 +171,7 @@ export function PreparationShell({
           </Alert>
         )}
 
-        <ModuleSkeleton title="Negotiation process" icon={GitBranch} rows={5} />
-        <div className="grid gap-4 lg:grid-cols-2">
-          <ModuleSkeleton title="Agenda and navigation" icon={Clock3} />
-          <ModuleSkeleton title="Session goals" icon={Target} rows={5} />
-        </div>
-        <ModuleSkeleton title="Technique guidance" icon={Lightbulb} />
+        <ModuleSkeleton title="Agenda" icon={Clock3} rows={3} />
       </div>
 
       <aside className="min-w-0 lg:sticky lg:top-4">
@@ -172,7 +181,7 @@ export function PreparationShell({
               <Bot className="size-4" />
             </div>
             <div className="space-y-2">
-              <CardTitle>Live negotiation agent</CardTitle>
+              <CardTitle>Assistant</CardTitle>
               <Skeleton className="h-2.5 w-36" />
             </div>
           </div>

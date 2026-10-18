@@ -19,6 +19,7 @@ export type PreparationDocumentSelection = {
 
 export type PreparationDocumentBatch = {
   batchIndex: number;
+  visibility: DocumentVisibility;
   content: string;
   documentIds: string[];
   characterCount: number;
@@ -27,6 +28,7 @@ export type PreparationDocumentBatch = {
 export type PreparationCorpus = {
   documents: PreparationDocument[];
   batches: PreparationDocumentBatch[];
+  batchesByVisibility: Record<DocumentVisibility, PreparationDocumentBatch[]>;
   manifest: PreparationManifestItem[];
   sourceCharacterCount: number;
   selection: {
@@ -178,7 +180,10 @@ function completeDocumentParts(document: PreparationDocument) {
   return parts;
 }
 
-function buildPreparationBatches(documents: PreparationDocument[]) {
+function buildPreparationBatches(
+  documents: PreparationDocument[],
+  visibility: DocumentVisibility,
+) {
   const batches: PreparationDocumentBatch[] = [];
   let pieces: string[] = [];
   let documentIds = new Set<string>();
@@ -188,6 +193,7 @@ function buildPreparationBatches(documents: PreparationDocument[]) {
     if (!pieces.length) return;
     batches.push({
       batchIndex: batches.length,
+      visibility,
       content: pieces.join('\n\n'),
       documentIds: [...documentIds],
       characterCount,
@@ -201,9 +207,7 @@ function buildPreparationBatches(documents: PreparationDocument[]) {
     const parts = completeDocumentParts(document);
     parts.forEach((part, partIndex) => {
       const label =
-        document.visibility === 'public'
-          ? 'PUBLIC'
-          : 'ONLY ME — owner-exclusive';
+        visibility === 'public' ? 'PUBLIC' : 'ONLY ME — owner-exclusive';
       const piece = `[Document ${documentIndex + 1}; ID ${document.id}; ${label}; Part ${partIndex + 1}/${parts.length}] ${document.name}\n${part}`;
       if (
         pieces.length &&
@@ -254,9 +258,21 @@ function createPreparationCorpus(
     processedCharacters: document.extractedText.length,
     workspaceMode,
   }));
+  const publicBatches = buildPreparationBatches(
+    documents.filter((document) => document.visibility === 'public'),
+    'public',
+  );
+  const ownerBatches = buildPreparationBatches(
+    documents.filter((document) => document.visibility === 'only_me'),
+    'only_me',
+  ).map((batch) => ({
+    ...batch,
+    batchIndex: batch.batchIndex + publicBatches.length,
+  }));
   return {
     documents,
-    batches: buildPreparationBatches(documents),
+    batches: [...publicBatches, ...ownerBatches],
+    batchesByVisibility: { public: publicBatches, only_me: ownerBatches },
     manifest,
     sourceCharacterCount,
     selection: {

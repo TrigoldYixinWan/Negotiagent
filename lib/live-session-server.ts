@@ -4,7 +4,6 @@ import type {
   LiveChatMessage,
   LiveSession,
   LiveSessionSnapshot,
-  NodeAttitude,
   PreparationRun,
   PreparationStatus,
 } from './live-session';
@@ -56,7 +55,6 @@ type NodeRow = {
   path: string;
   position: number;
   content: string;
-  attitude: NodeAttitude;
   metadataJson: string;
   createdAt: number;
   updatedAt: number;
@@ -69,7 +67,7 @@ type EventRow = Omit<InteractionEvent, 'clientEventId'> & {
 type MessageRow = Omit<LiveChatMessage, 'sentences' | 'sources'>;
 
 export function storagePrefix(sessionId: string) {
-  return `interaction-feedback/${sessionId}`;
+  return `negotiation-sessions/${sessionId}`;
 }
 
 function parseMetadata(value: string) {
@@ -110,7 +108,8 @@ function toPreparation(row: PreparationRow): PreparationRun {
     fallbackUsed: Boolean(row.fallbackUsed),
     documentCount: row.documentCount,
     sourceCharacterCount: row.sourceCharacterCount,
-    contextManifest: (parse(row.contextManifestJson) || []) as PreparationRun['contextManifest'],
+    contextManifest: (parse(row.contextManifestJson) ||
+      []) as PreparationRun['contextManifest'],
     brief: parse(row.briefJson) as PreparationRun['brief'],
     modules: parse(row.modulesJson) as PreparationRun['modules'],
     sources: (parse(row.sourceIndexJson) || []) as PreparationRun['sources'],
@@ -156,7 +155,7 @@ async function loadAllLiveChatMessages(db: D1Database, sessionId: string) {
         `SELECT id, session_id AS sessionId, parent_node_id AS parentNodeId,
          preparation_run_id AS preparationRunId, turn_index AS turnIndex,
          lane, kind, node_key AS nodeKey, path,
-         position, content, attitude, metadata_json AS metadataJson,
+         position, content, metadata_json AS metadataJson,
          created_at AS createdAt, updated_at AS updatedAt
          FROM interaction_nodes
          WHERE session_id = ? AND lane = 'chat'
@@ -177,7 +176,10 @@ async function loadAllLiveChatMessages(db: D1Database, sessionId: string) {
       .all<MessageRow>(),
   ]);
 
-  return hydrateChatMessages(messageResult.results, nodeResult.results.map(toNode));
+  return hydrateChatMessages(
+    messageResult.results,
+    nodeResult.results.map(toNode),
+  );
 }
 
 export async function loadLiveSessionSnapshot(
@@ -200,10 +202,11 @@ export async function loadLiveSessionSnapshot(
     .first<SessionRow>();
   if (!session) return null;
 
-  const [preparationResult, nodeResult, eventResult, messageResult] = await Promise.all([
-    db
-      .prepare(
-        `SELECT id, session_id AS sessionId, segment_id AS segmentId,
+  const [preparationResult, nodeResult, eventResult, messageResult] =
+    await Promise.all([
+      db
+        .prepare(
+          `SELECT id, session_id AS sessionId, segment_id AS segmentId,
          run_index AS runIndex, client_event_id AS clientEventId, status, model,
          fallback_used AS fallbackUsed, document_count AS documentCount,
          source_character_count AS sourceCharacterCount,
@@ -212,45 +215,45 @@ export async function loadLiveSessionSnapshot(
          error, created_at AS createdAt, completed_at AS completedAt
          FROM live_session_preparations WHERE session_id = ?
          ORDER BY run_index ASC`,
-      )
-      .bind(sessionId)
-      .all<PreparationRow>(),
-    db
-      .prepare(
-        `SELECT id, session_id AS sessionId, parent_node_id AS parentNodeId,
+        )
+        .bind(sessionId)
+        .all<PreparationRow>(),
+      db
+        .prepare(
+          `SELECT id, session_id AS sessionId, parent_node_id AS parentNodeId,
          preparation_run_id AS preparationRunId, turn_index AS turnIndex,
          lane, kind, node_key AS nodeKey, path,
-         position, content, attitude, metadata_json AS metadataJson,
+         position, content, metadata_json AS metadataJson,
          created_at AS createdAt, updated_at AS updatedAt
          FROM interaction_nodes
          WHERE session_id = ? AND preparation_run_id = ?
          ORDER BY lane ASC, position ASC, created_at ASC`,
-      )
-      .bind(sessionId, session.currentPreparationRunId || '')
-      .all<NodeRow>(),
-    db
-      .prepare(
-        `SELECT id, session_id AS sessionId, node_id AS nodeId,
+        )
+        .bind(sessionId, session.currentPreparationRunId || '')
+        .all<NodeRow>(),
+      db
+        .prepare(
+          `SELECT id, session_id AS sessionId, node_id AS nodeId,
          preparation_run_id AS preparationRunId,
          client_event_id AS clientEventId, event_type AS eventType,
          value, sequence, created_at AS createdAt
          FROM interaction_events WHERE session_id = ?
          ORDER BY sequence ASC`,
-      )
-      .bind(sessionId)
-      .all<EventRow>(),
-    db
-      .prepare(
-        `SELECT id, session_id AS sessionId, turn_index AS turnIndex,
+        )
+        .bind(sessionId)
+        .all<EventRow>(),
+      db
+        .prepare(
+          `SELECT id, session_id AS sessionId, turn_index AS turnIndex,
          preparation_run_id AS preparationRunId, role, content,
          created_at AS createdAt
          FROM live_chat_messages
          WHERE session_id = ? AND preparation_run_id = ?
          ORDER BY turn_index ASC, CASE role WHEN 'user' THEN 0 ELSE 1 END`,
-      )
-      .bind(sessionId, session.currentPreparationRunId || '')
-      .all<MessageRow>(),
-  ]);
+        )
+        .bind(sessionId, session.currentPreparationRunId || '')
+        .all<MessageRow>(),
+    ]);
 
   const preparationHistory = preparationResult.results.map(toPreparation);
   const preparationRun =
@@ -261,14 +264,36 @@ export async function loadLiveSessionSnapshot(
   const chatMessages = hydrateChatMessages(messageResult.results, nodes);
 
   const liveSession = toSession(session);
+  const graphRow = session.currentPreparationRunId
+    ? await db
+        .prepare(
+          'SELECT graph_json AS graphJson FROM session_assistant_graphs WHERE preparation_run_id = ?',
+        )
+        .bind(session.currentPreparationRunId)
+        .first<{ graphJson: string }>()
+    : null;
+  const preparedGraph = graphRow
+    ? (
+        JSON.parse(graphRow.graphJson) as {
+          assistantGraph: import('./negotiation-graph').AssistantGraph;
+          snapshot?: import('./negotiation-graph').CaseSnapshot;
+        }
+      )
+    : null;
+  const assistantGraph = preparedGraph?.assistantGraph ?? null;
+  const sourceIds = new Set(assistantGraph?.graph.evidence.map((e) => e.chunkId) ?? []);
   liveSession.preparation = preparationRun;
   return {
+    assistantGraph,
+    assistantSources: preparedGraph?.snapshot?.chunks.filter((c) => sourceIds.has(c.id)) ?? [],
     session: liveSession,
     preparationStatus: session.preparationStatus,
     preparationRun,
     preparationHistory,
     nodes,
-    events: eventResult.results,
+    events: eventResult.results.filter(
+      (event) => event.eventType !== 'feedback_changed',
+    ),
     chatMessages,
   };
 }
@@ -301,12 +326,17 @@ export async function syncLiveSessionFolder(
         {
           session: snapshot.session,
           preparation: snapshot.preparationRun,
-          workspaceNodes: snapshot.nodes.filter((node) => node.lane === 'workspace'),
+          workspaceNodes: snapshot.nodes.filter(
+            (node) => node.lane === 'workspace',
+          ),
         },
         null,
         2,
       ),
-      { httpMetadata: { contentType: 'application/json' }, customMetadata: metadata },
+      {
+        httpMetadata: { contentType: 'application/json' },
+        customMetadata: metadata,
+      },
     ),
     files.put(
       `${prefix}/trajectory.json`,
@@ -323,35 +353,14 @@ export async function syncLiveSessionFolder(
             completedAt: run.completedAt,
           })),
           events: snapshot.events,
-          feedbackLog: snapshot.events
-            .filter((event) =>
-              ['negotiation_segment_started', 'feedback_changed'].includes(
-                event.eventType,
-              ),
-            )
-            .map((event) => ({
-              sequence: event.sequence,
-              eventType: event.eventType,
-              preparationRunId: event.preparationRunId,
-              createdAt: event.createdAt,
-              ...parseMetadata(event.value),
-            })),
-          feedback: snapshot.nodes
-            .filter((node) => node.attitude !== 'neutral')
-            .map((node) => ({
-              nodeId: node.id,
-              nodeKey: node.nodeKey,
-              path: node.path,
-              position: node.position,
-              turnIndex: node.turnIndex,
-              preparationRunId: node.preparationRunId,
-              attitude: node.attitude,
-            })),
         },
         null,
         2,
       ),
-      { httpMetadata: { contentType: 'application/json' }, customMetadata: metadata },
+      {
+        httpMetadata: { contentType: 'application/json' },
+        customMetadata: metadata,
+      },
     ),
     files.put(
       `${prefix}/chat.json`,
@@ -367,7 +376,10 @@ export async function syncLiveSessionFolder(
         null,
         2,
       ),
-      { httpMetadata: { contentType: 'application/json' }, customMetadata: metadata },
+      {
+        httpMetadata: { contentType: 'application/json' },
+        customMetadata: metadata,
+      },
     ),
     ...(snapshot.preparationRun
       ? [

@@ -1,24 +1,39 @@
-import { Archive, Files, MessageSquareText, RadioTower } from 'lucide-react';
+import {
+  Archive,
+  Files,
+  MessageSquareText,
+  RadioTower,
+  FlaskConical,
+} from 'lucide-react';
 import Link from 'next/link';
 
 export function WorkspaceHeader({
   active,
 }: {
-  active: 'documents' | 'assistant' | 'session';
+  active: 'documents' | 'assistant' | 'session' | 'sandbox';
 }) {
   return (
     <header className="flex min-h-16 flex-wrap items-center gap-3 border-b border-border bg-card px-4 py-3 lg:px-6">
-      <Link href="/documents" className="flex min-w-0 items-center gap-3" aria-label="Accord Desk home">
+      <Link
+        href="/documents"
+        className="flex min-w-0 items-center gap-3"
+        aria-label="Accord Desk home"
+      >
         <div className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
           <Archive className="size-4.5" aria-hidden="true" />
         </div>
         <div className="min-w-0">
           <p className="truncate font-semibold tracking-tight">Accord Desk</p>
-          <p className="hidden text-xs text-muted-foreground sm:block">Negotiation intelligence</p>
+          <p className="hidden text-xs text-muted-foreground sm:block">
+            Negotiation intelligence
+          </p>
         </div>
       </Link>
 
-      <nav className="ml-auto flex items-center rounded-xl bg-muted p-1" aria-label="Primary navigation">
+      <nav
+        className="ml-auto flex items-center rounded-xl bg-muted p-1"
+        aria-label="Primary navigation"
+      >
         <Link
           href="/documents"
           aria-current={active === 'documents' ? 'page' : undefined}
@@ -56,6 +71,14 @@ export function WorkspaceHeader({
           Live Session
         </Link>
       </nav>
+      <Link
+        href="/sandbox"
+        aria-label="Research Sandbox"
+        aria-current={active === 'sandbox' ? 'page' : undefined}
+        className={`rounded-lg p-2 ${active === 'sandbox' ? 'bg-primary/10 text-primary' : 'text-muted-foreground hover:bg-muted'}`}
+      >
+        <FlaskConical className="size-4" />
+      </Link>
     </header>
   );
 }

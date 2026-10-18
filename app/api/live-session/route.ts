@@ -1,10 +1,10 @@
 import { getBindings } from '@/db/bindings';
+import { adaptPreparedNegotiation } from '@/lib/prepared-graph';
 import { PreparationScopeError } from '@/lib/bulk-context';
 import type { PreparationDocument } from '@/lib/bulk-context';
 import type { RagSource } from '@/lib/document-types';
 import {
   PROCESS_STAGES,
-  type NodeAttitude,
   type PreparedModuleItem,
   type PreparationStatus,
 } from '@/lib/live-session';
@@ -19,16 +19,16 @@ import {
   buildNegotiationPreparation,
   type NegotiationPreparationResult,
 } from '@/lib/negotiation-preparation';
-import { LlmConfigError } from '@/lib/llm-config';
+import { LlmConfigError, resolveLlmConfig } from '@/lib/llm-config';
+import { goalResult, linkNegotiationGoals } from '@/lib/negotiation-goals';
 
 export const runtime = 'edge';
 
 type UpdateBody = {
   sessionId?: string;
-  action?: 'feedback' | 'goal' | 'stage' | 'mode' | 'technique' | 'prepare';
+  action?: 'goal' | 'link_goals' | 'stage' | 'mode' | 'technique' | 'prepare';
+  outcome?: string;
   nodeId?: string;
-  attitude?: NodeAttitude;
-  gesture?: 'ctrl_left' | 'ctrl_right';
   checked?: boolean;
   stageId?: string;
   mode?: 'smart' | 'professional';
@@ -44,10 +44,7 @@ type UpdateBody = {
 type StoredNode = {
   id: string;
   kind: string;
-  attitude: NodeAttitude;
   path: string;
-  position: number;
-  turnIndex: number | null;
   preparationRunId: string | null;
   metadataJson: string;
 };
@@ -134,9 +131,9 @@ function preparedNodeStatements(
         .prepare(
           `INSERT INTO interaction_nodes
            (id, session_id, parent_node_id, preparation_run_id, turn_index,
-            lane, kind, node_key, path, position, content, attitude,
+            lane, kind, node_key, path, position, content,
             metadata_json, created_at, updated_at)
-           VALUES (?, ?, NULL, ?, NULL, 'workspace', ?, ?, ?, ?, ?, 'neutral', ?, ?, ?)`,
+           VALUES (?, ?, NULL, ?, NULL, 'workspace', ?, ?, ?, ?, ?, ?, ?, ?)`,
         )
         .bind(
           crypto.randomUUID(),
@@ -322,6 +319,13 @@ export async function PATCH(request: Request) {
       { status: 400 },
     );
   }
+  if (
+    !['goal', 'link_goals', 'stage', 'mode', 'technique', 'prepare'].includes(
+      body.action,
+    )
+  ) {
+    return json({ error: 'Unsupported live session action.' }, { status: 400 });
+  }
   if (body.clientEventId && body.clientEventId.length > 160) {
     return json({ error: 'Client event ID is too long.' }, { status: 400 });
   }
@@ -430,7 +434,7 @@ export async function PATCH(request: Request) {
         clientEventId: body.clientEventId,
         eventType: 'negotiation_segment_started',
         value: {
-          message: `Negotiation segment ${segmentId} started. Subsequent like and dislike events belong to this segment.`,
+          message: `Negotiation segment ${segmentId} started. Subsequent interaction events belong to this segment.`,
           runId,
           runIndex,
           segmentId,
@@ -453,8 +457,20 @@ export async function PATCH(request: Request) {
         result,
         now: completedAt,
       });
+      const structured = await adaptPreparedNegotiation({
+        caseId: runId,
+        sessionId,
+        brief: result.brief,
+        documents: result.corpus.documents,
+        model: result.model,
+      });
       await db.batch([
         ...statements,
+        db
+          .prepare(
+            'INSERT INTO session_assistant_graphs (preparation_run_id, graph_json) VALUES (?, ?)',
+          )
+          .bind(runId, JSON.stringify(structured)),
         db
           .prepare(
             `UPDATE live_session_preparations
@@ -500,6 +516,24 @@ export async function PATCH(request: Request) {
           documentCount: result.corpus.documents.length,
           sourceCharacterCount: result.corpus.sourceCharacterCount,
           batchCount: result.corpus.batches.length,
+          visibilityGroups: Object.fromEntries(
+            (['public', 'only_me'] as const).map((visibility) => [
+              visibility,
+              {
+                documentCount: result.corpus.documents.filter(
+                  (document) => document.visibility === visibility,
+                ).length,
+                sourceCharacterCount: result.corpus.documents
+                  .filter((document) => document.visibility === visibility)
+                  .reduce(
+                    (total, document) => total + document.extractedText.length,
+                    0,
+                  ),
+                batchCount:
+                  result.corpus.batchesByVisibility[visibility].length,
+              },
+            ]),
+          ),
           model: result.model,
           fallbackUsed: result.fallbackUsed,
           promptVersion: result.promptVersion,
@@ -553,7 +587,7 @@ export async function PATCH(request: Request) {
   }
 
   if (
-    ['feedback', 'goal', 'stage', 'technique'].includes(body.action) &&
+    ['goal', 'link_goals', 'stage', 'technique'].includes(body.action) &&
     session.preparationStatus !== 'prepared'
   ) {
     return json(
@@ -565,68 +599,84 @@ export async function PATCH(request: Request) {
     );
   }
 
-  if (body.action === 'feedback') {
-    if (
-      !body.nodeId ||
-      !['ctrl_left', 'ctrl_right'].includes(body.gesture ?? '')
-    ) {
+  if (body.action === 'link_goals') {
+    try {
+      const snapshot = await loadLiveSessionSnapshot(db, sessionId);
+      if (!snapshot)
+        return json({ error: 'Session not found.' }, { status: 404 });
+      const goals = snapshot.nodes.filter((node) => node.kind === 'goal');
+      if (!goals.length || !snapshot.assistantGraph)
+        return json(
+          { error: 'No prepared goals or topics are available to link.' },
+          { status: 422 },
+        );
+      if (
+        goals.every(
+          (goal) =>
+            Array.isArray(goal.metadata.topicIds) &&
+            typeof goal.metadata.shortLabel === 'string' &&
+            goal.metadata.shortLabel.trim() &&
+            goal.metadata.shortLabel.length <= 32,
+        )
+      )
+        return json(snapshot);
+      const config = resolveLlmConfig(body, runtime);
+      if (!config)
+        return json(
+          { error: 'Configure a model before analyzing goal links.' },
+          { status: 422 },
+        );
+      const links = await linkNegotiationGoals(
+        config,
+        goals,
+        snapshot.assistantGraph.graph,
+        snapshot.preparationRun?.brief ?? null,
+      );
+      const current = await db
+        .prepare(
+          'SELECT current_preparation_run_id AS runId, preparation_status AS status FROM live_sessions WHERE id = ?',
+        )
+        .bind(sessionId)
+        .first<{ runId: string; status: string }>();
+      if (
+        current?.runId !== session.currentPreparationRunId ||
+        current.status !== 'prepared'
+      )
+        return json(
+          { error: 'The preparation has changed. Refresh and try again.' },
+          { status: 409 },
+        );
+      await db.batch(
+        links.map((link) =>
+          db
+            .prepare(
+              "UPDATE interaction_nodes SET metadata_json = json_set(metadata_json, '$.topicIds', json(?), '$.topicLinkModel', ?, '$.shortLabel', ?), updated_at = ? WHERE id = ? AND session_id = ? AND preparation_run_id = ?",
+            )
+            .bind(
+              JSON.stringify(link.topicIds),
+              config.model,
+              link.shortLabel.trim(),
+              Date.now(),
+              link.goalId,
+              sessionId,
+              session.currentPreparationRunId,
+            ),
+        ),
+      );
+      await appendInteractionEvent(db, {
+        sessionId,
+        preparationRunId: session.currentPreparationRunId,
+        clientEventId: body.clientEventId,
+        eventType: 'goal_topics_linked',
+        value: { links, model: config.model },
+        createdAt: Date.now(),
+      });
+    } catch (error) {
       return json(
-        { error: 'A sentence node and Ctrl gesture are required.' },
-        { status: 400 },
+        { error: safePreparationError(error) },
+        { status: error instanceof LlmConfigError ? error.statusCode : 502 },
       );
     }
-    const node = await db
-      .prepare(
-        `SELECT id, kind, attitude, path, position, turn_index AS turnIndex,
-         preparation_run_id AS preparationRunId, metadata_json AS metadataJson
-         FROM interaction_nodes
-         WHERE id = ? AND session_id = ? AND preparation_run_id = ? LIMIT 1`,
-      )
-      .bind(body.nodeId, sessionId, session.currentPreparationRunId || '')
-      .first<StoredNode>();
-    if (!node)
-      return json(
-        { error: 'Interactive sentence not found.' },
-        { status: 404 },
-      );
-
-    const target: NodeAttitude =
-      body.gesture === 'ctrl_left'
-        ? node.attitude === 'like'
-          ? 'neutral'
-          : 'like'
-        : node.attitude === 'dislike'
-          ? 'neutral'
-          : 'dislike';
-    if (body.attitude && body.attitude !== target) {
-      return json(
-        { error: 'Feedback state does not match the supplied gesture.' },
-        { status: 409 },
-      );
-    }
-    await db
-      .prepare(
-        'UPDATE interaction_nodes SET attitude = ?, updated_at = ? WHERE id = ?',
-      )
-      .bind(target, now, node.id)
-      .run();
-    await appendInteractionEvent(db, {
-      sessionId,
-      nodeId: node.id,
-      preparationRunId: node.preparationRunId,
-      clientEventId: body.clientEventId,
-      eventType: 'feedback_changed',
-      value: {
-        from: node.attitude,
-        to: target,
-        gesture: body.gesture,
-        path: node.path,
-        position: node.position,
-        turnIndex: node.turnIndex,
-        preparationRunId: node.preparationRunId,
-      },
-      createdAt: now,
-    });
   } else if (body.action === 'goal') {
     if (!body.nodeId || typeof body.checked !== 'boolean') {
       return json(
@@ -636,7 +686,7 @@ export async function PATCH(request: Request) {
     }
     const node = await db
       .prepare(
-        `SELECT id, kind, attitude, path, position, turn_index AS turnIndex,
+        `SELECT id, kind, path,
          preparation_run_id AS preparationRunId, metadata_json AS metadataJson
          FROM interaction_nodes
          WHERE id = ? AND session_id = ? AND preparation_run_id = ? LIMIT 1`,
@@ -646,24 +696,39 @@ export async function PATCH(request: Request) {
     if (!node || node.kind !== 'goal') {
       return json({ error: 'Goal node not found.' }, { status: 404 });
     }
+    let outcome: string;
+    try {
+      outcome = goalResult(body.outcome, body.checked);
+    } catch (error) {
+      return json({ error: (error as Error).message }, { status: 400 });
+    }
     const metadata = {
       ...safeMetadata(node.metadataJson),
       checked: body.checked,
+      outcome,
+      outcomeRecordedAt: body.checked ? now : null,
     };
     await db
       .prepare(
-        'UPDATE interaction_nodes SET metadata_json = ?, updated_at = ? WHERE id = ?',
+        "UPDATE interaction_nodes SET metadata_json = json_set(metadata_json, '$.checked', json(?), '$.outcome', ?, '$.outcomeRecordedAt', json(?)), updated_at = ? WHERE id = ?",
       )
-      .bind(JSON.stringify(metadata), now, node.id)
+      .bind(
+        JSON.stringify(metadata.checked),
+        outcome,
+        JSON.stringify(metadata.outcomeRecordedAt),
+        now,
+        node.id,
+      )
       .run();
     await appendInteractionEvent(db, {
       sessionId,
       nodeId: node.id,
       preparationRunId: node.preparationRunId,
       clientEventId: body.clientEventId,
-      eventType: 'goal_toggled',
+      eventType: body.checked ? 'goal_result_recorded' : 'goal_reopened',
       value: {
         checked: body.checked,
+        outcome,
         path: node.path,
         preparationRunId: node.preparationRunId,
       },

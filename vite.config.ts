@@ -45,6 +45,22 @@ export default defineConfig(async () => {
   const { cloudflare } = await import('@cloudflare/vite-plugin');
 
   return {
+    // Prebundle the goal tooltip with the client React runtime at startup.
+    // Late dependency discovery during HMR can mix old and new React chunks
+    // in an already open tab, causing Invalid hook call errors.
+    environments: {
+      client: {
+        optimizeDeps: {
+          include: [
+            'react',
+            'react-dom/client',
+            'react/jsx-runtime',
+            'react/jsx-dev-runtime',
+            '@base-ui/react/tooltip',
+          ],
+        },
+      },
+    },
     css: { postcss: { plugins: [tailwindcss()] } },
     server: isCodexSeatbeltSandbox
       ? { watch: { useFsEvents: false, usePolling: true } }

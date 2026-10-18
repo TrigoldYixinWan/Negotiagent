@@ -1,20 +1,11 @@
 'use client';
 
 import { FileSearch } from 'lucide-react';
-import {
-  FeedbackSentence,
-  type FeedbackGesture,
-} from '@/components/session/feedback-sentence';
 import type { RagSource } from '@/lib/document-types';
-import type { InteractionNode, NodeAttitude } from '@/lib/live-session';
+import type { InteractionNode } from '@/lib/live-session';
 
 type GroundedSentenceProps = {
   node: InteractionNode;
-  onFeedback: (
-    node: InteractionNode,
-    attitude: NodeAttitude,
-    gesture: FeedbackGesture,
-  ) => Promise<void>;
   onSource: (source: RagSource) => void;
 };
 
@@ -32,18 +23,17 @@ function sourcesForNode(node: InteractionNode) {
   });
 }
 
-export function GroundedSentence({
-  node,
-  onFeedback,
-  onSource,
-}: GroundedSentenceProps) {
+export function GroundedSentence({ node, onSource }: GroundedSentenceProps) {
   const sources = sourcesForNode(node);
 
   return (
     <div>
-      <FeedbackSentence node={node} onFeedback={onFeedback} />
+      <span>{node.content}</span>
       {sources.length > 0 && (
-        <div className="mt-2 flex flex-wrap gap-1.5" aria-label="Grounding sources">
+        <div
+          className="mt-2 flex flex-wrap gap-1.5"
+          aria-label="Grounding sources"
+        >
           {sources.map((source, index) => (
             <button
               key={`${node.id}-${source.documentId}-${source.position}-${index}`}

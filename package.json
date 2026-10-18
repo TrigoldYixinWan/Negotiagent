@@ -11,6 +11,13 @@
     "build": "vinext build",
     "start": "wrangler dev --config dist/server/wrangler.json",
     "lint": "oxlint",
+    "test:preparation": "node --test tests/negotiation-preparation.test.mjs",
+    "test:sandbox": "node --test tests/sandbox.test.mjs",
+    "test:llm": "node --test tests/llm-client.test.mjs",
+    "test:goals": "node --test tests/negotiation-goals.test.mjs",
+    "test:research": "node --test --test-concurrency=1 tests/sandbox.test.mjs tests/negotiation-preparation.test.mjs tests/llm-client.test.mjs tests/negotiation-goals.test.mjs",
+    "research:smoke": "node scripts/research-http-smoke.mjs",
+    "sandbox:demo": "node scripts/sandbox-demo.mjs",
     "format": "oxfmt",
     "db:generate": "drizzle-kit generate"
   },
