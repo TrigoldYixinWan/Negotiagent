@@ -1,0 +1,31 @@
+{
+  "undeclared": [],
+  "stale_rows": [],
+  "semantic_undeclared": 0,
+  "verdict": "clean",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_round": 2,
+  "round1_report": "SILENT_ASSUMPTION_SWEEP_ROUND1.json",
+  "resolved_round1": [
+    "Original-to-control replacements are reviewed before masks; lexical real/control counts both use complete source documents.",
+    "Unresolved probe contracts block numeric judgments; nonempty unresolved response annotations cannot claim complete coverage.",
+    "Probe editing respects Unit.editable and rejects independent masking of multi-unit edit groups.",
+    "Restricted proof checking is limited to three explicit target pairs with fully parseable evidence.",
+    "Family protocol identity includes model settings and quality policy.",
+    "Agreed positive channels survive opposing-channel uncertainty under the explicitly declared complete-source requirement.",
+    "Escalation proof paths retain family/protocol provenance; baseline-response and final-family-effect evaluation scopes are explicitly distinguished.",
+    "Completed-run execution mode includes all actually invoked providers; the single-judge configuration is explicitly labeled.",
+    "Evaluation is read-only unless a new output path is supplied, and the input limit covers maintained prompt plus serialized task input."
+  ],
+  "round2_closure": [
+    "Re-read current source and ledger rather than relying on the implementation owner's summary.",
+    "Confirmed used-provider tracking occurs immediately before complete(), after input-size and backend-budget checks.",
+    "Confirmed A-024 and the design registry explicitly declare the conservative all-channel gate when source extraction coverage is incomplete.",
+    "Confirmed omitted source spans become unresolved noneditable nodes after the original extraction coverage is measured, as declared in A-029.",
+    "Confirmed the final single_judge_no_blind_review branch and disabled-provider construction guards in current source.",
+    "Read the new review regression tests and the complete local synthetic HTTP integration test."
+  ],
+  "scope_limit": "Clean means no remaining undeclared assumptions or stale ledger choices were identified within this two-round bounded sweep. It is not an acquittal of semantic correctness, natural-language quality, completeness, or noninferiority. Same-family review cannot establish those claims. Mechanical test outcomes are reported separately by the implementation owner.",
+  "implementation_edits": false
+}

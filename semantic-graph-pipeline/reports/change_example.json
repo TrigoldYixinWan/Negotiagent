@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "baseline_run": "D:\\CursorRepos\\Shell4Simu1\\semantic-graph-pipeline\\runs\\release_demo",
+  "candidate_config": "D:\\CursorRepos\\Shell4Simu1\\semantic-graph-pipeline\\configs\\default.yaml",
+  "config_changes": [
+    {
+      "path": "sampling.max_order",
+      "before": 3,
+      "after": 2,
+      "risk": "high",
+      "sensitivity": "coverage",
+      "rationale": "Order k requires complete 2^k corners; increasing order changes measured relationships and cost.",
+      "stages_to_rerun": [
+        "planning",
+        "edit_review",
+        "judge",
+        "audit",
+        "effects",
+        "graph",
+        "evaluation"
+      ]
+    }
+  ],
+  "prompt_changes": [],
+  "prompt_relocations_without_content_change": [],
+  "affected_stages": [
+    "planning",
+    "edit_review",
+    "judge",
+    "audit",
+    "effects",
+    "graph",
+    "evaluation"
+  ],
+  "new_run_required": true,
+  "cache_invalidation": {
+    "affected_stages": [
+      "planning",
+      "edit_review",
+      "judge",
+      "audit",
+      "effects",
+      "graph",
+      "evaluation"
+    ],
+    "policy": "Do not reuse semantic cache entries across changed protocols.",
+    "cross_run_cache_reuse_supported": false
+  },
+  "recommendation": "Create a new output directory and run the complete pipeline; the affected-stage list is advisory, not partial execution.",
+  "limitations": [
+    "Input-document and code changes are outside this comparison and require their own new run.",
+    "Resolved model/endpoint or credential changes behind identical environment references are not inferred here; inspect recorded provider identities.",
+    "Stage impact is conservative dependency analysis, not an assurance of equal semantic quality.",
+    "Baseline files are never edited; this function only reads snapshots and current prompt assets."
+  ]
+}

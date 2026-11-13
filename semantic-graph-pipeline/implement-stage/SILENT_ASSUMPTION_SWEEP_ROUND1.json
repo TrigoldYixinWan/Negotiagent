@@ -1,0 +1,96 @@
+{
+  "undeclared": [
+    {
+      "site": "src/semgraph/experiments.py:build_world; src/semgraph/pipeline.py:Pipeline._document control validation/edit_review",
+      "decision": "The round-1 implementation validates control patch shape but reviews only hiding relative to an already patched baseline. Original-to-control replacements are never semantically reviewed before controls are frozen.",
+      "why_it_matters": "An arbitrary whole-quote rewrite can satisfy validate_control and become the subtracted background. The declared minimal matched local binding substitution policy is therefore not enforced by the review path.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/pipeline.py:Pipeline._document and Pipeline.safe_judge",
+      "decision": "Probe.unresolved is retained in artifacts but excluded from the judgment payload and acceptance gates.",
+      "why_it_matters": "A model can explicitly mark a target or probe interpretation unresolved and the pipeline can still publish measured effects for it. This differs from A-003's unresolved semantics.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/experiments.py:complete_probe and plan_families",
+      "decision": "At the initial round-1 snapshot, probe editable membership overrode Unit.editable and shared edit_group declarations; only overlapping character spans were rejected.",
+      "why_it_matters": "A nominally fixed rule or an inseparable but nonoverlapping group could be independently hidden and receive a measured effect, contrary to the extraction/probe instructions and A-004.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/pipeline.py:Pipeline.safe_judge",
+      "decision": "All targets beginning allow_ or forbid_ were silently gated by the synthetic restricted-grammar checker, including live-model runs and target atoms outside that checker's supported ontology.",
+      "why_it_matters": "Parseable evidence with an unfamiliar target spelling can produce a synthetic zero and veto a valid live interpretation. This is an additional semantic authority beyond the declared pluggable backend and two-judge protocol.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/pipeline.py:Pipeline.protocol",
+      "decision": "Family protocol IDs include provider identity, judge prompt/schema and review settings but omit model decoding settings and quality acceptance settings.",
+      "why_it_matters": "Changing temperature, output limits or completeness acceptance can change the measurement while retaining the same protocol ID. Request cache identity already includes model settings, so request identity and exported family provenance disagree.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/pipeline.py:Pipeline._document lexical control_tables construction",
+      "decision": "The newly integrated lexical background was built with probes[0] and its full editable mask, while real lexical counts used the complete original document.",
+      "why_it_matters": "withhold_units are removed only from the background corpus, confounding lexical residuals with conclusion withholding and making them depend on probe order. The declared segment-level source baseline does not specify this asymmetric operation.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/pipeline.py:Pipeline._document agree/final assignment; src/semgraph/experiments.py:response_agrees",
+      "decision": "Acceptance is joint over a fully resolved support/refutation pair: if either channel is null, both channels and all positive evidence paths are replaced with unknown.",
+      "why_it_matters": "The Response contract permits a grounded support=1 with refutation=null under partial coverage. Even identical blind judgments of that state lose the known support channel, so declared independent channels are not independently retained.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/contracts.py:Response.evidence_channels; src/semgraph/pipeline.py:Pipeline.safe_judge",
+      "decision": "A response can contain nonempty unresolved annotations together with complete_for_contract and binary scores, and those annotations do not block acceptance.",
+      "why_it_matters": "For example 0/0 with unresolved=['Target meaning is uncertain.'] validates structurally. Two such results can yield measured zeros despite explicit unresolved semantics, contrary to A-003 and the judge prompt.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/pipeline.py:Pipeline._document all_paths/family_responses; src/semgraph/evaluation.py:evaluate_run",
+      "decision": "Escalated effects use the escalation family's responses, but exported evidence_paths and response evaluation remain based only on initial A/B responses.",
+      "why_it_matters": "A final measured factor can have no corresponding escalation proof in the graph's evidence paths, while response coverage remains unresolved for the same corner. If baseline-only response evaluation is intended it must be labeled, and final family evidence needs its own protocol-linked provenance.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/pipeline.py:Pipeline.__init__ execution_mode and review_independence",
+      "decision": "Execution mode and reviewer-independence labels inspect primary/reviewer slots only and exclude any escalation provider actually used.",
+      "why_it_matters": "Fixture base judgments with a live escalation provider can publish live-measured factors inside a graph labeled synthetic_rules; the reverse mix is also hidden. A-002 says execution modes are separately labeled.",
+      "class": "interface"
+    }
+  ],
+  "stale_rows": [
+    {
+      "row": "A-004 and A-006",
+      "issue": "Exact validated replacements and matched controls were declared, but the initial round-1 path reviewed only hide edits on already replaced baselines."
+    },
+    {
+      "row": "A-003",
+      "issue": "Unresolved probe annotations and response annotations were not acceptance gates, while independent partially resolved channels were discarded together."
+    },
+    {
+      "row": "A-007/A-008; design_registry.yaml models.*.temperature and related measurement settings",
+      "issue": "Declared protocol-changing model settings did not change exported family protocol IDs, although they changed request-cache keys."
+    },
+    {
+      "row": "A-019",
+      "issue": "Initial cooccurrence integration applied first-probe withholding only to background documents; source-level lexical residuals were not paired over the same complete input."
+    },
+    {
+      "row": "A-008 note and CONTRACTS.md immutable NEW_DIR statement; src/semgraph/cli.py evaluate branch",
+      "issue": "The evaluate command overwrites RUN_DIR/evaluation.json. If evaluations are intentionally replaceable derived artifacts, the blanket immutable-run declaration needs that exception."
+    },
+    {
+      "row": "design_registry.yaml execution.max_input_chars",
+      "issue": "The registry describes a guard per semantic-task payload, but Pipeline._document checks only original document text length. Expanded units, current-world evidence, and assembled task payloads are not checked by this setting."
+    }
+  ],
+  "semantic_undeclared": 9,
+  "verdict": "gaps",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "review_round": 1,
+  "review_scope": "Undeclared interface/semantic choices and existing provenance inconsistencies; no research-quality acquittal. All src/semgraph, prompts, configs, design_registry.yaml and tests were read, including untracked additions and the newly added cooccurrence module. Findings describe the initial round-1 snapshots; the parent began applying fixes while this report was being written."
+}

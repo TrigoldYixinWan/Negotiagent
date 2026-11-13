@@ -1,0 +1,3875 @@
+{
+  "schema_version": "1",
+  "origin": "independent_hand_written_boolean_expectations",
+  "scope": "Restricted synthetic English grammar only; not LLM quality.",
+  "documents": [
+    {
+      "doc_id": "synthetic_startup_001",
+      "expected_source_nodes": 9,
+      "responses": [
+        {
+          "probe_id": "h1",
+          "present_units": [],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 1.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 1.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p3"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p3",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p3"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        }
+      ],
+      "effects": [
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 1.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 1.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 1.0,
+          "background_effect": 1.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 1.0,
+          "background_effect": 1.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 0.0,
+          "residual_effect": 1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 0.5,
+          "residual_effect": 0.5
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 0.5,
+          "residual_effect": 0.5
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        }
+      ]
+    },
+    {
+      "doc_id": "synthetic_startup_002",
+      "expected_source_nodes": 9,
+      "responses": [
+        {
+          "probe_id": "h1",
+          "present_units": [],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 1.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 0.0,
+          "background_refutation": 1.0,
+          "residual_support": 1.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 1.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 1,
+          "background_support": 1.0,
+          "background_refutation": 1.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p3"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p3",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p3"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "support": 0,
+          "refutation": 0,
+          "background_support": 0.0,
+          "background_refutation": 0.0,
+          "residual_support": 0.0,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "present_units": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "support": 1,
+          "refutation": 0,
+          "background_support": 0.5,
+          "background_refutation": 0.0,
+          "residual_support": 0.5,
+          "residual_refutation": 0.0
+        }
+      ],
+      "effects": [
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 1.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 1.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 1.0,
+          "background_effect": 1.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 1.0,
+          "background_effect": 1.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 0.0,
+          "residual_effect": 1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": -1.0,
+          "background_effect": 0.0,
+          "residual_effect": -1.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h1",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1"
+          ],
+          "context_visible": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 0.5,
+          "residual_effect": 0.5
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 1.0,
+          "background_effect": 0.5,
+          "residual_effect": 0.5
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2"
+          ],
+          "context_visible": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2"
+          ],
+          "context_visible": [
+            "p3",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3"
+          ],
+          "context_visible": [
+            "p2",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p4"
+          ],
+          "context_visible": [
+            "p2",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p1",
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1",
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "context_visible": [
+            "p4"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "context_visible": [
+            "p3"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p1",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p2"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "support",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        },
+        {
+          "probe_id": "h2",
+          "members": [
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "context_visible": [
+            "p1"
+          ],
+          "channel": "refutation",
+          "raw_effect": 0.0,
+          "background_effect": 0.0,
+          "residual_effect": 0.0
+        }
+      ]
+    }
+  ]
+}

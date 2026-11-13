@@ -1,0 +1,10 @@
+{
+  "status": "blocked_authentication",
+  "http_status": 401,
+  "configured_model": "gpt-4.1-mini",
+  "endpoint_host": "api.openai.com",
+  "successful_model_completion": false,
+  "training_executed": false,
+  "scope": "One bounded connectivity attempt using existing operator configuration. No credential values or server body retained."
+}
+

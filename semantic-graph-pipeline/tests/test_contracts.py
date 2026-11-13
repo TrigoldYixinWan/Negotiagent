@@ -255,6 +255,23 @@ def test_unresolved_never_becomes_zero_or_complete():
         response(coverage_status="partial")
 
 
+def test_complete_coverage_cannot_hide_unresolved_issues():
+    with pytest.raises(ValidationError, match="Unresolved issues"):
+        response(unresolved=["An unresolved exception may change this result"])
+
+
+def test_supported_channel_survives_partial_unknown_opposing_channel():
+    partial = response(
+        support=1, refutation=None,
+        support_paths=[{"unit_ids":["r1", "p1"],"target":"allow"}],
+        coverage_status="partial", scope_checked=True,
+        unresolved=["Opposing evidence scope is unresolved"],
+    )
+    assert partial.support == 1
+    assert partial.refutation is None
+    assert partial.support_paths[0].unit_ids == ["r1", "p1"]
+
+
 def test_scope_must_be_checked_before_semantic_acceptance():
     with pytest.raises(ValidationError):
         response(scope_checked=False)
