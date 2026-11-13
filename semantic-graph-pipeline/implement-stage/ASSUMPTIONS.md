@@ -16,6 +16,11 @@
 | A-012 | Prompt language | All maintained pipeline instructions and few-shot prompt text English; source documents may use other languages | interface | user |
 | A-013 | Quality comparison | No silently accepted performance degradation; configurable gates and unresolved queues, no promise before evaluation | semantic | user |
 | A-014 | Live-test scale | Start with small existing-credential HTTP check, then bounded minimal document; no large paid campaign | interface | default |
+| A-015 | Small-world sampling | Score complete table when it fits the configured distinct-world cap; otherwise keep only complete candidate families, with explicit uncovered families | semantic | default |
+| A-016 | Reviewer independence in local/live smoke | Fixture judges are deterministic copies; existing live model may be reused for two blind requests, labeled same-model rather than independent-family evidence | semantic | default |
+| A-017 | Graph export | Bipartite JSON with source/probe/factor nodes, overlapping membership and raw/background/residual channels; HTML is an inspection view, not a truth validator | interface | default |
+| A-018 | Unassigned input units | Units omitted from probe edit/withhold lists remain fixed; no source text is silently removed, but unparsed evidence prevents complete negative judgments | semantic | default |
+| A-019 | Cooccurrence baseline | Segment-level normalized lexical token-pair counts, configurable case/minimum token length; tokenizer is a replaceable module, not semantic truth | semantic | default |
 
 ## Notes
 - A-002: synthetic backend is a supported demonstration adapter, not a disguised real LLM. Every artifact records execution mode.

@@ -1,0 +1,41 @@
+# Fixture execution is deliberately synthetic; no LLM inference is performed.
+schema_version: "1"
+prompts_dir: "../prompts"
+seed: 42
+models:
+  primary:
+    kind: fixture
+    model: synthetic-rule-v1
+  reviewer:
+    kind: fixture
+    model: synthetic-rule-v1
+  escalation: null
+stages:
+  enabled: [extract, normalize, probes, candidates, controls, edit_review, judge, audit]
+cooccurrence:
+  min_token_length: 2
+  lowercase: true
+  window: segment
+sampling:
+  max_order: 3
+  contexts: [empty, full]
+  max_real_worlds_per_probe: 64
+  max_candidates_per_probe: 32
+  complete_if_fits: true
+background:
+  control_count: 2
+  required: true
+review:
+  blind_judgment: true
+  escalation: whole_family
+  max_structure_retries: 1
+quality:
+  min_source_coverage: 1.0
+  fail_on_audit_error: true
+  require_complete_evidence: true
+  min_valid_world_fraction: 1.0
+execution:
+  max_backend_calls: 10000
+  max_input_chars: 50000
+  use_cache: true
+
