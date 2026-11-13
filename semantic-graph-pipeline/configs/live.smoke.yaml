@@ -1,0 +1,35 @@
+# Bounded live smoke: same configured model in two blind requests.
+# This does not constitute independent-family semantic validation.
+schema_version: "1"
+prompts_dir: "../prompts"
+models:
+  primary:
+    kind: openai_compatible
+    model: "${LLM_MODEL}"
+    base_url: "${LLM_API_URL}"
+    api_key_env: LLM_API_KEY
+    max_tokens: 5000
+    timeout_seconds: 90
+    max_retries: 0
+  reviewer:
+    kind: openai_compatible
+    model: "${LLM_MODEL}"
+    base_url: "${LLM_API_URL}"
+    api_key_env: LLM_API_KEY
+    max_tokens: 5000
+    timeout_seconds: 90
+    max_retries: 0
+sampling:
+  max_order: 2
+  contexts: [empty]
+  max_real_worlds_per_probe: 4
+  max_candidates_per_probe: 2
+  complete_if_fits: false
+background:
+  control_count: 2
+  required: true
+execution:
+  max_backend_calls: 100
+  max_input_chars: 50000
+  use_cache: true
+

@@ -156,6 +156,8 @@ class Response(Contract):
                 raise ValueError(f"{channel} paths require an accepted positive channel")
         if (self.support is None or self.refutation is None) and self.coverage_status == "complete_for_contract":
             raise ValueError("An unresolved channel cannot have complete coverage")
+        if self.unresolved and self.coverage_status == "complete_for_contract":
+            raise ValueError("Unresolved issues cannot have complete coverage")
         if self.coverage_status != "complete_for_contract" and (self.support == 0 or self.refutation == 0):
             raise ValueError("Absence scores require complete evidence coverage")
         if not self.scope_checked and (self.support is not None or self.refutation is not None):

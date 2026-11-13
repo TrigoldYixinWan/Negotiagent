@@ -1,0 +1,384 @@
+schema_version: "1"
+# Dependency metadata: descendants must be reconsidered after a changed stage.
+stage_dependencies:
+  ingest: []
+  extract: ["ingest"]
+  normalize: ["extract"]
+  probes: ["normalize"]
+  candidates: ["normalize","probes"]
+  controls: ["normalize","probes"]
+  planning: ["candidates","controls"]
+  edit_review: ["planning"]
+  judge: ["edit_review","probes"]
+  audit: ["judge","candidates","normalize"]
+  effects: ["judge","audit"]
+  graph: ["effects","normalize"]
+  evaluation: ["graph"]
+
+# Every configurable leaf is classified explicitly; new leaves fail coverage checks.
+designs:
+  - path: cooccurrence.min_token_length
+    description: "Minimum lexical token length for segment-window cooccurrence counts."
+    risk: "medium"
+    sensitivity: "coverage"
+    rationale: "Changes lexical candidate statistics only; counts and encoder similarity are not entailment or source-truth scores."
+    direct_stages: ["candidates"]
+    adjustable: true
+  - path: cooccurrence.lowercase
+    description: "Normalize lexical tokens to lowercase for cooccurrence counts."
+    risk: "medium"
+    sensitivity: "coverage"
+    rationale: "Case normalization can merge lexical forms but must not change normalized source entities or semantic evidence."
+    direct_stages: ["candidates"]
+    adjustable: true
+  - path: cooccurrence.window
+    description: "Cooccurrence window; version 1 supports segment windows only."
+    risk: "medium"
+    sensitivity: "schema"
+    rationale: "Rates are normalized by segment windows; adding a different window requires implementation and denominator tests."
+    direct_stages: ["candidates"]
+    adjustable: false
+  - path: schema_version
+    description: "Wire/schema compatibility version."
+    risk: "high"
+    sensitivity: "schema"
+    rationale: "Version 1 is fixed; a schema revision requires coordinated contracts, adapters and consumers."
+    direct_stages: ["ingest"]
+    adjustable: false
+  - path: prompts_dir
+    description: "Directory containing one English prompt per semantic task."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Changing the prompt source can change every semantic stage; prompt contents are also compared independently."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: seed
+    description: "Seed used by synthetic-data generation; not a live-LLM determinism guarantee."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "The demo/generate path may produce different source data; explicit-input runs do not use this seed to make LLM outputs deterministic."
+    direct_stages: ["ingest"]
+    adjustable: true
+  - path: models.primary.kind
+    description: "primary — Provider implementation: fixture or live OpenAI-compatible."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Fixture and live executions have different evidence claims and must never be substituted silently."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.model
+    description: "primary — Frozen model identifier or a full environment-variable reference."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Model changes define a new semantic measurement function and require complete-family rescoring."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.base_url
+    description: "primary — Endpoint or a full environment-variable reference; no credentials."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "A different serving endpoint may resolve to a different model or revision."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.api_key_env
+    description: "primary — Name of the environment variable containing the API credential."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Only the variable name is recorded; credential values are never configuration."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.timeout_seconds
+    description: "primary — HTTP timeout for one provider request."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Timeouts affect completion and unresolved coverage; successful-request latency is not semantic quality."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.max_retries
+    description: "primary — Maximum transport retry count."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Retries change cost and completion coverage and may produce a new stochastic output."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.temperature
+    description: "primary — Sampling temperature, or null to omit the parameter."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Sampling affects semantic labels; it must be fixed throughout one experiment family."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.max_tokens
+    description: "primary — Maximum generated tokens per provider response."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Truncation can invalidate evidence records and change coverage; do not accept partial JSON."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.primary.json_mode
+    description: "primary — Request JSON-object output when the endpoint supports it."
+    risk: "medium"
+    sensitivity: "schema"
+    rationale: "Output constraints affect structural validity but do not establish semantic correctness."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: models.reviewer.kind
+    description: "reviewer — Provider implementation: fixture or live OpenAI-compatible."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Fixture and live executions have different evidence claims and must never be substituted silently."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.model
+    description: "reviewer — Frozen model identifier or a full environment-variable reference."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Model changes define a new semantic measurement function and require complete-family rescoring."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.base_url
+    description: "reviewer — Endpoint or a full environment-variable reference; no credentials."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "A different serving endpoint may resolve to a different model or revision."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.api_key_env
+    description: "reviewer — Name of the environment variable containing the API credential."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Only the variable name is recorded; credential values are never configuration."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.timeout_seconds
+    description: "reviewer — HTTP timeout for one provider request."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Timeouts affect completion and unresolved coverage; successful-request latency is not semantic quality."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.max_retries
+    description: "reviewer — Maximum transport retry count."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Retries change cost and completion coverage and may produce a new stochastic output."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.temperature
+    description: "reviewer — Sampling temperature, or null to omit the parameter."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Sampling affects semantic labels; it must be fixed throughout one experiment family."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.max_tokens
+    description: "reviewer — Maximum generated tokens per provider response."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Truncation can invalidate evidence records and change coverage; do not accept partial JSON."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.reviewer.json_mode
+    description: "reviewer — Request JSON-object output when the endpoint supports it."
+    risk: "medium"
+    sensitivity: "schema"
+    rationale: "Output constraints affect structural validity but do not establish semantic correctness."
+    direct_stages: ["edit_review","judge","audit"]
+    adjustable: true
+  - path: models.escalation
+    description: "Enable or disable the optional family-level escalation model."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Without an escalation provider unresolved disagreements remain unresolved; enabling it changes the review protocol."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.kind
+    description: "escalation — Provider implementation: fixture or live OpenAI-compatible."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Fixture and live executions have different evidence claims and must never be substituted silently."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.model
+    description: "escalation — Frozen model identifier or a full environment-variable reference."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Model changes define a new semantic measurement function and require complete-family rescoring."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.base_url
+    description: "escalation — Endpoint or a full environment-variable reference; no credentials."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "A different serving endpoint may resolve to a different model or revision."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.api_key_env
+    description: "escalation — Name of the environment variable containing the API credential."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Only the variable name is recorded; credential values are never configuration."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.timeout_seconds
+    description: "escalation — HTTP timeout for one provider request."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Timeouts affect completion and unresolved coverage; successful-request latency is not semantic quality."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.max_retries
+    description: "escalation — Maximum transport retry count."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Retries change cost and completion coverage and may produce a new stochastic output."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.temperature
+    description: "escalation — Sampling temperature, or null to omit the parameter."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Sampling affects semantic labels; it must be fixed throughout one experiment family."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.max_tokens
+    description: "escalation — Maximum generated tokens per provider response."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Truncation can invalidate evidence records and change coverage; do not accept partial JSON."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: models.escalation.json_mode
+    description: "escalation — Request JSON-object output when the endpoint supports it."
+    risk: "medium"
+    sensitivity: "schema"
+    rationale: "Output constraints affect structural validity but do not establish semantic correctness."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: stages.enabled
+    description: "Enabled semantic stages; only audit may be disabled in version 1."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Removing an audit can hide omitted evidence and exceptions; required stages are enforced by configuration."
+    direct_stages: ["audit"]
+    adjustable: true
+  - path: sampling.max_order
+    description: "Maximum candidate interaction order."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Order k requires complete 2^k corners; increasing order changes measured relationships and cost."
+    direct_stages: ["planning"]
+    adjustable: true
+  - path: sampling.contexts
+    description: "Fixed outside-member contexts to measure: empty and/or full."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "An interaction is conditional on outside context; changing context changes its meaning."
+    direct_stages: ["planning"]
+    adjustable: true
+  - path: sampling.max_real_worlds_per_probe
+    description: "Distinct real-world budget per probe before controls and judges."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Budget limits measured families; missing corners stay unmeasured rather than zero."
+    direct_stages: ["planning"]
+    adjustable: true
+  - path: sampling.max_candidates_per_probe
+    description: "Candidate-family budget per probe."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Candidate limits affect which relationships are tested, not whether source information is retained."
+    direct_stages: ["candidates","planning"]
+    adjustable: true
+  - path: sampling.complete_if_fits
+    description: "Enumerate the full editable table when it fits the real-world budget."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Complete enumeration supports stronger local coverage checks; larger documents still use bounded families."
+    direct_stages: ["planning"]
+    adjustable: true
+  - path: background.control_count
+    description: "Number of matched background documents."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "The fixed control ensemble defines the subtracted expectation and must remain paired across masks."
+    direct_stages: ["controls"]
+    adjustable: true
+  - path: background.required
+    description: "Whether valid background controls are required."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Without controls raw responses may be retained but background/residual effects are unidentified."
+    direct_stages: ["controls"]
+    adjustable: true
+  - path: review.blind_judgment
+    description: "Use the independently called reviewer for semantic judgments."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Disabling the second judge changes acceptance and disagreement coverage; agreement is not ground truth."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: review.escalation
+    description: "Resolve disagreements by whole-family escalation or abstain."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Changing only one corner's evaluator can manufacture interaction effects."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: review.max_structure_retries
+    description: "Retries after a malformed stage response."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Structure retries cost tokens and affect completion; they do not justify semantic self-correction claims."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: quality.min_source_coverage
+    description: "Minimum source-span coverage accepted after extraction."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Lowering this gate can allow missing exceptions or conditions; report coverage with accuracy."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: quality.fail_on_audit_error
+    description: "Treat error-level audit findings as a failed quality gate."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "Disabling failure changes acceptance, not the underlying evidence quality."
+    direct_stages: ["audit"]
+    adjustable: true
+  - path: quality.require_complete_evidence
+    description: "Require complete source extraction before accepting any numeric semantic channel."
+    risk: "high"
+    sensitivity: "measurement"
+    rationale: "Missing source content can include exceptions that invalidate apparent support. This conservative gate blocks positive and absence scores when extraction is incomplete; independent partial positive witnesses remain allowed when source coverage is complete."
+    direct_stages: ["judge"]
+    adjustable: true
+  - path: quality.min_valid_world_fraction
+    description: "Minimum fraction of generated worlds passing validity checks."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "A relaxed validity gate cannot turn invalid or unresolved corners into measured zeros."
+    direct_stages: ["edit_review"]
+    adjustable: true
+  - path: execution.max_backend_calls
+    description: "Total semantic-backend call budget for one run."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "All roles, controls, reviewers and retries count; exhaustion affects coverage."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: execution.max_input_chars
+    description: "Input-size guard per semantic task payload."
+    risk: "high"
+    sensitivity: "coverage"
+    rationale: "The guard rejects oversized tasks rather than silently truncating required premises."
+    direct_stages: ["extract"]
+    adjustable: true
+  - path: execution.use_cache
+    description: "Reuse identical semantic requests within the same run."
+    risk: "medium"
+    sensitivity: "operational"
+    rationale: "Only exact request/protocol matches are reused; disabling reuse changes cost and may expose model nondeterminism."
+    direct_stages: ["extract"]
+    adjustable: true
+
