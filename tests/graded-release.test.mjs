@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { releaseRequest } from '../server/graded-release.mjs';
+import { answerFromGraph } from '../lib/graded-chat.mjs';
 import { codePointSlice, applySourceEdit, semanticArrow, validatedEffect } from '../public/graded/adapter.mjs';
 
 test('source offsets, inverse and symmetric relations, and unknown effects survive projection', () => {
@@ -19,6 +20,9 @@ test('installed v3 release traverses sources, function targets, claims, screenin
   const catalog = await query('catalog');
   assert.equal(catalog.documents.length, 15);
   assert.equal((await query('search')).total, 604);
+  const agenda = await query('agenda', {doc:'d10'});
+  assert.ok(agenda.length > 0);
+  assert.ok(agenda.flatMap(t => t.outlines).every(o => o.id.startsWith('d10:') && o.evidence.length));
   const source = await query('source', {id:'d10:p021:s002'});
   assert.ok(source.acts.some(a => a.target_sentence_ids.some(id => id !== source.row.id)));
   const edges = await query('neighbors', {id:source.row.id});
@@ -30,4 +34,15 @@ test('installed v3 release traverses sources, function targets, claims, screenin
     assert.equal(c.record.status === 'validated', Boolean(c.effect));
   }
   await assert.rejects(query('source',{id:source.row.id,revision:'another release'}), /Reopen/);
+});
+
+test('chat draws from the selected graph packet and rejects invented citations', async () => {
+  const id = 'd01:p001:s001';
+  const body = {question:'What does the speaker request?',packet:{revision:'fixture',anchor:id,paragraph:'Time to review.',sources:[{id,text:'Time to review.'}]}};
+  const result = await answerFromGraph(body, async input => {
+    assert.equal(JSON.parse(input.user).packet.sources.length, 1);
+    return JSON.stringify({answer:'The speaker asks for review time.',sourceIds:[id]});
+  });
+  assert.deepEqual(result.sourceIds,[id]);
+  await assert.rejects(answerFromGraph(body, async () => JSON.stringify({answer:'See d02:p001:s002',sourceIds:[id]})), /verifiable/);
 });

@@ -86,6 +86,28 @@ export async function openRelease(reader) {
     }
     return page(rows, offset);
   }
+  function agenda(doc, concept) {
+    const topics = [];
+    const used = new Set();
+    const headings = concept ? [lookup(concepts, concept)] : graph.concepts.filter(c => c.resolution !== 'unresolved_exact_only');
+    for (const heading of headings) {
+      const units = (indexes.sentence_ids_by_concept[heading.concept_id] || []).map(id => lookup(index.sentenceById, id))
+        .filter(s => (!doc || s.doc_id === doc) && !used.has(s.id));
+      const hasAct = s => (index.functionsBySource.get(s.id) || []).some(a => a.status === 'resolved');
+      units.sort((a, b) => Number(hasAct(b)) - Number(hasAct(a)));
+      const outlines = [];
+      for (const s of units) {
+        const p = s.propositions.find(p => p.evidence.some(e => e.sentence_id === s.id));
+        if (!p) continue;
+        outlines.push({ id:s.id, text:p.text, speaker:p.speaker, modality:p.modality, evidence:p.evidence.map(verify => evidence(verify)) });
+        used.add(s.id);
+        if (outlines.length === 2) break;
+      }
+      if (outlines.length) topics.push({ id:heading.concept_id, label:heading.label, outlines });
+      if (topics.length === 5) break;
+    }
+    return topics;
+  }
   async function comparison(id) {
     const summary = lookup(index.cfById, id);
     const { path, byte_offset: start, byte_length: length } = summary.record_location;
@@ -117,6 +139,7 @@ export async function openRelease(reader) {
           (!needle || s.id.toLowerCase().includes(needle) || s.text.toLowerCase().includes(needle))).map(brief), args.offset);
       }
       case 'source': return source(args.id);
+      case 'agenda': return agenda(args.doc, args.concept);
       case 'neighbors': return neighbors(args.id, args.filter || 'all', args.tier, args.offset);
       case 'pair': return pair(args.id);
       case 'comparison': return comparison(args.id);
