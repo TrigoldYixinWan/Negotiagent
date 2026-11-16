@@ -41,6 +41,21 @@
       ],
       "semantic_undeclared": 4,
       "verdict": "gaps"
+    },
+    {
+      "undeclared": [
+        {
+          "site": "public/graded/case-export.mjs:111",
+          "decision": "Use the release ID and selected filters as the case ID across revisions. Store the revision only in the snapshot version.",
+          "why_it_matters": "The public release and a modified only-me copy produce the same case ID for the same filters. Both Sandbox stores treat snapshots as immutable by case ID and reject the second import.",
+          "class": "semantic"
+        }
+      ],
+      "stale_rows": [
+        "A6 says the selected source anchors agenda preparation. The agenda query uses only document and concept filters. Selecting a different passage alone has no effect on the draft."
+      ],
+      "semantic_undeclared": 1,
+      "verdict": "gaps"
     }
   ]
 }

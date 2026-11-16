@@ -98,6 +98,10 @@ test('a portable split bundle runs from agenda through case export with code-poi
   );
   const updated = await openRelease({ text: async (path) => files.get(path) });
   assert.notEqual((await updated('catalog')).revision, old);
+  assert.notEqual(
+    (await updated('case')).snapshot.caseId,
+    result.snapshot.caseId,
+  );
   assert.equal(result.assistantGraph.graph.evidence[0].start, 3);
   assert.equal(result.snapshot.chunks[0].text.slice(3), evidence.quote);
   assert.deepEqual(result.snapshot.dialoguePrefix, []);

@@ -6,6 +6,7 @@ import {
   validatedEffect,
 } from './adapter.mjs';
 import { exportCase } from './case-export.mjs';
+import { digest } from './digest.mjs';
 
 export async function readManifest(reader) {
   const manifest = JSON.parse(await reader.text('manifest.json'));
@@ -53,16 +54,6 @@ const page = (rows, offset) => {
     offset: start,
   };
 };
-async function digest(text) {
-  const hash = await crypto.subtle.digest(
-    'SHA-256',
-    new TextEncoder().encode(text),
-  );
-  return Array.from(new Uint8Array(hash), (byte) =>
-    byte.toString(16).padStart(2, '0'),
-  ).join('');
-}
-
 export async function openRelease(reader) {
   const manifest = await readManifest(reader);
   const graph = {};

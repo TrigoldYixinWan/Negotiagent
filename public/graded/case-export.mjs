@@ -1,3 +1,5 @@
+import { digest } from './digest.mjs';
+
 // CaseSnapshot consumers slice DocumentChunk text using JavaScript UTF-16 offsets.
 export async function exportCase(
   visibility,
@@ -94,22 +96,19 @@ export async function exportCase(
     rows.forEach((row, i) => {
       row.position = i;
     });
-    const bytes = await crypto.subtle.digest(
-      'SHA-256',
-      new TextEncoder().encode(JSON.stringify(rows.map((c) => [c.id, c.text]))),
-    );
     documents.push({
       id: doc,
       name: index.nodeById.get(doc).filename,
       visibility,
       availableAtTurn: 0,
-      contentHash: Array.from(new Uint8Array(bytes), (b) =>
-        b.toString(16).padStart(2, '0'),
-      ).join(''),
+      contentHash: await digest(
+        JSON.stringify(rows.map((c) => [c.id, c.text])),
+      ),
     });
   }
   const caseId = [
     manifest.release_id,
+    await digest(revision),
     scope.doc || 'all',
     scope.concept || 'all',
   ].join('/');
