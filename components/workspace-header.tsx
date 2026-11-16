@@ -4,18 +4,19 @@ import {
   MessageSquareText,
   RadioTower,
   FlaskConical,
+  Network,
 } from 'lucide-react';
 import Link from 'next/link';
 
 export function WorkspaceHeader({
   active,
 }: {
-  active: 'documents' | 'assistant' | 'session' | 'sandbox';
+  active: 'documents' | 'assistant' | 'session' | 'sandbox' | 'graph';
 }) {
   return (
     <header className="flex min-h-16 flex-wrap items-center gap-3 border-b border-border bg-card px-4 py-3 lg:px-6">
       <Link
-        href="/documents"
+        href="/graph"
         className="flex min-w-0 items-center gap-3"
         aria-label="Accord Desk home"
       >
@@ -31,9 +32,13 @@ export function WorkspaceHeader({
       </Link>
 
       <nav
-        className="ml-auto flex items-center rounded-xl bg-muted p-1"
+        className="ml-auto flex max-w-full flex-wrap items-center rounded-xl bg-muted p-1"
         aria-label="Primary navigation"
       >
+        <Link href="/graph" aria-current={active === 'graph' ? 'page' : undefined}
+          className={`flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium ${active === 'graph' ? 'bg-card shadow-sm' : 'text-muted-foreground hover:text-foreground'}`}>
+          <Network className="size-4" aria-hidden="true" /> Graph
+        </Link>
         <Link
           href="/documents"
           aria-current={active === 'documents' ? 'page' : undefined}

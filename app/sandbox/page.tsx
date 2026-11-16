@@ -197,6 +197,7 @@ export default function SandboxPage() {
             Annotate structural preferences and evaluate document → topic →
             argument → evidence mappings.
           </p>
+          <a href="/graph" className="text-sm font-medium text-primary underline underline-offset-2">Inspect the released source graph</a>
         </div>
         {!connected ? (
           <form

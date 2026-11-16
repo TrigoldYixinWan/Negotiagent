@@ -13,6 +13,7 @@
     "lint": "oxlint",
     "test:preparation": "node --test tests/negotiation-preparation.test.mjs",
     "test:sandbox": "node --test tests/sandbox.test.mjs",
+    "test:graph": "node --test tests/graded-fixture.test.mjs tests/graded-release.test.mjs",
     "test:llm": "node --test tests/llm-client.test.mjs",
     "test:goals": "node --test tests/negotiation-goals.test.mjs",
     "test:research": "node --test --test-concurrency=1 tests/sandbox.test.mjs tests/negotiation-preparation.test.mjs tests/llm-client.test.mjs tests/negotiation-goals.test.mjs",

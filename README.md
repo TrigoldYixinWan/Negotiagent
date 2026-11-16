@@ -1,5 +1,7 @@
 # Accord Desk / Negotiagent
 
+Open **Graph** for the graded negotiation release. Select a document or concept, prepare a cited agenda, and follow an outline to its source, attributed claims, and hypothetical comparisons. **Graph assistant** discusses the selected neighborhood. See [Graph workspace](docs/graded-graph.md) for local startup, folder import, and research-case export.
+
 Accord Desk helps users prepare for a negotiation, understand the issues worth discussing, and trace arguments back to source documents. The main workspace combines a topic browser, goal filters, result recording, and a contextual AI assistant.
 
 > **Use Live Session in Smart mode.** This is the current supported user workflow. **Do not use Professional mode or the standalone Assistant page yet**: they remain experimental/legacy surfaces and are not the intended entry points for this version. The Assistant panel **inside Live Session** is part of the recommended workflow.

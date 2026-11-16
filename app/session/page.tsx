@@ -882,6 +882,7 @@ export default function LiveSessionPage() {
               Live negotiation guidance, context tracking, and source-grounded
               advice
             </p>
+            <a href="/graph" className="text-sm font-medium text-primary underline underline-offset-2">Prepare from a negotiation graph</a>
           </div>
 
           <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
