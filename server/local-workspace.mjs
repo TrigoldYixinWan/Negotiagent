@@ -1,4 +1,5 @@
 import { createServer } from 'node:http';
+import { releaseRequest } from './graded-release.mjs';
 import { randomUUID } from 'node:crypto';
 import { mkdir, readFile, rename, stat, unlink, writeFile } from 'node:fs/promises';
 import { basename, isAbsolute, join, relative, resolve } from 'node:path';
@@ -236,6 +237,21 @@ async function handleRequest(request, response) {
   }
 
   const url = new URL(request.url, `http://${request.headers.host || 'localhost'}`);
+  if (url.pathname === '/api/release-graph') {
+    const loopback = new Set(['localhost', '127.0.0.1', '[::1]']);
+    const origin = request.headers.origin;
+    if (!loopback.has(url.hostname) || !['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(request.socket.remoteAddress) ||
+        (origin && (!allowedOrigins.has(origin) || !loopback.has(new URL(origin).hostname)))) {
+      return sendJson(response, 403, { error: 'Use the local workspace origin or open a graph folder.' });
+    }
+    if (request.method !== 'GET') return sendJson(response, 405, { error: 'Use GET for graph inspection.' });
+    response.setHeader('cache-control', 'no-store');
+    try {
+      return sendJson(response, 200, await releaseRequest(url.searchParams));
+    } catch (error) {
+      return sendJson(response, 400, { error: error.code === 'ENOENT' ? 'Graph bundle unavailable. Select its folder in the browser.' : error.message });
+    }
+  }
   if (url.pathname === '/api/workspace' && request.method === 'GET') {
     await ensureWorkspace();
     sendJson(response, 200, { name: basename(root), root, allowedRoot });
