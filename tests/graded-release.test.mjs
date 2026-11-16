@@ -54,6 +54,7 @@ test(
       await import('../lib/negotiation-graph.ts');
     const snap = parseSnapshot(exported.snapshot),
       mapping = parseMappingGraph(exported.assistantGraph.graph);
+    assert.ok(snap.documents.every((d) => d.visibility === 'public'));
     assert.deepEqual(
       projectAgenda(mapping).map((t) => t.topic),
       agenda.map((t) => t.label),

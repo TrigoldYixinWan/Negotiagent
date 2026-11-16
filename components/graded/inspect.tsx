@@ -458,7 +458,16 @@ export function Inspector({
         </summary>
         {row.propositions.map((p, i) => (
           <p key={i} className="mt-3 text-sm">
-            {p.speaker} · {p.text} <span className={muted}>({p.modality})</span>
+            {p.speaker} · {p.text}{' '}
+            <span className={muted}>
+              ({[p.modality, p.polarity].filter(Boolean).join(', ')})
+            </span>
+            {p.conditions?.map((s, i) => (
+              <span key={i} className="block">
+                Condition · <q>{s.quote}</q>{' '}
+                <SourceLink id={s.sentence_id} jump={jump} />
+              </span>
+            ))}
           </p>
         ))}
         {source.acts.map((a) => (

@@ -18,6 +18,8 @@ type Unit = {
     text: string;
     speaker: string;
     modality: string;
+    polarity?: string;
+    conditions?: { sentence_id: string; quote: string }[];
     evidence: Span[];
   }[];
 };

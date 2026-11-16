@@ -24,6 +24,8 @@ test('a portable split bundle runs from agenda through case export with code-poi
         text: 'Ask for review time.',
         speaker: 'Buyer',
         modality: 'requested',
+        polarity: 'positive',
+        conditions: [{ sentence_id: id, quote: 'review' }],
         evidence: [evidence],
       },
     ],
@@ -83,6 +85,19 @@ test('a portable split bundle runs from agenda through case export with code-poi
   assert.equal((await query('agenda'))[0].outlines[0].evidence[0].start, 2);
   assert.equal((await query('packet', { id })).anchor, id);
   const result = await query('case');
+  assert.equal(result.snapshot.documents[0].visibility, 'only_me');
+  assert.ok(
+    result.assistantGraph.graph.arguments[0].qualifiers.includes(
+      'Condition (' + id + '): review',
+    ),
+  );
+  const old = (await query('catalog')).revision;
+  files.set(
+    'data/concepts.jsonl',
+    JSON.stringify({ concept_id: 'c1', label: 'Review timing' }),
+  );
+  const updated = await openRelease({ text: async (path) => files.get(path) });
+  assert.notEqual((await updated('catalog')).revision, old);
   assert.equal(result.assistantGraph.graph.evidence[0].start, 3);
   assert.equal(result.snapshot.chunks[0].text.slice(3), evidence.quote);
   assert.deepEqual(result.snapshot.dialoguePrefix, []);

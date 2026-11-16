@@ -53,14 +53,27 @@ const page = (rows, offset) => {
     offset: start,
   };
 };
-export const revisionOf = (manifest) =>
-  JSON.stringify([manifest.graph_id, manifest.release_id, manifest.created_at]);
+async function digest(text) {
+  const hash = await crypto.subtle.digest(
+    'SHA-256',
+    new TextEncoder().encode(text),
+  );
+  return Array.from(new Uint8Array(hash), (byte) =>
+    byte.toString(16).padStart(2, '0'),
+  ).join('');
+}
 
 export async function openRelease(reader) {
   const manifest = await readManifest(reader);
   const graph = {};
+  const digests = [];
+  async function readSplit(path) {
+    const raw = await reader.text(path);
+    digests.push([path, await digest(raw)]);
+    return raw;
+  }
   for (const key of collections) {
-    const raw = await reader.text('data/' + key + '.jsonl');
+    const raw = await readSplit('data/' + key + '.jsonl');
     const records = raw
       .split(/\r?\n/)
       .filter(Boolean)
@@ -73,10 +86,10 @@ export async function openRelease(reader) {
       throw new Error('Incomplete release collection: ' + key);
     graph[key] = records;
   }
-  const indexes = JSON.parse(await reader.text('data/indexes.json'));
-  const { coverage } = JSON.parse(await reader.text('data/metadata.json'));
+  const indexes = JSON.parse(await readSplit('data/indexes.json'));
+  const { coverage } = JSON.parse(await readSplit('data/metadata.json'));
   const { items: followups } = JSON.parse(
-    await reader.text('provenance/quality_followups.json'),
+    await readSplit('provenance/quality_followups.json'),
   );
   const index = buildIndexes({
     ...graph,
@@ -84,7 +97,20 @@ export async function openRelease(reader) {
   });
   const concepts = new Map(graph.concepts.map((c) => [c.concept_id, c]));
   const documents = graph.hierarchy_nodes.filter((n) => n.type === 'document');
-  const revision = revisionOf(manifest);
+  const fingerprint = await digest(JSON.stringify(digests));
+  const revision = JSON.stringify([
+    manifest.graph_id,
+    manifest.release_id,
+    manifest.created_at,
+    fingerprint,
+  ]);
+  const visibility =
+    manifest.graph_id === 'shared-negotiation-v3' &&
+    manifest.release_id === 'shared_graded_release_v3' &&
+    fingerprint ===
+      '9b572511797d69bd9a4ec754f8f3b971a709d18811dd3fa32c918399bdb7385c'
+      ? 'public'
+      : 'only_me';
   function evidence(span) {
     const source = lookup(index.sentenceById, span.sentence_id);
     if (
@@ -188,7 +214,7 @@ export async function openRelease(reader) {
         .filter((s) => (!doc || s.doc_id === doc) && !used.has(s.id));
       const hasAct = (s) =>
         (index.functionsBySource.get(s.id) || []).some(
-          (a) => a.status === 'resolved',
+          (a) => a.status === 'resolved' && a.speaker_resolution === 'resolved',
         );
       units.sort((a, b) => Number(hasAct(b)) - Number(hasAct(a)));
       const outlines = [];
@@ -202,6 +228,8 @@ export async function openRelease(reader) {
           text: p.text,
           speaker: p.speaker,
           modality: p.modality,
+          polarity: p.polarity,
+          conditions: p.conditions || [],
           evidence: p.evidence.map((verify) => evidence(verify)),
         });
         used.add(s.id);
@@ -307,6 +335,7 @@ export async function openRelease(reader) {
         return agenda(args.doc, args.concept);
       case 'case':
         return exportCase(
+          visibility,
           manifest,
           revision,
           agenda(args.doc, args.concept),
@@ -351,6 +380,13 @@ function makePacket(
     .slice(0, 4);
   const claims = (pair?.edges || []).slice(0, 6);
   const ids = new Set([row.id]);
+  for (const p of row.propositions) {
+    for (const c of p.conditions || []) {
+      if (!lookup(index.sentenceById, c.sentence_id).text.includes(c.quote))
+        throw new Error('Condition quotation could not be verified.');
+      ids.add(c.sentence_id);
+    }
+  }
   if (pair) {
     ids.add(pair.review.source);
     ids.add(pair.review.target);

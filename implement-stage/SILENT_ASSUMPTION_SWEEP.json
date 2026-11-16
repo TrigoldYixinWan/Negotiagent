@@ -1,0 +1,46 @@
+{
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "rounds": [
+    {
+      "undeclared": [
+        {
+          "site": "public/graded/case-export.mjs:4; public/graded/release.mjs:56",
+          "decision": "Trust the operator and producer to keep manifest identifiers accurate. Two IDs authorize public case labeling, and those IDs plus the creation timestamp identify a revision.",
+          "why_it_matters": "A copied or locally revised bundle can retain those labels, receive public visibility on export, or reopen another copy’s notes and citations. The synthetic fixture also receives public visibility.",
+          "class": "semantic"
+        },
+        {
+          "site": "public/graded/release.mjs:181–211",
+          "decision": "Assign each sentence to the earliest eligible heading and use its first self-cited proposition. A resolved source act promotes the sentence regardless of which proposition or speaker the act concerns.",
+          "why_it_matters": "The actual release has 82 sentences with multiple self-cited propositions and four resolved acts with unresolved speakers. These rules determine which positions a negotiator sees.",
+          "class": "semantic"
+        },
+        {
+          "site": "public/graded/release.mjs:201; public/graded/case-export.mjs:53",
+          "decision": "Carry proposition text, speaker, modality and evidence into the draft and exported argument. Omit the producer’s structured polarity and conditions.",
+          "why_it_matters": "Fifty released propositions have structured conditions. Their inclusion as qualifications in a case depends on whether the prose repeats them.",
+          "class": "semantic"
+        },
+        {
+          "site": "lib/graded-chat.mjs:34",
+          "decision": "Treat the browser-supplied packet as the authority for citation membership. The chat service does not independently resolve the revision, source text or cited IDs.",
+          "why_it_matters": "A successful citation check establishes membership in the submitted packet. Its provenance depends on the client and the selected folder.",
+          "class": "semantic"
+        },
+        {
+          "site": "app/page.tsx:4; components/workspace-header.tsx:18",
+          "decision": "Make Graph the default landing page and the destination of the shared Home link.",
+          "why_it_matters": "Existing document-workspace users enter the release picker when they use the root URL or Home link.",
+          "class": "interface"
+        }
+      ],
+      "stale_rows": [
+        "A2 says users choose proposition outlines. They choose document and concept filters, and preparing the agenda replaces the draft with automatically selected outlines.",
+        "A7 says headings are resolved. An explicitly selected unresolved exact-only concept can produce a heading. All seven such concepts in the supplied release have an eligible cited proposition."
+      ],
+      "semantic_undeclared": 4,
+      "verdict": "gaps"
+    }
+  ]
+}

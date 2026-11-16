@@ -1,13 +1,12 @@
 // CaseSnapshot consumers slice DocumentChunk text using JavaScript UTF-16 offsets.
-export async function exportCase(manifest, revision, agenda, index, scope) {
-  if (
-    manifest.graph_id !== 'shared-negotiation-v3' ||
-    manifest.release_id !== 'shared_graded_release_v3'
-  ) {
-    throw new Error(
-      'Only the shared v3 release is classified for public case export.',
-    );
-  }
+export async function exportCase(
+  visibility,
+  manifest,
+  revision,
+  agenda,
+  index,
+  scope,
+) {
   if (!agenda.length)
     throw new Error('Select a scope with cited agenda outlines.');
   const topics = [],
@@ -48,6 +47,18 @@ export async function exportCase(manifest, revision, agenda, index, scope) {
           explanation: 'Original source for the attributed proposition.',
         });
       }
+      for (const condition of item.conditions) {
+        const source = index.sentenceById.get(condition.sentence_id);
+        if (!source?.text.includes(condition.quote))
+          throw new Error('Condition quotation could not be verified.');
+        docIds.add(source.doc_id);
+        chunks.set(source.id, {
+          id: source.id,
+          documentId: source.doc_id,
+          position: 0,
+          text: source.text,
+        });
+      }
       args.push({
         id: aid,
         topicIds: [topic.id],
@@ -55,7 +66,14 @@ export async function exportCase(manifest, revision, agenda, index, scope) {
         claim: item.text,
         premises: [],
         assumptions: [],
-        qualifiers: [item.speaker, item.modality].filter(Boolean),
+        qualifiers: [
+          item.speaker,
+          item.modality,
+          item.polarity && 'Polarity: ' + item.polarity,
+          ...item.conditions.map(
+            (c) => 'Condition (' + c.sentence_id + '): ' + c.quote,
+          ),
+        ].filter(Boolean),
         stance: 'neutral',
         relation: 'claim',
         opponentScenarioIds: [],
@@ -83,7 +101,7 @@ export async function exportCase(manifest, revision, agenda, index, scope) {
     documents.push({
       id: doc,
       name: index.nodeById.get(doc).filename,
-      visibility: 'public',
+      visibility,
       availableAtTurn: 0,
       contentHash: Array.from(new Uint8Array(bytes), (b) =>
         b.toString(16).padStart(2, '0'),
