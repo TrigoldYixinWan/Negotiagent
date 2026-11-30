@@ -1,0 +1,3524 @@
+{
+  "assessments": [
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag22-existing-recommendation:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-may-proposals:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag-em-implementation:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:agwg-charter:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-first-draft:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:wcag3-july-2023-draft:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:iti-first-draft-comment:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:app-association-first-draft-comment:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:act-rules-format:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p5:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p6:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:us-doj-title-ii-rule:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0e932352391004e723429c4fc015fbb336a93fccc46774938d0f5c204f988e2e",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:72a6c3bcf023b20af82b93bb56044e5f0ca7de0f6937f444495c19dea3de42df",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:26ad48cee141e73ff334ea6508e1f5d25db6e2df18f42a33383d9d72626a18ef",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:a36197a21eccf8147fb6621d3e86473d46878eeb27125b17f3607fbdc7d942b9",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:239d84dc6292528778c8179df4ec7936ad472c40a4bbcc56da41fb263910a285",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:29a69d1cd04811b20a0dcc26acc8913d9a25d47ed01d5d6ac92e6c6a10680a76",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:a9ac8c4b5e4ba62181eeb71a477751a48dd0aab65a8200aaa8bc0cc64b661c87",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:a0f66972495e55e8241f508d0ead0ef1c4cc4b8c37543da5034cb6876798c35f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:d6591f82db7f1716eac5ce770a20e7e4d2f5584e746def7191f9a75f917e4338",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:1c12ef51525e787cfd978730c9521d4a554823e82f27983345e9eb662732b013",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:b7a18405d5fb2c0a2744eed862e32d385ac2e5ccae1649133c15dc03776aa560",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:e5ccf5322bed689c38955a568087e45e4d21dea3fd2c1174cacb1379bd91792c",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:a0932eb247bfac0a223a1e2a2dec24065314ea6775d7ba745362e59296261aef",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:da5eb8a9855b6aa8bf67ceb0c3b56698e9023503f413df2914f3f2c3f7478bdd",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:bdbe7adcd48c27712c2f34dc48a536c3e46bfd2b369bedbdfbf2bcbf5a2d41ef",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cc385519e12014daf82815b67f5e62315c9c05740b76b70a7ae105700aaccdc0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:ee9aee3744e03222c74137b6a73b3aa2de29fbb5af6106d0b243d46bfa5687f9",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:39c58e16d5e0b95f52217e32ab11c6cd1f21b91a464eb9e72a20020a31569258",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6f12660bcb6184e17a2b49c5e3f715276ceeb23b9460dbb3397b046a9bb89d60",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:25be94c391b3058913f3ab5a381f8a1deb19ba11f7fc392bd413bb4fb3675189",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:91a7831b08b69af09a6484c787176147a2d4f87a5dbf9518d07ca53a4f54dd2d",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:123f065b42b8ed7b73ef2fa03f651f6f1c65e567dfe3da33735714288f8604d6",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:ca1429cc63fc2a385e7b5223a417dfd356172099df086094841251a4a79cf48b",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:7beba828a2c7016c47fb037229a3defbcbf832dac3bd0a8fa5a61bf87c21bf0f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8e8b2e83288a890a0f15e9a9de2b5b9ffc96e802936b6446de42e86ab8bf18e5",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:3a9eb25bf34c1d8e98e90ae4d3391f1407f2a7a45278ef2586d08017b0b27a84",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:77337d2ddc27fdc7e179f01393b6ea11b4d652f5ba2e731de18869088d8cfa12",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:984ae199093e35fedc273d366853923aa49a0466bc70b26c59ee7f1cbca57081",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c64c2b9edcee4395a7013132821e4f723b3e9236acbaa1e8e3b7acad3d2bc7c9",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:da1a3beadf65994e71fa57d2fc86ef19c3f3841fc7cbcf7d34a3bd4152fd7cdc",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:40dc3a9e701c2e803242a5a009eb9bebac2497534215cda386323c4bc3346800",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c2494744d4e64f8c0dd43e16a71f9dde26b1bff144cb73f5d4f0087d32a76f69",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:a408aa4079072aefb4fea11a123895ea92af1037734bf5599577ce3a69e08e2c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6e37ef591ad98e5e5abb7aa513179eb6610bf1fa636a0f7d8075c4e3c4bdadaf",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:aff5c80a92f238d8708527221748aa656485ccb86f40bd540f94d41dd2f9f8cb",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:34eb6c2209068c34ae4844d3ff5d9cc2d4025d6f0d166ee54c1244b0d772ab3c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:7565885188334d6fa0584bc78662f62610293051932271d1aa8636ff21d990f0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0f19fa4f05c9a0f6fc1d7e8267aa328929e763b3b50c95e3e61ac1418e8445ef",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:58343e8d98240782d251e28520b2c9183500b0c04fa3d6be1c68398aafa25d4b",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:835f2a4b481e58be65207951849c318991df5f2bdd18b9adc2b88948d9583806",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:7486b1e224cf6e50c16a33b0d71312d068a721ab4ac7da39c39f912b8cecb7b4",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:79e9f21e58a96db68c49b836ac488829b85777a6b9d3a81e2d96223fe564aa81",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c1a7ff01d9b389470310bf652fa273d8675b6bd737e10a8de12da81beddd1ea2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:24586825b0505717198521b62858067cac45589888cb97b473ccf0ae3c027a99",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8bef1d762302774ef082d720c31621f1a9a67b4fa49307adf371a52bff4f98ce",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:01b8b1176e6d0dc98dd572f930f4a126e861f99226b18f620c334e4b28c6dc5e",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:15c0aa84328865b943c79cd85f33b3f5ec37f9f25a2b884cfe4432fed99d302f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:95850cd5425f4e40c43d8185c66bab2ac40eb19f65fd2db8b387ee694fb4dbaa",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:5c022c6b2204a311bd0cbc14ab049a49cf4dfee9365c3dd2c352d14f7e9a3738",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:4818dc8603facae30d7d04b23364927dcae4b8d3d970831cb4d8f3d24d73756c",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:6a92f8237174313b9ef600dcfa5f1d8fe7e6735d3b28485b7cffff3c4ec54b4d",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:31c26844f8b5ad828ee8743f579d3350e5df851d8194f3bf43afb92598fe6ae5",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:dd0073df534d9295eed22181fa7fd038de2803195675bea0f4eb09dfae00bf9f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cb38ff458db6762359b36187cb0d88546856131094861fb49b387d3ea86acb22",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:05bcd64cdce5db8d8691d90c8a15d6b1018d329a2533c0df5fa2fd9011eed135",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:3d21dd3a65f7799672132135b73a38e0601c9a98070fd9058cd033920c700a69",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:000cfa930000d130452988336861087ef475aab45e721613ae379a4444a25181",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0e932352391004e723429c4fc015fbb336a93fccc46774938d0f5c204f988e2e:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0e932352391004e723429c4fc015fbb336a93fccc46774938d0f5c204f988e2e:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0e932352391004e723429c4fc015fbb336a93fccc46774938d0f5c204f988e2e:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:72a6c3bcf023b20af82b93bb56044e5f0ca7de0f6937f444495c19dea3de42df:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:72a6c3bcf023b20af82b93bb56044e5f0ca7de0f6937f444495c19dea3de42df:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:72a6c3bcf023b20af82b93bb56044e5f0ca7de0f6937f444495c19dea3de42df:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:72a6c3bcf023b20af82b93bb56044e5f0ca7de0f6937f444495c19dea3de42df:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8e8b2e83288a890a0f15e9a9de2b5b9ffc96e802936b6446de42e86ab8bf18e5:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8e8b2e83288a890a0f15e9a9de2b5b9ffc96e802936b6446de42e86ab8bf18e5:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8e8b2e83288a890a0f15e9a9de2b5b9ffc96e802936b6446de42e86ab8bf18e5:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8e8b2e83288a890a0f15e9a9de2b5b9ffc96e802936b6446de42e86ab8bf18e5:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition4",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:move2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:984ae199093e35fedc273d366853923aa49a0466bc70b26c59ee7f1cbca57081:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:984ae199093e35fedc273d366853923aa49a0466bc70b26c59ee7f1cbca57081:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:984ae199093e35fedc273d366853923aa49a0466bc70b26c59ee7f1cbca57081:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:95850cd5425f4e40c43d8185c66bab2ac40eb19f65fd2db8b387ee694fb4dbaa:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:95850cd5425f4e40c43d8185c66bab2ac40eb19f65fd2db8b387ee694fb4dbaa:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:95850cd5425f4e40c43d8185c66bab2ac40eb19f65fd2db8b387ee694fb4dbaa:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:dd0073df534d9295eed22181fa7fd038de2803195675bea0f4eb09dfae00bf9f:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:dd0073df534d9295eed22181fa7fd038de2803195675bea0f4eb09dfae00bf9f:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:dd0073df534d9295eed22181fa7fd038de2803195675bea0f4eb09dfae00bf9f:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:dd0073df534d9295eed22181fa7fd038de2803195675bea0f4eb09dfae00bf9f:move2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:49:63:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:35:81:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:44:47:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:76:83:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:26ad48cee141e73ff334ea6508e1f5d25db6e2df18f42a33383d9d72626a18ef:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:26ad48cee141e73ff334ea6508e1f5d25db6e2df18f42a33383d9d72626a18ef:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:26ad48cee141e73ff334ea6508e1f5d25db6e2df18f42a33383d9d72626a18ef:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:29a69d1cd04811b20a0dcc26acc8913d9a25d47ed01d5d6ac92e6c6a10680a76:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:29a69d1cd04811b20a0dcc26acc8913d9a25d47ed01d5d6ac92e6c6a10680a76:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:29a69d1cd04811b20a0dcc26acc8913d9a25d47ed01d5d6ac92e6c6a10680a76:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:bdbe7adcd48c27712c2f34dc48a536c3e46bfd2b369bedbdfbf2bcbf5a2d41ef:condition1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:bdbe7adcd48c27712c2f34dc48a536c3e46bfd2b369bedbdfbf2bcbf5a2d41ef:move1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:bdbe7adcd48c27712c2f34dc48a536c3e46bfd2b369bedbdfbf2bcbf5a2d41ef:move2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cc385519e12014daf82815b67f5e62315c9c05740b76b70a7ae105700aaccdc0:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cc385519e12014daf82815b67f5e62315c9c05740b76b70a7ae105700aaccdc0:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cc385519e12014daf82815b67f5e62315c9c05740b76b70a7ae105700aaccdc0:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:77337d2ddc27fdc7e179f01393b6ea11b4d652f5ba2e731de18869088d8cfa12:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:77337d2ddc27fdc7e179f01393b6ea11b4d652f5ba2e731de18869088d8cfa12:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:77337d2ddc27fdc7e179f01393b6ea11b4d652f5ba2e731de18869088d8cfa12:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:move2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a408aa4079072aefb4fea11a123895ea92af1037734bf5599577ce3a69e08e2c:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a408aa4079072aefb4fea11a123895ea92af1037734bf5599577ce3a69e08e2c:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a408aa4079072aefb4fea11a123895ea92af1037734bf5599577ce3a69e08e2c:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a408aa4079072aefb4fea11a123895ea92af1037734bf5599577ce3a69e08e2c:condition4",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a408aa4079072aefb4fea11a123895ea92af1037734bf5599577ce3a69e08e2c:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:a408aa4079072aefb4fea11a123895ea92af1037734bf5599577ce3a69e08e2c:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:24586825b0505717198521b62858067cac45589888cb97b473ccf0ae3c027a99:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:24586825b0505717198521b62858067cac45589888cb97b473ccf0ae3c027a99:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:24586825b0505717198521b62858067cac45589888cb97b473ccf0ae3c027a99:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:24586825b0505717198521b62858067cac45589888cb97b473ccf0ae3c027a99:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:01b8b1176e6d0dc98dd572f930f4a126e861f99226b18f620c334e4b28c6dc5e:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:01b8b1176e6d0dc98dd572f930f4a126e861f99226b18f620c334e4b28c6dc5e:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:01b8b1176e6d0dc98dd572f930f4a126e861f99226b18f620c334e4b28c6dc5e:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:15c0aa84328865b943c79cd85f33b3f5ec37f9f25a2b884cfe4432fed99d302f:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:15c0aa84328865b943c79cd85f33b3f5ec37f9f25a2b884cfe4432fed99d302f:move1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:15c0aa84328865b943c79cd85f33b3f5ec37f9f25a2b884cfe4432fed99d302f:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:5c022c6b2204a311bd0cbc14ab049a49cf4dfee9365c3dd2c352d14f7e9a3738:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:5c022c6b2204a311bd0cbc14ab049a49cf4dfee9365c3dd2c352d14f7e9a3738:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:5c022c6b2204a311bd0cbc14ab049a49cf4dfee9365c3dd2c352d14f7e9a3738:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:5c022c6b2204a311bd0cbc14ab049a49cf4dfee9365c3dd2c352d14f7e9a3738:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:31:33:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:45:47:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:61:62:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:49:88:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:53:70:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:81:94:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:41:78:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a36197a21eccf8147fb6621d3e86473d46878eeb27125b17f3607fbdc7d942b9:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a36197a21eccf8147fb6621d3e86473d46878eeb27125b17f3607fbdc7d942b9:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:a36197a21eccf8147fb6621d3e86473d46878eeb27125b17f3607fbdc7d942b9:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition4",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:move2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:25be94c391b3058913f3ab5a381f8a1deb19ba11f7fc392bd413bb4fb3675189:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:25be94c391b3058913f3ab5a381f8a1deb19ba11f7fc392bd413bb4fb3675189:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:25be94c391b3058913f3ab5a381f8a1deb19ba11f7fc392bd413bb4fb3675189:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:ca1429cc63fc2a385e7b5223a417dfd356172099df086094841251a4a79cf48b:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:ca1429cc63fc2a385e7b5223a417dfd356172099df086094841251a4a79cf48b:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:ca1429cc63fc2a385e7b5223a417dfd356172099df086094841251a4a79cf48b:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:7beba828a2c7016c47fb037229a3defbcbf832dac3bd0a8fa5a61bf87c21bf0f:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:7beba828a2c7016c47fb037229a3defbcbf832dac3bd0a8fa5a61bf87c21bf0f:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:7beba828a2c7016c47fb037229a3defbcbf832dac3bd0a8fa5a61bf87c21bf0f:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:3a9eb25bf34c1d8e98e90ae4d3391f1407f2a7a45278ef2586d08017b0b27a84:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:3a9eb25bf34c1d8e98e90ae4d3391f1407f2a7a45278ef2586d08017b0b27a84:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:3a9eb25bf34c1d8e98e90ae4d3391f1407f2a7a45278ef2586d08017b0b27a84:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6e37ef591ad98e5e5abb7aa513179eb6610bf1fa636a0f7d8075c4e3c4bdadaf:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6e37ef591ad98e5e5abb7aa513179eb6610bf1fa636a0f7d8075c4e3c4bdadaf:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6e37ef591ad98e5e5abb7aa513179eb6610bf1fa636a0f7d8075c4e3c4bdadaf:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6e37ef591ad98e5e5abb7aa513179eb6610bf1fa636a0f7d8075c4e3c4bdadaf:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:aff5c80a92f238d8708527221748aa656485ccb86f40bd540f94d41dd2f9f8cb:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:aff5c80a92f238d8708527221748aa656485ccb86f40bd540f94d41dd2f9f8cb:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:aff5c80a92f238d8708527221748aa656485ccb86f40bd540f94d41dd2f9f8cb:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:aff5c80a92f238d8708527221748aa656485ccb86f40bd540f94d41dd2f9f8cb:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6a92f8237174313b9ef600dcfa5f1d8fe7e6735d3b28485b7cffff3c4ec54b4d:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6a92f8237174313b9ef600dcfa5f1d8fe7e6735d3b28485b7cffff3c4ec54b4d:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6a92f8237174313b9ef600dcfa5f1d8fe7e6735d3b28485b7cffff3c4ec54b4d:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:05bcd64cdce5db8d8691d90c8a15d6b1018d329a2533c0df5fa2fd9011eed135:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:05bcd64cdce5db8d8691d90c8a15d6b1018d329a2533c0df5fa2fd9011eed135:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:05bcd64cdce5db8d8691d90c8a15d6b1018d329a2533c0df5fa2fd9011eed135:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:unresolved:pair:15:17:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:16:17:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:35:36:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:46:47:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:72:74:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:73:95:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:71:93:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:44:101:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:36:80:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:17:48:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:19:72:focus",
+      "grounded": true,
+      "actionable": false
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "WCAG 3 model choice: baseline plus percentage levels versus prerequisite, baseline, and enhanced percentage",
+      "quote": "Rachael: Reorienting RE the models from yesterday: Baseline plus % based levels; vs. Prerequisite, Baseline, and % of enhanced",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "N/A scoring: count as passing or exclude from the denominator",
+      "quote": "Rachael: percentages are given both for excluding and including N/A - as in, \"including\" counts N/A as passing",
+      "weight": 3
+    },
+    {
+      "id": "h003",
+      "label": "N/A credit can reward removing videos instead of captioning them",
+      "quote": "Sheri_B-H: i have been ordered to remove videos because they made the vpat look worse\n… getting credit for NA is just wrong -- people currently do game the system because of that",
+      "weight": 3
+    },
+    {
+      "id": "h004",
+      "label": "Aggregate failure can obscure which users can complete which tasks",
+      "quote": "a flat fail for the site seemed...a bit harsh. as i alluded to before, saying \"you can't use it\" is a sweeping statement that does not necessarily reflect reality for all users and which tasks they tried to perform",
+      "weight": 3
+    },
+    {
+      "id": "h005",
+      "label": "Binary outcome scoring treats isolated errors like pervasive failures",
+      "quote": "if just one heading doesn't pass, then the whole outcome is nill, so sites with just one erroneous heading are marked just as bad as completely erroneous sites",
+      "weight": 3
+    },
+    {
+      "id": "h006",
+      "label": "Intersectional scoring needs guidance on when overlapping concerns count",
+      "quote": "found intersectional the most challenging, felt like I was guessing and could make an argument that any time you noted a concern under any other column (or 2 coilumns) then does it factor into Intersectional?",
+      "weight": 3
+    },
+    {
+      "id": "h007",
+      "label": "Intersectional evaluation should include functional needs of people who do not use assistive technology",
+      "quote": "If we just look at AT use, we may be missing folks that don't rely on AT. There can be issues even notwithstanding AT use, e.g. confusing layout",
+      "weight": 2
+    },
+    {
+      "id": "h008",
+      "label": "Rating scales need shared definitions of best and worst",
+      "quote": "need super-clear instructions on what constitutes \"worst\" / \"best\"; groups seemed to look at it differently, and it's important to apply the same criteria the same way",
+      "weight": 2
+    },
+    {
+      "id": "h009",
+      "label": "Task-flow scope: reading and browsing versus processes requiring interaction",
+      "quote": "we have task-flow-based items; is reading/browsing the content a \"task\" or should a task be defined more narrowly e.g. requiring interaction?",
+      "weight": 2
+    },
+    {
+      "id": "h010",
+      "label": "Prerequisites can be harder to meet than related outcomes",
+      "quote": "Sometimes the prerequisite is the hardest outcome to meet, e.g. adjust color vs. meet color contrast",
+      "weight": 2
+    },
+    {
+      "id": "h011",
+      "label": "Small-business implementation without specialist audit resources",
+      "quote": "Are you expecting small businesses to use these type of models compared to larger business that may or may not have a team or may or may not use a 3rd party auditing firm that could somewhat automate or report against this?",
+      "weight": 2
+    },
+    {
+      "id": "h012",
+      "label": "Baseline failure label is ambiguous between WCAG 2 and WCAG 3",
+      "quote": "Julie: When we say fails o meet the baseline for WCAG 2 or WCAG 3?",
+      "weight": 2
+    },
+    {
+      "id": "h013",
+      "label": "Publish guidance first with informative conformance models or release both together",
+      "quote": "… focus on publishing guidance, aim to take the structure and polish the guidance\n… then create one or more informative documents on how to conform to it\n… different models or potential ways to conform",
+      "weight": 3
+    },
+    {
+      "id": "h014",
+      "label": "Separate publication risks losing WCAG’s common bar across jurisdictions",
+      "quote": "shadi: I think it may reduce normalization is an extreme understatement. We've worked hard to have WCAG 2.x to be an agreed common ground\n… opening it up with here's some requirements, we'll tell you the bar later",
+      "weight": 3
+    },
+    {
+      "id": "h015",
+      "label": "Define accessibility in conformance and leave regulatory sufficiency to enforcement",
+      "quote": "… on the first item, we need to separate conformance, what does the standard say, when it's accessible or not\n… enforcement, when something is accessible \"enough\"",
+      "weight": 3
+    },
+    {
+      "id": "h016",
+      "label": "All-or-nothing lower levels with percentage tiers above may still resemble WCAG 2",
+      "quote": "Rachael: Question: we're looking at a model where we have bottom levels where everything is required, then the top levels have percentages, and the details are in how many levels are required vs. percentages. Does that move enough away from the WCAG 2 model to address requirements for WCAG 3?",
+      "weight": 3
+    },
+    {
+      "id": "h017",
+      "label": "Mandatory baseline for harm and access blockers, with cognitive harm still undefined",
+      "quote": "Sheri: It helped me crystalize my thoughts. I think that we've tried to assign things into prerequisites and baseline without adequately defining harm. For example, Count down clocks. They are difficult for certain disabilities. Do they count as harm? We need to rethink that.",
+      "weight": 3
+    },
+    {
+      "id": "h018",
+      "label": "Baseline progress scoring with a 50% cap until every requirement is met",
+      "quote": "… limit is 50%, but can't get past 50% if you haven't completed baseline requirements\n… incentivize companies to meet baseline, they can't cross the line until they meet everything",
+      "weight": 2
+    },
+    {
+      "id": "h019",
+      "label": "Percentage denominator distinguishes failed outcomes from failed instances",
+      "quote": "… there's a big difference between % of instances\n… and %s of outcomes passed/failed\n… no counting in that sense, if it fails the outcome, it fails",
+      "weight": 2
+    },
+    {
+      "id": "h020",
+      "label": "Percentage thresholds let teams skip provisions once they have enough passes",
+      "quote": "… I have a concern with percent of provisions, you'll get people saying \"I won't do these\"\n… \"I just need to have enough to meet the %\"\n… having levels gets around it, control over what people do less of",
+      "weight": 2
+    },
+    {
+      "id": "h021",
+      "label": "Absent multimedia in scoring and a requirement for multiple presentations",
+      "quote": "Instead of requiring videos, require multiple presentations.",
+      "weight": 2
+    },
+    {
+      "id": "h022",
+      "label": "Separate task and page scopes so site scores can reveal blocked core workflows",
+      "quote": "Ben: Two points. First, the % scoring. If you have two scopes, one for tasks and one for web pages might give you a way around that. Can all people get through teh main purpose of the page vs. how accessible is the site?",
+      "weight": 2
+    },
+    {
+      "id": "h023",
+      "label": "Remediation credit can reward teams for deliberately breaking and restoring features",
+      "quote": "I've had teams and they purposefully broken features and then they get audit and show improvement to get their release. These kind of points for efforts can turn against you.",
+      "weight": 2
+    },
+    {
+      "id": "h024",
+      "label": "Report conformance by functional need as an alternative to levels",
+      "quote": "… for this functional need, are you conforming\n… it's not levels\n… it's based on the functional needs",
+      "weight": 2
+    },
+    {
+      "id": "h025",
+      "label": "Functional-need classification in WCAG versus conformance reports",
+      "quote": "DJ: Why should that be in WCAG rather than in the conformance reports themselves?",
+      "weight": 3
+    },
+    {
+      "id": "h026",
+      "label": "Functional-need categories leave failure counts and impact unresolved",
+      "quote": "kevin: functional needs concept is really good, would motivate some companies. Some won't care whatsoever. Don't know if it solves the problem of the number of failures and impact of failures.",
+      "weight": 2
+    },
+    {
+      "id": "h027",
+      "label": "Mandatory prerequisite versus baseline and whether to keep both models",
+      "quote": "Rachael: Explore the concept of having a baseline. Fuzzy line between baseline and prerequisite.",
+      "weight": 3
+    },
+    {
+      "id": "h028",
+      "label": "Harm thresholds for physical, emotional, and sensory effects",
+      "quote": "Rachael: Some people define harm as obvious physical harm. Flashing, seizures, motion that causes other vestibular reactions.\n… Others incorporate emotional harm, sensory harm. If you make it too hard, everything can cause harm.",
+      "weight": 3
+    },
+    {
+      "id": "h029",
+      "label": "Distinguishing certain from possible harm and accounting for cumulative effects",
+      "quote": "alastairc: Might be useful to separate will and could cause harm, and then address cumulative harm.",
+      "weight": 2
+    },
+    {
+      "id": "h030",
+      "label": "User-reported harm as a factor in conformance",
+      "quote": "Ben_Tillyer: suggest instead of leaving it up to regulatory bodies to determine harm, should be up to the user. Provision that if we know if the user has reported harm, that has impact on conformance.",
+      "weight": 2
+    },
+    {
+      "id": "h031",
+      "label": "Regulatory mechanism for requiring above-baseline conformance by site type",
+      "quote": "alastairc: Enable them to have multiple bars. If we have certain sites that need to go above baseline, is there a hook that we can provide to regulators that they can use?",
+      "weight": 3
+    },
+    {
+      "id": "h032",
+      "label": "Ownership and maintenance of decision trees for browser and assistive technology support",
+      "quote": "jeanne: Patrick_H_Lauke: Alastair's email -- who decides and documents the decision tree? Otherwise authors will still be on their own.\n… Is that the responsibility of the working group? To maintain a yearly list of the things that you can leave up to the environments?",
+      "weight": 2
+    },
+    {
+      "id": "h033",
+      "label": "Who selects core tasks when actual use differs from author intent",
+      "quote": "Ben_Tillyer: When the useage of a set of webpages is completely different to author's intention, wouldn't want to leave it soley on the authors to decide what tasks exist. Don't think they would get the full list.",
+      "weight": 3
+    },
+    {
+      "id": "h034",
+      "label": "Task-based prioritization alongside page- or view-based conformance",
+      "quote": "alastairc: If we use tasks in a conformance model, not replacing the standard page based or view based aggregate thing we do.",
+      "weight": 3
+    },
+    {
+      "id": "h035",
+      "label": "Prerequisite+ failure percentage when inapplicable outcomes are excluded",
+      "quote": "… But if you exclude \"Not applicables\", in the Prerequisite+, you'd need to adjust the result to \"Less than X%\" fails.",
+      "weight": 2
+    },
+    {
+      "id": "h036",
+      "label": "Additional scoring points conditional on forms or multimedia being present",
+      "quote": "<JenStrickland> The ultimate score output would be the same, but if X exists then an additional bank of possible points is considered into the total.",
+      "weight": 2
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p1:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p2:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p4:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p4:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p5:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p5:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p6:0",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p6:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p6:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p7:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p7:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p8:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p8:0",
+      "hotspotId": "h032",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag22-existing-recommendation:p10:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-may-proposals:p1:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-may-proposals:p8:0",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-may-proposals:p8:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-may-proposals:p8:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-may-proposals:p9:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-may-proposals:p9:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-may-proposals:p12:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p3:0",
+      "hotspotId": "h033",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p5:0",
+      "hotspotId": "h032",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p7:0",
+      "hotspotId": "h033",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p7:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p8:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p8:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p11:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag-em-implementation:p11:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:agwg-charter:p1:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:agwg-charter:p2:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:agwg-charter:p8:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p1:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p1:0",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p1:0",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p1:0",
+      "hotspotId": "h025",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p2:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p2:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p2:0",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p2:0",
+      "hotspotId": "h027",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p3:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p4:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p4:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p4:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p4:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p5:0",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p5:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p5:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p8:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p8:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p9:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-first-draft:p9:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-july-2023-draft:p8:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-july-2023-draft:p8:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-july-2023-draft:p9:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:wcag3-july-2023-draft:p9:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p1:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p2:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p3:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p4:0",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p4:0",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p5:0",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p6:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:iti-first-draft-comment:p8:0",
+      "hotspotId": "h027",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:app-association-first-draft-comment:p5:0",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:app-association-first-draft-comment:p6:0",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:app-association-first-draft-comment:p8:0",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:act-rules-format:p4:0",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:act-rules-format:p5:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:act-rules-format:p5:0",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:act-rules-format:p6:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:act-rules-format:p6:0",
+      "hotspotId": "h021",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:act-rules-format:p6:0",
+      "hotspotId": "h035",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:us-doj-title-ii-rule:p1:0",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:us-doj-title-ii-rule:p2:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:us-doj-title-ii-rule:p2:0",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:us-doj-title-ii-rule:p4:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:us-doj-title-ii-rule:p4:0",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:us-doj-title-ii-rule:p5:0",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:0e932352391004e723429c4fc015fbb336a93fccc46774938d0f5c204f988e2e",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:72a6c3bcf023b20af82b93bb56044e5f0ca7de0f6937f444495c19dea3de42df",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:26ad48cee141e73ff334ea6508e1f5d25db6e2df18f42a33383d9d72626a18ef",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:a36197a21eccf8147fb6621d3e86473d46878eeb27125b17f3607fbdc7d942b9",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e5ccf5322bed689c38955a568087e45e4d21dea3fd2c1174cacb1379bd91792c",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:a0932eb247bfac0a223a1e2a2dec24065314ea6775d7ba745362e59296261aef",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb",
+      "hotspotId": "h020",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5",
+      "hotspotId": "h020",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:ee9aee3744e03222c74137b6a73b3aa2de29fbb5af6106d0b243d46bfa5687f9",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:ee9aee3744e03222c74137b6a73b3aa2de29fbb5af6106d0b243d46bfa5687f9",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:39c58e16d5e0b95f52217e32ab11c6cd1f21b91a464eb9e72a20020a31569258",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:39c58e16d5e0b95f52217e32ab11c6cd1f21b91a464eb9e72a20020a31569258",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:6f12660bcb6184e17a2b49c5e3f715276ceeb23b9460dbb3397b046a9bb89d60",
+      "hotspotId": "h025",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:91a7831b08b69af09a6484c787176147a2d4f87a5dbf9518d07ca53a4f54dd2d",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:123f065b42b8ed7b73ef2fa03f651f6f1c65e567dfe3da33735714288f8604d6",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:123f065b42b8ed7b73ef2fa03f651f6f1c65e567dfe3da33735714288f8604d6",
+      "hotspotId": "h033",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:123f065b42b8ed7b73ef2fa03f651f6f1c65e567dfe3da33735714288f8604d6",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:ca1429cc63fc2a385e7b5223a417dfd356172099df086094841251a4a79cf48b",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:8e8b2e83288a890a0f15e9a9de2b5b9ffc96e802936b6446de42e86ab8bf18e5",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:3a9eb25bf34c1d8e98e90ae4d3391f1407f2a7a45278ef2586d08017b0b27a84",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:77337d2ddc27fdc7e179f01393b6ea11b4d652f5ba2e731de18869088d8cfa12",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:77337d2ddc27fdc7e179f01393b6ea11b4d652f5ba2e731de18869088d8cfa12",
+      "hotspotId": "h035",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17",
+      "hotspotId": "h035",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:da1a3beadf65994e71fa57d2fc86ef19c3f3841fc7cbcf7d34a3bd4152fd7cdc",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:da1a3beadf65994e71fa57d2fc86ef19c3f3841fc7cbcf7d34a3bd4152fd7cdc",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:40dc3a9e701c2e803242a5a009eb9bebac2497534215cda386323c4bc3346800",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:40dc3a9e701c2e803242a5a009eb9bebac2497534215cda386323c4bc3346800",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:c2494744d4e64f8c0dd43e16a71f9dde26b1bff144cb73f5d4f0087d32a76f69",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:c2494744d4e64f8c0dd43e16a71f9dde26b1bff144cb73f5d4f0087d32a76f69",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:34eb6c2209068c34ae4844d3ff5d9cc2d4025d6f0d166ee54c1244b0d772ab3c",
+      "hotspotId": "h032",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:835f2a4b481e58be65207951849c318991df5f2bdd18b9adc2b88948d9583806",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:835f2a4b481e58be65207951849c318991df5f2bdd18b9adc2b88948d9583806",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:7486b1e224cf6e50c16a33b0d71312d068a721ab4ac7da39c39f912b8cecb7b4",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:7486b1e224cf6e50c16a33b0d71312d068a721ab4ac7da39c39f912b8cecb7b4",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:8bef1d762302774ef082d720c31621f1a9a67b4fa49307adf371a52bff4f98ce",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:8bef1d762302774ef082d720c31621f1a9a67b4fa49307adf371a52bff4f98ce",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:15c0aa84328865b943c79cd85f33b3f5ec37f9f25a2b884cfe4432fed99d302f",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:dd0073df534d9295eed22181fa7fd038de2803195675bea0f4eb09dfae00bf9f",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:dd0073df534d9295eed22181fa7fd038de2803195675bea0f4eb09dfae00bf9f",
+      "hotspotId": "h031",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:05bcd64cdce5db8d8691d90c8a15d6b1018d329a2533c0df5fa2fd9011eed135",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594",
+      "hotspotId": "h027",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa:condition1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa:move1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:1158164f25293cac814d5a754c0ea0155fb324e54875d454491850f595ff25fa:move2",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e0a91305697630a0dc9f3d59334230737fdf8462adfc4febbb4c2f59787ad139:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition1",
+      "hotspotId": "h035",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition2",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition3",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:condition4",
+      "hotspotId": "h019",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:move1",
+      "hotspotId": "h035",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d89f6ec0263afe76cf5eee09d40d5b882b6902495fea452d613f7e27c506b17:move2",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:49:63:focus",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:49:63:focus",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:35:81:focus",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:44:47:focus",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:76:83:focus",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:condition1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move2",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b5f872d9625cadf8f62998c7376de4fd9efa95550c720e3594d4e4499773aef1:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:condition2",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:condition2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:condition2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move2",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cc0c51fcc6225435faa02f162aed5601a2361f8f47e606784ae3ed591cb6948a:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6d5db9553a2b050f3129f67bcbcc9dc021fcc75b331e69c85738bd735171513c:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:condition2",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:condition3",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:157923fb80c520a826568b4e455b77f066b6792debe9d3036a98dc22e8bf4a93:move2",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:condition2",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:condition2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:condition2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:move2",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:2b85d924b9333d9a224c4cdb47c89bb917e88d1f1c5d1409057959ca4c2768bd:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:condition1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move2",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:7c7ca21ce88be301e10c14501285e071027d3c501bb2aedd4f2aa4a87346ae4c:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0fca02bd15d3eea88652514d5cfee6b9905d1c198c99629e0f4c8958c1ce997f:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d:condition1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d:move1",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cea452c04738f7e8d24f8b29b975c5728dfe26b92295bb4a5c1ee30fdeaf2e5d:move2",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:45:47:focus",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:45:47:focus",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:49:88:focus",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:49:88:focus",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:53:70:focus",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:53:70:focus",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:53:70:focus",
+      "hotspotId": "h033",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:53:70:focus",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:41:78:focus",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:condition1",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move1",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move2",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:ec3c33811446b091d92830a361c873e245b92fab364ff669a8153cd9b86e603a:move2",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition1",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition1",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition2",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition2",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition3",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:condition3",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:move1",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:move1",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:move2",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:move2",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb:move2",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition1",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition1",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition2",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition3",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition4",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:condition4",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:move1",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:move2",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:b288601882dd9f16f5ba5f21ef23a4ed7cffa3261e357d4fc6c6dc3111ccecc5:move2",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276:condition1",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276:move1",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276:move2",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:condition1",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:condition2",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:condition3",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:condition3",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:move1",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:move2",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:866dd42b42b2e5cf90af252a91250a03ecc6c53cdfc6a58f1d743db759ca6c49:move2",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594:condition1",
+      "hotspotId": "h027",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594:move1",
+      "hotspotId": "h027",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:19e25fa5491a18b18b427e67a1bb030f7723ff20a928af36caf84d129e521594:move2",
+      "hotspotId": "h027",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:35:36:focus",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:46:47:focus",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:46:47:focus",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:72:74:focus",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:72:74:focus",
+      "hotspotId": "h027",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:17:48:focus",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:17:48:focus",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:17:48:focus",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:17:48:focus",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:19:72:focus",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:19:72:focus",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:19:72:focus",
+      "hotspotId": "h034",
+      "score": 1
+    }
+  ],
+  "request": {
+    "ratings": {
+      "batches": 15,
+      "attempts": 15
+    },
+    "matching": {
+      "batches": 8,
+      "attempts": 8
+    }
+  }
+}

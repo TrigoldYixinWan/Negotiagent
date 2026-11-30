@@ -116,13 +116,29 @@ Three general chatbot baselines built from `gpt-6.2-sol` and scored under the sa
 
 Even with zero invalid verbatim quote strings (`invalidCitations: 0`), ungrounded synthesis in free-form chatbot summaries (`faithfulness` `0.3750–0.5833`, vs. unconstrained semantic F1 `0.3072` on `long_context_matched4`) reduces grounded hotspot F1 sharply compared to `graph_only_purified`. See [`chatbot-control-summary.md`](chatbot-control/chatbot-control-summary.md).
 
+### 6. Progressive Multi-Turn Follow-Up Depth Recall (`multiturn-depth/multiturn-depth-report.json`)
+
+Evaluates whether grounded preparation items also anticipate novel, pre-meeting-reachable follow-up keywords when the transcript continues on the same topic across turns (`Depth-1 -> Depth-2 -> Depth-3`), with zero retraining and zero LLM calls (`52/52` reconstructed arm-case Depth-1 scores verified at `0.0000` parity difference):
+
+| Slice / Arm | Depth-1 F1 | Depth-2 F1 | Depth-3 F1 | D2 Weighted Retention |
+| --- | ---: | ---: | ---: | ---: |
+| All-6 Non-Sealed Cases — `dialectical:graph_only_purified` | **0.2351** | **0.1739** | **0.1549** | **80.3%** |
+| All-6 Non-Sealed Cases — `dialectical:raw_retrieval` | 0.1833 | 0.1362 | 0.1362 | 79.2% |
+| All-6 Non-Sealed Cases — `chatbot:long_context_default` | 0.0830 | 0.0608 | 0.0608 | 70.4% |
+| All-6 Non-Sealed Cases — `chatbot:long_context_matched4` | 0.0546 | 0.0546 | 0.0546 | 100.0% |
+| Train-3 Macro — `dialectical:graph_only_purified` (LOFO) | **0.2793** | **0.1570** | **0.1570** | 58.5% |
+| Cross-Domain Blind OOD (`W3C, FDA`) — `dialectical:graph_only_purified` | **0.2291** | **0.2291** | **0.2291** | **100.0%** |
+| Same-Domain Labor (`Port, Spokane`) — `dialectical:graph_only_purified` | **0.2273** | **0.2273** | **0.1702** | **100.0%** |
+
+See [`multiturn-depth-summary.md`](multiturn-depth/multiturn-depth-summary.md).
+
 ## Reproduction Commands
 
 Run from the repository root (`Shell4Simu1/`):
 
 ```powershell
 # 1. Run core unit tests + deterministic fixture check
-node --import tsx --test tests/dialectical-assistance.test.mjs tests/dialectical-graph.test.mjs tests/decision-cards.test.mjs tests/subgraph-selector.test.mjs tests/argument-context.test.mjs tests/semantic-links.test.mjs tests/semantic-argument-experiment.test.mjs tests/frozen-selection-candidates.test.mjs tests/transcript-scoring.test.mjs tests/dialectical-revision.test.mjs tests/negotiation-study.test.mjs tests/critic-pilot.test.mjs tests/transcript-input.test.mjs tests/sandbox-skill-evolution.test.mjs tests/chatbot-control-experiment.test.mjs
+node --import tsx --test tests/dialectical-assistance.test.mjs tests/dialectical-graph.test.mjs tests/decision-cards.test.mjs tests/subgraph-selector.test.mjs tests/argument-context.test.mjs tests/semantic-links.test.mjs tests/semantic-argument-experiment.test.mjs tests/frozen-selection-candidates.test.mjs tests/transcript-scoring.test.mjs tests/dialectical-revision.test.mjs tests/negotiation-study.test.mjs tests/critic-pilot.test.mjs tests/transcript-input.test.mjs tests/sandbox-skill-evolution.test.mjs tests/chatbot-control-experiment.test.mjs tests/multiturn-depth-recall.test.mjs
 node --import tsx dialectical-pipeline/run.mjs --fixture
 
 # 2. Regenerate Train-3 Stage-1 Pareto sweep and Stage-2 LOFO report (0 LLM calls)
@@ -136,4 +152,7 @@ node --import tsx dialectical-pipeline/artifacts/scripts/run-same-domain-eval.mj
 
 # 5. Replay general chatbot control-group evaluation (uses cached generations/point-scores, 0 LLM calls)
 node --import tsx dialectical-pipeline/experiments/chatbot-control/run-chatbot-control.mjs --replay-only
+
+# 6. Replay multi-turn follow-up Depth-1/2/3 re-evaluation across all arms (0 LLM calls)
+node --import tsx dialectical-pipeline/experiments/multiturn-depth/run-multiturn-depth-eval.mjs
 ```

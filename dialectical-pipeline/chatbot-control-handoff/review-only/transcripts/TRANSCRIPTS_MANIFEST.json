@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "chatbot-control-transcripts-1",
+  "sealedSplitsExcluded": [
+    "kyoto (dev)",
+    "panama (test)"
+  ],
+  "cases": [
+    {
+      "caseKey": "osage",
+      "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+      "txtPath": "review-only/transcripts/osage.txt",
+      "txtBytes": 131136,
+      "txtSha256": "a8bf3143c26fa6fc1a450d43c0f027e17304388908d22d4c2c2fdadb4b842d0d",
+      "sourceKind": "physical-pdf-pages",
+      "hotspotsPath": "data/hotspots/osage.json",
+      "hotspotsCount": 60,
+      "verifiedHotspotQuotes": "60/60",
+      "originals": [
+        {
+          "path": "review-only/transcripts/originals/bia-osage-minerals-2013-03-13.pdf",
+          "bytes": 5209397,
+          "sha256": "1710a31de26f8b065cfdbd9e8a125faafe08a68ce49e87fe58c00c703e4b1a7a"
+        },
+        {
+          "path": "review-only/transcripts/originals/bia-osage-minerals-2013-03-13.ocr.txt",
+          "bytes": 137109,
+          "sha256": "900f288e2448e7f059c7d88a82d59a75790ba3aaeb922f918fa8b1420930dd6e"
+        },
+        {
+          "path": "review-only/transcripts/originals/bia-pages-ocr-review.json",
+          "bytes": 141971,
+          "sha256": "70da5e76ce7107e6d65297eac3a7dc75abf1316fb7e56c807fe080e84b5a184c"
+        }
+      ]
+    },
+    {
+      "caseKey": "epa",
+      "snapshotId": "epa-cdr-public-before-2017-09-13",
+      "txtPath": "review-only/transcripts/epa.txt",
+      "txtBytes": 46443,
+      "txtSha256": "355ba992fe3180db488678f57728ea0cb9e96027c9b73d7fff862fe8e47f1c57",
+      "sourceKind": "single-text-document",
+      "hotspotsPath": "data/hotspots/epa.json",
+      "hotspotsCount": 24,
+      "verifiedHotspotQuotes": "24/24",
+      "originals": [
+        {
+          "path": "review-only/transcripts/originals/epa-sept-13-14-2017-summary.rendered.txt",
+          "bytes": 46444,
+          "sha256": "35622e62e7ae9c841eaa4733b0733fe5d8eee69ddacd70a374a3dbd15b754a0e"
+        }
+      ]
+    },
+    {
+      "caseKey": "port",
+      "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+      "txtPath": "review-only/transcripts/port.txt",
+      "txtBytes": 11612,
+      "txtSha256": "73c5f3461c8d13f21d88c3427f1115000b91cb05871fab933865f6ce48d70ce0",
+      "sourceKind": "physical-pdf-pages",
+      "hotspotsPath": "data/hotspots/port.json",
+      "hotspotsCount": 12,
+      "verifiedHotspotQuotes": "12/12",
+      "originals": [
+        {
+          "path": "review-only/transcripts/originals/port-st-lucie-local298-feb2-2026.pdf",
+          "bytes": 137998,
+          "sha256": "6a1faae145bc076202639a546b13d63130bfabac4f87f03256bdb685a5c3991b"
+        }
+      ]
+    },
+    {
+      "caseKey": "w3c",
+      "snapshotId": "w3c-agwg-public-2024-09-24-before",
+      "txtPath": "review-only/transcripts/w3c.txt",
+      "txtBytes": 89354,
+      "txtSha256": "70df58dcdb05cec2996a8913ac7cd1df957c184763c4b54a9b4d24dbb1e2db85",
+      "sourceKind": "official-text-record",
+      "hotspotsPath": "data/hotspots/w3c.json",
+      "hotspotsCount": 36,
+      "verifiedHotspotQuotes": "36/36",
+      "originals": []
+    },
+    {
+      "caseKey": "fda",
+      "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+      "txtPath": "review-only/transcripts/fda.txt",
+      "txtBytes": 1437,
+      "txtSha256": "90eedfd49f13682f5a67a73e6dcd3ca67c75b0121119eb7a82c97b2e03accb57",
+      "sourceKind": "official-text-record",
+      "hotspotsPath": "data/hotspots/fda.json",
+      "hotspotsCount": 3,
+      "verifiedHotspotQuotes": "3/3",
+      "originals": [
+        {
+          "path": "review-only/transcripts/originals/fda-pdufa7-2021-01-27.pdf",
+          "bytes": 152661,
+          "sha256": "8c7ef5176e7acc8f3c8a643bd99146675db49f972c3397fb5a561507e47b1bb8"
+        }
+      ]
+    },
+    {
+      "caseKey": "spokane",
+      "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+      "txtPath": "review-only/transcripts/spokane.txt",
+      "txtBytes": 13981,
+      "txtSha256": "a1c565365221fe56e28156e19015fa2cbe6e72deaa80c2ee8974808651bd6ac9",
+      "sourceKind": "official-text-record",
+      "hotspotsPath": "data/hotspots/spokane.json",
+      "hotspotsCount": 12,
+      "verifiedHotspotQuotes": "12/12",
+      "originals": []
+    }
+  ]
+}

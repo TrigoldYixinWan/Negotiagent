@@ -1,0 +1,221 @@
+{
+  "snapshotId": "w3c-agwg-public-2024-09-24-before",
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "WCAG 3 model choice: baseline plus percentage levels versus prerequisite, baseline, and enhanced percentage",
+      "quote": "Rachael: Reorienting RE the models from yesterday: Baseline plus % based levels; vs. Prerequisite, Baseline, and % of enhanced",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "N/A scoring: count as passing or exclude from the denominator",
+      "quote": "Rachael: percentages are given both for excluding and including N/A - as in, \"including\" counts N/A as passing",
+      "weight": 3
+    },
+    {
+      "id": "h003",
+      "label": "N/A credit can reward removing videos instead of captioning them",
+      "quote": "Sheri_B-H: i have been ordered to remove videos because they made the vpat look worse\n… getting credit for NA is just wrong -- people currently do game the system because of that",
+      "weight": 3
+    },
+    {
+      "id": "h004",
+      "label": "Aggregate failure can obscure which users can complete which tasks",
+      "quote": "a flat fail for the site seemed...a bit harsh. as i alluded to before, saying \"you can't use it\" is a sweeping statement that does not necessarily reflect reality for all users and which tasks they tried to perform",
+      "weight": 3
+    },
+    {
+      "id": "h005",
+      "label": "Binary outcome scoring treats isolated errors like pervasive failures",
+      "quote": "if just one heading doesn't pass, then the whole outcome is nill, so sites with just one erroneous heading are marked just as bad as completely erroneous sites",
+      "weight": 3
+    },
+    {
+      "id": "h006",
+      "label": "Intersectional scoring needs guidance on when overlapping concerns count",
+      "quote": "found intersectional the most challenging, felt like I was guessing and could make an argument that any time you noted a concern under any other column (or 2 coilumns) then does it factor into Intersectional?",
+      "weight": 3
+    },
+    {
+      "id": "h007",
+      "label": "Intersectional evaluation should include functional needs of people who do not use assistive technology",
+      "quote": "If we just look at AT use, we may be missing folks that don't rely on AT. There can be issues even notwithstanding AT use, e.g. confusing layout",
+      "weight": 2
+    },
+    {
+      "id": "h008",
+      "label": "Rating scales need shared definitions of best and worst",
+      "quote": "need super-clear instructions on what constitutes \"worst\" / \"best\"; groups seemed to look at it differently, and it's important to apply the same criteria the same way",
+      "weight": 2
+    },
+    {
+      "id": "h009",
+      "label": "Task-flow scope: reading and browsing versus processes requiring interaction",
+      "quote": "we have task-flow-based items; is reading/browsing the content a \"task\" or should a task be defined more narrowly e.g. requiring interaction?",
+      "weight": 2
+    },
+    {
+      "id": "h010",
+      "label": "Prerequisites can be harder to meet than related outcomes",
+      "quote": "Sometimes the prerequisite is the hardest outcome to meet, e.g. adjust color vs. meet color contrast",
+      "weight": 2
+    },
+    {
+      "id": "h011",
+      "label": "Small-business implementation without specialist audit resources",
+      "quote": "Are you expecting small businesses to use these type of models compared to larger business that may or may not have a team or may or may not use a 3rd party auditing firm that could somewhat automate or report against this?",
+      "weight": 2
+    },
+    {
+      "id": "h012",
+      "label": "Baseline failure label is ambiguous between WCAG 2 and WCAG 3",
+      "quote": "Julie: When we say fails o meet the baseline for WCAG 2 or WCAG 3?",
+      "weight": 2
+    },
+    {
+      "id": "h013",
+      "label": "Publish guidance first with informative conformance models or release both together",
+      "quote": "… focus on publishing guidance, aim to take the structure and polish the guidance\n… then create one or more informative documents on how to conform to it\n… different models or potential ways to conform",
+      "weight": 3
+    },
+    {
+      "id": "h014",
+      "label": "Separate publication risks losing WCAG’s common bar across jurisdictions",
+      "quote": "shadi: I think it may reduce normalization is an extreme understatement. We've worked hard to have WCAG 2.x to be an agreed common ground\n… opening it up with here's some requirements, we'll tell you the bar later",
+      "weight": 3
+    },
+    {
+      "id": "h015",
+      "label": "Define accessibility in conformance and leave regulatory sufficiency to enforcement",
+      "quote": "… on the first item, we need to separate conformance, what does the standard say, when it's accessible or not\n… enforcement, when something is accessible \"enough\"",
+      "weight": 3
+    },
+    {
+      "id": "h016",
+      "label": "All-or-nothing lower levels with percentage tiers above may still resemble WCAG 2",
+      "quote": "Rachael: Question: we're looking at a model where we have bottom levels where everything is required, then the top levels have percentages, and the details are in how many levels are required vs. percentages. Does that move enough away from the WCAG 2 model to address requirements for WCAG 3?",
+      "weight": 3
+    },
+    {
+      "id": "h017",
+      "label": "Mandatory baseline for harm and access blockers, with cognitive harm still undefined",
+      "quote": "Sheri: It helped me crystalize my thoughts. I think that we've tried to assign things into prerequisites and baseline without adequately defining harm. For example, Count down clocks. They are difficult for certain disabilities. Do they count as harm? We need to rethink that.",
+      "weight": 3
+    },
+    {
+      "id": "h018",
+      "label": "Baseline progress scoring with a 50% cap until every requirement is met",
+      "quote": "… limit is 50%, but can't get past 50% if you haven't completed baseline requirements\n… incentivize companies to meet baseline, they can't cross the line until they meet everything",
+      "weight": 2
+    },
+    {
+      "id": "h019",
+      "label": "Percentage denominator distinguishes failed outcomes from failed instances",
+      "quote": "… there's a big difference between % of instances\n… and %s of outcomes passed/failed\n… no counting in that sense, if it fails the outcome, it fails",
+      "weight": 2
+    },
+    {
+      "id": "h020",
+      "label": "Percentage thresholds let teams skip provisions once they have enough passes",
+      "quote": "… I have a concern with percent of provisions, you'll get people saying \"I won't do these\"\n… \"I just need to have enough to meet the %\"\n… having levels gets around it, control over what people do less of",
+      "weight": 2
+    },
+    {
+      "id": "h021",
+      "label": "Absent multimedia in scoring and a requirement for multiple presentations",
+      "quote": "Instead of requiring videos, require multiple presentations.",
+      "weight": 2
+    },
+    {
+      "id": "h022",
+      "label": "Separate task and page scopes so site scores can reveal blocked core workflows",
+      "quote": "Ben: Two points. First, the % scoring. If you have two scopes, one for tasks and one for web pages might give you a way around that. Can all people get through teh main purpose of the page vs. how accessible is the site?",
+      "weight": 2
+    },
+    {
+      "id": "h023",
+      "label": "Remediation credit can reward teams for deliberately breaking and restoring features",
+      "quote": "I've had teams and they purposefully broken features and then they get audit and show improvement to get their release. These kind of points for efforts can turn against you.",
+      "weight": 2
+    },
+    {
+      "id": "h024",
+      "label": "Report conformance by functional need as an alternative to levels",
+      "quote": "… for this functional need, are you conforming\n… it's not levels\n… it's based on the functional needs",
+      "weight": 2
+    },
+    {
+      "id": "h025",
+      "label": "Functional-need classification in WCAG versus conformance reports",
+      "quote": "DJ: Why should that be in WCAG rather than in the conformance reports themselves?",
+      "weight": 3
+    },
+    {
+      "id": "h026",
+      "label": "Functional-need categories leave failure counts and impact unresolved",
+      "quote": "kevin: functional needs concept is really good, would motivate some companies. Some won't care whatsoever. Don't know if it solves the problem of the number of failures and impact of failures.",
+      "weight": 2
+    },
+    {
+      "id": "h027",
+      "label": "Mandatory prerequisite versus baseline and whether to keep both models",
+      "quote": "Rachael: Explore the concept of having a baseline. Fuzzy line between baseline and prerequisite.",
+      "weight": 3
+    },
+    {
+      "id": "h028",
+      "label": "Harm thresholds for physical, emotional, and sensory effects",
+      "quote": "Rachael: Some people define harm as obvious physical harm. Flashing, seizures, motion that causes other vestibular reactions.\n… Others incorporate emotional harm, sensory harm. If you make it too hard, everything can cause harm.",
+      "weight": 3
+    },
+    {
+      "id": "h029",
+      "label": "Distinguishing certain from possible harm and accounting for cumulative effects",
+      "quote": "alastairc: Might be useful to separate will and could cause harm, and then address cumulative harm.",
+      "weight": 2
+    },
+    {
+      "id": "h030",
+      "label": "User-reported harm as a factor in conformance",
+      "quote": "Ben_Tillyer: suggest instead of leaving it up to regulatory bodies to determine harm, should be up to the user. Provision that if we know if the user has reported harm, that has impact on conformance.",
+      "weight": 2
+    },
+    {
+      "id": "h031",
+      "label": "Regulatory mechanism for requiring above-baseline conformance by site type",
+      "quote": "alastairc: Enable them to have multiple bars. If we have certain sites that need to go above baseline, is there a hook that we can provide to regulators that they can use?",
+      "weight": 3
+    },
+    {
+      "id": "h032",
+      "label": "Ownership and maintenance of decision trees for browser and assistive technology support",
+      "quote": "jeanne: Patrick_H_Lauke: Alastair's email -- who decides and documents the decision tree? Otherwise authors will still be on their own.\n… Is that the responsibility of the working group? To maintain a yearly list of the things that you can leave up to the environments?",
+      "weight": 2
+    },
+    {
+      "id": "h033",
+      "label": "Who selects core tasks when actual use differs from author intent",
+      "quote": "Ben_Tillyer: When the useage of a set of webpages is completely different to author's intention, wouldn't want to leave it soley on the authors to decide what tasks exist. Don't think they would get the full list.",
+      "weight": 3
+    },
+    {
+      "id": "h034",
+      "label": "Task-based prioritization alongside page- or view-based conformance",
+      "quote": "alastairc: If we use tasks in a conformance model, not replacing the standard page based or view based aggregate thing we do.",
+      "weight": 3
+    },
+    {
+      "id": "h035",
+      "label": "Prerequisite+ failure percentage when inapplicable outcomes are excluded",
+      "quote": "… But if you exclude \"Not applicables\", in the Prerequisite+, you'd need to adjust the result to \"Less than X%\" fails.",
+      "weight": 2
+    },
+    {
+      "id": "h036",
+      "label": "Additional scoring points conditional on forms or multimedia being present",
+      "quote": "<JenStrickland> The ultimate score output would be the same, but if X exists then an additional bank of possible points is considered into the total.",
+      "weight": 2
+    }
+  ]
+}

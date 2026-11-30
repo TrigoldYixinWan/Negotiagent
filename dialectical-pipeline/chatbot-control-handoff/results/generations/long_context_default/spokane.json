@@ -1,0 +1,169 @@
+{
+  "caseKey": "spokane",
+  "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+  "profileId": "long_context_default",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "a0d41bb03702a6268ed90622db05b0109ae12ebf36399aa533d401213ad7e775",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "The County proposed two biweekly start dates. Council 2 deferred consideration in February pending the economic offer. Ask for the union’s response to the March packet and confirm which start date, if either, is still on the table. [union-february-response]\n\nAsk for a calendar showing the last semimonthly check and first biweekly checks. Have payroll confirm which statutory route applies and verify the lag from each work-period close to payday. [union-february-response, washington-payperiod-statute]\n\nConfirm whether the final language keeps both payroll notice deadlines. Ask for a sample first check and written terms showing when employees can elect gap relief and what loan repayment would look like at separation. [union-february-response]\n\nAsk for the wage tables and a placement worksheet. Test an employee between steps where the closest step is below current base pay. Confirm the tie rule and the first full pay period after both approvals. [county-economic-proposal]\n\nAsk payroll to show how the placement step and initial 1% increase are calculated. For each later 1% increase, request the effective date and first affected check under both payroll scenarios. [county-economic-proposal]\n\nAsk how Section 15.4 will read if biweekly payroll is adopted. Request a three-payday-month example showing which two checks carry the monthly insurance premium and what appears on the third. [county-economic-proposal]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "The County proposed two biweekly start dates. Council 2 deferred consideration in February pending the economic offer. Ask for the union’s response to the March packet and confirm which start date, if either, is still on the table.",
+      "anchors": [
+        {
+          "documentId": "union-february-response",
+          "start": 396,
+          "end": 445,
+          "quote": "The County draft offers two biweekly start dates."
+        },
+        {
+          "documentId": "union-february-response",
+          "start": 212,
+          "end": 326,
+          "quote": "The union annotation defers consideration of payroll conversion until it receives the County’s economic proposals."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "Ask for a calendar showing the last semimonthly check and first biweekly checks. Have payroll confirm which statutory route applies and verify the lag from each work-period close to payday.",
+      "anchors": [
+        {
+          "documentId": "union-february-response",
+          "start": 446,
+          "end": 553,
+          "quote": "It describes 26 pay periods in place of 24, regular Friday payday and a temporary gap at the first payment."
+        },
+        {
+          "documentId": "washington-payperiod-statute",
+          "start": 512,
+          "end": 694,
+          "quote": "Subsection (3) addresses counties moving from the semimonthly pay period authorized under RCW 36.17.040 to a biweekly pay period and prescribes a thirteen-day maximum for that route."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "Confirm whether the final language keeps both payroll notice deadlines. Ask for a sample first check and written terms showing when employees can elect gap relief and what loan repayment would look like at separation.",
+      "anchors": [
+        {
+          "documentId": "union-february-response",
+          "start": 554,
+          "end": 652,
+          "quote": "It proposes six months’ notice of implementation and 60 days’ notice of a revised date if delayed."
+        },
+        {
+          "documentId": "union-february-response",
+          "start": 653,
+          "end": 840,
+          "quote": "Possible ways to bridge the gap include cashing out up to forty hours of accrued vacation or compensatory time, or taking an interest-free loan payable during employment or at separation."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Ask for the wage tables and a placement worksheet. Test an employee between steps where the closest step is below current base pay. Confirm the tie rule and the first full pay period after both approvals.",
+      "anchors": [
+        {
+          "documentId": "county-economic-proposal",
+          "start": 390,
+          "end": 549,
+          "quote": "Article 15.1 proposes appointing employees to the new wage-scale step closest to their base hourly rate within their classification, without reducing base pay."
+        },
+        {
+          "documentId": "county-economic-proposal",
+          "start": 550,
+          "end": 653,
+          "quote": "Placement would occur in the first full pay period after ratification and county commissioner approval."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:5",
+      "text": "Ask payroll to show how the placement step and initial 1% increase are calculated. For each later 1% increase, request the effective date and first affected check under both payroll scenarios.",
+      "anchors": [
+        {
+          "documentId": "county-economic-proposal",
+          "start": 654,
+          "end": 747,
+          "quote": "The packet proposes a one-percent increase at placement and another in each of 2023 and 2024."
+        },
+        {
+          "documentId": "county-economic-proposal",
+          "start": 748,
+          "end": 883,
+          "quote": "Each later increase would begin January 1 or shift to the first full pay period after January 1 if normal payroll had been implemented."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:6",
+      "text": "Ask how Section 15.4 will read if biweekly payroll is adopted. Request a three-payday-month example showing which two checks carry the monthly insurance premium and what appears on the third.",
+      "anchors": [
+        {
+          "documentId": "county-economic-proposal",
+          "start": 884,
+          "end": 929,
+          "quote": "Section 15.4 retains a semimonthly reference."
+        },
+        {
+          "documentId": "county-economic-proposal",
+          "start": 930,
+          "end": 1027,
+          "quote": "The insurance language separately splits each employee’s monthly premium between two pay periods."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 21880.216199999995,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 14840,
+  "sourceIds": [
+    "county-economic-proposal",
+    "union-february-response",
+    "washington-payperiod-statute",
+    "county-january-proposals",
+    "prior-coalition-agreement",
+    "county-adopted-budget",
+    "washington-semimonthly-baseline",
+    "washington-overtime-notice",
+    "washington-paid-leave-report",
+    "washington-appropriation-boundary",
+    "spokane-labor-market-benchmark"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 28373,
+    "cached_input_tokens": 6016,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 789,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

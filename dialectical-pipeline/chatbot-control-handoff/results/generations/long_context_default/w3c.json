@@ -1,0 +1,168 @@
+{
+  "caseKey": "w3c",
+  "snapshotId": "w3c-agwg-public-2024-09-24-before",
+  "profileId": "long_context_default",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "e128f7094e5096fd0642a3974712d6b7fab8c4836895dca1db9081773b377841",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Ask ITI and the App Association to review the same worked example. Can two evaluators turn the evidence into the same rating when developers use different methods to achieve the same outcome? [iti-first-draft-comment, app-association-first-draft-comment]\n\nAsk both sides to rate a large site with strong scores but a critical error on a required checkout step. The 2021 Bronze proposal barred critical errors. ITI proposed considering an exception for a very small share of pages on large, continuously changing sites. Would that exception cover checkout? [wcag3-first-draft, iti-first-draft-comment]\n\nThe May draft separates tested outcomes from assertions about procedures. Ask which outcomes, if any, an assertion could supplement and whether it could affect the rating when an outcome test fails. [wcag3-may-proposals, wcag3-july-2023-draft]\n\nHave two evaluators independently mark the required steps for one journey with a third-party handoff. Compare their boundaries and ask the group to resolve any mismatch before testing. [iti-first-draft-comment, wcag3-may-proposals]\n\nResolve the scope question with one example. If an inaccessible component sits outside the task path but on a view used in the process, must it pass for the process to conform? July allowed testing just the parts needed for the activity. May proposes complete views or processes. [wcag3-july-2023-draft, wcag3-may-proposals]\n\nBring a sample inventory for a changing site and ask what claim the evidence would support. Identify which views were tested and which remain unsampled. May leaves the sampling method open, and WCAG-EM limits what a sample alone can establish. [wcag3-may-proposals, wcag-em-implementation]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "Ask ITI and the App Association to review the same worked example. Can two evaluators turn the evidence into the same rating when developers use different methods to achieve the same outcome?",
+      "anchors": [
+        {
+          "documentId": "iti-first-draft-comment",
+          "start": 333,
+          "end": 409,
+          "quote": "testable normative criteria, worked examples of how evidence becomes ratings"
+        },
+        {
+          "documentId": "app-association-first-draft-comment",
+          "start": 750,
+          "end": 819,
+          "quote": "leaving developers a practical choice of implementation when possible"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "Ask both sides to rate a large site with strong scores but a critical error on a required checkout step. The 2021 Bronze proposal barred critical errors. ITI proposed considering an exception for a very small share of pages on large, continuously changing sites. Would that exception cover checkout?",
+      "anchors": [
+        {
+          "documentId": "wcag3-first-draft",
+          "start": 188,
+          "end": 306,
+          "quote": "Its Bronze proposal required a minimum of 3.5 on each category and overall, as well as the absence of critical errors."
+        },
+        {
+          "documentId": "iti-first-draft-comment",
+          "start": 723,
+          "end": 919,
+          "quote": "For very large sites that change continuously, it proposes considering a minimum route that relies on automatable tests and a path that permits a very small minority of pages with critical errors."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "The May draft separates tested outcomes from assertions about procedures. Ask which outcomes, if any, an assertion could supplement and whether it could affect the rating when an outcome test fails.",
+      "anchors": [
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 218,
+          "end": 355,
+          "quote": "The draft separates outcomes that can be checked by testing from assertions about a procedure followed by a named person or organization."
+        },
+        {
+          "documentId": "wcag3-july-2023-draft",
+          "start": 975,
+          "end": 1033,
+          "quote": "to supplement an outcome where such statements are allowed"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Have two evaluators independently mark the required steps for one journey with a third-party handoff. Compare their boundaries and ask the group to resolve any mismatch before testing.",
+      "anchors": [
+        {
+          "documentId": "iti-first-draft-comment",
+          "start": 601,
+          "end": 671,
+          "quote": "providers and evaluators could apply different boundaries to a journey"
+        },
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 895,
+          "end": 997,
+          "quote": "It proposes covering complete views or processes, including all distinct steps in an assessed process."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:5",
+      "text": "Resolve the scope question with one example. If an inaccessible component sits outside the task path but on a view used in the process, must it pass for the process to conform? July allowed testing just the parts needed for the activity. May proposes complete views or processes.",
+      "anchors": [
+        {
+          "documentId": "wcag3-july-2023-draft",
+          "start": 771,
+          "end": 865,
+          "quote": "A process assessment can use just the parts of several views needed for a particular activity."
+        },
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 907,
+          "end": 943,
+          "quote": "covering complete views or processes"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:6",
+      "text": "Bring a sample inventory for a changing site and ask what claim the evidence would support. Identify which views were tested and which remain unsampled. May leaves the sampling method open, and WCAG-EM limits what a sample alone can establish.",
+      "anchors": [
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 1077,
+          "end": 1215,
+          "quote": "An editor's note identifies representative sampling as important for such products but leaves how to handle it open for later development."
+        },
+        {
+          "documentId": "wcag-em-implementation",
+          "start": 892,
+          "end": 993,
+          "quote": "evaluating selected pages by this method alone does not establish conformance for all unsampled pages"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 24267.334600000002,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 14025,
+  "sourceIds": [
+    "wcag22-existing-recommendation",
+    "wcag3-may-proposals",
+    "wcag-em-implementation",
+    "agwg-charter",
+    "wcag3-first-draft",
+    "wcag3-july-2023-draft",
+    "iti-first-draft-comment",
+    "app-association-first-draft-comment",
+    "act-rules-format",
+    "us-doj-title-ii-rule"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 28029,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 863,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

@@ -1,0 +1,2475 @@
+{
+  "assessments": [
+    {
+      "id": "node:prop:county-economic-proposal:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-economic-proposal:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:union-february-response:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-payperiod-statute:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-january-proposals:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:prior-coalition-agreement:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p9:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:county-adopted-budget:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-semimonthly-baseline:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-overtime-notice:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-paid-leave-report:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:washington-appropriation-boundary:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p9:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:spokane-labor-market-benchmark:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:37815856c21a1c854b09fe5fae8e7ea6c8bd4ecaf1798e3bdca63bc2171d9f37",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:55b920b4ccffa2dc9a8e14e0e48f1b92f95ddf3155df924375ec9fe2aabb9983",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:13133714ae5d8255e3830b2e98cc33a6739ec59864b50bcf72d590047bd9134c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:bdb9c37918096ca9a07d8095be29aed25ce09f3b9b93c3d19cb695bf5cb2d77b",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c73b728ac513872d7ce0b381f9aaec9660d2f015eadceffe6210fb32d82b7efd",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:bcc7e5e517ce1c844e396c6402eefb861af8839e387fb40796907104aacf6ad6",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6a141678c9a9571984d443e21604ee49667db964c26890113ae6a1db53236634",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:24ee85f8f386bef45f762ebbc6e5eecdceb3f88f9a8f8914fe718f3bc393c4c9",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:944d69144c6ae0a9c650b30f2a3ca7cd46f5f46d9f0f4ece67a167ad1a868366",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:45cce4ff771219a9800c8ebc4d554cb8fab5fd023d6452786f74f988207e7296",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:b1f904838947bd8e496e52e88cfd946453c9af363014ecffd07a7183b0d96b0a",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:dd38b3dd9ec7ece401a48cc73d00dcc8263776ef4b6b3e862a1177aab1405d80",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:13c9bf584e5e1e95015f2deede35b2cb22acc43f66f164aec874072dbd92d0c4",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:27fd041a5d32c09c4dd754b5830c1d7067185b33d23611175e282683f226f880",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:78fbc71f45a2c13df04624f4e417deb6cc4ff50c97b0b437e691cbba7c2b6712",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:774103b4a1e6814f5f47cdb76fdfe59546849d05b232e0280da876535c3d6b44",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:d7df1d7052a0906350ac5caac4186902116828cca135ff1e74c21bad322b96ef",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:2301d28c3e5e35e7e34f14ff89dfd09c6827e7e6e4fb635317a2a7ccfb9af71e",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8a22c127fd8c836d1979bf477f9a7df639e2bd82cc35c85e1d0f805c14e7ce48",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0b67c0963178406a89cf0aa58bf3996b226b838714200166212195dff460db0c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:48f0de414ac59cc0a98490bbb5337a197fe859cd91e39e8951a8f0afbf49a6ab",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:a39597db2af42fe98d38b2b32f7ddbdcd1b9866d8bd8627733c9355e828f3d26",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0b3169d55fbabca2ff76d5c215c6736c1f00fcfe1df8dccaf4655303a61bff67",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6799d4e0ab8efc771a4f115c1d8e4d6b8402647b88e3c54a20258980aef8a9fa",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:d02f0e94403a7a9393cbd5e8f880b503c85698920d7aaf5f3a66c369428a33f3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:99a5a2f5001f0f590b3b170c6cef1663f7c228fc71d99e50cb83e259a0ba548e",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:5657ac85445ec58fdd234d011047b7b82149469415be8f14bdfe21bb42b04bc5",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:e38cafc7e71dc829080b38a139c631efcbec7dca5a9ab13b5c4746893d53ba32",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:d6a3f4fac4415150762dfd8a762874a012877e6921bee64d15595dcb3a81f901",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:b8db68527bb963b6c9180e108ee8d0f0866078f051794e5de7b38a43c0221166",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:43c9c0bfb4e60f391a79398128a17710af843da817b2895d0e553fb3f778206b",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:e22bdf5fde78a6ac4d6c5da16ca47091ce6af29cbb175f485267b41621da42ce",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cb976ef9d7502e367e4bae81641527a24b52322f8ce1d193e89b4ae7fad1ded3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:89d33e45d4d309ae32e060f6f4645e2b1fe1158ba97b60d5d32749f937fdbe8f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:a8da3f0cdc6f7c418980bb3eea4d725d8407dc9c72b32b4c54412cbfb13ea133",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6deea41e06b93de07dc535da09f9026d48ad824c798abbc9af44f18a217c5e95",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:f1d897944fc2c7347c271f76f2fb64295951766c8cce575edc5ab622d038880c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:d1d6f1f78e8766d125ab9dadf5c8c99c4eac0149160a673d9909f3f601c74120",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:eea6245701d3cd99bc5a8255c46792645c8d1c432433cede5146ef1aa6fbcc12",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:077ae063d6daac4fefb69f77955966103dd17e1d6696c570794c3357496f7249",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:e1e7237d7b496a3be451cabb0868550e898e4f1eb79ab921a4707a4a945be0a9",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:c84b10fa9af9af2ca2b27538f4e1cbdb4d2d5aed853dd4decc47e82f104b0c1d",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8d23b4474c5ea645c6c90b1ba4209bd24118e85a3809114b883998c0f989bfe9",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:ea233a9aa08a3e028dced031917872b4bf6de45922022ae1d88a495b4b7e8ffb",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:e0a5395b8cf570b32cb9270977d5db86a2a598bae437e7d9b7267a01dacff9f8",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c3f2c09e521ca8124c9abec8fa1dffce82c8373e87d95fd5049ce6b358fd86ee",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:d8cafe918345106e4feea21c5f7ba48855afefd3134fdf2622b1ed2a94d0bfeb",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:514770992b5524e2c29a050b3688d3968116d400e05735b40fb485a80a22ecbb",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:bfc74b0bf8ef099c867224fccf3e692dabb0734108bcc0a7ddb4ce0fee9ca988",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8a6f43fea8efca0a6da507b8ef0ef3c9152ee84f89b8cf58d42eaf5291cb80fc",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:41e742cccb72682d5fe8f81ce7a771423e8fc89a9d32d2989410e81d40fa2c71",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:24fa19ed02bccac7dc11086aeadfad033e29f631dd82260f010abc0923bda897",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:cdde2cc73b721a35f1ae033d0b594eb79e1b86a35511bdd8c8945618208b7b17",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:6735760c6600dcc7dc33ad48642ec9c19c8f2db99e1b45e286a0321939297d5d",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:a7c8ee7f305329c419f2518b7d30ae876b9864d81782895b9c88e39a05759b56",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:07645b77158a3004672e4e12cc4dfabd193340e47c5eb7d8c4e5d2eb7ad18ce8",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:ac6e7e19812faafa5dd9eea308c6f01d0c3709e6d9e3347792a633628baed82c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c5d75c247fc9fdf15f2b4fdf498b32556dd1b3b3d123fa12bcd909a0dec4475a",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:55b920b4ccffa2dc9a8e14e0e48f1b92f95ddf3155df924375ec9fe2aabb9983:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:55b920b4ccffa2dc9a8e14e0e48f1b92f95ddf3155df924375ec9fe2aabb9983:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:55b920b4ccffa2dc9a8e14e0e48f1b92f95ddf3155df924375ec9fe2aabb9983:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:55b920b4ccffa2dc9a8e14e0e48f1b92f95ddf3155df924375ec9fe2aabb9983:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:55b920b4ccffa2dc9a8e14e0e48f1b92f95ddf3155df924375ec9fe2aabb9983:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:13133714ae5d8255e3830b2e98cc33a6739ec59864b50bcf72d590047bd9134c:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:13133714ae5d8255e3830b2e98cc33a6739ec59864b50bcf72d590047bd9134c:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:13133714ae5d8255e3830b2e98cc33a6739ec59864b50bcf72d590047bd9134c:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:bdb9c37918096ca9a07d8095be29aed25ce09f3b9b93c3d19cb695bf5cb2d77b:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:bdb9c37918096ca9a07d8095be29aed25ce09f3b9b93c3d19cb695bf5cb2d77b:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:bdb9c37918096ca9a07d8095be29aed25ce09f3b9b93c3d19cb695bf5cb2d77b:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:bdb9c37918096ca9a07d8095be29aed25ce09f3b9b93c3d19cb695bf5cb2d77b:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:c73b728ac513872d7ce0b381f9aaec9660d2f015eadceffe6210fb32d82b7efd:condition1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:c73b728ac513872d7ce0b381f9aaec9660d2f015eadceffe6210fb32d82b7efd:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:c73b728ac513872d7ce0b381f9aaec9660d2f015eadceffe6210fb32d82b7efd:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6a141678c9a9571984d443e21604ee49667db964c26890113ae6a1db53236634:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6a141678c9a9571984d443e21604ee49667db964c26890113ae6a1db53236634:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6a141678c9a9571984d443e21604ee49667db964c26890113ae6a1db53236634:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:45cce4ff771219a9800c8ebc4d554cb8fab5fd023d6452786f74f988207e7296:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:45cce4ff771219a9800c8ebc4d554cb8fab5fd023d6452786f74f988207e7296:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:45cce4ff771219a9800c8ebc4d554cb8fab5fd023d6452786f74f988207e7296:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:dd38b3dd9ec7ece401a48cc73d00dcc8263776ef4b6b3e862a1177aab1405d80:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:dd38b3dd9ec7ece401a48cc73d00dcc8263776ef4b6b3e862a1177aab1405d80:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:dd38b3dd9ec7ece401a48cc73d00dcc8263776ef4b6b3e862a1177aab1405d80:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:dd38b3dd9ec7ece401a48cc73d00dcc8263776ef4b6b3e862a1177aab1405d80:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:dd38b3dd9ec7ece401a48cc73d00dcc8263776ef4b6b3e862a1177aab1405d80:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:13c9bf584e5e1e95015f2deede35b2cb22acc43f66f164aec874072dbd92d0c4:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:13c9bf584e5e1e95015f2deede35b2cb22acc43f66f164aec874072dbd92d0c4:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:13c9bf584e5e1e95015f2deede35b2cb22acc43f66f164aec874072dbd92d0c4:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:13c9bf584e5e1e95015f2deede35b2cb22acc43f66f164aec874072dbd92d0c4:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:27fd041a5d32c09c4dd754b5830c1d7067185b33d23611175e282683f226f880:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:27fd041a5d32c09c4dd754b5830c1d7067185b33d23611175e282683f226f880:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:27fd041a5d32c09c4dd754b5830c1d7067185b33d23611175e282683f226f880:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:774103b4a1e6814f5f47cdb76fdfe59546849d05b232e0280da876535c3d6b44:condition1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:774103b4a1e6814f5f47cdb76fdfe59546849d05b232e0280da876535c3d6b44:condition2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:774103b4a1e6814f5f47cdb76fdfe59546849d05b232e0280da876535c3d6b44:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:774103b4a1e6814f5f47cdb76fdfe59546849d05b232e0280da876535c3d6b44:move2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0b67c0963178406a89cf0aa58bf3996b226b838714200166212195dff460db0c:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0b67c0963178406a89cf0aa58bf3996b226b838714200166212195dff460db0c:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0b67c0963178406a89cf0aa58bf3996b226b838714200166212195dff460db0c:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0b67c0963178406a89cf0aa58bf3996b226b838714200166212195dff460db0c:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:d6a3f4fac4415150762dfd8a762874a012877e6921bee64d15595dcb3a81f901:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:d6a3f4fac4415150762dfd8a762874a012877e6921bee64d15595dcb3a81f901:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:d6a3f4fac4415150762dfd8a762874a012877e6921bee64d15595dcb3a81f901:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:b8db68527bb963b6c9180e108ee8d0f0866078f051794e5de7b38a43c0221166:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b8db68527bb963b6c9180e108ee8d0f0866078f051794e5de7b38a43c0221166:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:b8db68527bb963b6c9180e108ee8d0f0866078f051794e5de7b38a43c0221166:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:condition1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:condition2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:condition1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:condition2",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:89d33e45d4d309ae32e060f6f4645e2b1fe1158ba97b60d5d32749f937fdbe8f:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:89d33e45d4d309ae32e060f6f4645e2b1fe1158ba97b60d5d32749f937fdbe8f:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:89d33e45d4d309ae32e060f6f4645e2b1fe1158ba97b60d5d32749f937fdbe8f:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:a8da3f0cdc6f7c418980bb3eea4d725d8407dc9c72b32b4c54412cbfb13ea133:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:a8da3f0cdc6f7c418980bb3eea4d725d8407dc9c72b32b4c54412cbfb13ea133:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:a8da3f0cdc6f7c418980bb3eea4d725d8407dc9c72b32b4c54412cbfb13ea133:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6deea41e06b93de07dc535da09f9026d48ad824c798abbc9af44f18a217c5e95:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6deea41e06b93de07dc535da09f9026d48ad824c798abbc9af44f18a217c5e95:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6deea41e06b93de07dc535da09f9026d48ad824c798abbc9af44f18a217c5e95:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6deea41e06b93de07dc535da09f9026d48ad824c798abbc9af44f18a217c5e95:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:f1d897944fc2c7347c271f76f2fb64295951766c8cce575edc5ab622d038880c:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:f1d897944fc2c7347c271f76f2fb64295951766c8cce575edc5ab622d038880c:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:f1d897944fc2c7347c271f76f2fb64295951766c8cce575edc5ab622d038880c:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:f1d897944fc2c7347c271f76f2fb64295951766c8cce575edc5ab622d038880c:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:f1d897944fc2c7347c271f76f2fb64295951766c8cce575edc5ab622d038880c:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:d1d6f1f78e8766d125ab9dadf5c8c99c4eac0149160a673d9909f3f601c74120:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:d1d6f1f78e8766d125ab9dadf5c8c99c4eac0149160a673d9909f3f601c74120:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:d1d6f1f78e8766d125ab9dadf5c8c99c4eac0149160a673d9909f3f601c74120:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:eea6245701d3cd99bc5a8255c46792645c8d1c432433cede5146ef1aa6fbcc12:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:eea6245701d3cd99bc5a8255c46792645c8d1c432433cede5146ef1aa6fbcc12:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:eea6245701d3cd99bc5a8255c46792645c8d1c432433cede5146ef1aa6fbcc12:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:077ae063d6daac4fefb69f77955966103dd17e1d6696c570794c3357496f7249:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:077ae063d6daac4fefb69f77955966103dd17e1d6696c570794c3357496f7249:move1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:077ae063d6daac4fefb69f77955966103dd17e1d6696c570794c3357496f7249:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e1e7237d7b496a3be451cabb0868550e898e4f1eb79ab921a4707a4a945be0a9:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e1e7237d7b496a3be451cabb0868550e898e4f1eb79ab921a4707a4a945be0a9:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e1e7237d7b496a3be451cabb0868550e898e4f1eb79ab921a4707a4a945be0a9:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8d23b4474c5ea645c6c90b1ba4209bd24118e85a3809114b883998c0f989bfe9:condition1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8d23b4474c5ea645c6c90b1ba4209bd24118e85a3809114b883998c0f989bfe9:move1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8d23b4474c5ea645c6c90b1ba4209bd24118e85a3809114b883998c0f989bfe9:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:ea233a9aa08a3e028dced031917872b4bf6de45922022ae1d88a495b4b7e8ffb:condition1",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:ea233a9aa08a3e028dced031917872b4bf6de45922022ae1d88a495b4b7e8ffb:move1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:ea233a9aa08a3e028dced031917872b4bf6de45922022ae1d88a495b4b7e8ffb:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e0a5395b8cf570b32cb9270977d5db86a2a598bae437e7d9b7267a01dacff9f8:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e0a5395b8cf570b32cb9270977d5db86a2a598bae437e7d9b7267a01dacff9f8:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e0a5395b8cf570b32cb9270977d5db86a2a598bae437e7d9b7267a01dacff9f8:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:c3f2c09e521ca8124c9abec8fa1dffce82c8373e87d95fd5049ce6b358fd86ee:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:c3f2c09e521ca8124c9abec8fa1dffce82c8373e87d95fd5049ce6b358fd86ee:move1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:c3f2c09e521ca8124c9abec8fa1dffce82c8373e87d95fd5049ce6b358fd86ee:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:514770992b5524e2c29a050b3688d3968116d400e05735b40fb485a80a22ecbb:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:514770992b5524e2c29a050b3688d3968116d400e05735b40fb485a80a22ecbb:move1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:514770992b5524e2c29a050b3688d3968116d400e05735b40fb485a80a22ecbb:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:bfc74b0bf8ef099c867224fccf3e692dabb0734108bcc0a7ddb4ce0fee9ca988:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:bfc74b0bf8ef099c867224fccf3e692dabb0734108bcc0a7ddb4ce0fee9ca988:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:bfc74b0bf8ef099c867224fccf3e692dabb0734108bcc0a7ddb4ce0fee9ca988:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:unresolved:pair:8:9:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:9:11:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:15:16:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:25:26:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:40:41:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:73:75:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:82:83:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:92:93:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:37:49:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:25:35:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:9:71:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:9:65:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:0:14:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:25:70:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:36:49:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8a6f43fea8efca0a6da507b8ef0ef3c9152ee84f89b8cf58d42eaf5291cb80fc:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:8a6f43fea8efca0a6da507b8ef0ef3c9152ee84f89b8cf58d42eaf5291cb80fc:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:8a6f43fea8efca0a6da507b8ef0ef3c9152ee84f89b8cf58d42eaf5291cb80fc:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:unresolved:pair:36:38:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:37:38:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:101:103:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:111:113:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:18:34:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:29:38:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:42:103:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:unresolved:pair:29:36:focus",
+      "grounded": true,
+      "actionable": false
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "Lag pay in exchange for a retention incentive rejected",
+      "quote": "We will get there, but answer is no… not agreeing to retention incentive in exchange for lag pay",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "DRS reporting prompts switch from biweekly to twice-monthly lag pay",
+      "quote": "Recent developments led us\nto believe bi-weekly pays will not work due to DRS reporting. We are now shifting back to\nhaving cutoffs for pay periods at 15th and last day of month and moving the actual paydays to\nthe 7th and 22nd.",
+      "weight": 3
+    },
+    {
+      "id": "h003",
+      "label": "Lag-pay transition threatens first-of-month housing payments",
+      "quote": "Union: whether it’s a comp time bank, or whatever, how will we get employees the money a\nmonth ahead to make their house payments on time, if due the 1st of the month?",
+      "weight": 3
+    },
+    {
+      "id": "h004",
+      "label": "Juneteenth and future holiday additions face County demand for a trade",
+      "quote": "Package is if we give union Juneteenth and any other holidays as they may be granted. What\ndoes County get in return?",
+      "weight": 2
+    },
+    {
+      "id": "h005",
+      "label": "Shift differential exclusions limited to shift pay for 1135 and 492J",
+      "quote": "JG: So 1135 and 492J are excluded in their entirety, or just shift differential?\n\nGS: just shift differential. 492J already has a higher amount.",
+      "weight": 2
+    },
+    {
+      "id": "h006",
+      "label": "Comp-time cash-out cap awaits legal opinion and agreement on 15.8.1",
+      "quote": "Waiting on a legal opinion regarding 15.8.5. Waiting to see whether or not we can agree to place a limit\non the number of hours that can be cashed out. If it’s legal, we could agree with 15.8.5 if union agrees\nto 15.8.1 as originally proposed.",
+      "weight": 2
+    },
+    {
+      "id": "h007",
+      "label": "New-hire orientation and grievance procedure status quo trade remains open",
+      "quote": "Package 2- County will maintain status quo on new hire orientation if union agrees to maintain status\nquo re: grievance procedure.",
+      "weight": 2
+    },
+    {
+      "id": "h008",
+      "label": "Unlisted alternative schedules trigger notice and effects bargaining",
+      "quote": "12.2.2-\nlists out the currently offered schedules. For any schedules other than what is listed, union will be\nnotified and impacts negotiated.",
+      "weight": 2
+    },
+    {
+      "id": "h009",
+      "label": "Only holiday pay would count toward overtime eligibility",
+      "quote": "12.3- will to modify, to state that only holiday pay will count toward OT eligibility. Not trying to take\naway time, just trying to get away from abuse. Open to other suggestions.",
+      "weight": 2
+    },
+    {
+      "id": "h010",
+      "label": "Whether the two rest days must be consecutive",
+      "quote": "Union- have objection to “two consecutive days of rest” ?\n\nJG: doesn’t need to be spelled out.",
+      "weight": 1
+    },
+    {
+      "id": "h011",
+      "label": "Master-contract shoe reimbursement would supersede supplemental terms",
+      "quote": "JG: for consistency, want to go to reimbursement vs. allowance.\n\nGS: is this analogous with 1135’s tool policy?\n\nJG: the MC proposed language would extend to 1135 as well (supersede any existing language)",
+      "weight": 2
+    },
+    {
+      "id": "h012",
+      "label": "Tentative agreement on proposal #9 with call-back, reporting-time, no-strike and bereavement withdrawals",
+      "quote": "TA on County’s Non-Economic #9;\nUnion accepted 13.3.2,\nAgreed to strike 13.3.4. Status quo on 13.3.3.\nCounty withdrew Economic Proposal #5 (Call Back & Reporting Time).\nCounty withdrew Non-Economic Proposal 17 (No Strike/No Lockout).\nUnion withdrew their proposal 8 (bereavement)",
+      "weight": 3
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "node:prop:county-economic-proposal:p10:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:union-february-response:p5:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:union-february-response:p6:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:union-february-response:p6:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:union-february-response:p7:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:union-february-response:p8:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-payperiod-statute:p3:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-payperiod-statute:p4:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-payperiod-statute:p6:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-payperiod-statute:p8:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:county-january-proposals:p3:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:county-january-proposals:p4:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:county-january-proposals:p5:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:county-january-proposals:p6:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:county-january-proposals:p7:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:county-january-proposals:p8:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:prior-coalition-agreement:p5:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p1:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p2:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p3:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p4:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p5:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p5:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p6:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p6:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p7:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p8:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p9:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p10:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p11:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:washington-semimonthly-baseline:p12:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:6a141678c9a9571984d443e21604ee49667db964c26890113ae6a1db53236634",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:24ee85f8f386bef45f762ebbc6e5eecdceb3f88f9a8f8914fe718f3bc393c4c9",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:944d69144c6ae0a9c650b30f2a3ca7cd46f5f46d9f0f4ece67a167ad1a868366",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:944d69144c6ae0a9c650b30f2a3ca7cd46f5f46d9f0f4ece67a167ad1a868366",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:45cce4ff771219a9800c8ebc4d554cb8fab5fd023d6452786f74f988207e7296",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b1f904838947bd8e496e52e88cfd946453c9af363014ecffd07a7183b0d96b0a",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:dd38b3dd9ec7ece401a48cc73d00dcc8263776ef4b6b3e862a1177aab1405d80",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:2301d28c3e5e35e7e34f14ff89dfd09c6827e7e6e4fb635317a2a7ccfb9af71e",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:d6a3f4fac4415150762dfd8a762874a012877e6921bee64d15595dcb3a81f901",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:b8db68527bb963b6c9180e108ee8d0f0866078f051794e5de7b38a43c0221166",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:43c9c0bfb4e60f391a79398128a17710af843da817b2895d0e553fb3f778206b",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e22bdf5fde78a6ac4d6c5da16ca47091ce6af29cbb175f485267b41621da42ce",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:cb976ef9d7502e367e4bae81641527a24b52322f8ce1d193e89b4ae7fad1ded3",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:c73b728ac513872d7ce0b381f9aaec9660d2f015eadceffe6210fb32d82b7efd:condition1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:c73b728ac513872d7ce0b381f9aaec9660d2f015eadceffe6210fb32d82b7efd:move1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:c73b728ac513872d7ce0b381f9aaec9660d2f015eadceffe6210fb32d82b7efd:move2",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e8416585637bf27031b2f92bc8b258a1cb4cf440944f44d31823115090c31348:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:1c871abbc8403c75b2135d7b3ac3ff69ebe40fc138913e302aa030aad680bc6e:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:4dbdb2752864ec3182b83cdee8e85511861e4599848d5721cfc4866be9b86463:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:4edd486e33cd31f5130e678d756c8c21617e2beb33de81b9ae3e96a61104cc58:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:condition2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:condition3",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:40f7af58f9df46a38a71cf826bee6394e07531a63028d3d7abe9314f844dfb38:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:condition2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:condition3",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:8a6059b06f6ce9f50381ce71e4fbe08ba2ced232ad98d2eebe08807d3e8752ef:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:5b01675637f017091a8a33482639e8c99764f7c59af05e9d1df22f37074f8ff1:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:6ad1cd637e783a50c406e809eddc488856f3ad119c2c35962b5354f6932f0cce:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:condition1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:move1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:708a49cd4a501639b2f4b18433cc5a6c845feb9df53fce8a40b6deac2476acbb:move2",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:condition1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:move1",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:68405a31d08b187fe425a0f7a81a77afe1f2e9f5971d4115dbc04f632b050748:move2",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:8:9:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:9:11:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:15:16:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:25:26:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:73:75:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:73:75:focus",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:25:35:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:9:71:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:9:65:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:0:14:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:25:70:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9:condition1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9:move1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:0d156268367571c5e830ad53bad532f2e5e67deaf23b4323d196e499272bfba9:move2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:36:38:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:37:38:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:18:34:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:29:38:focus",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "card:unresolved:pair:29:36:focus",
+      "hotspotId": "h002",
+      "score": 1
+    }
+  ],
+  "request": {
+    "ratings": {
+      "batches": 15,
+      "attempts": 15
+    },
+    "matching": {
+      "batches": 8,
+      "attempts": 8
+    }
+  }
+}

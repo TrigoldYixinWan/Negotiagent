@@ -1,0 +1,94 @@
+{
+  "checkpointId": "v1-lofo-02411",
+  "createdAt": "2026-11-29T22:02:50.659Z",
+  "verifiedTestsAtCapture": {
+    "suites": 11,
+    "passed": 71,
+    "failed": 0,
+    "fixturePassed": true
+  },
+  "v1BaselineMetrics": {
+    "rawAllGraph": {
+      "plainRecall": 0.4778,
+      "weightedRecall": 0.464,
+      "f1": 0.1794
+    },
+    "rawAllNodes": {
+      "plainRecall": 0.4778,
+      "weightedRecall": 0.464,
+      "f1": 0.193
+    },
+    "graphOnlyLinguisticLofo": {
+      "plainRecall": 0.1417,
+      "weightedRecall": 0.1523,
+      "precision": 0.6429,
+      "f1": 0.2411,
+      "cardF1": 0.2432,
+      "allPointsF1": 0.2029
+    }
+  },
+  "snapshotArchive": "dialectical-pipeline/artifacts/checkpoints/v1-lofo-02411/v1-lofo-02411-snapshot.zip",
+  "coverageReport": "dialectical-pipeline/artifacts/checkpoints/v1-lofo-02411/extraction-coverage-v1.json",
+  "files": [
+    {
+      "source": "dialectical-pipeline/graph/dialectical-graph.mjs",
+      "archivedRelativePath": "dialectical-pipeline/graph/dialectical-graph.mjs",
+      "bytes": 37763,
+      "sha256": "abd20729abdc0c36fc2878e38e7d965af889d92cac77358fc652c4135b14b197"
+    },
+    {
+      "source": "dialectical-pipeline/graph/argument-context.mjs",
+      "archivedRelativePath": "dialectical-pipeline/graph/argument-context.mjs",
+      "bytes": 18532,
+      "sha256": "3be04fd6fbdf876211c0fe09f8e4d65447af2ea8cc091324719397f1b1148a51"
+    },
+    {
+      "source": "dialectical-pipeline/graph/hybrid-retrieval.mjs",
+      "archivedRelativePath": "dialectical-pipeline/graph/hybrid-retrieval.mjs",
+      "bytes": 5731,
+      "sha256": "1cdd262bd023efa2273f0b796c1f87f951373675527bc7426184ad7b5312c2a0"
+    },
+    {
+      "source": "dialectical-pipeline/pipeline.mjs",
+      "archivedRelativePath": "dialectical-pipeline/pipeline.mjs",
+      "bytes": 37314,
+      "sha256": "fb5302322b67ae9fce8573dc0c911d20ba7597445d8e8fd3a7f449393a16e32f"
+    },
+    {
+      "source": "dialectical-pipeline/evaluation/negotiation-prep-replay.mjs",
+      "archivedRelativePath": "dialectical-pipeline/evaluation/negotiation-prep-replay.mjs",
+      "bytes": 19014,
+      "sha256": "52617d3cf731307d36790f0a929f34e6a70cff76b3aa5efc4fac195c6584cc13"
+    },
+    {
+      "source": "dialectical-pipeline/selection/downstream-utility.mjs",
+      "archivedRelativePath": "dialectical-pipeline/selection/downstream-utility.mjs",
+      "bytes": 8417,
+      "sha256": "fab0445eff3859f40384a54f56dbc4bd9dd7df537b46ff665bc2ff8ec57f3d85"
+    },
+    {
+      "source": "dialectical-pipeline/selection/evaluate-extraction-coverage.mjs",
+      "archivedRelativePath": "dialectical-pipeline/selection/evaluate-extraction-coverage.mjs",
+      "bytes": 19088,
+      "sha256": "9fb11cb2e4d582ef1340e0799b1191107a8bd999a8892f2163db685a6e4927d2"
+    },
+    {
+      "source": "tests/dialectical-graph.test.mjs",
+      "archivedRelativePath": "tests/dialectical-graph.test.mjs",
+      "bytes": 20664,
+      "sha256": "e3147c679b7657dd408ea9a7f297fadaac965f34b7b0d0c73a3e380d032e3325"
+    },
+    {
+      "source": "tests/dialectical-revision.test.mjs",
+      "archivedRelativePath": "tests/dialectical-revision.test.mjs",
+      "bytes": 14634,
+      "sha256": "8b8db37c8dcc45eb84e32bb57536bc24596ce412d3dd21aad2a48a1aed24668c"
+    },
+    {
+      "source": "dialectical-pipeline/artifacts/checkpoints/v1-lofo-02411/extraction-coverage-v1.json",
+      "archivedRelativePath": "extraction-coverage-v1.json",
+      "bytes": 135082,
+      "sha256": "033a80651ac7ac13c2cfd27b28f3c006802d33d6ba6bff979f5790f04af72f81"
+    }
+  ]
+}

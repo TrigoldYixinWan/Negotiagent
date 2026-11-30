@@ -1,0 +1,125 @@
+{
+  "caseKey": "w3c",
+  "snapshotId": "w3c-agwg-public-2024-09-24-before",
+  "scorerModel": "gpt-6.2-sol",
+  "pointsSha256": "99b36f2b2e4c805371aa7dc860e90ea534d3dc822ea57f32f3b83dc0290c1312",
+  "assessments": [
+    {
+      "id": "long_context_default:chatbot_long_context:1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:2",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:3",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:4",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:5",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:6",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:2",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:3",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:4",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:3",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:4",
+      "grounded": false,
+      "actionable": true
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "long_context_default:chatbot_long_context:1",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:2",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:2",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:4",
+      "hotspotId": "h009",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:5",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:5",
+      "hotspotId": "h034",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:1",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:1",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:3",
+      "hotspotId": "h009",
+      "score": 1
+    }
+  ]
+}

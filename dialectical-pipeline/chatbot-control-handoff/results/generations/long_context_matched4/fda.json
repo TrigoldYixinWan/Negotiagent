@@ -1,0 +1,120 @@
+{
+  "caseKey": "fda",
+  "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+  "profileId": "long_context_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "3b98d474a27f1a84bfb2ff96c43cce89cd732194ffcdafa294f46d312df41305",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Ask FDA to show how much review work the PDUFA VII proposal would fund through fees and how much depends on appropriations. PhRMA backs a mix of both, while Public Citizen wants more discretionary funding. Ask which commitments FDA could deliver if appropriations fall short. [phrma-public-comment, public-citizen-kickoff]\n\nUse FY2021's roughly 20% application and 80% annual program fee split as a baseline. Ask who would pay more under the proposed split and stress-test the revenue estimate against fewer eligible applications or products. [fy21-fee-notice]\n\nAsk FDA to show how the staffing forecast accounts for advanced biologics and early sponsor meetings. BIO expects pressure on the biologics center, while the evaluated model covers direct submission review. Request expected volumes and staff hours for both types of work, and ask where any meeting workload outside the model is budgeted. [bio-kickoff-slides, capacity-evaluation]\n\nBefore agreeing to a capacity adjustment, ask FDA for a hiring schedule by center and specialty, with quarterly targets for filled posts and a date to revisit funding if hiring slips. FY2021 offers a precedent for factoring achievable hiring into the adjustment, and the interim assessment found uneven use and measurement of hiring tools. [fy21-fee-notice, interim-hiring-assessment]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "Ask FDA to show how much review work the PDUFA VII proposal would fund through fees and how much depends on appropriations. PhRMA backs a mix of both, while Public Citizen wants more discretionary funding. Ask which commitments FDA could deliver if appropriations fall short.",
+      "anchors": [
+        {
+          "documentId": "phrma-public-comment",
+          "start": 71,
+          "end": 189,
+          "quote": "the trade association PhRMA supported combining congressional appropriations with fees paid by the regulated industry."
+        },
+        {
+          "documentId": "public-citizen-kickoff",
+          "start": 0,
+          "end": 141,
+          "quote": "Public Citizen's Health Research Group advocated more discretionary funding for FDA during its presentation for the July 2020 public kickoff."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "Use FY2021's roughly 20% application and 80% annual program fee split as a baseline. Ask who would pay more under the proposed split and stress-test the revenue estimate against fewer eligible applications or products.",
+      "anchors": [
+        {
+          "documentId": "fy21-fee-notice",
+          "start": 388,
+          "end": 524,
+          "quote": "The financing formula sought approximately one fifth of fee revenue from eligible applications and four fifths from annual program fees."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "Ask FDA to show how the staffing forecast accounts for advanced biologics and early sponsor meetings. BIO expects pressure on the biologics center, while the evaluated model covers direct submission review. Request expected volumes and staff hours for both types of work, and ask where any meeting workload outside the model is budgeted.",
+      "anchors": [
+        {
+          "documentId": "bio-kickoff-slides",
+          "start": 416,
+          "end": 714,
+          "quote": "BIO argued that an increase in advanced biologic products could place pressure on the FDA's biologics center unless the agency provided extra review capacity and appropriate expertise.\n\nBIO linked the use of new development approaches to more frequent early contact between reviewers and companies."
+        },
+        {
+          "documentId": "capacity-evaluation",
+          "start": 624,
+          "end": 674,
+          "quote": "the forecasting scope is direct submission review."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Before agreeing to a capacity adjustment, ask FDA for a hiring schedule by center and specialty, with quarterly targets for filled posts and a date to revisit funding if hiring slips. FY2021 offers a precedent for factoring achievable hiring into the adjustment, and the interim assessment found uneven use and measurement of hiring tools.",
+      "anchors": [
+        {
+          "documentId": "fy21-fee-notice",
+          "start": 1013,
+          "end": 1220,
+          "quote": "After considering existing resources and achievable hiring, FDA included 13 positions at its drug evaluation center and 29 at its biologics evaluation center in a combined capacity adjustment of $12,563,794."
+        },
+        {
+          "documentId": "interim-hiring-assessment",
+          "start": 436,
+          "end": 584,
+          "quote": "Use and measurement of those tools were uneven across the two main review centers, which limits how confidently the improvements can be generalized."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 18974.31580000001,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 14133,
+  "sourceIds": [
+    "fy21-fee-notice",
+    "five-year-plan",
+    "phrma-public-comment",
+    "prior-commitments",
+    "pdufa-fy19-actuals",
+    "bio-kickoff-slides",
+    "public-citizen-kickoff",
+    "interim-hiring-assessment",
+    "capacity-implementation-plan",
+    "capacity-evaluation"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 27974,
+    "cached_input_tokens": 6016,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 641,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

@@ -1,0 +1,192 @@
+{
+  "caseKey": "osage",
+  "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+  "profileId": "long_context_default",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "51977156b0828e6ebb20a817dc150447d754d19a63e9d2cf45bb995249af17b5",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "For oil, the Council wants a chance to verify tank quantities before release. Ask BIA and purchasers to walk through one pickup and agree who confirms receipt and when loading can proceed. [minerals-council-proposal]\n\nThe Council wants advance notice and twice-yearly gas meter checks per well. GBC says some purchasers control meter access. Ask a purchaser who can witness the checks and who can supply calibration records. [minerals-council-proposal, gbc-comment]\n\nThe February draft uses the higher of two adjusted oil prices, subject to payment conditions. GBC questions access to benchmark data. Ask BIA to identify the triggering conditions and run one sale using the benchmark and gravity scale an operator can obtain. [february-discussion-draft, gbc-comment]\n\nAsk BIA and a gas purchaser to reproduce one draft valuation from source records and show which alternative applies when a comparable index is unavailable. [february-discussion-draft]\n\nThe Council wants monthly electronic submissions. GBC flags unreliable internet. Ask BIA to test a sample upload and agree what counts as timely receipt during an outage. [minerals-council-proposal, gbc-comment]\n\nThe draft moves the deadline to the end of the following month. Ask BIA to confirm the filing date for a holiday month and whether lessees still certify a report for zero production. [february-discussion-draft, cfr-2012-part226]\n\nWalk through a missed buyer payment. Who alerts the lessee, and which records let BIA reconcile the purchaser's volume statement with the royalty due? [cfr-2012-part226]\n\nAsk BIA how quarterly copies under the draft would cover oil delivery and tank records available within 30 days of written request under the settlement. [february-discussion-draft, settlement-section-nine]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "For oil, the Council wants a chance to verify tank quantities before release. Ask BIA and purchasers to walk through one pickup and agree who confirms receipt and when loading can proceed.",
+      "anchors": [
+        {
+          "documentId": "minerals-council-proposal",
+          "start": 778,
+          "end": 928,
+          "quote": "lessees notify the Superintendent before telling purchasers that oil could be removed, creating an opportunity to check tank quantities independently."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "The Council wants advance notice and twice-yearly gas meter checks per well. GBC says some purchasers control meter access. Ask a purchaser who can witness the checks and who can supply calibration records.",
+      "anchors": [
+        {
+          "documentId": "minerals-council-proposal",
+          "start": 946,
+          "end": 1067,
+          "quote": "advance notice of gas meter inspection, calibration and adjustment and a minimum frequency of twice a year for each well."
+        },
+        {
+          "documentId": "gbc-comment",
+          "start": 718,
+          "end": 790,
+          "quote": "some gas purchasers provide enclosed meters accessible to the purchaser."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "The February draft uses the higher of two adjusted oil prices, subject to payment conditions. GBC questions access to benchmark data. Ask BIA to identify the triggering conditions and run one sale using the benchmark and gravity scale an operator can obtain.",
+      "anchors": [
+        {
+          "documentId": "february-discussion-draft",
+          "start": 131,
+          "end": 297,
+          "quote": "Subject to specified payment conditions, it would value oil at the greater of a gravity-adjusted monthly market benchmark and a gravity-adjusted actual selling price."
+        },
+        {
+          "documentId": "gbc-comment",
+          "start": 230,
+          "end": 286,
+          "quote": "a producer cannot obtain the relevant price information."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Ask BIA and a gas purchaser to reproduce one draft valuation from source records and show which alternative applies when a comparable index is unavailable.",
+      "anchors": [
+        {
+          "documentId": "february-discussion-draft",
+          "start": 474,
+          "end": 635,
+          "quote": "including a calculation using well volume, heating value and a published index. It gives the Superintendent a role if no comparable published index is available."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:5",
+      "text": "The Council wants monthly electronic submissions. GBC flags unreliable internet. Ask BIA to test a sample upload and agree what counts as timely receipt during an outage.",
+      "anchors": [
+        {
+          "documentId": "minerals-council-proposal",
+          "start": 594,
+          "end": 688,
+          "quote": "lessees send detailed statements and individual oil-delivery records electronically each month"
+        },
+        {
+          "documentId": "gbc-comment",
+          "start": 522,
+          "end": 626,
+          "quote": "mandatory online filing would add work under local conditions where internet access could be unreliable."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:6",
+      "text": "The draft moves the deadline to the end of the following month. Ask BIA to confirm the filing date for a holiday month and whether lessees still certify a report for zero production.",
+      "anchors": [
+        {
+          "documentId": "february-discussion-draft",
+          "start": 692,
+          "end": 797,
+          "quote": "the end of the following month, with a business-day rule when the deadline falls on a weekend or holiday."
+        },
+        {
+          "documentId": "cfr-2012-part226",
+          "start": 296,
+          "end": 399,
+          "quote": "the lessee had to provide certified operations reports even when the lease had not produced that month."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:7",
+      "text": "Walk through a missed buyer payment. Who alerts the lessee, and which records let BIA reconcile the purchaser's volume statement with the royalty due?",
+      "anchors": [
+        {
+          "documentId": "cfr-2012-part226",
+          "start": 470,
+          "end": 617,
+          "quote": "the lessee retained responsibility if the buyer did not pay. It also required purchasers to supply a monthly volume statement to the Superintendent"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:8",
+      "text": "Ask BIA how quarterly copies under the draft would cover oil delivery and tank records available within 30 days of written request under the settlement.",
+      "anchors": [
+        {
+          "documentId": "february-discussion-draft",
+          "start": 1033,
+          "end": 1083,
+          "quote": "copies to the Minerals Council at least quarterly."
+        },
+        {
+          "documentId": "settlement-section-nine",
+          "start": 176,
+          "end": 290,
+          "quote": "upon written request, to supply records left by purchasers for individual deliveries and tank data within 30 days."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 23523.0182,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 13704,
+  "sourceIds": [
+    "minerals-council-proposal",
+    "gbc-comment",
+    "committee-establishment",
+    "settlement-section-nine",
+    "operating-procedures",
+    "onrr-verification",
+    "graham-glenn-letters",
+    "cattlemens-position",
+    "february-discussion-draft",
+    "cfr-2012-part226"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 27911,
+    "cached_input_tokens": 6016,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 845,
+    "reasoning_output_tokens": 17
+  },
+  "attempts": 2
+}

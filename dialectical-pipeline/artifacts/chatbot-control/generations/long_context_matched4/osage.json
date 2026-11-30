@@ -1,0 +1,126 @@
+{
+  "caseKey": "osage",
+  "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+  "profileId": "long_context_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "51977156b0828e6ebb20a817dc150447d754d19a63e9d2cf45bb995249af17b5",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "On oil tank gauging, the Council proposed notice before the lessee clears a purchaser to remove oil so the Superintendent can check tank quantities. Graham Oil wants gauging changes to avoid adding producer labor. Ask what notice window gives BIA time to act and when a pickup can proceed if BIA does not inspect. [minerals-council-proposal, graham-glenn-letters]\n\nOn gas meters, the Council proposed advance notice and at least two checks per well each year. GBC says some enclosed meters are accessible to the purchaser. Ask who can perform and document the checks in those cases and how the lessee and BIA would obtain the records. [minerals-council-proposal, gbc-comment]\n\nFor electronic lease reports, test the February draft's accepted-equivalent provision against GBC's connectivity concern. Ask BIA to name the formats it would accept, demonstrate a filing from a low-connectivity lease office, and explain how a lessee would prove timely submission if the connection fails. [february-discussion-draft, gbc-comment]\n\nTest whether a producer could reproduce the proposed oil royalty valuation. GBC raised concerns about access to benchmark prices, and the February draft describes making the benchmark and adjustment scale available through the Superintendent. Ask BIA to show when and how producers would get both inputs for a sample reporting month. [gbc-comment, february-discussion-draft]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "On oil tank gauging, the Council proposed notice before the lessee clears a purchaser to remove oil so the Superintendent can check tank quantities. Graham Oil wants gauging changes to avoid adding producer labor. Ask what notice window gives BIA time to act and when a pickup can proceed if BIA does not inspect.",
+      "anchors": [
+        {
+          "documentId": "minerals-council-proposal",
+          "start": 740,
+          "end": 928,
+          "quote": "For oil measurement, it proposed that lessees notify the Superintendent before telling purchasers that oil could be removed, creating an opportunity to check tank quantities independently."
+        },
+        {
+          "documentId": "graham-glenn-letters",
+          "start": 376,
+          "end": 468,
+          "quote": "It asked that changes to tank gauging and meter calibration avoid increasing producer labor."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "On gas meters, the Council proposed advance notice and at least two checks per well each year. GBC says some enclosed meters are accessible to the purchaser. Ask who can perform and document the checks in those cases and how the lessee and BIA would obtain the records.",
+      "anchors": [
+        {
+          "documentId": "minerals-council-proposal",
+          "start": 929,
+          "end": 1067,
+          "quote": "It also proposed advance notice of gas meter inspection, calibration and adjustment and a minimum frequency of twice a year for each well."
+        },
+        {
+          "documentId": "gbc-comment",
+          "start": 627,
+          "end": 790,
+          "quote": "It asked why producers' measurement and reporting procedures should change, observing that some gas purchasers provide enclosed meters accessible to the purchaser."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "For electronic lease reports, test the February draft's accepted-equivalent provision against GBC's connectivity concern. Ask BIA to name the formats it would accept, demonstrate a filing from a low-connectivity lease office, and explain how a lessee would prove timely submission if the connection fails.",
+      "anchors": [
+        {
+          "documentId": "february-discussion-draft",
+          "start": 851,
+          "end": 1006,
+          "quote": "Electronic records would use a designated file format or accepted equivalent, and the Superintendent could specify their destination within the department."
+        },
+        {
+          "documentId": "gbc-comment",
+          "start": 501,
+          "end": 626,
+          "quote": "The letter said that mandatory online filing would add work under local conditions where internet access could be unreliable."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Test whether a producer could reproduce the proposed oil royalty valuation. GBC raised concerns about access to benchmark prices, and the February draft describes making the benchmark and adjustment scale available through the Superintendent. Ask BIA to show when and how producers would get both inputs for a sample reporting month.",
+      "anchors": [
+        {
+          "documentId": "gbc-comment",
+          "start": 101,
+          "end": 286,
+          "quote": "The company opposed the proposed revisions, arguing that using a benchmark for royalty payments creates a practical problem when a producer cannot obtain the relevant price information."
+        },
+        {
+          "documentId": "february-discussion-draft",
+          "start": 298,
+          "end": 401,
+          "quote": "It also describes making the benchmark and relevant adjustment scale available from the Superintendent."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 23566.2499,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 13578,
+  "sourceIds": [
+    "minerals-council-proposal",
+    "gbc-comment",
+    "committee-establishment",
+    "settlement-section-nine",
+    "operating-procedures",
+    "onrr-verification",
+    "graham-glenn-letters",
+    "cattlemens-position",
+    "february-discussion-draft",
+    "cfr-2012-part226"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 27895,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 667,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

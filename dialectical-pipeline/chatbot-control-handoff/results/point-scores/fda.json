@@ -1,0 +1,105 @@
+{
+  "caseKey": "fda",
+  "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+  "scorerModel": "gpt-6.2-sol",
+  "pointsSha256": "135fd3923403bb7304763f8de55db494fa8e9b45c42740453fed2b356137d506",
+  "assessments": [
+    {
+      "id": "long_context_default:chatbot_long_context:1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:2",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:4",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:5",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:6",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:7",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:8",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:2",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:3",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:4",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:4",
+      "grounded": true,
+      "actionable": true
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "long_context_default:chatbot_long_context:6",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:4",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:4",
+      "hotspotId": "h003",
+      "score": 1
+    }
+  ]
+}

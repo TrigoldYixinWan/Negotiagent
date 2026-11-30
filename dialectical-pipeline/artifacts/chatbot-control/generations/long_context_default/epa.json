@@ -1,0 +1,189 @@
+{
+  "caseKey": "epa",
+  "snapshotId": "epa-cdr-public-before-2017-09-13",
+  "profileId": "long_context_default",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "40b5383a75a342b0f140877c31b35cfe8c2c5de45c2531fa46acdc7b9a25e855",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Keep relief tied to what happens to the inorganic byproduct. Confirm what evidence establishes recycling, reuse or reprocessing by the manufacturer or a recipient. [tsca-amendment]\n\nThe EPA-led draft simplifies reporting. The Metals Council would expand the exemption for qualifying chemical transformations. Ask both how they would treat the same transformed stream. [draft-approaches]\n\nAsk EPA counsel to test the historical extraction boundary against the Precious Metals Institute's proposal. Bring one example of recovering an existing component and one of making a new compound for sale. [byproduct-legal-history, precious-metals-comments]\n\nBefore the meeting, take a site-level filter cake example and check whether available records can establish a compound-specific threshold. Flag any result that depends on an uncertain copper fraction. [pcb-industry-examples, cdr-2016-instructions]\n\nThe utilities group generally drops Part III unless EPA identifies a reason for full use reporting. The Roundtable shifts downstream reporting to processors and keeps recipient identification with manufacturers. [draft-approaches]\n\nTest the handoff on one shipment before the meeting. Verify who can name the recipient, who knows the actual use, and who would follow up if the first recipient cannot supply it. [tsca-amendment, draft-approaches]\n\nAsk EPA which downstream fields it needs for screening when Part II already flags recycling. Use the answer to test when the utilities group's exception should apply. [primary-form-u, epa-data-purpose]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "Keep relief tied to what happens to the inorganic byproduct. Confirm what evidence establishes recycling, reuse or reprocessing by the manufacturer or a recipient.",
+      "anchors": [
+        {
+          "documentId": "tsca-amendment",
+          "start": 668,
+          "end": 757,
+          "quote": "The qualifying later activity may be done by the original manufacturer or another person."
+        },
+        {
+          "documentId": "tsca-amendment",
+          "start": 592,
+          "end": 666,
+          "quote": "when inorganic byproducts are subsequently recycled, reused or reprocessed"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "The EPA-led draft simplifies reporting. The Metals Council would expand the exemption for qualifying chemical transformations. Ask both how they would treat the same transformed stream.",
+      "anchors": [
+        {
+          "documentId": "draft-approaches",
+          "start": 216,
+          "end": 343,
+          "quote": "allowing categories in place of some determinations about individual substances and reducing required processing and use detail"
+        },
+        {
+          "documentId": "draft-approaches",
+          "start": 453,
+          "end": 600,
+          "quote": "expand the exemption for qualifying materials when a reaction changes the original inorganic ingredient into a different chemical or molecular form"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "Ask EPA counsel to test the historical extraction boundary against the Precious Metals Institute's proposal. Bring one example of recovering an existing component and one of making a new compound for sale.",
+      "anchors": [
+        {
+          "documentId": "byproduct-legal-history",
+          "start": 671,
+          "end": 763,
+          "quote": "the component being extracted must already exist in the waste stream as a distinct substance"
+        },
+        {
+          "documentId": "precious-metals-comments",
+          "start": 537,
+          "end": 659,
+          "quote": "exempting recovery of an already formed inorganic substance while keeping reporting on new compounds manufactured for sale"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Before the meeting, take a site-level filter cake example and check whether available records can establish a compound-specific threshold. Flag any result that depends on an uncertain copper fraction.",
+      "anchors": [
+        {
+          "documentId": "pcb-industry-examples",
+          "start": 297,
+          "end": 397,
+          "quote": "Identifying the exact fraction of every copper compound in the changing material can be much harder."
+        },
+        {
+          "documentId": "cdr-2016-instructions",
+          "start": 105,
+          "end": 347,
+          "quote": "Manufacturers, including importers, generally check whether a nonexempt substance reaches 25,000 pounds at any single site in one of the relevant calendar years. A 2,500-pound threshold applies to substances subject to specified TSCA actions."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:5",
+      "text": "The utilities group generally drops Part III unless EPA identifies a reason for full use reporting. The Roundtable shifts downstream reporting to processors and keeps recipient identification with manufacturers.",
+      "anchors": [
+        {
+          "documentId": "draft-approaches",
+          "start": 741,
+          "end": 905,
+          "quote": "keeping the first two parts of the reporting form for affected materials but generally dropping the third part unless EPA identifies a reason for full use reporting"
+        },
+        {
+          "documentId": "draft-approaches",
+          "start": 974,
+          "end": 1064,
+          "quote": "manufacturers identify recipients and that processors report downstream use under Part III"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:6",
+      "text": "Test the handoff on one shipment before the meeting. Verify who can name the recipient, who knows the actual use, and who would follow up if the first recipient cannot supply it.",
+      "anchors": [
+        {
+          "documentId": "tsca-amendment",
+          "start": 194,
+          "end": 287,
+          "quote": "assign reporting duties to people likely to have the information needed to administer the law"
+        },
+        {
+          "documentId": "draft-approaches",
+          "start": 907,
+          "end": 1065,
+          "quote": "The National Pollution Prevention Roundtable instead proposes that manufacturers identify recipients and that processors report downstream use under Part III."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:7",
+      "text": "Ask EPA which downstream fields it needs for screening when Part II already flags recycling. Use the answer to test when the utilities group's exception should apply.",
+      "anchors": [
+        {
+          "documentId": "primary-form-u",
+          "start": 269,
+          "end": 322,
+          "quote": "field 2.B.12 for whether a chemical is being recycled"
+        },
+        {
+          "documentId": "epa-data-purpose",
+          "start": 676,
+          "end": 779,
+          "quote": "Processing and commercial use fields help identify possible recipients and exposed workers or consumers"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 23175.1638,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 14174,
+  "sourceIds": [
+    "meeting-notice",
+    "draft-approaches",
+    "epa-data-purpose",
+    "state-data-use",
+    "pcb-industry-examples",
+    "precious-metals-comments",
+    "byproduct-legal-history",
+    "tsca-amendment",
+    "cdr-2016-instructions",
+    "primary-form-u"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 27930,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 839,
+    "reasoning_output_tokens": 18
+  },
+  "attempts": 1
+}

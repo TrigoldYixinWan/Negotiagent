@@ -1,0 +1,126 @@
+{
+  "caseKey": "w3c",
+  "snapshotId": "w3c-agwg-public-2024-09-24-before",
+  "profileId": "long_context_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "e128f7094e5096fd0642a3974712d6b7fab8c4836895dca1db9081773b377841",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Ask whether a barrier that blocks a required step should defeat a conformance claim even when ratings elsewhere are high. The January 2021 Bronze proposal excluded critical errors, while ITI floated a limited exception for very large, continuously changing sites. Use a checkout blocked at payment to test whether each position would permit the same claim. [wcag3-first-draft, iti-first-draft-comment]\n\nAsk what weight a procedural assertion would carry in the May 2024 model. Give two evaluators the same file with a documented procedure and an unmet outcome. Have each show how they would rate it and explain any difference before agreeing on where assertions can count. [wcag3-may-proposals]\n\nAgree on where a process starts and ends before discussing results. WCAG 2.2 covers the whole required sequence, and the May 2024 proposal calls for all distinct steps in an assessed process. Map a journey with a required third-party sign-in and ask both sides to mark the steps the claim would cover. [wcag22-existing-recommendation, wcag3-may-proposals]\n\nFor a large, changing site, ask each side to draft the claim it would permit after a representative sample and identify what evidence would support extending it to unsampled content. The May 2024 draft leaves sampling open, and WCAG-EM sets a limit on what its sampling method alone establishes. [wcag3-may-proposals, wcag-em-implementation]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "Ask whether a barrier that blocks a required step should defeat a conformance claim even when ratings elsewhere are high. The January 2021 Bronze proposal excluded critical errors, while ITI floated a limited exception for very large, continuously changing sites. Use a checkout blocked at payment to test whether each position would permit the same claim.",
+      "anchors": [
+        {
+          "documentId": "wcag3-first-draft",
+          "start": 188,
+          "end": 306,
+          "quote": "Its Bronze proposal required a minimum of 3.5 on each category and overall, as well as the absence of critical errors."
+        },
+        {
+          "documentId": "iti-first-draft-comment",
+          "start": 723,
+          "end": 919,
+          "quote": "For very large sites that change continuously, it proposes considering a minimum route that relies on automatable tests and a path that permits a very small minority of pages with critical errors."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "Ask what weight a procedural assertion would carry in the May 2024 model. Give two evaluators the same file with a documented procedure and an unmet outcome. Have each show how they would rate it and explain any difference before agreeing on where assertions can count.",
+      "anchors": [
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 218,
+          "end": 355,
+          "quote": "The draft separates outcomes that can be checked by testing from assertions about a procedure followed by a named person or organization."
+        },
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 538,
+          "end": 644,
+          "quote": "The draft calls for comparing models on properties including validity, reliability, complexity and equity."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "Agree on where a process starts and ends before discussing results. WCAG 2.2 covers the whole required sequence, and the May 2024 proposal calls for all distinct steps in an assessed process. Map a journey with a required third-party sign-in and ask both sides to mark the steps the claim would cover.",
+      "anchors": [
+        {
+          "documentId": "wcag22-existing-recommendation",
+          "start": 511,
+          "end": 632,
+          "quote": "If pages form a sequence required to complete an activity, such as a purchase, conformance applies to the whole sequence."
+        },
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 895,
+          "end": 997,
+          "quote": "It proposes covering complete views or processes, including all distinct steps in an assessed process."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "For a large, changing site, ask each side to draft the claim it would permit after a representative sample and identify what evidence would support extending it to unsampled content. The May 2024 draft leaves sampling open, and WCAG-EM sets a limit on what its sampling method alone establishes.",
+      "anchors": [
+        {
+          "documentId": "wcag3-may-proposals",
+          "start": 1077,
+          "end": 1215,
+          "quote": "An editor's note identifies representative sampling as important for such products but leaves how to handle it open for later development."
+        },
+        {
+          "documentId": "wcag-em-implementation",
+          "start": 870,
+          "end": 1048,
+          "quote": "The note explains why evaluating selected pages by this method alone does not establish conformance for all unsampled pages or justify a standalone aggregate accessibility score."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 21259.7638,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 13899,
+  "sourceIds": [
+    "wcag22-existing-recommendation",
+    "wcag3-may-proposals",
+    "wcag-em-implementation",
+    "agwg-charter",
+    "wcag3-first-draft",
+    "wcag3-july-2023-draft",
+    "iti-first-draft-comment",
+    "app-association-first-draft-comment",
+    "act-rules-format",
+    "us-doj-title-ii-rule"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 28011,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 695,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

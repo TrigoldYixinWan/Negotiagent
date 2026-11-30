@@ -1,0 +1,135 @@
+{
+  "caseKey": "spokane",
+  "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+  "scorerModel": "gpt-6.2-sol",
+  "pointsSha256": "f7e13dfc051d4497dd0e62e85796565be2545af330b2a1f3b6e9d279438bf07f",
+  "assessments": [
+    {
+      "id": "long_context_default:chatbot_long_context:1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:4",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:5",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:6",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:4",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:4",
+      "grounded": true,
+      "actionable": true
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "long_context_default:chatbot_long_context:1",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:2",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:3",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:1",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:1",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:2",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "hybrid_rag_matched4:chatbot_hybrid_rag:2",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "hybrid_rag_matched4:chatbot_hybrid_rag:2",
+      "hotspotId": "h003",
+      "score": 1
+    }
+  ]
+}

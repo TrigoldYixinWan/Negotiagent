@@ -1,0 +1,3734 @@
+{
+  "split": "train",
+  "evaluationRuns": 0,
+  "rawMacro": {
+    "allGraph": {
+      "recall": 0.4777777777777778,
+      "weightedRecall": 0.4639983837334314,
+      "precision": 0.1198801679154402,
+      "f1": 0.17944227264364251
+    },
+    "allNodes": {
+      "recall": 0.4777777777777778,
+      "weightedRecall": 0.4639983837334314,
+      "precision": 0.1317154863428501,
+      "f1": 0.19304808956126548
+    },
+    "resolvedGraph": {
+      "recall": 0.38055555555555554,
+      "weightedRecall": 0.3686155666673882,
+      "precision": 0.1390807715632215,
+      "f1": 0.18227588018197752
+    },
+    "legacyL2sRescored": {
+      "recall": 0.041666666666666664,
+      "weightedRecall": 0.01799539652646997,
+      "precision": 0.11428571428571428,
+      "f1": 0.030024509803921563
+    }
+  },
+  "targets": {
+    "minWeightedRecall": 0.0464,
+    "minPlainRecall": 0.0478,
+    "minF1OverAllGraph": 0.1974,
+    "minF1OverAllNodes": 0.2124
+  },
+  "graphBuildDiagnostics": [
+    {
+      "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+      "oldPassages": 93,
+      "newPassages": 93,
+      "oldResolved": 50,
+      "newResolved": 62,
+      "oldPairs": 39,
+      "newPairs": 269,
+      "candidateBudget": {
+        "maxPlannedPairs": 300,
+        "plannedPairs": 269,
+        "localPairs": 156,
+        "neighborPairs": 186,
+        "crossDocumentPairs": 44
+      }
+    },
+    {
+      "snapshotId": "epa-cdr-public-before-2017-09-13",
+      "oldPassages": 100,
+      "newPassages": 100,
+      "oldResolved": 62,
+      "newResolved": 76,
+      "oldPairs": 49,
+      "newPairs": 300,
+      "candidateBudget": {
+        "maxPlannedPairs": 300,
+        "plannedPairs": 300,
+        "localPairs": 170,
+        "neighborPairs": 200,
+        "crossDocumentPairs": 47
+      }
+    },
+    {
+      "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+      "oldPassages": 116,
+      "newPassages": 109,
+      "oldResolved": 89,
+      "newResolved": 91,
+      "oldPairs": 73,
+      "newPairs": 300,
+      "candidateBudget": {
+        "maxPlannedPairs": 300,
+        "plannedPairs": 300,
+        "localPairs": 188,
+        "neighborPairs": 218,
+        "crossDocumentPairs": 83
+      }
+    }
+  ],
+  "arms": {
+    "raw_retrieval": {
+      "label": "Arm 1: Raw Passage Retrieval",
+      "prepareOptions": {
+        "candidateMode": "raw_retrieval"
+      },
+      "useLinguisticAmbiguity": true,
+      "inSampleWeights": [
+        0.15797959495769248,
+        1.0835998995103446,
+        0.7088745862840414,
+        0.3154002355936577,
+        -0.4,
+        -0.2002825652416027,
+        -0.3077552390874206,
+        0,
+        0.7,
+        0.1,
+        0,
+        0.1,
+        -0.15797959495769248,
+        -0.025184800616122955,
+        0.18199712010036792
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 103,
+        "meanReachableAdmitted": 16
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1579.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.6667,
+            "f1": 0.191,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1639,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 2,
+              "briefBytes": 1590,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:cfr-2012-part226:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.75,
+              "f1": 0.11464968152866248,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.10650887573964501,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1564,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p8:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1579.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.6667,
+            "f1": 0.191,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1639,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 2,
+              "briefBytes": 1590,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:cfr-2012-part226:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.75,
+              "f1": 0.11464968152866248,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.10650887573964501,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1564,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p8:0",
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:draft-approaches:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1579.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.6667,
+            "f1": 0.191,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1639,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 2,
+              "briefBytes": 1590,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:cfr-2012-part226:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.75,
+              "f1": 0.11464968152866248,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.10650887573964501,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1564,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p8:0",
+                "card:prop:draft-approaches:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1579.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.6667,
+            "f1": 0.191,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1639,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 2,
+              "briefBytes": 1590,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:cfr-2012-part226:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.75,
+              "f1": 0.11464968152866248,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.10650887573964501,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1564,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p8:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "boundedOracle": {
+        "macro": {
+          "cards": 4,
+          "sources": 2.67,
+          "briefBytes": 1683.7,
+          "plainRecall": 0.1889,
+          "weightedRecall": 0.2065,
+          "precision": 1,
+          "f1": 0.3303,
+          "cardF1": 0.3303,
+          "allPointsF1": 0.2771,
+          "faithfulness": 0.625
+        },
+        "cases": [
+          {
+            "name": "Osage",
+            "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1745,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:onrr-verification:p1:0",
+              "card:prop:cfr-2012-part226:p6:0",
+              "card:prop:cfr-2012-part226:p7:0",
+              "card:prop:gbc-comment:p2:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 60,
+            "plainRecall": 0.06666666666666667,
+            "weightedRecall": 0.0827586206896552,
+            "precision": 1,
+            "f1": 0.1528662420382166,
+            "cardPrecision": 1,
+            "cardF1": 0.1528662420382166,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.14201183431952666,
+            "faithfulness": 0.75,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "EPA",
+            "snapshotId": "epa-cdr-public-before-2017-09-13",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1542,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:cdr-2016-instructions:p3:0",
+              "card:prop:primary-form-u:p2:0",
+              "card:prop:primary-form-u:p7:0",
+              "card:prop:primary-form-u:p10:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 24,
+            "plainRecall": 0.16666666666666666,
+            "weightedRecall": 0.20338983050847456,
+            "precision": 1,
+            "f1": 0.3380281690140845,
+            "cardPrecision": 1,
+            "cardF1": 0.3380281690140845,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.2891566265060241,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "Port St. Lucie",
+            "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1764,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:city-fope-approval-docket:p4:0",
+              "card:prop:fope-contract-change-summary:p4:0",
+              "card:prop:fope-contract-change-summary:p8:0",
+              "card:prop:predecessor-agreement:p8:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 12,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.3333333333333332,
+            "precision": 1,
+            "f1": 0.49999999999999983,
+            "cardPrecision": 1,
+            "cardF1": 0.49999999999999983,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.39999999999999986,
+            "faithfulness": 0.625,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "graph_only_legacy": {
+      "label": "Arm 2a: Graph Only (Legacy Regex Drop)",
+      "prepareOptions": {
+        "candidateMode": "graph_only"
+      },
+      "useLinguisticAmbiguity": false,
+      "inSampleWeights": [
+        0.14651755616273882,
+        1.0314935253246558,
+        0.6004707472169877,
+        0.3356338769759666,
+        -0.4,
+        -0.2942317579158625,
+        -0.36252210155505554,
+        -0.05918056985478608,
+        0.7462278973473159,
+        0.16462138022671144,
+        -0.05538956860808473,
+        0.22479198723927932,
+        -0.08597153647805274,
+        0.009348777977694431,
+        0.17001394229993338
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 65.7,
+        "meanReachableAdmitted": 63.7
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 2000.7,
+            "plainRecall": 0.1361,
+            "weightedRecall": 0.1454,
+            "precision": 0.5952,
+            "f1": 0.2291,
+            "cardF1": 0.2305,
+            "allPointsF1": 0.1914,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2430,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 60,
+              "plainRecall": 0.03333333333333333,
+              "weightedRecall": 0.0413793103448276,
+              "precision": 0.2857142857142857,
+              "f1": 0.07228915662650603,
+              "cardPrecision": 0.5,
+              "cardF1": 0.0764331210191083,
+              "allPointsPrecision": 0.2,
+              "allPointsF1": 0.06857142857142859,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.4
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1635,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:fope-contract-change-summary:p4:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 12,
+              "plainRecall": 0.25,
+              "weightedRecall": 0.2592592592592592,
+              "precision": 0.75,
+              "f1": 0.38532110091743116,
+              "cardPrecision": 0.75,
+              "cardF1": 0.38532110091743116,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.3065693430656934,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1899.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:cfr-2012-part226:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1542,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:predecessor-agreement:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1899.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1542,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:predecessor-agreement:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1899.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1542,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:predecessor-agreement:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "boundedOracle": {
+        "macro": {
+          "cards": 4,
+          "sources": 3,
+          "briefBytes": 1949.3,
+          "plainRecall": 0.1889,
+          "weightedRecall": 0.2065,
+          "precision": 0.8571,
+          "f1": 0.3176,
+          "cardF1": 0.3303,
+          "allPointsF1": 0.2706,
+          "faithfulness": 0.775
+        },
+        "cases": [
+          {
+            "name": "Osage",
+            "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1606,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:minerals-council-proposal:p2:0",
+              "card:prop:minerals-council-proposal:p4:0",
+              "card:prop:cfr-2012-part226:p6:0",
+              "card:prop:cfr-2012-part226:p7:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 60,
+            "plainRecall": 0.06666666666666667,
+            "weightedRecall": 0.0827586206896552,
+            "precision": 1,
+            "f1": 0.1528662420382166,
+            "cardPrecision": 1,
+            "cardF1": 0.1528662420382166,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.14201183431952666,
+            "faithfulness": 1,
+            "actionableSpecificity": 0.25
+          },
+          {
+            "name": "EPA",
+            "snapshotId": "epa-cdr-public-before-2017-09-13",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2478,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:cdr-2016-instructions:p7:0",
+              "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb",
+              "card:prop:draft-approaches:p7:0",
+              "card:prop:pcb-industry-examples:p3:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 24,
+            "plainRecall": 0.16666666666666666,
+            "weightedRecall": 0.20338983050847456,
+            "precision": 0.5714285714285714,
+            "f1": 0.3,
+            "cardPrecision": 1,
+            "cardF1": 0.3380281690140845,
+            "allPointsPrecision": 0.4,
+            "allPointsF1": 0.2696629213483146,
+            "faithfulness": 0.7,
+            "actionableSpecificity": 0.2
+          },
+          {
+            "name": "Port St. Lucie",
+            "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1764,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:city-fope-approval-docket:p4:0",
+              "card:prop:fope-contract-change-summary:p4:0",
+              "card:prop:fope-contract-change-summary:p8:0",
+              "card:prop:predecessor-agreement:p8:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 12,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.3333333333333332,
+            "precision": 1,
+            "f1": 0.49999999999999983,
+            "cardPrecision": 1,
+            "cardF1": 0.49999999999999983,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.39999999999999986,
+            "faithfulness": 0.625,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "graph_only_linguistic": {
+      "label": "Arm 2b: Graph Only (Linguistic Ambiguity Fix)",
+      "prepareOptions": {
+        "candidateMode": "graph_only"
+      },
+      "useLinguisticAmbiguity": true,
+      "inSampleWeights": [
+        0.21601992563608113,
+        0.9853242215863419,
+        0.5310805508902431,
+        0.35231380081850966,
+        -0.4,
+        -0.3541094611723147,
+        -0.4405647416190656,
+        -0.08295519229357189,
+        0.6522735394281131,
+        0.09090183001361715,
+        -0.07819995178754975,
+        0.11210385642886897,
+        -0.1357256408908573,
+        -0.031189444724494985,
+        0.1626099308762168
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 76,
+        "meanReachableAdmitted": 71.3
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1941.3,
+            "plainRecall": 0.1417,
+            "weightedRecall": 0.1523,
+            "precision": 0.6429,
+            "f1": 0.2411,
+            "cardF1": 0.2432,
+            "allPointsF1": 0.2029,
+            "faithfulness": 0.525
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1661,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p4:0",
+                "card:prop:predecessor-agreement:p11:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 12,
+              "plainRecall": 0.25,
+              "weightedRecall": 0.2592592592592592,
+              "precision": 0.75,
+              "f1": 0.38532110091743116,
+              "cardPrecision": 0.75,
+              "cardF1": 0.38532110091743116,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.3065693430656934,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1941.3,
+            "plainRecall": 0.1417,
+            "weightedRecall": 0.1523,
+            "precision": 0.6429,
+            "f1": 0.2411,
+            "cardF1": 0.2432,
+            "allPointsF1": 0.2029,
+            "faithfulness": 0.525
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1661,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p4:0",
+                "card:prop:predecessor-agreement:p11:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 12,
+              "plainRecall": 0.25,
+              "weightedRecall": 0.2592592592592592,
+              "precision": 0.75,
+              "f1": 0.38532110091743116,
+              "cardPrecision": 0.75,
+              "cardF1": 0.38532110091743116,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.3065693430656934,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1941.3,
+            "plainRecall": 0.1417,
+            "weightedRecall": 0.1523,
+            "precision": 0.6429,
+            "f1": 0.2411,
+            "cardF1": 0.2432,
+            "allPointsF1": 0.2029,
+            "faithfulness": 0.525
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1661,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p4:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:predecessor-agreement:p11:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 12,
+              "plainRecall": 0.25,
+              "weightedRecall": 0.2592592592592592,
+              "precision": 0.75,
+              "f1": 0.38532110091743116,
+              "cardPrecision": 0.75,
+              "cardF1": 0.38532110091743116,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.3065693430656934,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1941.3,
+            "plainRecall": 0.1417,
+            "weightedRecall": 0.1523,
+            "precision": 0.6429,
+            "f1": 0.2411,
+            "cardF1": 0.2432,
+            "allPointsF1": 0.2029,
+            "faithfulness": 0.525
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1661,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:fope-contract-change-summary:p4:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:predecessor-agreement:p11:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 12,
+              "plainRecall": 0.25,
+              "weightedRecall": 0.2592592592592592,
+              "precision": 0.75,
+              "f1": 0.38532110091743116,
+              "cardPrecision": 0.75,
+              "cardF1": 0.38532110091743116,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.3065693430656934,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "boundedOracle": {
+        "macro": {
+          "cards": 4,
+          "sources": 2.33,
+          "briefBytes": 1597.3,
+          "plainRecall": 0.1889,
+          "weightedRecall": 0.1941,
+          "precision": 1,
+          "f1": 0.316,
+          "cardF1": 0.316,
+          "allPointsF1": 0.2678,
+          "faithfulness": 0.7083
+        },
+        "cases": [
+          {
+            "name": "Osage",
+            "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1606,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:minerals-council-proposal:p2:0",
+              "card:prop:minerals-council-proposal:p4:0",
+              "card:prop:cfr-2012-part226:p6:0",
+              "card:prop:cfr-2012-part226:p7:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 60,
+            "plainRecall": 0.06666666666666667,
+            "weightedRecall": 0.0827586206896552,
+            "precision": 1,
+            "f1": 0.1528662420382166,
+            "cardPrecision": 1,
+            "cardF1": 0.1528662420382166,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.14201183431952666,
+            "faithfulness": 1,
+            "actionableSpecificity": 0.25
+          },
+          {
+            "name": "EPA",
+            "snapshotId": "epa-cdr-public-before-2017-09-13",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1530,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:cdr-2016-instructions:p3:0",
+              "card:prop:cdr-2016-instructions:p9:0",
+              "card:prop:cdr-2016-instructions:p7:0",
+              "card:prop:pcb-industry-examples:p3:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 24,
+            "plainRecall": 0.16666666666666666,
+            "weightedRecall": 0.20338983050847456,
+            "precision": 1,
+            "f1": 0.3380281690140845,
+            "cardPrecision": 1,
+            "cardF1": 0.3380281690140845,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.2891566265060241,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "Port St. Lucie",
+            "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1656,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:city-fope-approval-docket:p4:0",
+              "card:prop:fope-contract-change-summary:p5:0",
+              "card:prop:fope-contract-change-summary:p8:0",
+              "card:prop:florida-dues-deduction:p9:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 12,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.2962962962962962,
+            "precision": 1,
+            "f1": 0.457142857142857,
+            "cardPrecision": 1,
+            "cardF1": 0.457142857142857,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.3720930232558139,
+            "faithfulness": 0.625,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "graph_plus_raw": {
+      "label": "Arm 3: Graph + Raw Hybrid",
+      "prepareOptions": {
+        "candidateMode": "graph_plus_raw"
+      },
+      "useLinguisticAmbiguity": true,
+      "inSampleWeights": [
+        0.22346587558637288,
+        0.7429447791325863,
+        0.48294614587096385,
+        0.34825003881868627,
+        -0.4,
+        -0.32108534023008156,
+        -0.3764375809507091,
+        -0.06525043292404566,
+        0.5243670481792183,
+        -0.02390625517198704,
+        -0.09963468738163425,
+        0.15798156479837042,
+        -0.16326823862507597,
+        -0.06378979634842842,
+        0.15813384047851167
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 120,
+        "meanReachableAdmitted": 118.7
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 1793.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1834,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 2,
+              "briefBytes": 1699,
+              "expansions": 2,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:draft-approaches:p8:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 1793.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.33,
+            "briefBytes": 1808,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1209,
+            "precision": 0.5595,
+            "f1": 0.1968,
+            "cardF1": 0.1989,
+            "allPointsF1": 0.1686,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1621,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:draft-approaches:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.15254237288135591,
+              "precision": 0.75,
+              "f1": 0.2535211267605633,
+              "cardPrecision": 0.75,
+              "cardF1": 0.2535211267605633,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.21686746987951802,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "boundedOracle": {
+        "macro": {
+          "cards": 4,
+          "sources": 2.67,
+          "briefBytes": 1893.3,
+          "plainRecall": 0.1889,
+          "weightedRecall": 0.1941,
+          "precision": 0.8571,
+          "f1": 0.3033,
+          "cardF1": 0.316,
+          "allPointsF1": 0.2613,
+          "faithfulness": 0.775
+        },
+        "cases": [
+          {
+            "name": "Osage",
+            "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1606,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:minerals-council-proposal:p2:0",
+              "card:prop:minerals-council-proposal:p4:0",
+              "card:prop:cfr-2012-part226:p6:0",
+              "card:prop:cfr-2012-part226:p7:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 60,
+            "plainRecall": 0.06666666666666667,
+            "weightedRecall": 0.0827586206896552,
+            "precision": 1,
+            "f1": 0.1528662420382166,
+            "cardPrecision": 1,
+            "cardF1": 0.1528662420382166,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.14201183431952666,
+            "faithfulness": 1,
+            "actionableSpecificity": 0.25
+          },
+          {
+            "name": "EPA",
+            "snapshotId": "epa-cdr-public-before-2017-09-13",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2383,
+            "expansions": null,
+            "bundleIds": [
+              "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb",
+              "card:prop:primary-form-u:p2:0",
+              "card:prop:primary-form-u:p7:0",
+              "card:prop:primary-form-u:p11:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 24,
+            "plainRecall": 0.16666666666666666,
+            "weightedRecall": 0.20338983050847456,
+            "precision": 0.5714285714285714,
+            "f1": 0.3,
+            "cardPrecision": 1,
+            "cardF1": 0.3380281690140845,
+            "allPointsPrecision": 0.4,
+            "allPointsF1": 0.2696629213483146,
+            "faithfulness": 0.7,
+            "actionableSpecificity": 0.2
+          },
+          {
+            "name": "Port St. Lucie",
+            "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1691,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:city-fope-approval-docket:p4:0",
+              "card:prop:fope-contract-change-summary:p5:0",
+              "card:prop:fope-contract-change-summary:p8:0",
+              "card:prop:florida-dues-deduction:p5:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 12,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.2962962962962962,
+            "precision": 1,
+            "f1": 0.457142857142857,
+            "cardPrecision": 1,
+            "cardF1": 0.457142857142857,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.3720930232558139,
+            "faithfulness": 0.625,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    }
+  },
+  "ablations": {
+    "no_ambiguous": {
+      "label": "Ablation: Exclude Remaining Ambiguous Nodes",
+      "prepareOptions": {
+        "candidateMode": "graph_plus_raw",
+        "includeAmbiguous": false
+      },
+      "useLinguisticAmbiguity": true,
+      "inSampleWeights": [
+        0.18472529170913546,
+        0.8411645751170533,
+        0.4614468626131992,
+        0.40068411039971835,
+        -0.4,
+        -0.3400571508096123,
+        -0.3910549369456393,
+        -0.03133139584607538,
+        0.5288584066731479,
+        0.07578505323960073,
+        -0.0507418876011025,
+        0.10036380307292526,
+        -0.15790875316031,
+        -0.05641151806540249,
+        0.16466770839119207
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 93.3,
+        "meanReachableAdmitted": 91.3
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1810.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1209,
+            "precision": 0.5595,
+            "f1": 0.1968,
+            "cardF1": 0.1989,
+            "allPointsF1": 0.1686,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1621,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.15254237288135591,
+              "precision": 0.75,
+              "f1": 0.2535211267605633,
+              "cardPrecision": 0.75,
+              "cardF1": 0.2535211267605633,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.21686746987951802,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.33,
+            "briefBytes": 1774,
+            "plainRecall": 0.1083,
+            "weightedRecall": 0.114,
+            "precision": 0.5119,
+            "f1": 0.1848,
+            "cardF1": 0.1862,
+            "allPointsF1": 0.1572,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2117,
+              "expansions": 2,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:february-discussion-draft:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 60,
+              "plainRecall": 0.03333333333333333,
+              "weightedRecall": 0.0413793103448276,
+              "precision": 0.2857142857142857,
+              "f1": 0.07228915662650603,
+              "cardPrecision": 0.5,
+              "cardF1": 0.0764331210191083,
+              "allPointsPrecision": 0.2,
+              "allPointsF1": 0.06857142857142859,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1621,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.15254237288135591,
+              "precision": 0.75,
+              "f1": 0.2535211267605633,
+              "cardPrecision": 0.75,
+              "cardF1": 0.2535211267605633,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.21686746987951802,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1810.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1209,
+            "precision": 0.5595,
+            "f1": 0.1968,
+            "cardF1": 0.1989,
+            "allPointsF1": 0.1686,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1621,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.15254237288135591,
+              "precision": 0.75,
+              "f1": 0.2535211267605633,
+              "cardPrecision": 0.75,
+              "cardF1": 0.2535211267605633,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.21686746987951802,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.33,
+            "briefBytes": 1774,
+            "plainRecall": 0.1083,
+            "weightedRecall": 0.114,
+            "precision": 0.5119,
+            "f1": 0.1848,
+            "cardF1": 0.1862,
+            "allPointsF1": 0.1572,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2117,
+              "expansions": 2,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:february-discussion-draft:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 60,
+              "plainRecall": 0.03333333333333333,
+              "weightedRecall": 0.0413793103448276,
+              "precision": 0.2857142857142857,
+              "f1": 0.07228915662650603,
+              "cardPrecision": 0.5,
+              "cardF1": 0.0764331210191083,
+              "allPointsPrecision": 0.2,
+              "allPointsF1": 0.06857142857142859,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1621,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.15254237288135591,
+              "precision": 0.75,
+              "f1": 0.2535211267605633,
+              "cardPrecision": 0.75,
+              "cardF1": 0.2535211267605633,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.21686746987951802,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      }
+    },
+    "no_edge_standalones": {
+      "label": "Ablation: Drop Standalone Cards for Edge Endpoints",
+      "prepareOptions": {
+        "candidateMode": "graph_plus_raw",
+        "keepEdgeEndpointStandalones": false
+      },
+      "useLinguisticAmbiguity": true,
+      "inSampleWeights": [
+        0.19912608584287292,
+        0.8112093140378319,
+        0.5461920104965514,
+        0.5157473431091932,
+        -0.4066602288454938,
+        -0.3643300072212118,
+        -0.49041549767850967,
+        -0.09855209057763063,
+        0.6664224020286978,
+        0.0585699922902729,
+        -0.12763606409692768,
+        0.3145005224312814,
+        -0.1025181628267644,
+        -0.002090045270402464,
+        0.15939560930215224
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 101.7,
+        "meanReachableAdmitted": 100.3
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 1901.7,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1542,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:predecessor-agreement:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1899.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1542,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:predecessor-agreement:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1899.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:draft-approaches:p7:0",
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1542,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:predecessor-agreement:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1899.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2219,
+              "expansions": 1,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1937,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                "card:prop:draft-approaches:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:byproduct-legal-history:p9:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.375,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1542,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:city-fope-approval-docket:p4:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:predecessor-agreement:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.625,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      }
+    },
+    "no_relation_labels": {
+      "label": "Ablation: Fixed Evidence, Relation Labels OFF",
+      "prepareOptions": {
+        "candidateMode": "graph_plus_raw",
+        "useRelationLabels": false
+      },
+      "useLinguisticAmbiguity": true,
+      "inSampleWeights": [
+        0.18276743438951137,
+        0.9485480621606392,
+        0.6906795500675388,
+        0.4207956430347716,
+        -0.4033723086622539,
+        -0.3025255726411964,
+        -0.3509530433922186,
+        -0.09261834984600026,
+        0.6100145723691957,
+        0.06766913935198722,
+        -0.11579878093282331,
+        0.22451556894171,
+        -0.09387827761390044,
+        0.007497921617332617,
+        0.1750607440207955
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 120,
+        "meanReachableAdmitted": 118.7
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1613.3,
+            "plainRecall": 0.1194,
+            "weightedRecall": 0.1222,
+            "precision": 0.75,
+            "f1": 0.2037,
+            "cardF1": 0.2037,
+            "allPointsF1": 0.1757,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1686,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 4,
+              "referenceHotspots": 60,
+              "plainRecall": 0.06666666666666667,
+              "weightedRecall": 0.0827586206896552,
+              "precision": 1,
+              "f1": 0.1528662420382166,
+              "cardPrecision": 1,
+              "cardF1": 0.1528662420382166,
+              "allPointsPrecision": 0.5,
+              "allPointsF1": 0.14201183431952666,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1613.3,
+            "plainRecall": 0.1194,
+            "weightedRecall": 0.1222,
+            "precision": 0.75,
+            "f1": 0.2037,
+            "cardF1": 0.2037,
+            "allPointsF1": 0.1757,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1686,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 4,
+              "referenceHotspots": 60,
+              "plainRecall": 0.06666666666666667,
+              "weightedRecall": 0.0827586206896552,
+              "precision": 1,
+              "f1": 0.1528662420382166,
+              "cardPrecision": 1,
+              "cardF1": 0.1528662420382166,
+              "allPointsPrecision": 0.5,
+              "allPointsF1": 0.14201183431952666,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1613.3,
+            "plainRecall": 0.1194,
+            "weightedRecall": 0.1222,
+            "precision": 0.75,
+            "f1": 0.2037,
+            "cardF1": 0.2037,
+            "allPointsF1": 0.1757,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1686,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 4,
+              "referenceHotspots": 60,
+              "plainRecall": 0.06666666666666667,
+              "weightedRecall": 0.0827586206896552,
+              "precision": 1,
+              "f1": 0.1528662420382166,
+              "cardPrecision": 1,
+              "cardF1": 0.1528662420382166,
+              "allPointsPrecision": 0.5,
+              "allPointsF1": 0.14201183431952666,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 3.67,
+            "briefBytes": 1613.3,
+            "plainRecall": 0.1194,
+            "weightedRecall": 0.1222,
+            "precision": 0.75,
+            "f1": 0.2037,
+            "cardF1": 0.2037,
+            "allPointsF1": 0.1757,
+            "faithfulness": 0.5833
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 1686,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:february-discussion-draft:p2:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:cfr-2012-part226:p7:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 4,
+              "referenceHotspots": 60,
+              "plainRecall": 0.06666666666666667,
+              "weightedRecall": 0.0827586206896552,
+              "precision": 1,
+              "f1": 0.1528662420382166,
+              "cardPrecision": 1,
+              "cardF1": 0.1528662420382166,
+              "allPointsPrecision": 0.5,
+              "allPointsF1": 0.14201183431952666,
+              "faithfulness": 0.75,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-representation-certification:p5:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      }
+    },
+    "no_graph_adjacency": {
+      "label": "Ablation: Fixed Evidence, Graph Adjacency OFF",
+      "prepareOptions": {
+        "candidateMode": "graph_plus_raw",
+        "useGraphAdjacency": false
+      },
+      "useLinguisticAmbiguity": true,
+      "inSampleWeights": [
+        0.16122463803689324,
+        0.7222805137216634,
+        0.6150279798888993,
+        0.2923613133939246,
+        -0.4,
+        -0.34119451196035316,
+        -0.42167477064522596,
+        0,
+        0.7,
+        0.1,
+        0,
+        0.1,
+        -0.16122463803689324,
+        -0.01198407821971724,
+        0.21219291952035738
+      ],
+      "parityStats": {
+        "meanCandidateBundles": 120,
+        "meanReachableAdmitted": 8
+      },
+      "greedy": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 1793.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 1861.3,
+            "plainRecall": 0.1083,
+            "weightedRecall": 0.1084,
+            "precision": 0.5119,
+            "f1": 0.1768,
+            "cardF1": 0.1782,
+            "allPointsF1": 0.1513,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2430,
+              "expansions": 0,
+              "bundleIds": [
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 60,
+              "plainRecall": 0.03333333333333333,
+              "weightedRecall": 0.0413793103448276,
+              "precision": 0.2857142857142857,
+              "f1": 0.07228915662650603,
+              "cardPrecision": 0.5,
+              "cardF1": 0.0764331210191083,
+              "allPointsPrecision": 0.2,
+              "allPointsF1": 0.06857142857142859,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.4
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      },
+      "beam": {
+        "inSample": {
+          "macro": {
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 1793.3,
+            "plainRecall": 0.1139,
+            "weightedRecall": 0.1153,
+            "precision": 0.5595,
+            "f1": 0.1889,
+            "cardF1": 0.191,
+            "allPointsF1": 0.1627,
+            "faithfulness": 0.5667
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2226,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:prop:gbc-comment:p2:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 60,
+              "plainRecall": 0.05,
+              "weightedRecall": 0.062068965517241406,
+              "precision": 0.42857142857142855,
+              "f1": 0.10843373493975908,
+              "cardPrecision": 0.75,
+              "cardF1": 0.11464968152866248,
+              "allPointsPrecision": 0.3,
+              "allPointsF1": 0.10285714285714291,
+              "faithfulness": 0.7,
+              "actionableSpecificity": 0.3
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        },
+        "lofo": {
+          "macro": {
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 1861.3,
+            "plainRecall": 0.1083,
+            "weightedRecall": 0.1084,
+            "precision": 0.5119,
+            "f1": 0.1768,
+            "cardF1": 0.1782,
+            "allPointsF1": 0.1513,
+            "faithfulness": 0.6
+          },
+          "cases": [
+            {
+              "name": "Osage",
+              "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 2430,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:minerals-council-proposal:p4:0",
+                "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+                "card:prop:cfr-2012-part226:p6:0",
+                "card:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 60,
+              "plainRecall": 0.03333333333333333,
+              "weightedRecall": 0.0413793103448276,
+              "precision": 0.2857142857142857,
+              "f1": 0.07228915662650603,
+              "cardPrecision": 0.5,
+              "cardF1": 0.0764331210191083,
+              "allPointsPrecision": 0.2,
+              "allPointsF1": 0.06857142857142859,
+              "faithfulness": 0.8,
+              "actionableSpecificity": 0.4
+            },
+            {
+              "name": "EPA",
+              "snapshotId": "epa-cdr-public-before-2017-09-13",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1570,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:cdr-2016-instructions:p3:0",
+                "card:prop:primary-form-u:p7:0",
+                "card:prop:draft-approaches:p2:0",
+                "card:prop:precious-metals-comments:p5:0"
+              ],
+              "matchedHotspots": 3,
+              "referenceHotspots": 24,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.13559322033898302,
+              "precision": 0.75,
+              "f1": 0.22966507177033488,
+              "cardPrecision": 0.75,
+              "cardF1": 0.22966507177033488,
+              "allPointsPrecision": 0.375,
+              "allPointsF1": 0.19917012448132776,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            },
+            {
+              "name": "Port St. Lucie",
+              "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+              "cards": 4,
+              "sources": 4,
+              "briefBytes": 1584,
+              "expansions": 0,
+              "bundleIds": [
+                "card:prop:florida-bargaining-approval-statute:p10:0",
+                "card:prop:fope-contract-change-summary:p8:0",
+                "card:prop:city-personnel-handbook:p11:0",
+                "card:prop:florida-representation-certification:p5:0"
+              ],
+              "matchedHotspots": 2,
+              "referenceHotspots": 12,
+              "plainRecall": 0.16666666666666666,
+              "weightedRecall": 0.1481481481481481,
+              "precision": 0.5,
+              "f1": 0.2285714285714285,
+              "cardPrecision": 0.5,
+              "cardF1": 0.2285714285714285,
+              "allPointsPrecision": 0.25,
+              "allPointsF1": 0.18604651162790695,
+              "faithfulness": 0.5,
+              "actionableSpecificity": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

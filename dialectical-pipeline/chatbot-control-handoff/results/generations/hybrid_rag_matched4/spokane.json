@@ -1,0 +1,116 @@
+{
+  "caseKey": "spokane",
+  "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+  "profileId": "hybrid_rag_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_hybrid_rag",
+  "sourceDigest": "a0d41bb03702a6268ed90622db05b0109ae12ebf36399aa533d401213ad7e775",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Ask the County to state the notice period in its payroll proposal and work backward from the target go-live date. Request the written notice and confirm when it would be sent, what changes it would describe, and what implementation date it would give. [county-january-proposals]\n\nAsk which timing rules govern the move from semimonthly to biweekly payroll and who has authority to set the transition date. Have the County walk through the last semimonthly pay period and the first biweekly payday, including any longer-than-usual gap between checks. [washington-payperiod-statute, washington-semimonthly-baseline]\n\nAsk for a worked pay example for an affected classification. Have the County identify the rate and effective date under the proposed wage table, show how the payroll calendar affects when that rate first appears on a check, and identify any pay components that may be governed by a local supplement. [prior-coalition-agreement]\n\nAsk whether the County has fiscal authority to pay the proposed rates on the proposed effective date. Request the specific appropriation it relies on and, if further approval is needed, ask who must give it and when. [washington-appropriation-boundary]",
+  "points": [
+    {
+      "id": "chatbot_hybrid_rag:1",
+      "text": "Ask the County to state the notice period in its payroll proposal and work backward from the target go-live date. Request the written notice and confirm when it would be sent, what changes it would describe, and what implementation date it would give.",
+      "anchors": [
+        {
+          "documentId": "county-january-proposals",
+          "start": 670,
+          "end": 795,
+          "quote": "This is a general notice clause, while the employer’s separate payroll proposal provides a transition-specific notice period."
+        },
+        {
+          "documentId": "county-january-proposals",
+          "start": 330,
+          "end": 416,
+          "quote": "The written notice is to give the intended changes and the target implementation date."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:2",
+      "text": "Ask which timing rules govern the move from semimonthly to biweekly payroll and who has authority to set the transition date. Have the County walk through the last semimonthly pay period and the first biweekly payday, including any longer-than-usual gap between checks.",
+      "anchors": [
+        {
+          "documentId": "washington-payperiod-statute",
+          "start": 780,
+          "end": 903,
+          "quote": "This background identifies implementation authority and applicable timing distinctions for the proposed payroll transition."
+        },
+        {
+          "documentId": "washington-semimonthly-baseline",
+          "start": 39,
+          "end": 163,
+          "quote": "Source-grounded brief of the statute establishing the semimonthly alternative referenced by the biweekly transition section."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:3",
+      "text": "Ask for a worked pay example for an affected classification. Have the County identify the rate and effective date under the proposed wage table, show how the payroll calendar affects when that rate first appears on a check, and identify any pay components that may be governed by a local supplement.",
+      "anchors": [
+        {
+          "documentId": "prior-coalition-agreement",
+          "start": 979,
+          "end": 1156,
+          "quote": "These are comparison terms for understanding what a wage table controls, what a payroll period controls, and which pay components may be governed by a separate local supplement."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:4",
+      "text": "Ask whether the County has fiscal authority to pay the proposed rates on the proposed effective date. Request the specific appropriation it relies on and, if further approval is needed, ask who must give it and when.",
+      "anchors": [
+        {
+          "documentId": "washington-appropriation-boundary",
+          "start": 797,
+          "end": 952,
+          "quote": "This statute supports a distinction between County approval of draft wage language and the availability of fiscal authority for the resulting expenditures."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 18310.106799999994,
+  "retrieval": "sparse_fallback",
+  "inputSize": 3603,
+  "sourceIds": [
+    "washington-payperiod-statute:p8",
+    "county-january-proposals:p8",
+    "spokane-labor-market-benchmark:p9",
+    "spokane-labor-market-benchmark:p1",
+    "county-adopted-budget:p1",
+    "prior-coalition-agreement:p10",
+    "county-adopted-budget:p2",
+    "washington-semimonthly-baseline:p2",
+    "county-january-proposals:p4",
+    "prior-coalition-agreement:p1",
+    "county-january-proposals:p11",
+    "washington-appropriation-boundary:p8"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 26240,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 554,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

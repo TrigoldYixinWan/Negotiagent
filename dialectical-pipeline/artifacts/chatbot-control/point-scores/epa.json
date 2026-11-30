@@ -1,0 +1,140 @@
+{
+  "caseKey": "epa",
+  "snapshotId": "epa-cdr-public-before-2017-09-13",
+  "scorerModel": "gpt-6.2-sol",
+  "pointsSha256": "271ce7a41f48a9fa872f5b340cbea4d658076014d29be30103a1a90614f72332",
+  "assessments": [
+    {
+      "id": "long_context_default:chatbot_long_context:1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:2",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:3",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:4",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:5",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:6",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_default:chatbot_long_context:7",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:2",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "long_context_matched4:chatbot_long_context:4",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:1",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:3",
+      "grounded": false,
+      "actionable": true
+    },
+    {
+      "id": "hybrid_rag_matched4:chatbot_hybrid_rag:4",
+      "grounded": true,
+      "actionable": true
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "long_context_default:chatbot_long_context:1",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:3",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_default:chatbot_long_context:4",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:1",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:1",
+      "hotspotId": "h006",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:2",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:2",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "long_context_matched4:chatbot_long_context:3",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "hybrid_rag_matched4:chatbot_hybrid_rag:1",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "hybrid_rag_matched4:chatbot_hybrid_rag:2",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "hybrid_rag_matched4:chatbot_hybrid_rag:3",
+      "hotspotId": "h007",
+      "score": 1
+    }
+  ]
+}

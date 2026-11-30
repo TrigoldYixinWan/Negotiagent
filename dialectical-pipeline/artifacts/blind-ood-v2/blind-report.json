@@ -1,0 +1,1647 @@
+{
+  "split": "critic_validation_unseen",
+  "sealedSplitsUntouched": [
+    "dev (kyoto)",
+    "test (panama, spokane)"
+  ],
+  "builderModel": "gpt-6.2-sol",
+  "scorerModel": "gpt-6.2-sol",
+  "cases": [
+    {
+      "name": "W3C AGWG",
+      "snapshotId": "w3c-agwg-public-2024-09-24-before",
+      "builderModel": "gpt-6.2-sol",
+      "hotspotsCount": 36
+    },
+    {
+      "name": "FDA PDUFA7",
+      "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+      "builderModel": "gpt-6.2-sol",
+      "hotspotsCount": 3
+    }
+  ],
+  "graphBuildDiagnostics": [
+    {
+      "snapshotId": "w3c-agwg-public-2024-09-24-before",
+      "builderModel": "gpt-6.2-sol",
+      "buildState": "complete",
+      "failedCalls": 0,
+      "invalidJudgments": 0,
+      "passages": 103,
+      "propositions": 103,
+      "edges": 75,
+      "legacyResolved": 47,
+      "v2Resolved": 75,
+      "legacyPairs": 34,
+      "v2Pairs": 300,
+      "v2CandidateBudget": {
+        "maxPlannedPairs": 300,
+        "plannedPairs": 300,
+        "localPairs": 176,
+        "neighborPairs": 206,
+        "crossDocumentPairs": 51
+      }
+    },
+    {
+      "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+      "builderModel": "gpt-6.2-sol",
+      "buildState": "complete",
+      "failedCalls": 0,
+      "invalidJudgments": 0,
+      "passages": 97,
+      "propositions": 97,
+      "edges": 83,
+      "legacyResolved": 52,
+      "v2Resolved": 69,
+      "legacyPairs": 43,
+      "v2Pairs": 291,
+      "v2CandidateBudget": {
+        "maxPlannedPairs": 300,
+        "plannedPairs": 291,
+        "localPairs": 164,
+        "neighborPairs": 194,
+        "crossDocumentPairs": 45
+      }
+    }
+  ],
+  "filterStats": [
+    {
+      "name": "W3C AGWG",
+      "snapshotId": "w3c-agwg-public-2024-09-24-before",
+      "rawPropositions": 103,
+      "rawEdges": 75,
+      "droppedByGenericStubOrHeader": 12,
+      "droppedByEditorialDisclaimerRe": 0,
+      "droppedByNearDuplicate022": 5,
+      "keptAfterPurify022": 86
+    },
+    {
+      "name": "FDA PDUFA7",
+      "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+      "rawPropositions": 97,
+      "rawEdges": 83,
+      "droppedByGenericStubOrHeader": 6,
+      "droppedByEditorialDisclaimerRe": 0,
+      "droppedByNearDuplicate022": 1,
+      "keptAfterPurify022": 90
+    }
+  ],
+  "stage1RawGraphSweep": [
+    {
+      "id": "allGraph",
+      "label": "Raw full graph (all nodes + all edges)",
+      "totalUnits": 358,
+      "plainRecall": 0.6667,
+      "weightedRecall": 0.6999,
+      "precision": 0.073,
+      "f1": 0.1236,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 178,
+          "matched": 24,
+          "hotspots": 36,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.6854,
+          "precision": 0.1348,
+          "f1": 0.2253
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 180,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.0111,
+          "f1": 0.0219
+        }
+      ]
+    },
+    {
+      "id": "allNodes",
+      "label": "All nodes (drop edges)",
+      "totalUnits": 200,
+      "plainRecall": 0.625,
+      "weightedRecall": 0.6662,
+      "precision": 0.1123,
+      "f1": 0.1734,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 103,
+          "matched": 21,
+          "hotspots": 36,
+          "plainRecall": 0.5833,
+          "weightedRecall": 0.618,
+          "precision": 0.2039,
+          "f1": 0.3066
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 97,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.0206,
+          "f1": 0.0401
+        }
+      ]
+    },
+    {
+      "id": "noStubs_genericOnly",
+      "label": "Generic stub/verbless filter ONLY (no editorialDisclaimerRe)",
+      "totalUnits": 182,
+      "plainRecall": 0.625,
+      "weightedRecall": 0.6662,
+      "precision": 0.1264,
+      "f1": 0.1893,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 91,
+          "matched": 21,
+          "hotspots": 36,
+          "plainRecall": 0.5833,
+          "weightedRecall": 0.618,
+          "precision": 0.2308,
+          "f1": 0.336
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 91,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.022,
+          "f1": 0.0426
+        }
+      ]
+    },
+    {
+      "id": "noStubsDisclaimers",
+      "label": "isSubstantiveProposition (generic stubs + editorialDisclaimerRe)",
+      "totalUnits": 182,
+      "plainRecall": 0.625,
+      "weightedRecall": 0.6662,
+      "precision": 0.1264,
+      "f1": 0.1893,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 91,
+          "matched": 21,
+          "hotspots": 36,
+          "plainRecall": 0.5833,
+          "weightedRecall": 0.618,
+          "precision": 0.2308,
+          "f1": 0.336
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 91,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.022,
+          "f1": 0.0426
+        }
+      ]
+    },
+    {
+      "id": "purify_0.28",
+      "label": "Substantive + near-duplicate dedup (<0.28)",
+      "totalUnits": 180,
+      "plainRecall": 0.625,
+      "weightedRecall": 0.6662,
+      "precision": 0.1278,
+      "f1": 0.191,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 90,
+          "matched": 21,
+          "hotspots": 36,
+          "plainRecall": 0.5833,
+          "weightedRecall": 0.618,
+          "precision": 0.2333,
+          "f1": 0.3388
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 90,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.0222,
+          "f1": 0.0431
+        }
+      ]
+    },
+    {
+      "id": "purify_0.22_pareto_knee",
+      "label": "Frozen Train-3 Pareto Knee: Substantive + dedup (<0.22)",
+      "totalUnits": 176,
+      "plainRecall": 0.625,
+      "weightedRecall": 0.6662,
+      "precision": 0.1332,
+      "f1": 0.1966,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 86,
+          "matched": 21,
+          "hotspots": 36,
+          "plainRecall": 0.5833,
+          "weightedRecall": 0.618,
+          "precision": 0.2442,
+          "f1": 0.3501
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 90,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.0222,
+          "f1": 0.0431
+        }
+      ]
+    },
+    {
+      "id": "purify_0.18_overpruned",
+      "label": "Tighter dedup (<0.18)",
+      "totalUnits": 162,
+      "plainRecall": 0.625,
+      "weightedRecall": 0.6662,
+      "precision": 0.1449,
+      "f1": 0.2092,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 79,
+          "matched": 21,
+          "hotspots": 36,
+          "plainRecall": 0.5833,
+          "weightedRecall": 0.618,
+          "precision": 0.2658,
+          "f1": 0.3717
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 83,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.0241,
+          "f1": 0.0466
+        }
+      ]
+    }
+  ],
+  "stage2Arms": {
+    "raw_retrieval": {
+      "label": "Arm 1: Raw Passage Retrieval (Purified)",
+      "parityStats": {
+        "meanCandidateBundles": 88,
+        "meanReachableAdmitted": 16
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 3.5,
+          "briefBytes": 2086,
+          "plainRecall": 0.1944,
+          "weightedRecall": 0.1653,
+          "precision": 0.375,
+          "f1": 0.1746,
+          "cardF1": 0.1746,
+          "allPointsF1": 0.1251,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2050,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:wcag3-first-draft:p10:0",
+              "card:prop:iti-first-draft-comment:p1:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 36,
+            "plainRecall": 0.05555555555555555,
+            "weightedRecall": 0.04494382022471908,
+            "precision": 0.5,
+            "f1": 0.08247422680412367,
+            "cardPrecision": 0.5,
+            "cardF1": 0.08247422680412367,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.07619047619047616,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 3.5,
+          "briefBytes": 2086,
+          "plainRecall": 0.1944,
+          "weightedRecall": 0.1653,
+          "precision": 0.375,
+          "f1": 0.1746,
+          "cardF1": 0.1746,
+          "allPointsF1": 0.1251,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2050,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:wcag3-first-draft:p10:0",
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:iti-first-draft-comment:p1:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 36,
+            "plainRecall": 0.05555555555555555,
+            "weightedRecall": 0.04494382022471908,
+            "precision": 0.5,
+            "f1": 0.08247422680412367,
+            "cardPrecision": 0.5,
+            "cardF1": 0.08247422680412367,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.07619047619047616,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "boundedOracle": {
+        "macro": {
+          "cards": 3,
+          "sources": 2.5,
+          "briefBytes": 1556,
+          "plainRecall": 0.3889,
+          "weightedRecall": 0.4133,
+          "precision": 1,
+          "f1": 0.5177,
+          "cardF1": 0.5177,
+          "allPointsF1": 0.3859,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2123,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:wcag22-existing-recommendation:p6:0",
+              "card:prop:wcag3-may-proposals:p1:0",
+              "card:prop:us-doj-title-ii-rule:p1:0",
+              "card:prop:iti-first-draft-comment:p3:0"
+            ],
+            "matchedHotspots": 4,
+            "referenceHotspots": 36,
+            "plainRecall": 0.1111111111111111,
+            "weightedRecall": 0.1123595505617977,
+            "precision": 1,
+            "f1": 0.20202020202020193,
+            "cardPrecision": 1,
+            "cardF1": 0.20202020202020193,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.18348623853211002,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 2,
+            "sources": 1,
+            "briefBytes": 989,
+            "expansions": null,
+            "bundleIds": [
+              "card:prop:prior-commitments:p3:0",
+              "card:prop:prior-commitments:p4:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 1,
+            "f1": 0.8333333333333333,
+            "cardPrecision": 1,
+            "cardF1": 0.8333333333333333,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.588235294117647,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "graph_only_legacy": {
+      "label": "Arm 2a: Graph Only (Legacy Regex + Bare Support)",
+      "parityStats": {
+        "meanCandidateBundles": 37,
+        "meanReachableAdmitted": 33
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2333.5,
+          "plainRecall": 0.3611,
+          "weightedRecall": 0.3852,
+          "precision": 0.5,
+          "f1": 0.3446,
+          "cardF1": 0.3446,
+          "allPointsF1": 0.2311,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2252,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:edge:a9ac8c4b5e4ba62181eeb71a477751a48dd0aab65a8200aaa8bc0cc64b661c87",
+              "card:prop:us-doj-title-ii-rule:p8:0",
+              "card:prop:agwg-charter:p8:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 36,
+            "plainRecall": 0.05555555555555555,
+            "weightedRecall": 0.05617977528089885,
+            "precision": 0.5,
+            "f1": 0.10101010101010097,
+            "cardPrecision": 0.5,
+            "cardF1": 0.10101010101010097,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.09174311926605501,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0.125
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2415,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:5d86b97647730a2f16c3640538bd09022251ba9b3b037bd81687a9d2109c535b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+              "card:prop:fy21-fee-notice:p4:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 0.5,
+            "cardF1": 0.588235294117647,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.37037037037037035,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2333.5,
+          "plainRecall": 0.3611,
+          "weightedRecall": 0.3852,
+          "precision": 0.5,
+          "f1": 0.3446,
+          "cardF1": 0.3446,
+          "allPointsF1": 0.2311,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2252,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:a9ac8c4b5e4ba62181eeb71a477751a48dd0aab65a8200aaa8bc0cc64b661c87",
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:us-doj-title-ii-rule:p8:0",
+              "card:prop:agwg-charter:p8:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 36,
+            "plainRecall": 0.05555555555555555,
+            "weightedRecall": 0.05617977528089885,
+            "precision": 0.5,
+            "f1": 0.10101010101010097,
+            "cardPrecision": 0.5,
+            "cardF1": 0.10101010101010097,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.09174311926605501,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0.125
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2415,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:5d86b97647730a2f16c3640538bd09022251ba9b3b037bd81687a9d2109c535b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+              "card:prop:fy21-fee-notice:p4:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 0.5,
+            "cardF1": 0.588235294117647,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.37037037037037035,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "graph_only_linguistic": {
+      "label": "Arm 2b: Graph Only (v1 Baseline, Linguistic Only)",
+      "parityStats": {
+        "meanCandidateBundles": 68,
+        "meanReachableAdmitted": 68
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2418.5,
+          "plainRecall": 0.1806,
+          "weightedRecall": 0.2255,
+          "precision": 0.25,
+          "f1": 0.1785,
+          "cardF1": 0.1785,
+          "allPointsF1": 0.1158,
+          "faithfulness": 0.4375
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2434,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:edge:a9ac8c4b5e4ba62181eeb71a477751a48dd0aab65a8200aaa8bc0cc64b661c87",
+              "card:edge:cb38ff458db6762359b36187cb0d88546856131094861fb49b387d3ea86acb22",
+              "card:prop:us-doj-title-ii-rule:p8:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 36,
+            "plainRecall": 0.027777777777777776,
+            "weightedRecall": 0.02247191011235954,
+            "precision": 0.25,
+            "f1": 0.041237113402061834,
+            "cardPrecision": 0.25,
+            "cardF1": 0.041237113402061834,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.03809523809523808,
+            "faithfulness": 0.375,
+            "actionableSpecificity": 0.125
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2403,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+              "card:prop:pdufa-fy19-actuals:p10:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2418.5,
+          "plainRecall": 0.1806,
+          "weightedRecall": 0.2255,
+          "precision": 0.25,
+          "f1": 0.1785,
+          "cardF1": 0.1785,
+          "allPointsF1": 0.1158,
+          "faithfulness": 0.4375
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2434,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:a9ac8c4b5e4ba62181eeb71a477751a48dd0aab65a8200aaa8bc0cc64b661c87",
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:edge:cb38ff458db6762359b36187cb0d88546856131094861fb49b387d3ea86acb22",
+              "card:prop:us-doj-title-ii-rule:p8:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 36,
+            "plainRecall": 0.027777777777777776,
+            "weightedRecall": 0.02247191011235954,
+            "precision": 0.25,
+            "f1": 0.041237113402061834,
+            "cardPrecision": 0.25,
+            "cardF1": 0.041237113402061834,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.03809523809523808,
+            "faithfulness": 0.375,
+            "actionableSpecificity": 0.125
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2403,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+              "card:prop:pdufa-fy19-actuals:p10:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "graph_only_purified": {
+      "label": "Arm 2c: Graph Only (Pareto Purified + Non-Support Edges)",
+      "parityStats": {
+        "meanCandidateBundles": 55,
+        "meanReachableAdmitted": 55
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 3,
+          "briefBytes": 2080,
+          "plainRecall": 0.2083,
+          "weightedRecall": 0.2536,
+          "precision": 0.5,
+          "f1": 0.2291,
+          "cardF1": 0.2291,
+          "allPointsF1": 0.1618,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2013,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:iti-first-draft-comment:p1:0",
+              "card:prop:us-doj-title-ii-rule:p2:0"
+            ],
+            "matchedHotspots": 3,
+            "referenceHotspots": 36,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07865168539325838,
+            "precision": 0.75,
+            "f1": 0.14237288135593212,
+            "cardPrecision": 0.75,
+            "cardF1": 0.14237288135593212,
+            "allPointsPrecision": 0.375,
+            "allPointsF1": 0.1300309597523219,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2147,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:capacity-implementation-plan:p1:0",
+              "card:prop:capacity-evaluation:p3:0",
+              "card:prop:capacity-evaluation:p7:0",
+              "card:prop:phrma-public-comment:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 3,
+          "briefBytes": 2080,
+          "plainRecall": 0.2083,
+          "weightedRecall": 0.2536,
+          "precision": 0.5,
+          "f1": 0.2291,
+          "cardF1": 0.2291,
+          "allPointsF1": 0.1618,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2013,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:iti-first-draft-comment:p1:0",
+              "card:prop:us-doj-title-ii-rule:p2:0"
+            ],
+            "matchedHotspots": 3,
+            "referenceHotspots": 36,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07865168539325838,
+            "precision": 0.75,
+            "f1": 0.14237288135593212,
+            "cardPrecision": 0.75,
+            "cardF1": 0.14237288135593212,
+            "allPointsPrecision": 0.375,
+            "allPointsF1": 0.1300309597523219,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2147,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:capacity-implementation-plan:p1:0",
+              "card:prop:capacity-evaluation:p3:0",
+              "card:prop:capacity-evaluation:p7:0",
+              "card:prop:phrma-public-comment:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "boundedOracle": {
+        "macro": {
+          "cards": 2,
+          "sources": 1,
+          "briefBytes": 1957,
+          "plainRecall": 0.4028,
+          "weightedRecall": 0.4302,
+          "precision": 0.5,
+          "f1": 0.4072,
+          "cardF1": 0.5441,
+          "allPointsF1": 0.4047,
+          "faithfulness": 0.9545
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 3,
+            "sources": 1,
+            "briefBytes": 2747,
+            "expansions": null,
+            "bundleIds": [
+              "card:edge:0e932352391004e723429c4fc015fbb336a93fccc46774938d0f5c204f988e2e",
+              "card:edge:467146c74054fb29756e9be3b7f61d735c4ae33fa9b3a462744d3b6e837cd812",
+              "card:prop:wcag22-existing-recommendation:p8:0"
+            ],
+            "matchedHotspots": 5,
+            "referenceHotspots": 36,
+            "plainRecall": 0.1388888888888889,
+            "weightedRecall": 0.14606741573033702,
+            "precision": 0.5,
+            "f1": 0.22608695652173907,
+            "cardPrecision": 1,
+            "cardF1": 0.25490196078431365,
+            "allPointsPrecision": 0.45454545454545453,
+            "allPointsF1": 0.22108843537414957,
+            "faithfulness": 0.9090909090909091,
+            "actionableSpecificity": 0.5454545454545454
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 1,
+            "sources": 1,
+            "briefBytes": 1167,
+            "expansions": null,
+            "bundleIds": [
+              "card:edge:a616ec954d8b22cc2d5a665ccce1b4bef230661b33eb11ff02417de31b76a832"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 1,
+            "cardF1": 0.8333333333333333,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.588235294117647,
+            "faithfulness": 1,
+            "actionableSpecificity": 0.5
+          }
+        ]
+      }
+    },
+    "graph_plus_raw": {
+      "label": "Arm 3: Graph + Raw Hybrid (Pareto Purified)",
+      "parityStats": {
+        "meanCandidateBundles": 143,
+        "meanReachableAdmitted": 143
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2368.5,
+          "plainRecall": 0.2083,
+          "weightedRecall": 0.1878,
+          "precision": 0.3393,
+          "f1": 0.2076,
+          "cardF1": 0.2136,
+          "allPointsF1": 0.1561,
+          "faithfulness": 0.6
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2615,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276",
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:iti-first-draft-comment:p1:0",
+              "card:prop:wcag22-existing-recommendation:p6:0"
+            ],
+            "matchedHotspots": 3,
+            "referenceHotspots": 36,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.08988764044943816,
+            "precision": 0.42857142857142855,
+            "f1": 0.14860681114551078,
+            "cardPrecision": 0.75,
+            "cardF1": 0.1605351170568561,
+            "allPointsPrecision": 0.3,
+            "allPointsF1": 0.13832853025936595,
+            "faithfulness": 0.7,
+            "actionableSpecificity": 0.2
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2368.5,
+          "plainRecall": 0.2083,
+          "weightedRecall": 0.1878,
+          "precision": 0.3393,
+          "f1": 0.2076,
+          "cardF1": 0.2136,
+          "allPointsF1": 0.1561,
+          "faithfulness": 0.6
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2615,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p1:0",
+              "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276",
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:wcag22-existing-recommendation:p6:0"
+            ],
+            "matchedHotspots": 3,
+            "referenceHotspots": 36,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.08988764044943816,
+            "precision": 0.42857142857142855,
+            "f1": 0.14860681114551078,
+            "cardPrecision": 0.75,
+            "cardF1": 0.1605351170568561,
+            "allPointsPrecision": 0.3,
+            "allPointsF1": 0.13832853025936595,
+            "faithfulness": 0.7,
+            "actionableSpecificity": 0.2
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "boundedOracle": {
+        "macro": {
+          "cards": 1.5,
+          "sources": 1.5,
+          "briefBytes": 1751.5,
+          "plainRecall": 0.4028,
+          "weightedRecall": 0.4358,
+          "precision": 0.5,
+          "f1": 0.4138,
+          "cardF1": 0.5526,
+          "allPointsF1": 0.4138,
+          "faithfulness": 1
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 2,
+            "sources": 2,
+            "briefBytes": 2463,
+            "expansions": null,
+            "bundleIds": [
+              "card:edge:0e932352391004e723429c4fc015fbb336a93fccc46774938d0f5c204f988e2e",
+              "card:edge:cfc2381f045c4ded4870fb9c684d0e02164bdf43411a407741c09777fe3fcbdb"
+            ],
+            "matchedHotspots": 5,
+            "referenceHotspots": 36,
+            "plainRecall": 0.1388888888888889,
+            "weightedRecall": 0.15730337078651677,
+            "precision": 0.5,
+            "f1": 0.23931623931623922,
+            "cardPrecision": 1,
+            "cardF1": 0.27184466019417464,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.23931623931623922,
+            "faithfulness": 1,
+            "actionableSpecificity": 0.5
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 1,
+            "sources": 1,
+            "briefBytes": 1040,
+            "expansions": null,
+            "bundleIds": [
+              "card:edge:48e9fda61e3a43612ed353726a7dec69a87011e87b042438ea0eb600a32fa201"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 1,
+            "cardF1": 0.8333333333333333,
+            "allPointsPrecision": 0.5,
+            "allPointsF1": 0.588235294117647,
+            "faithfulness": 1,
+            "actionableSpecificity": 0.5
+          }
+        ]
+      }
+    },
+    "with_bare_support_cards": {
+      "label": "Ablation: Keep Bare Support Cards Enabled",
+      "parityStats": {
+        "meanCandidateBundles": 51,
+        "meanReachableAdmitted": 51
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 3.5,
+          "briefBytes": 2417,
+          "plainRecall": 0.3472,
+          "weightedRecall": 0.3684,
+          "precision": 0.375,
+          "f1": 0.3147,
+          "cardF1": 0.3147,
+          "allPointsF1": 0.2042,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2200,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:edge:a9ac8c4b5e4ba62181eeb71a477751a48dd0aab65a8200aaa8bc0cc64b661c87",
+              "card:prop:us-doj-title-ii-rule:p8:0",
+              "card:prop:app-association-first-draft-comment:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 36,
+            "plainRecall": 0.027777777777777776,
+            "weightedRecall": 0.02247191011235954,
+            "precision": 0.25,
+            "f1": 0.041237113402061834,
+            "cardPrecision": 0.25,
+            "cardF1": 0.041237113402061834,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.03809523809523808,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0.125
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2634,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:72e81f46ce8440599dcb4b47c6179ee270cbd318c6a4dbfda1404c565d715511",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 0.5,
+            "cardF1": 0.588235294117647,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.37037037037037035,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 3.5,
+          "briefBytes": 2417,
+          "plainRecall": 0.3472,
+          "weightedRecall": 0.3684,
+          "precision": 0.375,
+          "f1": 0.3147,
+          "cardF1": 0.3147,
+          "allPointsF1": 0.2042,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2200,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:us-doj-title-ii-rule:p8:0",
+              "card:edge:a9ac8c4b5e4ba62181eeb71a477751a48dd0aab65a8200aaa8bc0cc64b661c87",
+              "card:prop:app-association-first-draft-comment:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 36,
+            "plainRecall": 0.027777777777777776,
+            "weightedRecall": 0.02247191011235954,
+            "precision": 0.25,
+            "f1": 0.041237113402061834,
+            "cardPrecision": 0.25,
+            "cardF1": 0.041237113402061834,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.03809523809523808,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0.125
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2634,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:72e81f46ce8440599dcb4b47c6179ee270cbd318c6a4dbfda1404c565d715511",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 0.5,
+            "cardF1": 0.588235294117647,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.37037037037037035,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "no_relation_labels": {
+      "label": "Ablation: Fixed Evidence, Relation Labels OFF",
+      "parityStats": {
+        "meanCandidateBundles": 143,
+        "meanReachableAdmitted": 143
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 3.5,
+          "briefBytes": 2086,
+          "plainRecall": 0.1944,
+          "weightedRecall": 0.1653,
+          "precision": 0.375,
+          "f1": 0.1746,
+          "cardF1": 0.1746,
+          "allPointsF1": 0.1251,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2050,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:wcag3-first-draft:p10:0",
+              "card:prop:iti-first-draft-comment:p1:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 36,
+            "plainRecall": 0.05555555555555555,
+            "weightedRecall": 0.04494382022471908,
+            "precision": 0.5,
+            "f1": 0.08247422680412367,
+            "cardPrecision": 0.5,
+            "cardF1": 0.08247422680412367,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.07619047619047616,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 3.5,
+          "briefBytes": 2086,
+          "plainRecall": 0.1944,
+          "weightedRecall": 0.1653,
+          "precision": 0.375,
+          "f1": 0.1746,
+          "cardF1": 0.1746,
+          "allPointsF1": 0.1251,
+          "faithfulness": 0.5
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2050,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:iti-first-draft-comment:p3:0",
+              "card:prop:iti-first-draft-comment:p1:0",
+              "card:prop:wcag3-first-draft:p10:0"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 36,
+            "plainRecall": 0.05555555555555555,
+            "weightedRecall": 0.04494382022471908,
+            "precision": 0.5,
+            "f1": 0.08247422680412367,
+            "cardPrecision": 0.5,
+            "cardF1": 0.08247422680412367,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.07619047619047616,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    },
+    "no_graph_adjacency": {
+      "label": "Ablation: Fixed Evidence, Graph Adjacency OFF",
+      "parityStats": {
+        "meanCandidateBundles": 143,
+        "meanReachableAdmitted": 8
+      },
+      "greedy": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2368.5,
+          "plainRecall": 0.2083,
+          "weightedRecall": 0.1878,
+          "precision": 0.3393,
+          "f1": 0.2076,
+          "cardF1": 0.2136,
+          "allPointsF1": 0.1561,
+          "faithfulness": 0.6
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2615,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276",
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:iti-first-draft-comment:p1:0",
+              "card:prop:wcag22-existing-recommendation:p6:0"
+            ],
+            "matchedHotspots": 3,
+            "referenceHotspots": 36,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.08988764044943816,
+            "precision": 0.42857142857142855,
+            "f1": 0.14860681114551078,
+            "cardPrecision": 0.75,
+            "cardF1": 0.1605351170568561,
+            "allPointsPrecision": 0.3,
+            "allPointsF1": 0.13832853025936595,
+            "faithfulness": 0.7,
+            "actionableSpecificity": 0.2
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      },
+      "beam": {
+        "macro": {
+          "cards": 4,
+          "sources": 4,
+          "briefBytes": 2368.5,
+          "plainRecall": 0.2083,
+          "weightedRecall": 0.1878,
+          "precision": 0.3393,
+          "f1": 0.2076,
+          "cardF1": 0.2136,
+          "allPointsF1": 0.1561,
+          "faithfulness": 0.6
+        },
+        "cases": [
+          {
+            "name": "W3C AGWG",
+            "snapshotId": "w3c-agwg-public-2024-09-24-before",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2615,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:iti-first-draft-comment:p1:0",
+              "card:edge:8c3021d01e44bbc852f5d340da3f83d3bab544d459a9bb8c901f0d679cfd6276",
+              "card:prop:wcag-em-implementation:p1:0",
+              "card:prop:wcag22-existing-recommendation:p6:0"
+            ],
+            "matchedHotspots": 3,
+            "referenceHotspots": 36,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.08988764044943816,
+            "precision": 0.42857142857142855,
+            "f1": 0.14860681114551078,
+            "cardPrecision": 0.75,
+            "cardF1": 0.1605351170568561,
+            "allPointsPrecision": 0.3,
+            "allPointsF1": 0.13832853025936595,
+            "faithfulness": 0.7,
+            "actionableSpecificity": 0.2
+          },
+          {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        ]
+      }
+    }
+  }
+}

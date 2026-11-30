@@ -1,0 +1,198 @@
+{
+  "caseKey": "fda",
+  "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+  "profileId": "long_context_default",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "3b98d474a27f1a84bfb2ff96c43cce89cd732194ffcdafa294f46d312df41305",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "PhRMA backs a mix of appropriations and industry fees. Public Citizen wants more discretionary funding. Ask what each side expects appropriations to cover and where it would accept higher fees. [phrma-public-comment, public-citizen-kickoff]\n\nUse FY2021’s roughly 20/80 application-to-program fee split as a baseline. Ask FDA to show the proposed PDUFA VII split and reconcile fee receipts, spending and carryover separately. [fy21-fee-notice, pdufa-fy19-actuals]\n\nBefore counting on additional fees, ask FDA for the margin against each statutory test. [pdufa-fy19-actuals]\n\nAsk FDA to walk through the forecast by submission category, hours per activity, demand absorbed by current staff and the resulting fee adjustment. Request predicted versus actual volumes by category. [capacity-evaluation]\n\nBIO anticipates pressure from advanced biologics and more early sponsor contact. Ask FDA which specialist hours and early meetings its forecast covers and how it budgets for the rest. [bio-kickoff-slides, capacity-evaluation]\n\nAsk each review center how many FY2021 positions it filled and when. Request hiring milestones for any new fee-funded positions. [fy21-fee-notice, interim-hiring-assessment]\n\nAsk FDA where its annual report shows which direct-review units used capacity funds. [prior-commitments]\n\nAsk whether the parties can agree on a benefits-and-harms measure alongside review timeliness, as Public Citizen proposes. [public-citizen-kickoff]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "PhRMA backs a mix of appropriations and industry fees. Public Citizen wants more discretionary funding. Ask what each side expects appropriations to cover and where it would accept higher fees.",
+      "anchors": [
+        {
+          "documentId": "phrma-public-comment",
+          "start": 93,
+          "end": 189,
+          "quote": "PhRMA supported combining congressional appropriations with fees paid by the regulated industry."
+        },
+        {
+          "documentId": "public-citizen-kickoff",
+          "start": 0,
+          "end": 83,
+          "quote": "Public Citizen's Health Research Group advocated more discretionary funding for FDA"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "Use FY2021’s roughly 20/80 application-to-program fee split as a baseline. Ask FDA to show the proposed PDUFA VII split and reconcile fee receipts, spending and carryover separately.",
+      "anchors": [
+        {
+          "documentId": "fy21-fee-notice",
+          "start": 417,
+          "end": 523,
+          "quote": "approximately one fifth of fee revenue from eligible applications and four fifths from annual program fees"
+        },
+        {
+          "documentId": "pdufa-fy19-actuals",
+          "start": 81,
+          "end": 260,
+          "quote": "it collected $1.015 billion net of adjustments, spent $1.017 billion of fee funds on the human drug review process, and carried a $220 million cumulative balance into later years."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "Before counting on additional fees, ask FDA for the margin against each statutory test.",
+      "anchors": [
+        {
+          "documentId": "pdufa-fy19-actuals",
+          "start": 559,
+          "end": 704,
+          "quote": "Overall non-user-fee salaries and expenses appropriations, after the prescribed exclusions, must meet an inflation-adjusted fiscal 1997 baseline."
+        },
+        {
+          "documentId": "pdufa-fy19-actuals",
+          "start": 705,
+          "end": 897,
+          "quote": "Appropriations acts must provide authority for the fee amounts FDA collects. Spending for human drug review from non-fee appropriations must also reach a separately adjusted fiscal 1997 floor."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Ask FDA to walk through the forecast by submission category, hours per activity, demand absorbed by current staff and the resulting fee adjustment. Request predicted versus actual volumes by category.",
+      "anchors": [
+        {
+          "documentId": "capacity-evaluation",
+          "start": 183,
+          "end": 526,
+          "quote": "FDA first estimates submission volume by category, then uses activity-level time reporting to convert expected workload into resource demand. Management next considers what portion of the modeled need can be met within existing resources. Finally, the remaining staffing requirement is converted into a dollar adjustment to target fee revenue."
+        },
+        {
+          "documentId": "capacity-evaluation",
+          "start": 939,
+          "end": 1030,
+          "quote": "The report calls for comparing predicted and actual submission counts as the models mature."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:5",
+      "text": "BIO anticipates pressure from advanced biologics and more early sponsor contact. Ask FDA which specialist hours and early meetings its forecast covers and how it budgets for the rest.",
+      "anchors": [
+        {
+          "documentId": "bio-kickoff-slides",
+          "start": 416,
+          "end": 714,
+          "quote": "BIO argued that an increase in advanced biologic products could place pressure on the FDA's biologics center unless the agency provided extra review capacity and appropriate expertise.\n\nBIO linked the use of new development approaches to more frequent early contact between reviewers and companies."
+        },
+        {
+          "documentId": "capacity-evaluation",
+          "start": 624,
+          "end": 674,
+          "quote": "the forecasting scope is direct submission review."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:6",
+      "text": "Ask each review center how many FY2021 positions it filled and when. Request hiring milestones for any new fee-funded positions.",
+      "anchors": [
+        {
+          "documentId": "fy21-fee-notice",
+          "start": 1073,
+          "end": 1220,
+          "quote": "FDA included 13 positions at its drug evaluation center and 29 at its biologics evaluation center in a combined capacity adjustment of $12,563,794."
+        },
+        {
+          "documentId": "interim-hiring-assessment",
+          "start": 436,
+          "end": 517,
+          "quote": "Use and measurement of those tools were uneven across the two main review centers"
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:7",
+      "text": "Ask FDA where its annual report shows which direct-review units used capacity funds.",
+      "anchors": [
+        {
+          "documentId": "prior-commitments",
+          "start": 410,
+          "end": 578,
+          "quote": "The letter directed the resulting funding to organizational components doing direct review and called for FDA's annual financial report to show the use of that revenue."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:8",
+      "text": "Ask whether the parties can agree on a benefits-and-harms measure alongside review timeliness, as Public Citizen proposes.",
+      "anchors": [
+        {
+          "documentId": "public-citizen-kickoff",
+          "start": 298,
+          "end": 446,
+          "quote": "It called for performance measures about the balance of benefits and harms of approval decisions, alongside established metrics about timely review."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 25532.445600000006,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 14259,
+  "sourceIds": [
+    "fy21-fee-notice",
+    "five-year-plan",
+    "phrma-public-comment",
+    "prior-commitments",
+    "pdufa-fy19-actuals",
+    "bio-kickoff-slides",
+    "public-citizen-kickoff",
+    "interim-hiring-assessment",
+    "capacity-implementation-plan",
+    "capacity-evaluation"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 27988,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 956,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

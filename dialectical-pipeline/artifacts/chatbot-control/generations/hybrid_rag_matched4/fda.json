@@ -1,0 +1,122 @@
+{
+  "caseKey": "fda",
+  "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+  "profileId": "hybrid_rag_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_hybrid_rag",
+  "sourceDigest": "3b98d474a27f1a84bfb2ff96c43cce89cd732194ffcdafa294f46d312df41305",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Ask whether to retain the roughly 20/80 application-to-annual-program fee split described for FY2021. Have FDA and industry compare the annual program fees and total receipts under each proposed split if eligible application volume comes in below forecast. [fy21-fee-notice]\n\nBefore relying on projected fees to fund review capacity, ask FDA to show how each year meets the inflation-adjusted FY1997 appropriations baseline after the prescribed exclusions, and to identify any other statutory conditions on collecting or spending the fees. [pdufa-fy19-actuals, five-year-plan]\n\nAsk FDA to reconcile projected fee receipts with total funding available and show recent collections, spending and carryover separately. Then ask how much carryover, if any, the proposal assumes will support review work in each year. [five-year-plan, pdufa-fy19-actuals]\n\nAsk FDA to show submission forecasts, recorded review hours and resulting staffing needs by category. Test how the staffing request changes if the total number of submissions holds steady but the mix shifts toward categories that take more review time. [capacity-evaluation, bio-kickoff-slides]",
+  "points": [
+    {
+      "id": "chatbot_hybrid_rag:1",
+      "text": "Ask whether to retain the roughly 20/80 application-to-annual-program fee split described for FY2021. Have FDA and industry compare the annual program fees and total receipts under each proposed split if eligible application volume comes in below forecast.",
+      "anchors": [
+        {
+          "documentId": "fy21-fee-notice",
+          "start": 388,
+          "end": 524,
+          "quote": "The financing formula sought approximately one fifth of fee revenue from eligible applications and four fifths from annual program fees."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:2",
+      "text": "Before relying on projected fees to fund review capacity, ask FDA to show how each year meets the inflation-adjusted FY1997 appropriations baseline after the prescribed exclusions, and to identify any other statutory conditions on collecting or spending the fees.",
+      "anchors": [
+        {
+          "documentId": "pdufa-fy19-actuals",
+          "start": 559,
+          "end": 704,
+          "quote": "Overall non-user-fee salaries and expenses appropriations, after the prescribed exclusions, must meet an inflation-adjusted fiscal 1997 baseline."
+        },
+        {
+          "documentId": "five-year-plan",
+          "start": 198,
+          "end": 354,
+          "quote": "User fees support review-related work alongside appropriated funding, and the agency's ability to collect and spend them is subject to statutory conditions."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:3",
+      "text": "Ask FDA to reconcile projected fee receipts with total funding available and show recent collections, spending and carryover separately. Then ask how much carryover, if any, the proposal assumes will support review work in each year.",
+      "anchors": [
+        {
+          "documentId": "five-year-plan",
+          "start": 355,
+          "end": 493,
+          "quote": "Planning therefore distinguishes projected fee receipts from total available funding, and anticipated workload from demonstrated spending."
+        },
+        {
+          "documentId": "pdufa-fy19-actuals",
+          "start": 374,
+          "end": 448,
+          "quote": "Collections, spending and carryover measure separate aspects of financing."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:4",
+      "text": "Ask FDA to show submission forecasts, recorded review hours and resulting staffing needs by category. Test how the staffing request changes if the total number of submissions holds steady but the mix shifts toward categories that take more review time.",
+      "anchors": [
+        {
+          "documentId": "capacity-evaluation",
+          "start": 183,
+          "end": 324,
+          "quote": "FDA first estimates submission volume by category, then uses activity-level time reporting to convert expected workload into resource demand."
+        },
+        {
+          "documentId": "bio-kickoff-slides",
+          "start": 312,
+          "end": 415,
+          "quote": "The resource concern was specific to the nature of future review demand as well as the number of files."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 17962.42450000001,
+  "retrieval": "sparse_fallback",
+  "inputSize": 3695,
+  "sourceIds": [
+    "five-year-plan:p4",
+    "five-year-plan:p7",
+    "fy21-fee-notice:p4",
+    "capacity-evaluation:p3",
+    "pdufa-fy19-actuals:p7",
+    "pdufa-fy19-actuals:p4",
+    "fy21-fee-notice:p1",
+    "five-year-plan:p3",
+    "prior-commitments:p2",
+    "bio-kickoff-slides:p3",
+    "fy21-fee-notice:p6",
+    "prior-commitments:p5"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 26264,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 576,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

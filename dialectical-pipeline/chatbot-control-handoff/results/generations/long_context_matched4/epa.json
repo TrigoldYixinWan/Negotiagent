@@ -1,0 +1,126 @@
+{
+  "caseKey": "epa",
+  "snapshotId": "epa-cdr-public-before-2017-09-13",
+  "profileId": "long_context_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "40b5383a75a342b0f140877c31b35cfe8c2c5de45c2531fa46acdc7b9a25e855",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Settle what qualifies for recycling relief. The EPA-led draft would allow categories for some substance determinations. The Metals Council would expand the exemption where a reaction changes the original ingredient. Ask the committee to test both approaches on the same two cases: recovery of an existing component and recycling that creates a different compound. [draft-approaches]\n\nTest whether category reporting resolves the threshold problem. TTM says it can measure total copper, but identifying how much is in each compound is harder. Ask EPA to walk through a spent etchant example and specify what quantity would count toward the reporting threshold and what evidence would support it. [pcb-industry-examples]\n\nDecide how much downstream detail to retain. The utility group would generally omit Part III unless EPA identifies a reason for full reporting. Ask EPA which fields it needs to identify potential recipients or exposed workers and consumers, and what would trigger a request for full use reporting. [draft-approaches, epa-data-purpose]\n\nTest the Roundtable's proposed handoff before assigning Part III duties. If manufacturers name recipients and processors report uses, ask how EPA would link the reports and who would report what when the first processor sends the material onward and lacks information about its eventual use. [draft-approaches, tsca-amendment]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "Settle what qualifies for recycling relief. The EPA-led draft would allow categories for some substance determinations. The Metals Council would expand the exemption where a reaction changes the original ingredient. Ask the committee to test both approaches on the same two cases: recovery of an existing component and recycling that creates a different compound.",
+      "anchors": [
+        {
+          "documentId": "draft-approaches",
+          "start": 204,
+          "end": 344,
+          "quote": "It proposes allowing categories in place of some determinations about individual substances and reducing required processing and use detail."
+        },
+        {
+          "documentId": "draft-approaches",
+          "start": 402,
+          "end": 601,
+          "quote": "The North American Metals Council's approach would expand the exemption for qualifying materials when a reaction changes the original inorganic ingredient into a different chemical or molecular form."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "Test whether category reporting resolves the threshold problem. TTM says it can measure total copper, but identifying how much is in each compound is harder. Ask EPA to walk through a spent etchant example and specify what quantity would count toward the reporting threshold and what evidence would support it.",
+      "anchors": [
+        {
+          "documentId": "pcb-industry-examples",
+          "start": 143,
+          "end": 296,
+          "quote": "The company described spent etchant and wastewater treatment filter cake. Measuring the aggregate amount of copper is feasible in the company's examples."
+        },
+        {
+          "documentId": "pcb-industry-examples",
+          "start": 297,
+          "end": 502,
+          "quote": "Identifying the exact fraction of every copper compound in the changing material can be much harder. The quantity attributed to an individual compound would affect whether it reaches a reporting threshold."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "Decide how much downstream detail to retain. The utility group would generally omit Part III unless EPA identifies a reason for full reporting. Ask EPA which fields it needs to identify potential recipients or exposed workers and consumers, and what would trigger a request for full use reporting.",
+      "anchors": [
+        {
+          "documentId": "draft-approaches",
+          "start": 691,
+          "end": 906,
+          "quote": "The Utility Solid Waste Activities Group proposes keeping the first two parts of the reporting form for affected materials but generally dropping the third part unless EPA identifies a reason for full use reporting."
+        },
+        {
+          "documentId": "epa-data-purpose",
+          "start": 676,
+          "end": 852,
+          "quote": "Processing and commercial use fields help identify possible recipients and exposed workers or consumers, and distinguish recycling from other stages of a chemical's life cycle."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Test the Roundtable's proposed handoff before assigning Part III duties. If manufacturers name recipients and processors report uses, ask how EPA would link the reports and who would report what when the first processor sends the material onward and lacks information about its eventual use.",
+      "anchors": [
+        {
+          "documentId": "draft-approaches",
+          "start": 907,
+          "end": 1065,
+          "quote": "The National Pollution Prevention Roundtable instead proposes that manufacturers identify recipients and that processors report downstream use under Part III."
+        },
+        {
+          "documentId": "tsca-amendment",
+          "start": 47,
+          "end": 288,
+          "quote": "It directed EPA, where feasible, to avoid unnecessary or duplicative reporting, limit the costs imposed on small manufacturers and processors, and assign reporting duties to people likely to have the information needed to administer the law."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 20104.7019,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 14048,
+  "sourceIds": [
+    "meeting-notice",
+    "draft-approaches",
+    "epa-data-purpose",
+    "state-data-use",
+    "pcb-industry-examples",
+    "precious-metals-comments",
+    "byproduct-legal-history",
+    "tsca-amendment",
+    "cdr-2016-instructions",
+    "primary-form-u"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 27912,
+    "cached_input_tokens": 6016,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 702,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

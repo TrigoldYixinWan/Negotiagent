@@ -1,0 +1,23 @@
+{
+  "chunkCount": 1,
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "Tentative agreement on strategic hiring and retention within annual revenue setting",
+      "quote": "FDA and Industry discussed options for how this could work within the\nexisting annual revenue setting process and reached tentative agreement on the approach.",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "FDA commitment to draft language for the next meeting",
+      "quote": "FDA agreed\nto provide draft commitment language for the next meeting.",
+      "weight": 2
+    },
+    {
+      "id": "h003",
+      "label": "Preparations for increased hiring at the start of PDUFA VII and potential fee impact",
+      "quote": "FDA and Industry addressed a potential approach to hiring at the start of PDUFA VII. FDA answered\nIndustry questions clarifying the preparations to increase hires and the potential impact on fees.",
+      "weight": 2
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "caseKey": "port",
+  "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+  "profileId": "hybrid_rag_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_hybrid_rag",
+  "sourceDigest": "df4fd76a0558b164df9e235e95d3d286afd4cade647add9bf69564b451f963b9",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "Start by confirming who has authority to bargain for which employees. Local 298’s notice gives the organization’s public account of the transition and mentions a consultation plan. Ask for the operative representation decision or recognition record, its effective date, and the unit description. [local-298-employee-notice]\n\nIf the parties disagree about which terms govern during the transition, ask them to identify the provisions of the 2025–2026 agreement they say still apply and name any specific handbook conflict. Section 19 gives conflicting agreement language priority for covered employees. [predecessor-agreement, city-personnel-handbook]\n\nUse the prior FOPE approval as a reference. Human Resources requested Council approval, and the action history records that approval. Before settling terms, ask both sides to identify who may sign a tentative agreement, whether employee ratification is required, what goes to Council, and what makes the agreement effective. The excerpts establish the prior Council step and leave the other steps open. [city-fope-approval-docket]",
+  "points": [
+    {
+      "id": "chatbot_hybrid_rag:1",
+      "text": "Start by confirming who has authority to bargain for which employees. Local 298’s notice gives the organization’s public account of the transition and mentions a consultation plan. Ask for the operative representation decision or recognition record, its effective date, and the unit description.",
+      "anchors": [
+        {
+          "documentId": "local-298-employee-notice",
+          "start": 0,
+          "end": 115,
+          "quote": "Eastern States Joint Board and Amalgamated Local 298 notice to Port St. Lucie civilian employees, December 4, 2025."
+        },
+        {
+          "documentId": "local-298-employee-notice",
+          "start": 749,
+          "end": 874,
+          "quote": "This establishes the organization’s public account of the representation transition and its pre-bargaining consultation plan."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:2",
+      "text": "If the parties disagree about which terms govern during the transition, ask them to identify the provisions of the 2025–2026 agreement they say still apply and name any specific handbook conflict. Section 19 gives conflicting agreement language priority for covered employees.",
+      "anchors": [
+        {
+          "documentId": "predecessor-agreement",
+          "start": 0,
+          "end": 97,
+          "quote": "City of Port St. Lucie and Federation of Public Employees, 2025–2026 general employees agreement."
+        },
+        {
+          "documentId": "city-personnel-handbook",
+          "start": 1039,
+          "end": 1145,
+          "quote": "Section 19 defers to conflicting collective agreement language for employees covered by such an agreement."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:3",
+      "text": "Use the prior FOPE approval as a reference. Human Resources requested Council approval, and the action history records that approval. Before settling terms, ask both sides to identify who may sign a tentative agreement, whether employee ratification is required, what goes to Council, and what makes the agreement effective. The excerpts establish the prior Council step and leave the other steps open.",
+      "anchors": [
+        {
+          "documentId": "city-fope-approval-docket",
+          "start": 187,
+          "end": 312,
+          "quote": "The Human Resources submission asks council to approve a one-year employment agreement for the civilian FOPE bargaining unit."
+        },
+        {
+          "documentId": "city-fope-approval-docket",
+          "start": 1049,
+          "end": 1118,
+          "quote": "The action history independently records the public Council approval."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 16645.483699999997,
+  "retrieval": "sparse_fallback",
+  "inputSize": 3559,
+  "sourceIds": [
+    "predecessor-agreement:p1",
+    "city-personnel-handbook:p10",
+    "city-budget-ordinance:p1",
+    "local-298-employee-notice:p7",
+    "city-personnel-handbook:p1",
+    "city-fope-approval-docket:p1",
+    "fope-contract-change-summary:p1",
+    "fope-contract-change-summary:p7",
+    "local-298-employee-notice:p1",
+    "city-personnel-handbook:p5",
+    "city-fope-approval-docket:p10",
+    "city-fope-approval-docket:p3"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 26273,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 508,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

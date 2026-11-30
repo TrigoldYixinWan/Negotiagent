@@ -1,0 +1,177 @@
+{
+  "caseKey": "port",
+  "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+  "profileId": "long_context_default",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_long_context",
+  "sourceDigest": "df4fd76a0558b164df9e235e95d3d286afd4cade647add9bf69564b451f963b9",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "FOPE held exclusive recognition under the prior agreement. Local 298 now presents itself as the worker-side organization. Ask both sides to identify the current certified agent and produce the commission’s final order, docket number, and effective date before bargaining. [predecessor-agreement, local-298-employee-notice]\n\nCompare the commission’s unit description with Appendix A and the City’s current classification list. Ask which classifications changed and request any City notices or joint unit-clarification filings. [florida-representation-certification, predecessor-agreement]\n\nRequest any written successor bargaining request and proof of delivery by May 15. If neither side made one, ask both sides whether they consider the FOPE-era extension operative and what document supports their position. [predecessor-agreement]\n\nLocal 298 announced employee consultations. Ask which priorities came out of them and which proposals each side has exchanged. Use those proposals to identify actual disagreements. [local-298-employee-notice]\n\nConfirm the City’s designated negotiator, who can sign for each side, and how the City negotiator will consult Council before signing. [florida-bargaining-approval-statute]\n\nThe prior unit vote preceded Council approval. Confirm the successor’s voter eligibility, vote rules, Council agenda date, and approval records. Agree how to reconvene if either side rejects the agreement. [predecessor-agreement, florida-bargaining-approval-statute]\n\nAsk the City for its current costing and funding by fund, and when the chief executive will request any needed appropriations. [florida-bargaining-approval-statute, city-budget-ordinance]",
+  "points": [
+    {
+      "id": "chatbot_long_context:1",
+      "text": "FOPE held exclusive recognition under the prior agreement. Local 298 now presents itself as the worker-side organization. Ask both sides to identify the current certified agent and produce the commission’s final order, docket number, and effective date before bargaining.",
+      "anchors": [
+        {
+          "documentId": "predecessor-agreement",
+          "start": 309,
+          "end": 408,
+          "quote": "Article 1 names FOPE as the exclusive representative of the unit certified by the state commission."
+        },
+        {
+          "documentId": "local-298-employee-notice",
+          "start": 356,
+          "end": 490,
+          "quote": "It presents Local 298 as the worker-side organization and identifies its concerns as benefits, workplace issues, and contract matters."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:2",
+      "text": "Compare the commission’s unit description with Appendix A and the City’s current classification list. Ask which classifications changed and request any City notices or joint unit-clarification filings.",
+      "anchors": [
+        {
+          "documentId": "florida-representation-certification",
+          "start": 650,
+          "end": 768,
+          "quote": "The commission investigates sufficiency, defines the unit and eligible voters, and may order a secret-ballot election."
+        },
+        {
+          "documentId": "predecessor-agreement",
+          "start": 409,
+          "end": 548,
+          "quote": "Appendix A gives classifications. Joint filing procedures address unit clarification, and the City must give notice if it changes the list."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:3",
+      "text": "Request any written successor bargaining request and proof of delivery by May 15. If neither side made one, ask both sides whether they consider the FOPE-era extension operative and what document supports their position.",
+      "anchors": [
+        {
+          "documentId": "predecessor-agreement",
+          "start": 898,
+          "end": 1049,
+          "quote": "Article 24 sets May 15 as the written successor request deadline and provides a one-year extension when neither party requests bargaining by that date."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:4",
+      "text": "Local 298 announced employee consultations. Ask which priorities came out of them and which proposals each side has exchanged. Use those proposals to identify actual disagreements.",
+      "anchors": [
+        {
+          "documentId": "local-298-employee-notice",
+          "start": 491,
+          "end": 643,
+          "quote": "It announces that representatives will collect employee input through meetings across departments while preparing for upcoming bargaining with the city."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:5",
+      "text": "Confirm the City’s designated negotiator, who can sign for each side, and how the City negotiator will consult Council before signing.",
+      "anchors": [
+        {
+          "documentId": "florida-bargaining-approval-statute",
+          "start": 204,
+          "end": 408,
+          "quote": "The statute puts the certified bargaining agent and the public employer’s chief executive or designated representative at the bargaining table to deal jointly with wages, hours and other employment terms."
+        },
+        {
+          "documentId": "florida-bargaining-approval-statute",
+          "start": 409,
+          "end": 601,
+          "quote": "The employer representative is expected to consult the employer’s legislative body and attempt to represent its views. Negotiators are required to reduce a reached agreement to signed writing."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:6",
+      "text": "The prior unit vote preceded Council approval. Confirm the successor’s voter eligibility, vote rules, Council agenda date, and approval records. Agree how to reconvene if either side rejects the agreement.",
+      "anchors": [
+        {
+          "documentId": "predecessor-agreement",
+          "start": 217,
+          "end": 307,
+          "quote": "ratification by the bargaining unit on October 10 and the city council on October 13, 2025"
+        },
+        {
+          "documentId": "florida-bargaining-approval-statute",
+          "start": 1064,
+          "end": 1148,
+          "quote": "Rejection by either ratifying side sends the agreement back for further negotiation."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_long_context:7",
+      "text": "Ask the City for its current costing and funding by fund, and when the chief executive will request any needed appropriations.",
+      "anchors": [
+        {
+          "documentId": "florida-bargaining-approval-statute",
+          "start": 792,
+          "end": 884,
+          "quote": "It directs the chief executive to request the appropriations required to fund the agreement."
+        },
+        {
+          "documentId": "city-budget-ordinance",
+          "start": 347,
+          "end": 476,
+          "quote": "Spending and disbursements are subject to each fund’s appropriation rather than a single citywide ceiling usable for any purpose."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 23431.097100000006,
+  "retrieval": "all_authorized_documents",
+  "inputSize": 14536,
+  "sourceIds": [
+    "predecessor-agreement",
+    "local-298-employee-notice",
+    "florida-bargaining-approval-statute",
+    "city-fope-approval-docket",
+    "fope-contract-change-summary",
+    "city-personnel-handbook",
+    "city-budget-ordinance",
+    "florida-representation-certification",
+    "florida-dues-deduction",
+    "florida-bargaining-impasse"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 28162,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 851,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

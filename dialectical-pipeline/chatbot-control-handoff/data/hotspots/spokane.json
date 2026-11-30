@@ -1,0 +1,77 @@
+{
+  "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "Lag pay in exchange for a retention incentive rejected",
+      "quote": "We will get there, but answer is no… not agreeing to retention incentive in exchange for lag pay",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "DRS reporting prompts switch from biweekly to twice-monthly lag pay",
+      "quote": "Recent developments led us\nto believe bi-weekly pays will not work due to DRS reporting. We are now shifting back to\nhaving cutoffs for pay periods at 15th and last day of month and moving the actual paydays to\nthe 7th and 22nd.",
+      "weight": 3
+    },
+    {
+      "id": "h003",
+      "label": "Lag-pay transition threatens first-of-month housing payments",
+      "quote": "Union: whether it’s a comp time bank, or whatever, how will we get employees the money a\nmonth ahead to make their house payments on time, if due the 1st of the month?",
+      "weight": 3
+    },
+    {
+      "id": "h004",
+      "label": "Juneteenth and future holiday additions face County demand for a trade",
+      "quote": "Package is if we give union Juneteenth and any other holidays as they may be granted. What\ndoes County get in return?",
+      "weight": 2
+    },
+    {
+      "id": "h005",
+      "label": "Shift differential exclusions limited to shift pay for 1135 and 492J",
+      "quote": "JG: So 1135 and 492J are excluded in their entirety, or just shift differential?\n\nGS: just shift differential. 492J already has a higher amount.",
+      "weight": 2
+    },
+    {
+      "id": "h006",
+      "label": "Comp-time cash-out cap awaits legal opinion and agreement on 15.8.1",
+      "quote": "Waiting on a legal opinion regarding 15.8.5. Waiting to see whether or not we can agree to place a limit\non the number of hours that can be cashed out. If it’s legal, we could agree with 15.8.5 if union agrees\nto 15.8.1 as originally proposed.",
+      "weight": 2
+    },
+    {
+      "id": "h007",
+      "label": "New-hire orientation and grievance procedure status quo trade remains open",
+      "quote": "Package 2- County will maintain status quo on new hire orientation if union agrees to maintain status\nquo re: grievance procedure.",
+      "weight": 2
+    },
+    {
+      "id": "h008",
+      "label": "Unlisted alternative schedules trigger notice and effects bargaining",
+      "quote": "12.2.2-\nlists out the currently offered schedules. For any schedules other than what is listed, union will be\nnotified and impacts negotiated.",
+      "weight": 2
+    },
+    {
+      "id": "h009",
+      "label": "Only holiday pay would count toward overtime eligibility",
+      "quote": "12.3- will to modify, to state that only holiday pay will count toward OT eligibility. Not trying to take\naway time, just trying to get away from abuse. Open to other suggestions.",
+      "weight": 2
+    },
+    {
+      "id": "h010",
+      "label": "Whether the two rest days must be consecutive",
+      "quote": "Union- have objection to “two consecutive days of rest” ?\n\nJG: doesn’t need to be spelled out.",
+      "weight": 1
+    },
+    {
+      "id": "h011",
+      "label": "Master-contract shoe reimbursement would supersede supplemental terms",
+      "quote": "JG: for consistency, want to go to reimbursement vs. allowance.\n\nGS: is this analogous with 1135’s tool policy?\n\nJG: the MC proposed language would extend to 1135 as well (supersede any existing language)",
+      "weight": 2
+    },
+    {
+      "id": "h012",
+      "label": "Tentative agreement on proposal #9 with call-back, reporting-time, no-strike and bereavement withdrawals",
+      "quote": "TA on County’s Non-Economic #9;\nUnion accepted 13.3.2,\nAgreed to strike 13.3.4. Status quo on 13.3.3.\nCounty withdrew Economic Proposal #5 (Call Back & Reporting Time).\nCounty withdrew Non-Economic Proposal 17 (No Strike/No Lockout).\nUnion withdrew their proposal 8 (bereavement)",
+      "weight": 3
+    }
+  ]
+}

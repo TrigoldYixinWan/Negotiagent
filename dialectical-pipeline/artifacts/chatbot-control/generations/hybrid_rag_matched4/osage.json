@@ -1,0 +1,110 @@
+{
+  "caseKey": "osage",
+  "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+  "profileId": "hybrid_rag_matched4",
+  "model": "gpt-6.2-sol",
+  "mode": "chatbot_hybrid_rag",
+  "sourceDigest": "51977156b0828e6ebb20a817dc150447d754d19a63e9d2cf45bb995249af17b5",
+  "budget": {
+    "maxInput": 30000,
+    "maxOutputTokens": 2048,
+    "maxDisplayBytes": 3500,
+    "inputUnit": "utf8_bytes"
+  },
+  "status": "completed",
+  "content": "GBC questioned why producers should change their measurement and reporting procedures. For gas sold through enclosed purchaser meters, ask who can obtain the readings, how BIA would verify them against lease reports, and what gap would justify a change. [gbc-comment]\n\nAn operator comment described paper reporting as burdensome and saw potential in electronic reporting if requirements were clearer. Ask BIA for a sample lease report that shows which fields operators, purchasers, and payers each submit and which records the Minerals Council can access. [graham-glenn-letters, settlement-section-nine]\n\nUse ONRR’s automated checks as a reference. Ask BIA to walk through one lease with a mismatch between reported production and the royalty payment. Which check flags it, who resolves it, and how is the correction recorded? [onrr-verification]\n\nThe February discussion draft proposes a 20 percent minimum oil royalty. Ask whether that floor would apply to existing leases or only to new leases, and what valuation basis BIA would use to calculate the payment. [february-discussion-draft]",
+  "points": [
+    {
+      "id": "chatbot_hybrid_rag:1",
+      "text": "GBC questioned why producers should change their measurement and reporting procedures. For gas sold through enclosed purchaser meters, ask who can obtain the readings, how BIA would verify them against lease reports, and what gap would justify a change.",
+      "anchors": [
+        {
+          "documentId": "gbc-comment",
+          "start": 627,
+          "end": 790,
+          "quote": "It asked why producers' measurement and reporting procedures should change, observing that some gas purchasers provide enclosed meters accessible to the purchaser."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:2",
+      "text": "An operator comment described paper reporting as burdensome and saw potential in electronic reporting if requirements were clearer. Ask BIA for a sample lease report that shows which fields operators, purchasers, and payers each submit and which records the Minerals Council can access.",
+      "anchors": [
+        {
+          "documentId": "graham-glenn-letters",
+          "start": 670,
+          "end": 816,
+          "quote": "It wrote that existing paper reporting could be burdensome, and said that some electronic reporting might be helpful if requirements were clearer."
+        },
+        {
+          "documentId": "settlement-section-nine",
+          "start": 748,
+          "end": 980,
+          "quote": "The negotiation remit covers needed information from operators, purchasers and payers, standardized reporting, access by the Minerals Council, valuation and rates, on-site inspections and the feasibility of better measurement tools."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:3",
+      "text": "Use ONRR’s automated checks as a reference. Ask BIA to walk through one lease with a mismatch between reported production and the royalty payment. Which check flags it, who resolves it, and how is the correction recorded?",
+      "anchors": [
+        {
+          "documentId": "onrr-verification",
+          "start": 137,
+          "end": 238,
+          "quote": "It places payments and production reports at the beginning of a process with automated system checks."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    },
+    {
+      "id": "chatbot_hybrid_rag:4",
+      "text": "The February discussion draft proposes a 20 percent minimum oil royalty. Ask whether that floor would apply to existing leases or only to new leases, and what valuation basis BIA would use to calculate the payment.",
+      "anchors": [
+        {
+          "documentId": "february-discussion-draft",
+          "start": 82,
+          "end": 130,
+          "quote": "It proposes a minimum oil royalty of 20 percent."
+        }
+      ],
+      "invalidCitations": 0,
+      "ambiguousCitations": 0,
+      "requiresVerification": true
+    }
+  ],
+  "elapsedMs": 18224.3943,
+  "retrieval": "sparse_fallback",
+  "inputSize": 3843,
+  "sourceIds": [
+    "settlement-section-nine:p6",
+    "onrr-verification:p1",
+    "committee-establishment:p2",
+    "gbc-comment:p6",
+    "cattlemens-position:p5",
+    "onrr-verification:p2",
+    "minerals-council-proposal:p1",
+    "graham-glenn-letters:p1",
+    "graham-glenn-letters:p7",
+    "gbc-comment:p4",
+    "committee-establishment:p6",
+    "february-discussion-draft:p2"
+  ],
+  "omittedPoints": 0,
+  "usage": {
+    "input_tokens": 26270,
+    "cached_input_tokens": 24704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 492,
+    "reasoning_output_tokens": 0
+  },
+  "attempts": 1
+}

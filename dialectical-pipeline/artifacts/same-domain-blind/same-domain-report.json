@@ -1,0 +1,3481 @@
+{
+  "experiment": "same-domain-2-group-blind-eval",
+  "sealedSplitsUntouched": [
+    "dev (kyoto)",
+    "test (panama)"
+  ],
+  "noteOnSpokaneSplit": "Spokane was evaluated from the local official minutes archive while Kyoto (dev) and Panama (test) remained sealed.",
+  "builderModel": "gpt-6.2-sol",
+  "scorerModel": "gpt-6.2-sol",
+  "spokaneDiagnostics": {
+    "graphBuild": {
+      "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+      "builderModel": "gpt-6.2-sol",
+      "buildState": "partial",
+      "failedCalls": 0,
+      "invalidJudgments": 3,
+      "passages": 116,
+      "propositions": 116,
+      "edges": 74,
+      "legacyResolved": 84,
+      "v2Resolved": 103,
+      "legacyPairs": 66,
+      "v2Pairs": 300,
+      "v2CandidateBudget": {
+        "maxPlannedPairs": 300,
+        "plannedPairs": 300,
+        "localPairs": 199,
+        "neighborPairs": 232,
+        "crossDocumentPairs": 78
+      }
+    },
+    "hotspotsCount": 12,
+    "filterStats": {
+      "name": "Spokane",
+      "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+      "rawPropositions": 116,
+      "rawEdges": 74,
+      "droppedByGenericStubOrHeader": 23,
+      "droppedByEditorialDisclaimerRe": 11,
+      "droppedByNearDuplicate022": 4,
+      "keptAfterPurify022": 78
+    },
+    "stage1Sweep": [
+      {
+        "id": "allGraph",
+        "name": "Spokane",
+        "units": 190,
+        "matched": 3,
+        "hotspots": 12,
+        "plainRecall": 0.25,
+        "weightedRecall": 0.2963,
+        "precision": 0.0158,
+        "f1": 0.03
+      },
+      {
+        "id": "allNodes",
+        "name": "Spokane",
+        "units": 116,
+        "matched": 3,
+        "hotspots": 12,
+        "plainRecall": 0.25,
+        "weightedRecall": 0.2963,
+        "precision": 0.0259,
+        "f1": 0.0476
+      },
+      {
+        "id": "noStubs_genericOnly",
+        "name": "Spokane",
+        "units": 93,
+        "matched": 3,
+        "hotspots": 12,
+        "plainRecall": 0.25,
+        "weightedRecall": 0.2963,
+        "precision": 0.0323,
+        "f1": 0.0582
+      },
+      {
+        "id": "noStubsDisclaimers",
+        "name": "Spokane",
+        "units": 82,
+        "matched": 3,
+        "hotspots": 12,
+        "plainRecall": 0.25,
+        "weightedRecall": 0.2963,
+        "precision": 0.0366,
+        "f1": 0.0651
+      },
+      {
+        "id": "purify_0.28",
+        "name": "Spokane",
+        "units": 80,
+        "matched": 3,
+        "hotspots": 12,
+        "plainRecall": 0.25,
+        "weightedRecall": 0.2963,
+        "precision": 0.0375,
+        "f1": 0.0666
+      },
+      {
+        "id": "purify_0.22_pareto_knee",
+        "name": "Spokane",
+        "units": 78,
+        "matched": 3,
+        "hotspots": 12,
+        "plainRecall": 0.25,
+        "weightedRecall": 0.2963,
+        "precision": 0.0385,
+        "f1": 0.0681
+      },
+      {
+        "id": "purify_0.18_overpruned",
+        "name": "Spokane",
+        "units": 74,
+        "matched": 3,
+        "hotspots": 12,
+        "plainRecall": 0.25,
+        "weightedRecall": 0.2963,
+        "precision": 0.0405,
+        "f1": 0.0713
+      }
+    ]
+  },
+  "group1FederalRegulatory": {
+    "cases": [
+      "BIA Osage",
+      "EPA CDR",
+      "FDA PDUFA7"
+    ],
+    "stage1": [
+      {
+        "id": "allGraph",
+        "totalUnits": 392,
+        "plainRecall": 0.5611,
+        "weightedRecall": 0.5787,
+        "precision": 0.1106,
+        "f1": 0.1632,
+        "cases": [
+          {
+            "id": "allGraph",
+            "name": "Osage",
+            "units": 101,
+            "matched": 16,
+            "hotspots": 60,
+            "plainRecall": 0.2667,
+            "weightedRecall": 0.2759,
+            "precision": 0.1584,
+            "f1": 0.2013
+          },
+          {
+            "id": "allGraph",
+            "name": "EPA",
+            "units": 111,
+            "matched": 18,
+            "hotspots": 24,
+            "plainRecall": 0.75,
+            "weightedRecall": 0.7458,
+            "precision": 0.1622,
+            "f1": 0.2664
+          },
+          {
+            "id": "allGraph",
+            "name": "FDA PDUFA7",
+            "units": 180,
+            "matched": 2,
+            "hotspots": 3,
+            "plainRecall": 0.6667,
+            "weightedRecall": 0.7143,
+            "precision": 0.0111,
+            "f1": 0.0219
+          }
+        ]
+      },
+      {
+        "id": "allNodes",
+        "totalUnits": 290,
+        "plainRecall": 0.5611,
+        "weightedRecall": 0.5787,
+        "precision": 0.1242,
+        "f1": 0.1807,
+        "cases": [
+          {
+            "id": "allNodes",
+            "name": "Osage",
+            "units": 93,
+            "matched": 16,
+            "hotspots": 60,
+            "plainRecall": 0.2667,
+            "weightedRecall": 0.2759,
+            "precision": 0.172,
+            "f1": 0.2119
+          },
+          {
+            "id": "allNodes",
+            "name": "EPA",
+            "units": 100,
+            "matched": 18,
+            "hotspots": 24,
+            "plainRecall": 0.75,
+            "weightedRecall": 0.7458,
+            "precision": 0.18,
+            "f1": 0.29
+          },
+          {
+            "id": "allNodes",
+            "name": "FDA PDUFA7",
+            "units": 97,
+            "matched": 2,
+            "hotspots": 3,
+            "plainRecall": 0.6667,
+            "weightedRecall": 0.7143,
+            "precision": 0.0206,
+            "f1": 0.0401
+          }
+        ]
+      },
+      {
+        "id": "noStubs_genericOnly",
+        "totalUnits": 274,
+        "plainRecall": 0.5611,
+        "weightedRecall": 0.5787,
+        "precision": 0.1311,
+        "f1": 0.188,
+        "cases": [
+          {
+            "id": "noStubs_genericOnly",
+            "name": "Osage",
+            "units": 88,
+            "matched": 16,
+            "hotspots": 60,
+            "plainRecall": 0.2667,
+            "weightedRecall": 0.2759,
+            "precision": 0.1818,
+            "f1": 0.2192
+          },
+          {
+            "id": "noStubs_genericOnly",
+            "name": "EPA",
+            "units": 95,
+            "matched": 18,
+            "hotspots": 24,
+            "plainRecall": 0.75,
+            "weightedRecall": 0.7458,
+            "precision": 0.1895,
+            "f1": 0.3022
+          },
+          {
+            "id": "noStubs_genericOnly",
+            "name": "FDA PDUFA7",
+            "units": 91,
+            "matched": 2,
+            "hotspots": 3,
+            "plainRecall": 0.6667,
+            "weightedRecall": 0.7143,
+            "precision": 0.022,
+            "f1": 0.0426
+          }
+        ]
+      },
+      {
+        "id": "purify_0.22_pareto_knee",
+        "totalUnits": 256,
+        "plainRecall": 0.5611,
+        "weightedRecall": 0.5787,
+        "precision": 0.1439,
+        "f1": 0.2002,
+        "cases": [
+          {
+            "id": "purify_0.22_pareto_knee",
+            "name": "Osage",
+            "units": 79,
+            "matched": 16,
+            "hotspots": 60,
+            "plainRecall": 0.2667,
+            "weightedRecall": 0.2759,
+            "precision": 0.2025,
+            "f1": 0.2336
+          },
+          {
+            "id": "purify_0.22_pareto_knee",
+            "name": "EPA",
+            "units": 87,
+            "matched": 18,
+            "hotspots": 24,
+            "plainRecall": 0.75,
+            "weightedRecall": 0.7458,
+            "precision": 0.2069,
+            "f1": 0.3239
+          },
+          {
+            "id": "purify_0.22_pareto_knee",
+            "name": "FDA PDUFA7",
+            "units": 90,
+            "matched": 2,
+            "hotspots": 3,
+            "plainRecall": 0.6667,
+            "weightedRecall": 0.7143,
+            "precision": 0.0222,
+            "f1": 0.0431
+          }
+        ]
+      }
+    ],
+    "stage2": {
+      "raw_retrieval": {
+        "holdoutFdaFromOsageEpa": {
+          "greedy": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain3FoldLofo": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.33,
+              "briefBytes": 2034,
+              "plainRecall": 0.1694,
+              "weightedRecall": 0.1668,
+              "precision": 0.5833,
+              "f1": 0.2116,
+              "cardF1": 0.2116,
+              "allPointsF1": 0.1658,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 1933,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:february-discussion-draft:p10:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2047,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 24,
+                "plainRecall": 0.125,
+                "weightedRecall": 0.15254237288135591,
+                "precision": 0.75,
+                "f1": 0.2535211267605633,
+                "cardPrecision": 0.75,
+                "cardF1": 0.2535211267605633,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.21686746987951802,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2122,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fy21-fee-notice:p5:0",
+                  "card:prop:pdufa-fy19-actuals:p7:0",
+                  "card:prop:five-year-plan:p4:0",
+                  "card:prop:capacity-implementation-plan:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.28571428571428575,
+                "precision": 0.25,
+                "f1": 0.26666666666666666,
+                "cardPrecision": 0.25,
+                "cardF1": 0.26666666666666666,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.17391304347826086,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.33,
+              "briefBytes": 2034,
+              "plainRecall": 0.1694,
+              "weightedRecall": 0.1668,
+              "precision": 0.5833,
+              "f1": 0.2116,
+              "cardF1": 0.2116,
+              "allPointsF1": 0.1658,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 1933,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:february-discussion-draft:p10:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2047,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 24,
+                "plainRecall": 0.125,
+                "weightedRecall": 0.15254237288135591,
+                "precision": 0.75,
+                "f1": 0.2535211267605633,
+                "cardPrecision": 0.75,
+                "cardF1": 0.2535211267605633,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.21686746987951802,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2122,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fy21-fee-notice:p5:0",
+                  "card:prop:pdufa-fy19-actuals:p7:0",
+                  "card:prop:five-year-plan:p4:0",
+                  "card:prop:capacity-implementation-plan:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.28571428571428575,
+                "precision": 0.25,
+                "f1": 0.26666666666666666,
+                "cardPrecision": 0.25,
+                "cardF1": 0.26666666666666666,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.17391304347826086,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      },
+      "graph_only_linguistic": {
+        "holdoutFdaFromOsageEpa": {
+          "greedy": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2403,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+              "card:prop:pdufa-fy19-actuals:p10:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2403,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+              "card:prop:pdufa-fy19-actuals:p10:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain3FoldLofo": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.33,
+              "briefBytes": 2229,
+              "plainRecall": 0.1611,
+              "weightedRecall": 0.2043,
+              "precision": 0.5833,
+              "f1": 0.2126,
+              "cardF1": 0.2126,
+              "allPointsF1": 0.16,
+              "faithfulness": 0.5833
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2042,
+                "expansions": 1,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:gbc-comment:p2:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 60,
+                "plainRecall": 0.06666666666666667,
+                "weightedRecall": 0.0827586206896552,
+                "precision": 1,
+                "f1": 0.1528662420382166,
+                "cardPrecision": 1,
+                "cardF1": 0.1528662420382166,
+                "allPointsPrecision": 0.5,
+                "allPointsF1": 0.14201183431952666,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2242,
+                "expansions": 2,
+                "bundleIds": [
+                  "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 24,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.10169491525423728,
+                "precision": 0.5,
+                "f1": 0.16901408450704225,
+                "cardPrecision": 0.5,
+                "cardF1": 0.16901408450704225,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.14457831325301204,
+                "faithfulness": 0.375,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2403,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:capacity-evaluation:p1:0",
+                  "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+                  "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+                  "card:prop:pdufa-fy19-actuals:p10:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.4285714285714286,
+                "precision": 0.25,
+                "f1": 0.3157894736842105,
+                "cardPrecision": 0.25,
+                "cardF1": 0.3157894736842105,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.1935483870967742,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.33,
+              "briefBytes": 2229,
+              "plainRecall": 0.1611,
+              "weightedRecall": 0.2043,
+              "precision": 0.5833,
+              "f1": 0.2126,
+              "cardF1": 0.2126,
+              "allPointsF1": 0.16,
+              "faithfulness": 0.5833
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2042,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:gbc-comment:p2:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 60,
+                "plainRecall": 0.06666666666666667,
+                "weightedRecall": 0.0827586206896552,
+                "precision": 1,
+                "f1": 0.1528662420382166,
+                "cardPrecision": 1,
+                "cardF1": 0.1528662420382166,
+                "allPointsPrecision": 0.5,
+                "allPointsF1": 0.14201183431952666,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2242,
+                "expansions": 2,
+                "bundleIds": [
+                  "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 24,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.10169491525423728,
+                "precision": 0.5,
+                "f1": 0.16901408450704225,
+                "cardPrecision": 0.5,
+                "cardF1": 0.16901408450704225,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.14457831325301204,
+                "faithfulness": 0.375,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2403,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+                  "card:prop:capacity-evaluation:p1:0",
+                  "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397",
+                  "card:prop:pdufa-fy19-actuals:p10:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.4285714285714286,
+                "precision": 0.25,
+                "f1": 0.3157894736842105,
+                "cardPrecision": 0.25,
+                "cardF1": 0.3157894736842105,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.1935483870967742,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      },
+      "graph_only_purified": {
+        "holdoutFdaFromOsageEpa": {
+          "greedy": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2147,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:capacity-implementation-plan:p1:0",
+              "card:prop:capacity-evaluation:p3:0",
+              "card:prop:capacity-evaluation:p7:0",
+              "card:prop:phrma-public-comment:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2147,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:capacity-implementation-plan:p1:0",
+              "card:prop:capacity-evaluation:p3:0",
+              "card:prop:capacity-evaluation:p7:0",
+              "card:prop:phrma-public-comment:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.4285714285714286,
+            "precision": 0.25,
+            "f1": 0.3157894736842105,
+            "cardPrecision": 0.25,
+            "cardF1": 0.3157894736842105,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.1935483870967742,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain3FoldLofo": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2027.7,
+              "plainRecall": 0.1833,
+              "weightedRecall": 0.2313,
+              "precision": 0.6667,
+              "f1": 0.2562,
+              "cardF1": 0.2562,
+              "allPointsF1": 0.1964,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 1933,
+                "expansions": 3,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:february-discussion-draft:p10:0",
+                  "card:prop:cfr-2012-part226:p7:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2003,
+                "expansions": 4,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:primary-form-u:p2:0",
+                  "card:prop:cdr-2016-instructions:p3:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 24,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.20338983050847456,
+                "precision": 1,
+                "f1": 0.3380281690140845,
+                "cardPrecision": 1,
+                "cardF1": 0.3380281690140845,
+                "allPointsPrecision": 0.5,
+                "allPointsF1": 0.2891566265060241,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2147,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:capacity-implementation-plan:p1:0",
+                  "card:prop:capacity-evaluation:p3:0",
+                  "card:prop:capacity-evaluation:p7:0",
+                  "card:prop:phrma-public-comment:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.4285714285714286,
+                "precision": 0.25,
+                "f1": 0.3157894736842105,
+                "cardPrecision": 0.25,
+                "cardF1": 0.3157894736842105,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.1935483870967742,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2027.7,
+              "plainRecall": 0.1833,
+              "weightedRecall": 0.2313,
+              "precision": 0.6667,
+              "f1": 0.2562,
+              "cardF1": 0.2562,
+              "allPointsF1": 0.1964,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 1933,
+                "expansions": 2,
+                "bundleIds": [
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:february-discussion-draft:p10:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2003,
+                "expansions": 3,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:primary-form-u:p2:0",
+                  "card:prop:cdr-2016-instructions:p3:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 24,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.20338983050847456,
+                "precision": 1,
+                "f1": 0.3380281690140845,
+                "cardPrecision": 1,
+                "cardF1": 0.3380281690140845,
+                "allPointsPrecision": 0.5,
+                "allPointsF1": 0.2891566265060241,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2147,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:capacity-implementation-plan:p1:0",
+                  "card:prop:capacity-evaluation:p3:0",
+                  "card:prop:capacity-evaluation:p7:0",
+                  "card:prop:phrma-public-comment:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.4285714285714286,
+                "precision": 0.25,
+                "f1": 0.3157894736842105,
+                "cardPrecision": 0.25,
+                "cardF1": 0.3157894736842105,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.1935483870967742,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      },
+      "graph_plus_raw": {
+        "holdoutFdaFromOsageEpa": {
+          "greedy": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain3FoldLofo": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.33,
+              "briefBytes": 2034,
+              "plainRecall": 0.1694,
+              "weightedRecall": 0.1668,
+              "precision": 0.5833,
+              "f1": 0.2116,
+              "cardF1": 0.2116,
+              "allPointsF1": 0.1658,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 1933,
+                "expansions": 4,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:february-discussion-draft:p10:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2047,
+                "expansions": 4,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 24,
+                "plainRecall": 0.125,
+                "weightedRecall": 0.15254237288135591,
+                "precision": 0.75,
+                "f1": 0.2535211267605633,
+                "cardPrecision": 0.75,
+                "cardF1": 0.2535211267605633,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.21686746987951802,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2122,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fy21-fee-notice:p5:0",
+                  "card:prop:pdufa-fy19-actuals:p7:0",
+                  "card:prop:five-year-plan:p4:0",
+                  "card:prop:capacity-implementation-plan:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.28571428571428575,
+                "precision": 0.25,
+                "f1": 0.26666666666666666,
+                "cardPrecision": 0.25,
+                "cardF1": 0.26666666666666666,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.17391304347826086,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2038.3,
+              "plainRecall": 0.1694,
+              "weightedRecall": 0.1668,
+              "precision": 0.5833,
+              "f1": 0.2116,
+              "cardF1": 0.2116,
+              "allPointsF1": 0.1658,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 1946,
+                "expansions": 3,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:cfr-2012-part226:p2:0",
+                  "card:prop:minerals-council-proposal:p4:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2047,
+                "expansions": 3,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 24,
+                "plainRecall": 0.125,
+                "weightedRecall": 0.15254237288135591,
+                "precision": 0.75,
+                "f1": 0.2535211267605633,
+                "cardPrecision": 0.75,
+                "cardF1": 0.2535211267605633,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.21686746987951802,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2122,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fy21-fee-notice:p5:0",
+                  "card:prop:pdufa-fy19-actuals:p7:0",
+                  "card:prop:five-year-plan:p4:0",
+                  "card:prop:capacity-implementation-plan:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.28571428571428575,
+                "precision": 0.25,
+                "f1": 0.26666666666666666,
+                "cardPrecision": 0.25,
+                "cardF1": 0.26666666666666666,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.17391304347826086,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      },
+      "with_bare_support_cards": {
+        "holdoutFdaFromOsageEpa": {
+          "greedy": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2634,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:72e81f46ce8440599dcb4b47c6179ee270cbd318c6a4dbfda1404c565d715511",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 0.5,
+            "cardF1": 0.588235294117647,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.37037037037037035,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2634,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+              "card:prop:capacity-evaluation:p1:0",
+              "card:edge:72e81f46ce8440599dcb4b47c6179ee270cbd318c6a4dbfda1404c565d715511",
+              "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397"
+            ],
+            "matchedHotspots": 2,
+            "referenceHotspots": 3,
+            "plainRecall": 0.6666666666666666,
+            "weightedRecall": 0.7142857142857143,
+            "precision": 0.5,
+            "f1": 0.588235294117647,
+            "cardPrecision": 0.5,
+            "cardF1": 0.588235294117647,
+            "allPointsPrecision": 0.25,
+            "allPointsF1": 0.37037037037037035,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain3FoldLofo": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 2.67,
+              "briefBytes": 2258,
+              "plainRecall": 0.2722,
+              "weightedRecall": 0.2996,
+              "precision": 0.6667,
+              "f1": 0.3034,
+              "cardF1": 0.3034,
+              "allPointsF1": 0.219,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2042,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:gbc-comment:p2:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 60,
+                "plainRecall": 0.06666666666666667,
+                "weightedRecall": 0.0827586206896552,
+                "precision": 1,
+                "f1": 0.1528662420382166,
+                "cardPrecision": 1,
+                "cardF1": 0.1528662420382166,
+                "allPointsPrecision": 0.5,
+                "allPointsF1": 0.14201183431952666,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 2098,
+                "expansions": 2,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0",
+                  "card:prop:draft-approaches:p5:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 24,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.10169491525423728,
+                "precision": 0.5,
+                "f1": 0.16901408450704225,
+                "cardPrecision": 0.5,
+                "cardF1": 0.16901408450704225,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.14457831325301204,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2634,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+                  "card:prop:capacity-evaluation:p1:0",
+                  "card:edge:72e81f46ce8440599dcb4b47c6179ee270cbd318c6a4dbfda1404c565d715511",
+                  "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 3,
+                "plainRecall": 0.6666666666666666,
+                "weightedRecall": 0.7142857142857143,
+                "precision": 0.5,
+                "f1": 0.588235294117647,
+                "cardPrecision": 0.5,
+                "cardF1": 0.588235294117647,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.37037037037037035,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 2.67,
+              "briefBytes": 2258,
+              "plainRecall": 0.2722,
+              "weightedRecall": 0.2996,
+              "precision": 0.6667,
+              "f1": 0.3034,
+              "cardF1": 0.3034,
+              "allPointsF1": 0.219,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2042,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:gbc-comment:p2:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 60,
+                "plainRecall": 0.06666666666666667,
+                "weightedRecall": 0.0827586206896552,
+                "precision": 1,
+                "f1": 0.1528662420382166,
+                "cardPrecision": 1,
+                "cardF1": 0.1528662420382166,
+                "allPointsPrecision": 0.5,
+                "allPointsF1": 0.14201183431952666,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 2098,
+                "expansions": 2,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0",
+                  "card:prop:draft-approaches:p5:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 24,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.10169491525423728,
+                "precision": 0.5,
+                "f1": 0.16901408450704225,
+                "cardPrecision": 0.5,
+                "cardF1": 0.16901408450704225,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.14457831325301204,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2634,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:edge:96becb005a8aa3121b54e7a78bc5627e9d0281d275052fc95564e31dbd3e556b",
+                  "card:prop:capacity-evaluation:p1:0",
+                  "card:edge:72e81f46ce8440599dcb4b47c6179ee270cbd318c6a4dbfda1404c565d715511",
+                  "card:edge:83f512454c31b8fbefafdf808db9b0c88d67d6f48b9d4609f838d55b8b07c397"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 3,
+                "plainRecall": 0.6666666666666666,
+                "weightedRecall": 0.7142857142857143,
+                "precision": 0.5,
+                "f1": 0.588235294117647,
+                "cardPrecision": 0.5,
+                "cardF1": 0.588235294117647,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.37037037037037035,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      },
+      "no_relation_labels": {
+        "holdoutFdaFromOsageEpa": {
+          "greedy": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "FDA PDUFA7",
+            "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2122,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:fy21-fee-notice:p5:0",
+              "card:prop:pdufa-fy19-actuals:p7:0",
+              "card:prop:five-year-plan:p4:0",
+              "card:prop:capacity-implementation-plan:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 3,
+            "plainRecall": 0.3333333333333333,
+            "weightedRecall": 0.28571428571428575,
+            "precision": 0.25,
+            "f1": 0.26666666666666666,
+            "cardPrecision": 0.25,
+            "cardF1": 0.26666666666666666,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.17391304347826086,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain3FoldLofo": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2038.3,
+              "plainRecall": 0.1694,
+              "weightedRecall": 0.1668,
+              "precision": 0.5833,
+              "f1": 0.2116,
+              "cardF1": 0.2116,
+              "allPointsF1": 0.1658,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 1946,
+                "expansions": 2,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:cfr-2012-part226:p2:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2047,
+                "expansions": 3,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 24,
+                "plainRecall": 0.125,
+                "weightedRecall": 0.15254237288135591,
+                "precision": 0.75,
+                "f1": 0.2535211267605633,
+                "cardPrecision": 0.75,
+                "cardF1": 0.2535211267605633,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.21686746987951802,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2122,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fy21-fee-notice:p5:0",
+                  "card:prop:pdufa-fy19-actuals:p7:0",
+                  "card:prop:five-year-plan:p4:0",
+                  "card:prop:capacity-implementation-plan:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.28571428571428575,
+                "precision": 0.25,
+                "f1": 0.26666666666666666,
+                "cardPrecision": 0.25,
+                "cardF1": 0.26666666666666666,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.17391304347826086,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2038.3,
+              "plainRecall": 0.1694,
+              "weightedRecall": 0.1668,
+              "precision": 0.5833,
+              "f1": 0.2116,
+              "cardF1": 0.2116,
+              "allPointsF1": 0.1658,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Osage",
+                "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 1946,
+                "expansions": 1,
+                "bundleIds": [
+                  "card:prop:cfr-2012-part226:p7:0",
+                  "card:prop:cfr-2012-part226:p6:0",
+                  "card:prop:minerals-council-proposal:p4:0",
+                  "card:prop:cfr-2012-part226:p2:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 60,
+                "plainRecall": 0.05,
+                "weightedRecall": 0.062068965517241406,
+                "precision": 0.75,
+                "f1": 0.11464968152866248,
+                "cardPrecision": 0.75,
+                "cardF1": 0.11464968152866248,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.10650887573964501,
+                "faithfulness": 0.875,
+                "actionableSpecificity": 0.125
+              },
+              {
+                "name": "EPA",
+                "snapshotId": "epa-cdr-public-before-2017-09-13",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2047,
+                "expansions": 3,
+                "bundleIds": [
+                  "card:prop:draft-approaches:p7:0",
+                  "card:prop:primary-form-u:p11:0",
+                  "card:prop:cdr-2016-instructions:p3:0",
+                  "card:prop:cdr-2016-instructions:p5:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 24,
+                "plainRecall": 0.125,
+                "weightedRecall": 0.15254237288135591,
+                "precision": 0.75,
+                "f1": 0.2535211267605633,
+                "cardPrecision": 0.75,
+                "cardF1": 0.2535211267605633,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.21686746987951802,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "FDA PDUFA7",
+                "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2122,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fy21-fee-notice:p5:0",
+                  "card:prop:pdufa-fy19-actuals:p7:0",
+                  "card:prop:five-year-plan:p4:0",
+                  "card:prop:capacity-implementation-plan:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 3,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.28571428571428575,
+                "precision": 0.25,
+                "f1": 0.26666666666666666,
+                "cardPrecision": 0.25,
+                "cardF1": 0.26666666666666666,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.17391304347826086,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "group2PublicSectorLabor": {
+    "cases": [
+      "Port St. Lucie",
+      "Spokane County"
+    ],
+    "stage1": [
+      {
+        "id": "allGraph",
+        "totalUnits": 318,
+        "plainRecall": 0.3334,
+        "weightedRecall": 0.3334,
+        "precision": 0.0275,
+        "f1": 0.0503,
+        "cases": [
+          {
+            "id": "allGraph",
+            "name": "Port St. Lucie",
+            "units": 128,
+            "matched": 5,
+            "hotspots": 12,
+            "plainRecall": 0.4167,
+            "weightedRecall": 0.3704,
+            "precision": 0.0391,
+            "f1": 0.0707
+          },
+          {
+            "id": "allGraph",
+            "name": "Spokane",
+            "units": 190,
+            "matched": 3,
+            "hotspots": 12,
+            "plainRecall": 0.25,
+            "weightedRecall": 0.2963,
+            "precision": 0.0158,
+            "f1": 0.03
+          }
+        ]
+      },
+      {
+        "id": "allNodes",
+        "totalUnits": 232,
+        "plainRecall": 0.3334,
+        "weightedRecall": 0.3334,
+        "precision": 0.0345,
+        "f1": 0.0624,
+        "cases": [
+          {
+            "id": "allNodes",
+            "name": "Port St. Lucie",
+            "units": 116,
+            "matched": 5,
+            "hotspots": 12,
+            "plainRecall": 0.4167,
+            "weightedRecall": 0.3704,
+            "precision": 0.0431,
+            "f1": 0.0772
+          },
+          {
+            "id": "allNodes",
+            "name": "Spokane",
+            "units": 116,
+            "matched": 3,
+            "hotspots": 12,
+            "plainRecall": 0.25,
+            "weightedRecall": 0.2963,
+            "precision": 0.0259,
+            "f1": 0.0476
+          }
+        ]
+      },
+      {
+        "id": "noStubs_genericOnly",
+        "totalUnits": 186,
+        "plainRecall": 0.3334,
+        "weightedRecall": 0.3334,
+        "precision": 0.0431,
+        "f1": 0.0761,
+        "cases": [
+          {
+            "id": "noStubs_genericOnly",
+            "name": "Port St. Lucie",
+            "units": 93,
+            "matched": 5,
+            "hotspots": 12,
+            "plainRecall": 0.4167,
+            "weightedRecall": 0.3704,
+            "precision": 0.0538,
+            "f1": 0.0939
+          },
+          {
+            "id": "noStubs_genericOnly",
+            "name": "Spokane",
+            "units": 93,
+            "matched": 3,
+            "hotspots": 12,
+            "plainRecall": 0.25,
+            "weightedRecall": 0.2963,
+            "precision": 0.0323,
+            "f1": 0.0582
+          }
+        ]
+      },
+      {
+        "id": "purify_0.22_pareto_knee",
+        "totalUnits": 158,
+        "plainRecall": 0.3334,
+        "weightedRecall": 0.3334,
+        "precision": 0.0505,
+        "f1": 0.0875,
+        "cases": [
+          {
+            "id": "purify_0.22_pareto_knee",
+            "name": "Port St. Lucie",
+            "units": 80,
+            "matched": 5,
+            "hotspots": 12,
+            "plainRecall": 0.4167,
+            "weightedRecall": 0.3704,
+            "precision": 0.0625,
+            "f1": 0.107
+          },
+          {
+            "id": "purify_0.22_pareto_knee",
+            "name": "Spokane",
+            "units": 78,
+            "matched": 3,
+            "hotspots": 12,
+            "plainRecall": 0.25,
+            "weightedRecall": 0.2963,
+            "precision": 0.0385,
+            "f1": 0.0681
+          }
+        ]
+      }
+    ],
+    "stage2": {
+      "raw_retrieval": {
+        "holdoutSpokaneFromPortOnly": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1991,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:county-economic-proposal:p7:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1991,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:county-economic-proposal:p7:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "holdoutSpokaneFromTrain3": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1991,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:county-economic-proposal:p7:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 2,
+            "briefBytes": 1991,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:county-economic-proposal:p7:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain2FoldCv": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2008.5,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.1296,
+              "precision": 0.375,
+              "f1": 0.1912,
+              "cardF1": 0.1912,
+              "allPointsF1": 0.1518,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2026,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:city-personnel-handbook:p11:0",
+                  "card:prop:florida-representation-certification:p5:0",
+                  "card:prop:predecessor-agreement:p11:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 12,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.1481481481481481,
+                "precision": 0.5,
+                "f1": 0.2285714285714285,
+                "cardPrecision": 0.5,
+                "cardF1": 0.2285714285714285,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.18604651162790695,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 1991,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:county-economic-proposal:p6:0",
+                  "card:prop:county-economic-proposal:p8:0",
+                  "card:prop:washington-payperiod-statute:p4:0",
+                  "card:prop:county-economic-proposal:p7:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.1111111111111111,
+                "precision": 0.25,
+                "f1": 0.15384615384615383,
+                "cardPrecision": 0.25,
+                "cardF1": 0.15384615384615383,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.11764705882352941,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2008.5,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.1296,
+              "precision": 0.375,
+              "f1": 0.1912,
+              "cardF1": 0.1912,
+              "allPointsF1": 0.1518,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2026,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:city-personnel-handbook:p11:0",
+                  "card:prop:florida-representation-certification:p5:0",
+                  "card:prop:predecessor-agreement:p11:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 12,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.1481481481481481,
+                "precision": 0.5,
+                "f1": 0.2285714285714285,
+                "cardPrecision": 0.5,
+                "cardF1": 0.2285714285714285,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.18604651162790695,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 1991,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:washington-payperiod-statute:p4:0",
+                  "card:prop:county-economic-proposal:p6:0",
+                  "card:prop:county-economic-proposal:p8:0",
+                  "card:prop:county-economic-proposal:p7:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.1111111111111111,
+                "precision": 0.25,
+                "f1": 0.15384615384615383,
+                "cardPrecision": 0.25,
+                "cardF1": 0.15384615384615383,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.11764705882352941,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        },
+        "spokaneBoundedOracle": {
+          "name": "Spokane",
+          "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+          "cards": 3,
+          "sources": 3,
+          "briefBytes": 1519,
+          "expansions": null,
+          "bundleIds": [
+            "card:prop:union-february-response:p7:0",
+            "card:prop:washington-semimonthly-baseline:p9:0",
+            "card:prop:county-january-proposals:p3:0"
+          ],
+          "matchedHotspots": 3,
+          "referenceHotspots": 12,
+          "plainRecall": 0.25,
+          "weightedRecall": 0.2962962962962963,
+          "precision": 1,
+          "f1": 0.45714285714285713,
+          "cardPrecision": 1,
+          "cardF1": 0.45714285714285713,
+          "allPointsPrecision": 0.5,
+          "allPointsF1": 0.37209302325581395,
+          "faithfulness": 0.5,
+          "actionableSpecificity": 0
+        }
+      },
+      "graph_only_linguistic": {
+        "holdoutSpokaneFromPortOnly": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2702,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:6735760c6600dcc7dc33ad48642ec9c19c8f2db99e1b45e286a0321939297d5d",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2702,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:6735760c6600dcc7dc33ad48642ec9c19c8f2db99e1b45e286a0321939297d5d",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "holdoutSpokaneFromTrain3": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2702,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:6735760c6600dcc7dc33ad48642ec9c19c8f2db99e1b45e286a0321939297d5d",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 4,
+            "briefBytes": 2702,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:6735760c6600dcc7dc33ad48642ec9c19c8f2db99e1b45e286a0321939297d5d",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain2FoldCv": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.5,
+              "briefBytes": 2941,
+              "plainRecall": 0.1667,
+              "weightedRecall": 0.1667,
+              "precision": 0.2917,
+              "f1": 0.203,
+              "cardF1": 0.2498,
+              "allPointsF1": 0.1738,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 3180,
+                "expansions": 4,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:fope-contract-change-summary:p4:0",
+                  "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9",
+                  "card:prop:florida-bargaining-approval-statute:p10:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 12,
+                "plainRecall": 0.25,
+                "weightedRecall": 0.2592592592592592,
+                "precision": 0.3333333333333333,
+                "f1": 0.2916666666666666,
+                "cardPrecision": 0.75,
+                "cardF1": 0.38532110091743116,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.2545454545454545,
+                "faithfulness": 0.75,
+                "actionableSpecificity": 0.16666666666666666
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2702,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:edge:6735760c6600dcc7dc33ad48642ec9c19c8f2db99e1b45e286a0321939297d5d",
+                  "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+                  "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+                  "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.07407407407407407,
+                "precision": 0.25,
+                "f1": 0.11428571428571428,
+                "cardPrecision": 0.25,
+                "cardF1": 0.11428571428571428,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.09302325581395349,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.5,
+              "briefBytes": 2941,
+              "plainRecall": 0.1667,
+              "weightedRecall": 0.1667,
+              "precision": 0.2917,
+              "f1": 0.203,
+              "cardF1": 0.2498,
+              "allPointsF1": 0.1738,
+              "faithfulness": 0.625
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 3180,
+                "expansions": 4,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:fope-contract-change-summary:p4:0",
+                  "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9",
+                  "card:prop:florida-bargaining-approval-statute:p10:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 12,
+                "plainRecall": 0.25,
+                "weightedRecall": 0.2592592592592592,
+                "precision": 0.3333333333333333,
+                "f1": 0.2916666666666666,
+                "cardPrecision": 0.75,
+                "cardF1": 0.38532110091743116,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.2545454545454545,
+                "faithfulness": 0.75,
+                "actionableSpecificity": 0.16666666666666666
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2702,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+                  "card:edge:6735760c6600dcc7dc33ad48642ec9c19c8f2db99e1b45e286a0321939297d5d",
+                  "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+                  "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.07407407407407407,
+                "precision": 0.25,
+                "f1": 0.11428571428571428,
+                "cardPrecision": 0.25,
+                "cardF1": 0.11428571428571428,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.09302325581395349,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      },
+      "graph_only_purified": {
+        "holdoutSpokaneFromPortOnly": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1895,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-january-proposals:p3:0",
+              "card:prop:county-adopted-budget:p7:0",
+              "card:prop:county-adopted-budget:p4:0",
+              "card:prop:county-economic-proposal:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1895,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p1:0",
+              "card:prop:county-january-proposals:p3:0",
+              "card:prop:county-adopted-budget:p7:0",
+              "card:prop:county-adopted-budget:p4:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "holdoutSpokaneFromTrain3": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1895,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-january-proposals:p3:0",
+              "card:prop:county-adopted-budget:p7:0",
+              "card:prop:county-adopted-budget:p4:0",
+              "card:prop:county-economic-proposal:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 1895,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-january-proposals:p3:0",
+              "card:prop:county-adopted-budget:p7:0",
+              "card:prop:county-adopted-budget:p4:0",
+              "card:prop:county-economic-proposal:p1:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain2FoldCv": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 2.5,
+              "briefBytes": 2642.5,
+              "plainRecall": 0.2083,
+              "weightedRecall": 0.1852,
+              "precision": 0.325,
+              "f1": 0.2274,
+              "cardF1": 0.2857,
+              "allPointsF1": 0.1975,
+              "faithfulness": 0.5962
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 3390,
+                "expansions": 4,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0",
+                  "card:prop:fope-contract-change-summary:p4:0",
+                  "card:prop:fope-contract-change-summary:p9:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 12,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.2962962962962962,
+                "precision": 0.4,
+                "f1": 0.3404255319148936,
+                "cardPrecision": 1,
+                "cardF1": 0.457142857142857,
+                "allPointsPrecision": 0.3076923076923077,
+                "allPointsF1": 0.3018867924528301,
+                "faithfulness": 0.6923076923076923,
+                "actionableSpecificity": 0.07692307692307693
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 1895,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:county-january-proposals:p3:0",
+                  "card:prop:county-adopted-budget:p7:0",
+                  "card:prop:county-adopted-budget:p4:0",
+                  "card:prop:county-economic-proposal:p1:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.07407407407407407,
+                "precision": 0.25,
+                "f1": 0.11428571428571428,
+                "cardPrecision": 0.25,
+                "cardF1": 0.11428571428571428,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.09302325581395349,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 2.5,
+              "briefBytes": 2642.5,
+              "plainRecall": 0.2083,
+              "weightedRecall": 0.1852,
+              "precision": 0.325,
+              "f1": 0.2274,
+              "cardF1": 0.2857,
+              "allPointsF1": 0.1975,
+              "faithfulness": 0.5962
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 2,
+                "briefBytes": 3390,
+                "expansions": 4,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p4:0",
+                  "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0",
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:fope-contract-change-summary:p9:0"
+                ],
+                "matchedHotspots": 4,
+                "referenceHotspots": 12,
+                "plainRecall": 0.3333333333333333,
+                "weightedRecall": 0.2962962962962962,
+                "precision": 0.4,
+                "f1": 0.3404255319148936,
+                "cardPrecision": 1,
+                "cardF1": 0.457142857142857,
+                "allPointsPrecision": 0.3076923076923077,
+                "allPointsF1": 0.3018867924528301,
+                "faithfulness": 0.6923076923076923,
+                "actionableSpecificity": 0.07692307692307693
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 1895,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:county-economic-proposal:p1:0",
+                  "card:prop:county-january-proposals:p3:0",
+                  "card:prop:county-adopted-budget:p7:0",
+                  "card:prop:county-adopted-budget:p4:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.07407407407407407,
+                "precision": 0.25,
+                "f1": 0.11428571428571428,
+                "cardPrecision": 0.25,
+                "cardF1": 0.11428571428571428,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.09302325581395349,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        },
+        "spokaneBoundedOracle": {
+          "name": "Spokane",
+          "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+          "cards": 2,
+          "sources": 2,
+          "briefBytes": 2258,
+          "expansions": null,
+          "bundleIds": [
+            "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5",
+            "card:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0"
+          ],
+          "matchedHotspots": 2,
+          "referenceHotspots": 12,
+          "plainRecall": 0.16666666666666666,
+          "weightedRecall": 0.18518518518518517,
+          "precision": 0.2222222222222222,
+          "f1": 0.202020202020202,
+          "cardPrecision": 1,
+          "cardF1": 0.3125,
+          "allPointsPrecision": 0.2222222222222222,
+          "allPointsF1": 0.202020202020202,
+          "faithfulness": 1,
+          "actionableSpecificity": 0.3333333333333333
+        }
+      },
+      "graph_plus_raw": {
+        "holdoutSpokaneFromPortOnly": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "holdoutSpokaneFromTrain3": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain2FoldCv": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.5,
+              "briefBytes": 2024,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.1296,
+              "precision": 0.375,
+              "f1": 0.1912,
+              "cardF1": 0.1912,
+              "allPointsF1": 0.1518,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2026,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:city-personnel-handbook:p11:0",
+                  "card:prop:florida-representation-certification:p5:0",
+                  "card:prop:predecessor-agreement:p11:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 12,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.1481481481481481,
+                "precision": 0.5,
+                "f1": 0.2285714285714285,
+                "cardPrecision": 0.5,
+                "cardF1": 0.2285714285714285,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.18604651162790695,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2022,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:county-economic-proposal:p6:0",
+                  "card:prop:county-economic-proposal:p8:0",
+                  "card:prop:washington-payperiod-statute:p4:0",
+                  "card:prop:washington-semimonthly-baseline:p9:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.1111111111111111,
+                "precision": 0.25,
+                "f1": 0.15384615384615383,
+                "cardPrecision": 0.25,
+                "cardF1": 0.15384615384615383,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.11764705882352941,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3.5,
+              "briefBytes": 2024,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.1296,
+              "precision": 0.375,
+              "f1": 0.1912,
+              "cardF1": 0.1912,
+              "allPointsF1": 0.1518,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 4,
+                "briefBytes": 2026,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:city-personnel-handbook:p11:0",
+                  "card:prop:florida-representation-certification:p5:0",
+                  "card:prop:predecessor-agreement:p11:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 12,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.1481481481481481,
+                "precision": 0.5,
+                "f1": 0.2285714285714285,
+                "cardPrecision": 0.5,
+                "cardF1": 0.2285714285714285,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.18604651162790695,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2022,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:county-economic-proposal:p6:0",
+                  "card:prop:county-economic-proposal:p8:0",
+                  "card:prop:washington-payperiod-statute:p4:0",
+                  "card:prop:washington-semimonthly-baseline:p9:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.1111111111111111,
+                "precision": 0.25,
+                "f1": 0.15384615384615383,
+                "cardPrecision": 0.25,
+                "cardF1": 0.15384615384615383,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.11764705882352941,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      },
+      "with_bare_support_cards": {
+        "holdoutSpokaneFromPortOnly": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2712,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059",
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:78fbc71f45a2c13df04624f4e417deb6cc4ff50c97b0b437e691cbba7c2b6712"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2712,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059",
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:78fbc71f45a2c13df04624f4e417deb6cc4ff50c97b0b437e691cbba7c2b6712"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "holdoutSpokaneFromTrain3": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2712,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059",
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:78fbc71f45a2c13df04624f4e417deb6cc4ff50c97b0b437e691cbba7c2b6712"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2712,
+            "expansions": 0,
+            "bundleIds": [
+              "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059",
+              "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+              "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+              "card:edge:78fbc71f45a2c13df04624f4e417deb6cc4ff50c97b0b437e691cbba7c2b6712"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.07407407407407407,
+            "precision": 0.25,
+            "f1": 0.11428571428571428,
+            "cardPrecision": 0.25,
+            "cardF1": 0.11428571428571428,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.09302325581395349,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain2FoldCv": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2364.5,
+              "plainRecall": 0.1667,
+              "weightedRecall": 0.1667,
+              "precision": 0.5,
+              "f1": 0.2498,
+              "cardF1": 0.2498,
+              "allPointsF1": 0.1998,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2017,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:florida-bargaining-approval-statute:p10:0",
+                  "card:prop:predecessor-agreement:p11:0",
+                  "card:prop:fope-contract-change-summary:p4:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 12,
+                "plainRecall": 0.25,
+                "weightedRecall": 0.2592592592592592,
+                "precision": 0.75,
+                "f1": 0.38532110091743116,
+                "cardPrecision": 0.75,
+                "cardF1": 0.38532110091743116,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.3065693430656934,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2712,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059",
+                  "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+                  "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+                  "card:edge:78fbc71f45a2c13df04624f4e417deb6cc4ff50c97b0b437e691cbba7c2b6712"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.07407407407407407,
+                "precision": 0.25,
+                "f1": 0.11428571428571428,
+                "cardPrecision": 0.25,
+                "cardF1": 0.11428571428571428,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.09302325581395349,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2364.5,
+              "plainRecall": 0.1667,
+              "weightedRecall": 0.1667,
+              "precision": 0.5,
+              "f1": 0.2498,
+              "cardF1": 0.2498,
+              "allPointsF1": 0.1998,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2017,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p4:0",
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:florida-bargaining-approval-statute:p10:0",
+                  "card:prop:predecessor-agreement:p11:0"
+                ],
+                "matchedHotspots": 3,
+                "referenceHotspots": 12,
+                "plainRecall": 0.25,
+                "weightedRecall": 0.2592592592592592,
+                "precision": 0.75,
+                "f1": 0.38532110091743116,
+                "cardPrecision": 0.75,
+                "cardF1": 0.38532110091743116,
+                "allPointsPrecision": 0.375,
+                "allPointsF1": 0.3065693430656934,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2712,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:edge:c0da6f99b81a3e565c59080702bf9e1c840cb443c3c58b3d4f9d513589afa059",
+                  "card:edge:7a1395aa40a2fbe135b275897c7df72d1cd7647c29e5c807c8025cf4334fcdaa",
+                  "card:edge:499689bc8c185950b098d46b65404b8bb340c32de01fbbf2560ca2e2b710f9e5",
+                  "card:edge:78fbc71f45a2c13df04624f4e417deb6cc4ff50c97b0b437e691cbba7c2b6712"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.07407407407407407,
+                "precision": 0.25,
+                "f1": 0.11428571428571428,
+                "cardPrecision": 0.25,
+                "cardF1": 0.11428571428571428,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.09302325581395349,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        },
+        "spokaneBoundedOracle": {
+          "name": "Spokane",
+          "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+          "cards": 2,
+          "sources": 2,
+          "briefBytes": 2258,
+          "expansions": null,
+          "bundleIds": [
+            "card:edge:0058d949c55aa81f3ffdae73d26952da4e0fdca30f1f9eb02c2d9a5de8f3afc5",
+            "card:edge:cd5b7fc9ab46bfe35ccd7798a82aad5f0a096881aa5f84c5634d4a7bac37c2b0"
+          ],
+          "matchedHotspots": 2,
+          "referenceHotspots": 12,
+          "plainRecall": 0.16666666666666666,
+          "weightedRecall": 0.18518518518518517,
+          "precision": 0.2222222222222222,
+          "f1": 0.202020202020202,
+          "cardPrecision": 1,
+          "cardF1": 0.3125,
+          "allPointsPrecision": 0.2222222222222222,
+          "allPointsF1": 0.202020202020202,
+          "faithfulness": 1,
+          "actionableSpecificity": 0.3333333333333333
+        }
+      },
+      "no_relation_labels": {
+        "holdoutSpokaneFromPortOnly": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "holdoutSpokaneFromTrain3": {
+          "greedy": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          },
+          "beam": {
+            "name": "Spokane",
+            "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+            "cards": 4,
+            "sources": 3,
+            "briefBytes": 2022,
+            "expansions": 0,
+            "bundleIds": [
+              "card:prop:county-economic-proposal:p6:0",
+              "card:prop:county-economic-proposal:p8:0",
+              "card:prop:washington-payperiod-statute:p4:0",
+              "card:prop:washington-semimonthly-baseline:p9:0"
+            ],
+            "matchedHotspots": 1,
+            "referenceHotspots": 12,
+            "plainRecall": 0.08333333333333333,
+            "weightedRecall": 0.1111111111111111,
+            "precision": 0.25,
+            "f1": 0.15384615384615383,
+            "cardPrecision": 0.25,
+            "cardF1": 0.15384615384615383,
+            "allPointsPrecision": 0.125,
+            "allPointsF1": 0.11764705882352941,
+            "faithfulness": 0.5,
+            "actionableSpecificity": 0
+          }
+        },
+        "withinDomain2FoldCv": {
+          "greedy": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2035,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.1481,
+              "precision": 0.375,
+              "f1": 0.2121,
+              "cardF1": 0.2121,
+              "allPointsF1": 0.1652,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2048,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:florida-representation-certification:p5:0",
+                  "card:prop:fope-contract-change-summary:p4:0",
+                  "card:prop:city-personnel-handbook:p11:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 12,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.18518518518518512,
+                "precision": 0.5,
+                "f1": 0.2702702702702702,
+                "cardPrecision": 0.5,
+                "cardF1": 0.2702702702702702,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.21276595744680846,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2022,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:county-economic-proposal:p6:0",
+                  "card:prop:county-economic-proposal:p8:0",
+                  "card:prop:washington-payperiod-statute:p4:0",
+                  "card:prop:washington-semimonthly-baseline:p9:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.1111111111111111,
+                "precision": 0.25,
+                "f1": 0.15384615384615383,
+                "cardPrecision": 0.25,
+                "cardF1": 0.15384615384615383,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.11764705882352941,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          },
+          "beam": {
+            "macro": {
+              "cards": 4,
+              "sources": 3,
+              "briefBytes": 2035,
+              "plainRecall": 0.125,
+              "weightedRecall": 0.1481,
+              "precision": 0.375,
+              "f1": 0.2121,
+              "cardF1": 0.2121,
+              "allPointsF1": 0.1652,
+              "faithfulness": 0.5
+            },
+            "cases": [
+              {
+                "name": "Port St. Lucie",
+                "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2048,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:florida-representation-certification:p5:0",
+                  "card:prop:fope-contract-change-summary:p8:0",
+                  "card:prop:fope-contract-change-summary:p4:0",
+                  "card:prop:city-personnel-handbook:p11:0"
+                ],
+                "matchedHotspots": 2,
+                "referenceHotspots": 12,
+                "plainRecall": 0.16666666666666666,
+                "weightedRecall": 0.18518518518518512,
+                "precision": 0.5,
+                "f1": 0.2702702702702702,
+                "cardPrecision": 0.5,
+                "cardF1": 0.2702702702702702,
+                "allPointsPrecision": 0.25,
+                "allPointsF1": 0.21276595744680846,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              },
+              {
+                "name": "Spokane",
+                "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+                "cards": 4,
+                "sources": 3,
+                "briefBytes": 2022,
+                "expansions": 0,
+                "bundleIds": [
+                  "card:prop:county-economic-proposal:p6:0",
+                  "card:prop:county-economic-proposal:p8:0",
+                  "card:prop:washington-payperiod-statute:p4:0",
+                  "card:prop:washington-semimonthly-baseline:p9:0"
+                ],
+                "matchedHotspots": 1,
+                "referenceHotspots": 12,
+                "plainRecall": 0.08333333333333333,
+                "weightedRecall": 0.1111111111111111,
+                "precision": 0.25,
+                "f1": 0.15384615384615383,
+                "cardPrecision": 0.25,
+                "cardF1": 0.15384615384615383,
+                "allPointsPrecision": 0.125,
+                "allPointsF1": 0.11764705882352941,
+                "faithfulness": 0.5,
+                "actionableSpecificity": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
