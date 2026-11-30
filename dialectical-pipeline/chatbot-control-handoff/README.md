@@ -24,7 +24,7 @@ chatbot-control-handoff/
 │   │   ├── hybrid-retrieval.mjs                  # BM25/hybrid passage ranker
 │   │   ├── negotiation-chatbot-baselines.mjs     # Canonical `runNegotiationChatbot` harness
 │   │   ├── negotiation-prep-replay.mjs           # Canonical `scorePreparationDiagnostics` scorer
-│   │   └── point-scorer.mjs                      # Standalone `scoreAnchoredPointsAgainstHotspots`
+│   │   └── point-scorer.mjs                      # Standalone `extractTranscriptHotspots` & `scoreAnchoredPointsAgainstHotspots`
 │   └── lib/
 │       └── matching.mjs                          # Pure-JS Hungarian maximum-weight bipartite matcher
 ├── data/
@@ -37,14 +37,26 @@ chatbot-control-handoff/
 │       ├── w3c.json                              # 36 hotspots
 │       ├── fda.json                              # 3 hotspots
 │       └── spokane.json                          # 12 hotspots
+├── review-only/
+│   └── transcripts/                              # Complete AFTER-meeting records (100% quote-verified)
+│       ├── TRANSCRIPTS_MANIFEST.json             # SHA-256 digests, originals list, quote verification
+│       ├── osage.txt                             # BIA Osage transcript text (131 KB)
+│       ├── epa.txt                               # EPA CDR meeting summary text (46 KB)
+│       ├── port.txt                              # Port St. Lucie Local 298 minutes text (12 KB)
+│       ├── w3c.txt                               # W3C AGWG TPAC minutes text (89 KB)
+│       ├── fda.txt                               # FDA PDUFA7 excerpt text (1.4 KB)
+│       ├── spokane.txt                           # Spokane County minutes text (14 KB)
+│       └── originals/                            # Source PDFs, raw OCR dumps & page review JSONs
 ├── results/
 │   ├── chatbot-control-summary.md                # Readable markdown comparison report
 │   ├── chatbot-control-report.json               # Complete structured metrics & diagnostics
 │   ├── generations/<profile>/<case>.json         # Cached `gpt-6.2-sol` outputs (18 files)
 │   └── point-scores/<case>.json                  # Cached `gpt-6.2-sol` ratings & hotspot matches (6 files)
 └── tests/
-    └── chatbot-control.test.mjs                  # Offline `node --test` unit suite (3 tests)
+    └── chatbot-control.test.mjs                  # Offline `node --test` unit suite (5 tests)
 ```
+
+The public GitHub checkout contains the code and synthetic fixtures. The archived transcripts, frozen hotspot data under `data/hotspots/`, and cached case results are local evaluation assets. Real-case replay and hotspot extraction require the corresponding local assets. The transcript integrity test skips when the local archive manifest is absent.
 
 ## Recorded Results (`gpt-6.2-sol` Generator & Scorer)
 
@@ -87,7 +99,16 @@ node src/run-chatbot-control.mjs --replay-only
    ```
 2. **Swap LLM backend**: Copy [`src/adapters/custom-adapter-example.mjs`](src/adapters/custom-adapter-example.mjs) and export `async function generate({ model, system, user, maxTokens, signal })` returning `{ text, usage }`.
 3. **Run subsets**: Pass `--cases osage,w3c` to iterate quickly before running all 6 cases.
+4. **Re-extract hotspots from raw transcripts (optional)**: Pass `--reextract-hotspots` to re-run `extractTranscriptHotspots` over `review-only/transcripts/<case>.txt` with your `--scorer-model` (cached per transcript SHA-256 under `<output-dir>/extracted-hotspots/`):
+   ```bash
+   node src/run-chatbot-control.mjs \
+     --reextract-hotspots \
+     --adapter src/adapters/custom-adapter-example.mjs \
+     --model gpt-4o \
+     --scorer-model gpt-4o \
+     --output-dir results-custom-reextracted
+   ```
 
 ## Sealed-Split Guardrail
 
-- `kyoto` (`dev`) and `panama` (`test`) are **intentionally excluded** from `data/manifest-6-cases.json` and hard-blocked in [`resolveSelectedCases`](src/run-chatbot-control.mjs).
+- `kyoto` (`dev`) and `panama` (`test`) are **intentionally excluded** from `data/manifest-6-cases.json`, `review-only/transcripts/`, and hard-blocked in [`resolveSelectedCases`](src/run-chatbot-control.mjs).

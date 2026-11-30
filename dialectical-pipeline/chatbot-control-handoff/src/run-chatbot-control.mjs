@@ -14,7 +14,10 @@ import {
 } from './core/fixture.mjs';
 import { runNegotiationChatbot } from './core/negotiation-chatbot-baselines.mjs';
 import { scorePreparationDiagnostics } from './core/negotiation-prep-replay.mjs';
-import { scoreAnchoredPointsAgainstHotspots } from './core/point-scorer.mjs';
+import {
+  extractTranscriptHotspots,
+  scoreAnchoredPointsAgainstHotspots,
+} from './core/point-scorer.mjs';
 import { resolveChatbotControlProfiles } from './prompts.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
@@ -50,6 +53,7 @@ export const CHATBOT_CONTROL_CASES = [
     slice: 'train_federal',
     snapshotId: 'bia-osage-minerals-public-before-2013-03-13',
     hotspotsPath: join(BUNDLE_ROOT, 'data', 'hotspots', 'osage.json'),
+    transcriptPath: join(BUNDLE_ROOT, 'review-only', 'transcripts', 'osage.txt'),
   },
   {
     key: 'epa',
@@ -57,6 +61,7 @@ export const CHATBOT_CONTROL_CASES = [
     slice: 'train_federal',
     snapshotId: 'epa-cdr-public-before-2017-09-13',
     hotspotsPath: join(BUNDLE_ROOT, 'data', 'hotspots', 'epa.json'),
+    transcriptPath: join(BUNDLE_ROOT, 'review-only', 'transcripts', 'epa.txt'),
   },
   {
     key: 'port',
@@ -64,6 +69,7 @@ export const CHATBOT_CONTROL_CASES = [
     slice: 'train_labor',
     snapshotId: 'port-st-lucie-local298-public-before-2026-02-02',
     hotspotsPath: join(BUNDLE_ROOT, 'data', 'hotspots', 'port.json'),
+    transcriptPath: join(BUNDLE_ROOT, 'review-only', 'transcripts', 'port.txt'),
   },
   {
     key: 'w3c',
@@ -71,6 +77,7 @@ export const CHATBOT_CONTROL_CASES = [
     slice: 'blind_ood',
     snapshotId: 'w3c-agwg-public-2024-09-24-before',
     hotspotsPath: join(BUNDLE_ROOT, 'data', 'hotspots', 'w3c.json'),
+    transcriptPath: join(BUNDLE_ROOT, 'review-only', 'transcripts', 'w3c.txt'),
   },
   {
     key: 'fda',
@@ -78,6 +85,7 @@ export const CHATBOT_CONTROL_CASES = [
     slice: 'blind_ood',
     snapshotId: 'fda-pdufa7-finance-before-2021-01-27',
     hotspotsPath: join(BUNDLE_ROOT, 'data', 'hotspots', 'fda.json'),
+    transcriptPath: join(BUNDLE_ROOT, 'review-only', 'transcripts', 'fda.txt'),
   },
   {
     key: 'spokane',
@@ -85,6 +93,12 @@ export const CHATBOT_CONTROL_CASES = [
     slice: 'same_domain_labor',
     snapshotId: 'spokane-county-master-coalition-before-2022-03-30',
     hotspotsPath: join(BUNDLE_ROOT, 'data', 'hotspots', 'spokane.json'),
+    transcriptPath: join(
+      BUNDLE_ROOT,
+      'review-only',
+      'transcripts',
+      'spokane.txt',
+    ),
   },
 ];
 
@@ -364,6 +378,7 @@ function renderSummaryMarkdown(report) {
     `- **Generated At**: ${report.generatedAt}`,
     `- **Generator Model**: \`${report.model}\``,
     `- **Independent Transcript Scorer Model**: \`${report.scorerModel}\``,
+    `- **Hotspot Source**: \`${report.hotspotSource}\``,
     `- **Cases Evaluated**: ${report.cases.map((c) => `${c.name} (\`${c.key}\`, ${c.hotspotsCount} hotspots)`).join(', ')}`,
     `- **Sealed Splits Touched**: None (\`kyoto\` dev and \`panama\` test excluded and hard-blocked)`,
     '',
@@ -509,6 +524,7 @@ export async function runChatbotControlExperiment({
   scorerModel = 'gpt-6.2-sol',
   adapterPath = DEFAULT_ADAPTER,
   outputDir = DEFAULT_OUTPUT_DIR,
+  reextractHotspots = false,
   replayOnly = false,
   workers = 3,
   retries = 2,
@@ -553,6 +569,12 @@ export async function runChatbotControlExperiment({
     const bySnapshot = new Map(
       manifest.cases.map((entry) => [entry.snapshot.snapshotId, entry]),
     );
+    if (!generate && !replayOnly) {
+      const mod = await import(
+        `file:///${resolve(BUNDLE_ROOT, adapterPath).replace(/\\/gu, '/')}`
+      );
+      generate = mod.generate;
+    }
     caseRows = await Promise.all(
       selected.map(async (meta) => {
         const entry = bySnapshot.get(meta.snapshotId);
@@ -561,21 +583,65 @@ export async function runChatbotControlExperiment({
             `Manifest does not contain snapshot "${meta.snapshotId}".`,
           );
         }
-        const hotspotPayload = await readJson(meta.hotspotsPath);
+        let hotspots;
+        if (reextractHotspots) {
+          const transcript = await readFile(meta.transcriptPath, 'utf8');
+          const transcriptSha256 = sha256(transcript);
+          const extractedPath = join(
+            outputDir,
+            'extracted-hotspots',
+            `${meta.key}.json`,
+          );
+          if (existsSync(extractedPath)) {
+            const cached = await readJson(extractedPath);
+            if (cached.transcriptSha256 === transcriptSha256) {
+              hotspots = cached.hotspots;
+            } else if (replayOnly) {
+              throw new Error(
+                `Cached re-extracted hotspots for ${meta.key} are stale in --replay-only mode.`,
+              );
+            }
+          } else if (replayOnly) {
+            throw new Error(
+              `Missing cached re-extracted hotspots for ${meta.key} in --replay-only mode: ${extractedPath}`,
+            );
+          }
+          if (!hotspots) {
+            process.stderr.write(
+              `[chatbot-control] extracting transcript hotspots for ${meta.key} (${scorerModel})...\n`,
+            );
+            const extracted = await extractTranscriptHotspots(transcript, {
+              generate,
+              model: scorerModel,
+              maxInputBytes: 32_000,
+              maxHotspotsPerChunk: 12,
+              maxTokens: 4096,
+              timeoutMs: 120_000,
+              workers,
+              retries,
+            });
+            hotspots = extracted.hotspots;
+            await writeJson(extractedPath, {
+              caseKey: meta.key,
+              snapshotId: meta.snapshotId,
+              scorerModel,
+              transcriptSha256,
+              chunkCount: extracted.chunkCount,
+              hotspots,
+            });
+          }
+        } else {
+          const hotspotPayload = await readJson(meta.hotspotsPath);
+          hotspots = hotspotPayload.hotspots;
+        }
         return {
           meta,
           query: entry.query,
           sealed: sealDialecticalSnapshot(entry.snapshot),
-          hotspots: hotspotPayload.hotspots,
+          hotspots,
         };
       }),
     );
-    if (!generate && !replayOnly) {
-      const mod = await import(
-        `file:///${resolve(BUNDLE_ROOT, adapterPath).replace(/\\/gu, '/')}`
-      );
-      generate = mod.generate;
-    }
   }
 
   const generations = new Map();
@@ -639,6 +705,7 @@ export async function runChatbotControlExperiment({
       }
     }
     const pointsSha256 = sha256(combinedPoints);
+    const hotspotsSha256 = sha256(caseRow.hotspots);
     const scoreCachePath = join(
       outputDir,
       'point-scores',
@@ -647,11 +714,14 @@ export async function runChatbotControlExperiment({
     let score;
     if (existsSync(scoreCachePath)) {
       const cached = await readJson(scoreCachePath);
-      if (cached.pointsSha256 === pointsSha256) {
+      const hotspotsMatch = reextractHotspots
+        ? cached.hotspotsSha256 === hotspotsSha256
+        : true;
+      if (cached.pointsSha256 === pointsSha256 && hotspotsMatch) {
         score = cached;
       } else if (replayOnly) {
         throw new Error(
-          `Cached point scores for ${caseRow.meta.key} are stale (pointsSha256 mismatch) in --replay-only mode.`,
+          `Cached point scores for ${caseRow.meta.key} are stale in --replay-only mode.`,
         );
       }
     } else if (replayOnly) {
@@ -718,6 +788,7 @@ export async function runChatbotControlExperiment({
           snapshotId: caseRow.meta.snapshotId,
           scorerModel,
           pointsSha256,
+          hotspotsSha256,
           assessments: scored.assessments,
           hotspotMatches: scored.hotspotMatches,
         };
@@ -772,6 +843,10 @@ export async function runChatbotControlExperiment({
     generatedAt: new Date().toISOString(),
     model: fixture ? 'deterministic-fixture' : model,
     scorerModel: fixture ? 'deterministic-fixture' : scorerModel,
+    hotspotSource:
+      reextractHotspots && !fixture
+        ? 'reextracted_from_transcript'
+        : 'frozen_data',
     sealedSplitsUntouched: ['dev (kyoto)', 'test (panama)'],
     profiles: profiles.map(
       ({ id, label, mode, allowSparse, maxSources, maxDisplayBytes }) => ({
@@ -816,6 +891,7 @@ export async function main() {
       'scorer-model': { type: 'string', default: 'gpt-6.2-sol' },
       adapter: { type: 'string' },
       'output-dir': { type: 'string' },
+      'reextract-hotspots': { type: 'boolean', default: false },
       'replay-only': { type: 'boolean', default: false },
       workers: { type: 'string', default: '3' },
       retries: { type: 'string', default: '2' },
@@ -824,7 +900,7 @@ export async function main() {
   });
   if (values.help) {
     console.log(
-      'node src/run-chatbot-control.mjs [--fixture] [--cases osage,epa,...] [--profiles long_context_default,...] [--model gpt-6.2-sol] [--scorer-model gpt-6.2-sol] [--adapter src/adapters/...] [--output-dir results] [--replay-only]',
+      'node src/run-chatbot-control.mjs [--fixture] [--cases osage,epa,...] [--profiles long_context_default,...] [--model gpt-6.2-sol] [--scorer-model gpt-6.2-sol] [--adapter src/adapters/...] [--output-dir results] [--reextract-hotspots] [--replay-only]',
     );
     return;
   }
@@ -846,6 +922,7 @@ export async function main() {
     outputDir: values['output-dir']
       ? resolve(process.cwd(), values['output-dir'])
       : DEFAULT_OUTPUT_DIR,
+    reextractHotspots: values['reextract-hotspots'],
     replayOnly: values['replay-only'],
     workers: Number.parseInt(values.workers, 10),
     retries: Number.parseInt(values.retries, 10),

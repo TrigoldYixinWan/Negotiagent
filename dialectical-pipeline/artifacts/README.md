@@ -25,13 +25,15 @@ dialectical-pipeline/artifacts/
 │   ├── point-scores-fda.json               # Independent transcript point-to-hotspot alignment
 │   └── review-only/
 │       ├── hotspots-w3c.json               # Review-only transcript hotspots (36 hotspots)
-│       └── hotspots-fda.json               # Review-only transcript hotspots (3 hotspots)
+│       ├── hotspots-fda.json               # Review-only transcript hotspots (3 hotspots)
+│       └── records/                        # Archived unseen official records (`w3c`, `fda` txt/pdf)
 ├── same-domain-blind/
 │   ├── same-domain-report.json             # Same-domain 2-group blind report
 │   ├── graph-spokane.json                  # Cached Spokane v2 graph (builder: gpt-6.2-sol)
 │   ├── point-scores-spokane.json           # Independent transcript point-to-hotspot alignment
 │   └── review-only/
-│       └── hotspots-spokane.json           # Review-only transcript hotspots (12 hotspots)
+│       ├── hotspots-spokane.json           # Review-only transcript hotspots (12 hotspots)
+│       └── records/                        # Archived Spokane minutes text (`spokane-2022-03-30.txt`)
 ├── chatbot-control/
 │   ├── chatbot-control-report.json         # General chatbot control-group report (6 cases x 3 profiles)
 │   ├── chatbot-control-summary.md          # Markdown tables comparing chatbots vs. dialectical arms
