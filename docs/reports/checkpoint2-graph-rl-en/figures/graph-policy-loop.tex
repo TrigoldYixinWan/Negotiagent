@@ -1,0 +1,40 @@
+% Synthetic inspection sequence and training loop; all labels are English.
+\resizebox{0.98\linewidth}{!}{%
+\begin{tikzpicture}[
+  x=1cm,y=1cm,>=Stealth,
+  font=\sffamily\fontsize{8}{9}\selectfont,
+  box/.style={draw=accent,fill=bluefill,rounded corners=2pt,
+    text width=2.6cm,minimum height=0.65cm,align=center,inner sep=3pt},
+  learn/.style={box,draw=green!40!black,fill=greenfill},
+  internal/.style={box,draw=orange!60!black,fill=amberfill},
+  arr/.style={->,draw=linegray,line width=0.65pt},
+  lab/.style={fill=white,inner sep=1.5pt,font=\sffamily\fontsize{7.3}{8.3}\selectfont}
+]
+\node[box] (seed) at (0,0) {Seed N1};
+\node[box] (scan) at (3.8,0) {Inspect N1\\discover N2};
+\node[box] (close) at (7.6,0) {Close dependencies\\include condition N3};
+\node[box] (conflict) at (11.4,0) {Inspect N3\\discover conflict N4};
+\draw[arr] (seed) -- (scan);
+\draw[arr] (scan) -- (close);
+\draw[arr] (close) -- (conflict);
+\node[font=\sffamily\bfseries\fontsize{8}{9}\selectfont,anchor=south]
+  at (5.7,0.48) {Fixed candidate discovery in v1; learn EXPAND later};
+\node[learn] (policy) at (0,-1.45) {Skill + $\pi_\theta$\\select bundles};
+\node[internal] (generator) at (3.8,-1.45) {Internal generator\\pre-negotiation sources};
+\node[internal] (judge) at (7.6,-1.45) {Internal evaluator\\match actual issues};
+\node[learn] (update) at (11.4,-1.45) {REINFORCE update\\compare $M$ trajectories};
+\node[internal,minimum height=0.5cm] (transcript) at (7.6,-2.75)
+  {Transcript $H_j$\\evaluator only};
+\draw[arr] (conflict.south) -- (11.4,-0.72) --
+  node[lab,above]{legal candidate pool} (0,-0.72) -- (policy.north);
+\draw[arr] (policy) -- node[lab,above]{STOP} (generator);
+\draw[arr] (generator) -- node[lab,above]{brief} (judge);
+\draw[arr] (judge) -- node[lab,above]{$R$} (update);
+\draw[arr] (transcript) -- (judge);
+\draw[arr] (policy.south west) .. controls +(-0.15,-0.65) and +(0.15,-0.65) ..
+  node[lab,below]{SELECT: update $I_t,b_t$} (policy.south east);
+\draw[arr,dashed] (update.south) -- (11.4,-3.5) --
+  node[lab,below]{new policy parameters; resample the next batch} (-2.0,-3.5) --
+  (-2.0,-1.45) -- (policy.west);
+\end{tikzpicture}%
+}

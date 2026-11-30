@@ -1,0 +1,159 @@
+{
+  "scope": "Bounded read-only integration audit of runs/fwb_purified_v1 and current purification, topic, candidate, relation-task, query, refinement and finalization paths. Tests preservation/isolation/retrieval behavior, not corpus-wide importance or neutrality accuracy.",
+  "independence": "same_family_provisional",
+  "actual_run_checks": {
+    "all_sentence_occurrences": 419,
+    "active_sentence_occurrences": 167,
+    "annotation_sentence_occurrences": 252,
+    "hidden_only_lexical_terms_checked": 167,
+    "hidden_only_terms_in_active_index": 0,
+    "hidden_only_terms_in_topic_top_words": 0,
+    "hidden_topic_members": 0,
+    "hidden_candidate_nodes": 0,
+    "hidden_active_relation_endpoints": 0,
+    "hidden_active_frame_sentence_ids": 0,
+    "hidden_active_frame_evidence": 0,
+    "frame_annotation_metadata_categories": {
+      "source_chain": 1,
+      "source_qualification": 2
+    },
+    "retained_active_relations": 28,
+    "archived_background_relations": 16,
+    "measurement_inputs_byte_identical_to_prior": true,
+    "effect_rows_byte_identical_to_prior": true,
+    "source_sentence_ids_and_texts_identical_to_prior": true,
+    "retained_relation_transfer_explicitly_not_rejudged": true,
+    "new_selected_pairs_have_only_active_members": true,
+    "new_policy_observed_reviews": 0,
+    "active_anchor_cross_document_caveat_leaks": 0,
+    "active_anchors_missing_same_document_mandatory_context": 0
+  },
+  "findings": [
+    {
+      "id": "PUR-Q1",
+      "status": "resolved_by_helper_and_query_path_changes",
+      "site": "src/semgraph/hierarchical_tools.py: query_graph; src/semgraph/purification.py: get_annotations",
+      "observation": "A direct hidden-sentence lookup with limit=1 returns only the mandatory source caveat and omits the requested annotation text. The annotation is also absent from matches and sentences, so the requested occurrence cannot be recovered from the response.",
+      "reproduction": "query_graph(Path('runs/fwb_purified_v1'), 'd12:p002:s001', max_hops=0, limit=1, include_annotations=True)",
+      "actual_annotation_sentence_ids": [
+        "d12:p001:s001"
+      ],
+      "missing_requested_sentence_id": "d12:p002:s001",
+      "required_behavior": "Keep explicitly requested annotation results separate from or additionally budgeted to mandatory provenance qualifications; the target and its caveat must both remain available without promoting the target to structure.",
+      "initial_status": "open"
+    },
+    {
+      "id": "PUR-Q2",
+      "status": "resolved_by_helper_and_query_path_changes",
+      "site": "src/semgraph/hierarchical_tools.py: query_graph include_annotations branch",
+      "observation": "Global keyword annotation lookup is unintentionally constrained to documents of the highest-ranked active matches. Keyword movement finds an active d01 sentence, then filters away d12 movement keyword annotations; confiscated similarly finds d08 and suppresses d12 log notes. Direct get_annotations keyword lookup does find the d12 notes.",
+      "reproduction": "query_graph(Path('runs/fwb_purified_v1'), 'movement', max_hops=0, limit=1, include_annotations=True)",
+      "active_match": "d01:p005:s003",
+      "actual_annotation_sentence_ids": [
+        "d01:p001:s001",
+        "d01:p002:s001",
+        "d01:p004:s001"
+      ],
+      "independent_keyword_helper_example": "get_annotations(purification, keywords=['movement'], limit=3) returns d12:p001:s001, d12:p004:s001, d12:p007:s001",
+      "required_behavior": "Run an explicit corpus-keyword annotation search independently of the documents selected by active ranking, then attach each result's own source caveats. Continue restricting sentence/paragraph-ID scoped calls to their own source scope.",
+      "initial_status": "open"
+    },
+    {
+      "id": "PUR-L1",
+      "status": "resolved_by_retained_relation_registry_and_cached_feedback_transfer",
+      "site": "src/semgraph/hierarchical_pipeline.py: refine_hierarchical and advance_hierarchical",
+      "observation": "The refined run retains28 prior active relations but its12 new review_queue tasks omit27 retained pair IDs. advance combines existing relations with new reviews and validates the whole set against those pending tasks, so it rejects27 existing source-grounded reviews as unknown.",
+      "reproduction": "validate_relation_reviews(actual_hierarchy, all_review_queue_tasks, actual_relations) raises ValueError: Duplicate or unknown relation review",
+      "actual_counts": {
+        "retained_relations": 28,
+        "current_tasks": 12,
+        "retained_relations_without_current_task": 27
+      },
+      "required_behavior": "Keep a regenerated current source-grounded task registry for retained active relations, distinct from newly pending work; alternatively validate prior retained reviews explicitly without falsely treating them as new pending judgments.",
+      "initial_status": "open"
+    }
+  ],
+  "conclusion": "All three reproduced integration defects are resolved on the final release. The bounded read-only recheck confirms structural isolation, explicit hidden retrieval with source qualifications, and refinement-to-advance lifecycle reuse. Semantic importance accuracy remains same-family provisional; no production code changed during this recheck.",
+  "fix_notes": [
+    "get_annotations limit now budgets optional background items only; mandatory qualifications do not consume it. A returned flat list may exceed limit. limit0 disables lookup entirely.",
+    "Directly requested hidden sentence IDs are prioritized among optional items. Mandatory caveats accompany the selected documents without being structural endpoints.",
+    "Root query path now performs explicit global keyword-annotation lookup independently of top active-match documents; source-ID lookups retain source scope.",
+    "Actual post-fix limit1 lookups recovered requested d12 record and its caveat, movement d12 record despite d01 active match, and confiscated d12 record despite d08 active match.",
+    "24 purification unit tests pass. The prior cross-module mandatory-only limit assertion needs updating to the newly declared optional-item budget; parent notified.",
+    "Final release has39 registry tasks, including all28 retained relation IDs and11 pending tasks. Actual temporary advance(next_batch=0) then default finalize succeeds, preserves44 worlds/88 effect rows byte-for-byte, and has zero hidden active endpoints."
+  ],
+  "post_fix_checks": {
+    "limit1_queries": {
+      "d12:p002:s001": {
+        "active_matches": [],
+        "annotation_sentence_ids": [
+          "d12:p001:s001",
+          "d12:p002:s001"
+        ]
+      },
+      "movement": {
+        "active_matches": [
+          "d01:p005:s003"
+        ],
+        "annotation_sentence_ids": [
+          "d01:p001:s001",
+          "d01:p002:s001",
+          "d01:p004:s001",
+          "d12:p001:s001",
+          "d12:p004:s001"
+        ]
+      },
+      "confiscated": {
+        "active_matches": [
+          "d08:p003:s007"
+        ],
+        "annotation_sentence_ids": [
+          "d08:p001:s001",
+          "d12:p001:s001",
+          "d12:p002:s001"
+        ]
+      }
+    },
+    "active_anchor_cross_document_caveat_leaks_at_limit1": 0,
+    "purification_unit_tests_passed": 24
+  },
+  "final_recheck": {
+    "run": "runs/fwb_purified_release",
+    "temporary_directory_advance_and_refinalize": true,
+    "relation_registry_tasks": 39,
+    "pending_tasks": 11,
+    "retained_active_relations": 28,
+    "retained_relations_missing_registry": 0,
+    "advance_next_batch": 0,
+    "re_finalized_worlds": 44,
+    "re_finalized_effect_rows": 88,
+    "re_finalized_identified": 57,
+    "re_finalized_unidentified": 31,
+    "effect_rows_byte_identical_to_parent": true,
+    "hidden_active_relation_endpoints": 0,
+    "source_sentences_retained": 419,
+    "security_log_keyword_alias": {
+      "optional_distinct_events": 195,
+      "mandatory_source_caveats": 1,
+      "source_documents": [
+        "d12"
+      ]
+    },
+    "limit1_direct_hidden_lookup": [
+      "d12:p001:s001",
+      "d12:p002:s001"
+    ],
+    "limit1_global_movement_lookup": [
+      "d01:p001:s001",
+      "d01:p002:s001",
+      "d01:p004:s001",
+      "d12:p001:s001",
+      "d12:p004:s001"
+    ],
+    "limit1_global_confiscated_lookup": [
+      "d08:p001:s001",
+      "d12:p001:s001",
+      "d12:p002:s001"
+    ]
+  }
+}

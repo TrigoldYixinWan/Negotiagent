@@ -1,0 +1,7 @@
+{
+  "command": "python -m pytest -q",
+  "exit_code": 0,
+  "passed": 445,
+  "elapsed_seconds": 65.56,
+  "scope": "Entire repository suite with final defaults, indexed UI, direct edge navigation, functional additions, source-premise coverage and resume checks. Release data acceptance runs separately on all completed candidates."
+}

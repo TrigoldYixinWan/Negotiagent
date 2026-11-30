@@ -1,0 +1,24 @@
+{
+  "undeclared": [],
+  "stale_rows": [
+    {
+      "id": "F-A19",
+      "site": "src/semgraph/purification.py:254",
+      "mismatch": "The released UI and backend disagree on directly requested keyword annotations. Keyword-only retrieval drops scoped mandatory annotations that the keyword index explicitly selects."
+    }
+  ],
+  "semantic_undeclared": 0,
+  "verdict": "gaps",
+  "actual_defects": [
+    {
+      "site": "src/semgraph/purification.py:254",
+      "evidence": "On the release, get_annotations(purification, keywords=['mayor']) and keywords=['local economy'] both return an empty list. Each keyword directly indexes annotation:d01:p004:s001, which the UI displays. The final scope intersection rejects the directly requested annotation because the keyword-only query supplies no sentence anchors."
+    },
+    {
+      "site": "src/semgraph/hierarchical_ui.py:91",
+      "evidence": "The counterfactual selector labels all 25 functional worlds 原始, including the 19 actually edited versions. The HFA affirmative-answer rows also display the same member/channel label for effects of 1 and 0. Their different fixed refinement states are visible only in the click-through JSON."
+    }
+  ],
+  "review_independence": "same-family",
+  "acceptance_status": "provisional"
+}

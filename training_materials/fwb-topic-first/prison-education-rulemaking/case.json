@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "fwb-topic-case-1",
+  "trackId": "prison-education-rulemaking",
+  "caseId": "ed-pep-subcommittee-nov09-pm-2021",
+  "familyId": "ed-pep-rulemaking-2021",
+  "snapshotId": "ed-pep-public-before-nov08-2021",
+  "cutoff": "2021-11-08T00:00:00-05:00",
+  "roleId": "public-premeeting-view",
+  "query": "Prepare an evidence-based briefing on prison education program eligibility and oversight and quality review under the proposed Pell rules.",
+  "scopeBasis": {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2021-08-10/html/2021-16953.htm",
+    "locator": "86 FR 43609–43613, August 10, 2021, Prison Education Program Subcommittee scope and role"
+  },
+  "sources": [
+    {
+      "id": "adopted-pell-statute",
+      "tier": "direct",
+      "use": "model",
+      "role": "shared background or mandate",
+      "title": "Consolidated Appropriations Act, 2021, FAFSA Simplification Act amendments",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ260/html/PLAW-116publ260.htm",
+      "locator": "Public Law 116–260, 134 Stat. 3183–3184, section 703, amendment creating HEA section 484(t), paragraphs (1)(B)(iii) and (3), two excerpts",
+      "availableAt": "2020-12-27",
+      "visibility": "public-before-cutoff",
+      "reason": "The adopted law sets the program enrollment condition and the student-best-interest criterion that constrain the regulatory proposal.",
+      "path": "before/adopted-pell-statute.txt",
+      "party": "U.S. Congress"
+    },
+    {
+      "id": "rulemaking-notice",
+      "tier": "direct",
+      "use": "model",
+      "role": "shared background or mandate",
+      "title": "Negotiated Rulemaking Committee; Negotiator Nominations and Schedule of Committee Meetings",
+      "publisher": "U.S. Department of Education",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2021-08-10/html/2021-16953.htm",
+      "locator": "86 FR 43610, par. (8) and following subcommittee remit paragraph, two excerpts",
+      "availableAt": "2021-08-10",
+      "visibility": "public-before-cutoff",
+      "reason": "The official notice puts prison education program eligibility on the published agenda and distinguishes the subcommittee's recommendatory role from the parent committee's authority.",
+      "path": "before/rulemaking-notice.txt",
+      "party": "U.S. Department of Education"
+    },
+    {
+      "id": "pep-issue-paper",
+      "tier": "direct",
+      "use": "model",
+      "role": "party-authored terms or prior agreement",
+      "title": "Issue Paper: Prison Education Programs, Session 1",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2021/pellforprisoneducation.pdf",
+      "locator": "Cover and numbered pages 1 and 3, summary of issues and approval data paragraph, two excerpts. Dated for October 4–8, 2021. Use the closing date as the conservative availability bound.",
+      "availableAt": "2021-10-08",
+      "visibility": "public-before-cutoff",
+      "reason": "The Department identifies the named Second Chance Pell experiment as an antecedent and explicitly frames a data requirement for program approval and oversight.",
+      "path": "before/pep-issue-paper.txt",
+      "party": "U.S. Department of Education"
+    },
+    {
+      "id": "oct18-amendatory-language",
+      "tier": "direct",
+      "use": "model",
+      "role": "party-authored terms or prior agreement",
+      "title": "Amendatory Language PEP, Session 1",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2021/amendatorylanguagepep-508c.pdf#page=5",
+      "locator": "Cover states Provided October 18, 2021. Numbered page 5, proposed 34 CFR 668.8(o)(3)(iv)(A), two contiguous clauses",
+      "availableAt": "2021-10-18",
+      "visibility": "public-before-cutoff",
+      "reason": "An earlier, dated Department proposal supplies a specific role and timing for recurring quality evaluation.",
+      "path": "before/oct18-amendatory-language.txt",
+      "party": "U.S. Department of Education"
+    },
+    {
+      "id": "gao-second-chance-pell",
+      "tier": "secondary",
+      "use": "model",
+      "role": "independent coverage or implementation evidence with a concrete link",
+      "title": "Actions Needed to Evaluate Pell Grant Pilot for Incarcerated Students (GAO-19-130)",
+      "publisher": "U.S. Government Accountability Office",
+      "url": "https://www.gao.gov/assets/gao-19-130.pdf#page=28",
+      "locator": "March 5, 2019 report, printed page 23, Education Has Not Yet Evaluated Pilot Results",
+      "availableAt": "2019-04-04",
+      "visibility": "public-before-cutoff",
+      "reason": "The issue paper explicitly names the Second Chance Pell experiment as a predecessor. The original GAO report examines evaluation design for that exact experiment. This is a common antecedent, and the issue paper does not cite the report. April 4 is the public release date.",
+      "linkedFrom": "pep-issue-paper",
+      "path": "before/gao-second-chance-pell.txt",
+      "party": "U.S. Government Accountability Office"
+    },
+    {
+      "id": "vera-implementation",
+      "tier": "secondary",
+      "use": "model",
+      "role": "independent coverage or implementation evidence with a concrete link",
+      "title": "College in Prison Adapts as COVID-19 Upends Education in Schools Everywhere",
+      "publisher": "Vera Institute of Justice",
+      "url": "https://www.vera.org/news/college-in-prison-adapts-as-covid-19-upends-education-in-schools-everywhere",
+      "locator": "April 28, 2021, paragraph reporting changes to instruction in spring 2020, first sentence",
+      "availableAt": "2021-04-28",
+      "visibility": "public-before-cutoff",
+      "reason": "The article reports implementation disruptions in the named Second Chance Pell predecessor, including how delivery conditions can limit the evidence a quality review can observe. This is one hop through the named experiment. It is published by a technical assistance provider for that pilot.",
+      "linkedFrom": "pep-issue-paper",
+      "path": "before/vera-implementation.txt",
+      "party": "Vera Institute of Justice"
+    },
+    {
+      "id": "nasfaa-pell-expansion",
+      "tier": "secondary",
+      "use": "model",
+      "role": "independent coverage or implementation evidence with a concrete link",
+      "title": "ED Announces Expansion of Second Chance Pell Program",
+      "publisher": "National Association of Student Financial Aid Administrators",
+      "url": "https://www.nasfaa.org/news-item/25922/ED_Announces_Expansion_of_Second_Chance_Pell_Program",
+      "locator": "Publication Date: 8/2/2021. Paragraph on the July 30 electronic announcement and opening of applications, second sentence opening",
+      "availableAt": "2021-08-02",
+      "visibility": "public-before-cutoff",
+      "reason": "The issue paper identifies the predecessor experiment and its expansion. This contemporaneous industry report documents the actual 2022–23 cohort intake, a concrete separate announcement within that experiment. Keep pilot intake distinct from proposed permanent eligibility.",
+      "linkedFrom": "pep-issue-paper",
+      "path": "before/nasfaa-pell-expansion.txt",
+      "party": "National Association of Student Financial Aid Administrators"
+    }
+  ],
+  "excluded": [
+    {
+      "kind": "session records and outcome-based summaries",
+      "reason": "A future independent evaluation team can obtain these after the before snapshot is frozen. Discovery is bounded to agenda metadata, preexisting policy sources, and named dated antecedents."
+    }
+  ]
+}

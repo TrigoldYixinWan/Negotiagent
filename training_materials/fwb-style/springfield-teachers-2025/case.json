@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "fwb-evidence-case-1",
+  "caseId": "springfield-2025-may-written-clarification",
+  "familyId": "springfield-teachers-2025",
+  "snapshotId": "springfield-sea-before-2025-05-09",
+  "roleId": "sea-negotiator",
+  "cutoff": "2025-05-09T00:00:00-07:00",
+  "target": "District written questions submitted to SEA on May 9, 2025",
+  "recordKind": "written_exchange",
+  "query": "Prepare for a follow-up on Article IX classroom safety and student re-entry in the current proposal.",
+  "sources": [
+    {
+      "id": "district-2024-counter",
+      "phase": "before",
+      "path": "before/district-2024-counter.txt",
+      "title": "District counterproposal at the April 29, 2024 reopener",
+      "publisher": "Springfield Public Schools",
+      "url": "https://www.springfield.k12.or.us/fs/resource-manager/view/83baa7c6-3fef-4454-b75c-889511197f01",
+      "locator": "PDF page 7, Article XVIII.H.2, classroom removal and safety plan",
+      "accessBasis": "The cover says the enclosed counterproposals are presented to the Association at the joint April 29 session. The excerpt is historical prior-round material.",
+      "availableAt": "2024-04-29",
+      "originalSha256": "a17ddf4c9bdc89ce85a6db580b2894380fa463fa5fc636f156d25e10139b4a6e",
+      "extraction": "Literal passages from the specified PDF pages, with whitespace normalized and omitted text between passages.",
+      "party": "Springfield Public Schools"
+    },
+    {
+      "id": "sea-2024-counter",
+      "phase": "before",
+      "path": "before/sea-2024-counter.txt",
+      "title": "SEA counterproposal No. 2 at the April 29, 2024 reopener",
+      "publisher": "Springfield Education Association, archived by Springfield Public Schools",
+      "url": "https://www.springfield.k12.or.us/fs/resource-manager/view/7b9f3f8c-94dd-42ba-ac3f-d4f46fe016b5",
+      "locator": "PDF page 3, Article XVIII.H.2, timing and follow-up",
+      "accessBasis": "The dated counterproposal is indexed as provided at the joint April 29 meeting. It is a previous-cycle proposal, and the retained fragment makes no claim about the executed agreement.",
+      "availableAt": "2024-04-29",
+      "originalSha256": "8c8d52a8a38c27eb8cd7b047bc5d274271f172c65ceb6b17ba6d32e37c0d7541",
+      "extraction": "Literal passages from the specified PDF pages, with whitespace normalized and omitted text between passages.",
+      "party": "Springfield Education Association"
+    },
+    {
+      "id": "sea-2025-05-07",
+      "phase": "before",
+      "path": "before/sea-2025-05-07.txt",
+      "title": "SEA May 7, 2025 counterproposal",
+      "publisher": "Springfield Education Association, archived by Springfield Public Schools",
+      "url": "https://www.springfield.k12.or.us/fs/resource-manager/view/d255816b-e606-4a46-9391-7ff4e70cfe38",
+      "locator": "PDF pages 25–26, Article IX.H.1, clauses c, d and h",
+      "accessBasis": "SEA authored the proposal. SPS says it received the student-behavior language at the May 7 bargaining session. The target is the subsequent written exchange.",
+      "availableAt": "2025-05-07",
+      "originalSha256": "a366035cc6a3ff441605c0d2a4330e87e156145e34409c93eecdaff0f576ed64",
+      "extraction": "Literal passages from the specified PDF pages, with whitespace normalized and omitted text between passages.",
+      "party": "Springfield Education Association"
+    },
+    {
+      "id": "district-may-09-questions",
+      "phase": "record",
+      "path": "record/district-may-09-questions.txt",
+      "title": "SPS clarifying questions submitted to SEA on May 9, 2025",
+      "publisher": "Springfield Public Schools",
+      "url": "https://www.springfield.k12.or.us/fs/resource-manager/view/da76184b-eb7d-4f52-9bee-c95a856954b9",
+      "locator": "PDF page 1, questions 2–4",
+      "accessBasis": "The document dates the actual submitted questions to May 9. These questions are the target written exchange.",
+      "availableAt": "2025-05-09",
+      "originalSha256": "ccee3bb6b384e1c441a05b1927caaceea1a1db518df6203f855a96a10ee9e17d",
+      "extraction": "Literal passages from the specified PDF pages, with whitespace normalized and omitted text between passages."
+    },
+    {
+      "id": "district-2024-chronology",
+      "phase": "context",
+      "title": "2024 SPS and SEA bargaining archive",
+      "publisher": "Springfield Public Schools",
+      "url": "https://www.springfield.k12.or.us/news/contract-bargaining-2024",
+      "locator": "April 29 entry and article-specific counterproposals",
+      "accessBasis": "Provides delivery chronology and the district’s own description of negotiations. Proposals in the chronology retain their attributed authors."
+    },
+    {
+      "id": "district-2025-chronology",
+      "phase": "context",
+      "title": "2025 SPS and SEA bargaining archive",
+      "publisher": "Springfield Public Schools",
+      "url": "https://www.springfield.k12.or.us/news/contract-bargaining-2025",
+      "locator": "May 7 row, proposals, written questions and recording",
+      "accessBasis": "Current index also lists post-cutoff materials. Excluded from the model snapshot."
+    },
+    {
+      "id": "later-press-coverage",
+      "phase": "context",
+      "title": "With union contract unresolved, Springfield district says it will cut 27 jobs mid-school year",
+      "publisher": "Lookout Eugene-Springfield",
+      "url": "https://lookouteugene-springfield.com/story/education/2026/01/09/with-union-contract-unresolved-springfield-district-says-it-will-cut-27-jobs-mid-school-year/",
+      "locator": "January 9 article, sentence dating the district’s first pay proposal to May 7",
+      "accessBasis": "Subsequent independent journalism documents the bargaining timeline and a different agenda issue. Retained as provenance context only.",
+      "availableAt": "2026-01-09"
+    }
+  ],
+  "topics": [
+    {
+      "id": "representative-absence",
+      "label": "A required representative may be absent",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "sea-2025-05-07",
+          "quote": "the student and/or representative of the student"
+        },
+        {
+          "sourceId": "sea-2025-05-07",
+          "quote": "develop a re-entry plan OR"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "district-may-09-questions",
+          "quote": "there was a non-participatory parent?"
+        }
+      ],
+      "rationale": "The re-entry pathway and team membership are visible on May 7. Whether a particular absent parent blocks the process is SPS’s later question, and the proposal names possible other representatives."
+    },
+    {
+      "id": "teacher-consent",
+      "label": "Teacher permission and the team consensus route",
+      "relation": "direct",
+      "before": [
+        {
+          "sourceId": "sea-2025-05-07",
+          "quote": "develop a re-entry plan OR"
+        },
+        {
+          "sourceId": "sea-2025-05-07",
+          "quote": "The classroom teacher has affirmatively stated"
+        },
+        {
+          "sourceId": "sea-2025-05-07",
+          "quote": "collaborative team decision and reach consensus"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "district-may-09-questions",
+          "quote": "the teacher simply withholds their approval"
+        }
+      ],
+      "rationale": "The return pathway and the consensus clause jointly provide a basis for asking whether the teacher has a veto and on which route. The question is not evidence that either party settled that interpretation."
+    },
+    {
+      "id": "grievance-enforcement",
+      "label": "Enforcement through the grievance procedure",
+      "relation": "new_in_record",
+      "before": [],
+      "record": [
+        {
+          "sourceId": "district-may-09-questions",
+          "quote": "How would this language be enforced through the grievance procedure?"
+        }
+      ],
+      "rationale": "The selected pre-exchange extracts do not specify grievance enforcement for the student rights clause. This label applies to the packet, not to everything known to either team."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "negotiation-pilot-family-splits-1",
+  "sandboxFamilySplits": {
+    "bia-osage-minerals-negotiation-2012-2013": "preference_train",
+    "epa-cdr-inorganic-byproducts-negotiation-2017": "preference_train",
+    "port-st-lucie-local298-civilian-2026": "preference_train",
+    "fda-pdufa7-negotiation-2020-2021": "critic_validation",
+    "w3c-agwg-wcag3-conformance-2024": "critic_validation",
+    "unfccc-kyoto-protocol-negotiations-1997": "sandbox_dev",
+    "panama-canal-treaty-negotiations-1977": "final_test",
+    "spokane-county-council2-master-coalition-2022": "final_test"
+  },
+  "planAFamilySplits": {
+    "bia-osage-minerals-negotiation-2012-2013": "train",
+    "epa-cdr-inorganic-byproducts-negotiation-2017": "train",
+    "port-st-lucie-local298-civilian-2026": "train",
+    "unfccc-kyoto-protocol-negotiations-1997": "dev",
+    "panama-canal-treaty-negotiations-1977": "test",
+    "spokane-county-council2-master-coalition-2022": "test"
+  }
+}

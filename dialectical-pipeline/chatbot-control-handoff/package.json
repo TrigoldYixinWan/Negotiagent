@@ -1,0 +1,16 @@
+{
+  "name": "dialectical-chatbot-control-handoff",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained General Chatbot Control-Group Experiment bundle for negotiation preparation benchmarking.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/chatbot-control.test.mjs",
+    "fixture": "node src/run-chatbot-control.mjs --fixture",
+    "replay": "node src/run-chatbot-control.mjs --replay-only",
+    "run": "node src/run-chatbot-control.mjs"
+  }
+}

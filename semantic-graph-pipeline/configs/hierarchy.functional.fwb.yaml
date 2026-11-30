@@ -1,0 +1,83 @@
+schema_version: hierarchical-1
+seed: 42
+parsing:
+  language: en
+purification:
+  enabled: true
+  profile_path: purification.yaml
+  reviewed_routes_path: ../runs/fwb_purification_review/reviewed_routing_v3.json
+  attach_limit: 3
+  protected_sentence_ids:
+  - d03:p004:s001
+  - d03:p005:s004
+  - d03:p006:s001
+  - d03:p007:s001
+  - d08:p003:s001
+  - d08:p003:s006
+  - d12:p019:s001
+  - d12:p065:s001
+  - d12:p102:s001
+  - d12:p148:s001
+  - d12:p187:s001
+  - d13:p004:s004
+  - d13:p005:s002
+  - d13:p005:s003
+  - d16:p014:s001
+  - d16:p016:s001
+  - d17:p001:s001
+  - d17:p001:s002
+topics:
+  count: 8
+  iterations: 20
+  max_features: 2000
+  keywords_per_sentence: 8
+  max_fit_paragraphs_per_doc: 24
+  token_pattern: (?u)\b[a-zA-Z][a-zA-Z'-]{2,}\b
+  stop_words: english
+exploration:
+  budget: 48
+  epsilon: 0.25
+  ucb_c: 1.0
+  review_batch_size: 12
+  lexical_weight: 0.45
+  topic_weight: 0.45
+  scope_weight: 0.1
+  anchor_balance: document
+  max_pending_per_scope: 4
+  rewards:
+    no_relation: 0.0
+    context_or_topic: 0.25
+    typed_relation: 1.0
+semantics:
+  prompt_dir: ../prompts/hierarchy
+  max_order: 3
+  execution_mode: assistant_review_import
+  require_evidence: true
+  contexts: all_local
+expansion:
+  max_hops: 2
+  max_results: 40
+ui:
+  title: FWB · 功能绑定与反事实图
+  initial_sentence_limit: 40
+functional:
+  enabled: true
+  reviewed_functions_path: ../examples/fwb_functional_review.json
+  require_complete_review: true
+  neighbor_sentences: 3
+  document_context_chars: 14000
+  narrow_annotation_scopes: true
+  prompt_path: functional_extract.md
+  protect_types:
+  - acceptance
+  - commitment
+  - condition
+  - conditional_commitment
+  - conditional_threat
+  - negative_answer
+  - positive_answer
+  - prohibition
+  - quantity_refinement
+  - rejection
+  - requirement
+  - timed_request

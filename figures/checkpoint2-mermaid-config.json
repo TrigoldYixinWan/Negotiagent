@@ -1,0 +1,19 @@
+{
+  "theme": "base",
+  "themeVariables": {
+    "fontFamily": "Microsoft YaHei, Arial, sans-serif",
+    "fontSize": "18px",
+    "lineColor": "#455969",
+    "primaryTextColor": "#182E42",
+    "clusterBkg": "#FCFDFE",
+    "clusterBorder": "#C7D4DF",
+    "edgeLabelBackground": "#FFFFFF"
+  },
+  "flowchart": {
+    "htmlLabels": true,
+    "curve": "linear",
+    "nodeSpacing": 25,
+    "rankSpacing": 38,
+    "padding": 12
+  }
+}

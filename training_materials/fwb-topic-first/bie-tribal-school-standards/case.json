@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "fwb-topic-case-1",
+  "trackId": "bie-tribal-school-standards",
+  "caseId": "bie-nrmc-arlington-dec2018",
+  "familyId": "bie-nrmc-2018-2019",
+  "snapshotId": "bie-nrmc-arlington-public-before-dec04-2018",
+  "cutoff": "2018-12-04",
+  "roleId": "public-premeeting-view",
+  "scopeBasis": {
+    "url": "https://www.bie.edu/sites/default/files/documents/idc2-086017.pdf",
+    "locator": "August 2, 2018 public notice, meeting schedule and committee remit"
+  },
+  "sources": [
+    {
+      "id": "esea-bie-authority",
+      "tier": "direct",
+      "use": "model",
+      "role": "statutory mandate and waiver boundary",
+      "title": "ESEA §8204(c) accountability system for BIE-funded schools",
+      "publisher": "U.S. Congress, excerpt archived by the Bureau of Indian Education",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-087660.pdf",
+      "locator": "PDF page 1, paragraphs (1) and (2)",
+      "reason": "The statute defines the committee’s mandate across standards and assessments and sets a distinct route for tribal or school-board alternatives.",
+      "availableAt": "2015-12-10",
+      "visibility": "public-before-cutoff",
+      "originalSha256": "08da7d3a5f4cedfbb6ab8b1f0c69e8864f7c4713d564a3c6071e794be381812c",
+      "availabilityBasis": "Act of December 10, 2015. The BIE PDF is an excerpt of the earlier enacted statutory text.",
+      "path": "before/esea-bie-authority.txt"
+    },
+    {
+      "id": "esea-national-baseline",
+      "tier": "direct",
+      "use": "model",
+      "role": "statutory standards and assessment requirements",
+      "title": "ESEA §1111 as amended by ESSA",
+      "publisher": "U.S. Congress, excerpt archived by the Bureau of Indian Education",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-087667.pdf",
+      "locator": "PDF pages 5–6, §1111(b)(1)(C) and §1111(b)(2)(A)(i)",
+      "reason": "This is the national provision explicitly cross-referenced in §8204(c). The topics are subject coverage for academic standards and academic assessments.",
+      "availableAt": "2015-12-10",
+      "visibility": "public-before-cutoff",
+      "originalSha256": "a6707be6e1170eea536f0589b2bf0b57cf9c0386005391455c1db87cc836a268",
+      "availabilityBasis": "Act of December 10, 2015. The BIE PDF is an excerpt of the earlier enacted statutory text.",
+      "path": "before/esea-national-baseline.txt"
+    },
+    {
+      "id": "standards-subcommittee",
+      "tier": "direct",
+      "use": "model",
+      "role": "workgroup recommendation",
+      "title": "Standards Subcommittee report",
+      "publisher": "BIE Standards, Assessments, and Accountability System Negotiated Rulemaking Committee",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-090092.pdf",
+      "locator": "PDF page 5, Task 1 recommendation",
+      "reason": "The workgroup’s written proposal supplies a concrete potential domain for academic standards beyond the baseline subjects.",
+      "availableAt": "2018-11",
+      "visibility": "public-before-cutoff",
+      "originalSha256": "2a2cca882f5bc2a030e4e217583b15510000d59573c1b8d1ea23edaff38611fc",
+      "availabilityBasis": "The archive places this among the October 30 Albuquerque meeting presentations. The copy has November 2 creation metadata. November is the conservative date bound for this copy.",
+      "path": "before/standards-subcommittee.txt"
+    },
+    {
+      "id": "assessments-subcommittee",
+      "tier": "direct",
+      "use": "model",
+      "role": "workgroup option",
+      "title": "Assessments Subcommittee report",
+      "publisher": "BIE Standards, Assessments, and Accountability System Negotiated Rulemaking Committee",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-090095.pdf",
+      "locator": "PDF page 2, Major issues bullets",
+      "reason": "Written workgroup options identify institutional responsibility and an explicit assessment exception. Each extract is a slide bullet authored for the previous meeting.",
+      "availableAt": "2018-11",
+      "visibility": "public-before-cutoff",
+      "originalSha256": "ad9d06686ae20cc4f5a7315bab588c1ffeadd8fe2b33438c683b0f0fbd885efb",
+      "availabilityBasis": "Archived as an October 30 Albuquerque presentation, with November 2 PDF creation metadata.",
+      "path": "before/assessments-subcommittee.txt"
+    },
+    {
+      "id": "november-working-charges",
+      "tier": "direct",
+      "use": "model",
+      "role": "procedural drafting constraint",
+      "title": "Subcommittee tasks approved November 1, 2018",
+      "publisher": "BIE Standards, Assessments, and Accountability System Negotiated Rulemaking Committee",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-090078.pdf",
+      "locator": "PDF page 1, Standards Subcommittee item 2 and Assessments Subcommittee item 4",
+      "reason": "Separate written assignments show that both standards and assessments were active workstreams expected to produce a December version.",
+      "availableAt": "2018-11-01",
+      "visibility": "public-before-cutoff",
+      "originalSha256": "8cfb31547af0729024ec2ae6722a7adb9080584716f410bf95b8125c9223abc0",
+      "availabilityBasis": "The document explicitly states it was approved November 1.",
+      "path": "before/november-working-charges.txt"
+    },
+    {
+      "id": "interim-assessment-analysis",
+      "tier": "secondary",
+      "use": "model",
+      "role": "operational implications of a statutory testing option",
+      "title": "Using Interim Assessments in Place of Summative Assessments? Consideration of an ESSA Option",
+      "publisher": "Council of Chief State School Officers. Authors Nathan Dadey and Brian Gong",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-089458.pdf",
+      "locator": "PDF pages 5–6, explanation of ESSA §1111(b)(2)(B)(viii) and implementation questions 4–5",
+      "reason": "The committee catalog places the technical paper under Interim Assessments. Its introduction cites the specific national assessment provision in the direct ESEA source. The independent paper illustrates implementation requirements without claiming a committee position.",
+      "availableAt": "2017-04",
+      "visibility": "public-before-cutoff",
+      "originalSha256": "26a615f63bc71a5072096b1acb068d6c9127cca4e6eb39a3486f6310378680fd",
+      "availabilityBasis": "The original gives an April 2017 suggested citation on PDF page 4.",
+      "linkedFrom": "esea-national-baseline",
+      "path": "before/interim-assessment-analysis.txt"
+    },
+    {
+      "id": "cfr-2012-historical-comparator",
+      "tier": "secondary",
+      "use": "reference",
+      "role": "historical rule reference",
+      "title": "2012 25 CFR Part 30, Adequate Yearly Progress",
+      "publisher": "National Archives and Records Administration, archived by BIE",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-087661.pdf",
+      "locator": "PDF pages 1–2, Part 30 and §30.104–105",
+      "reason": "The catalog links this baseline predecessor to the BIE standards regime. The older edition can help interpret lineage but is kept out of the compact exhibit because its target-date status was not established.",
+      "availableAt": "2012",
+      "visibility": "public-before-cutoff",
+      "originalSha256": "1fbc6075c5a795a639fba2dada89cf244e1b9fd1191a087f303e371733e0d777",
+      "availabilityBasis": "Archived 2012 edition, rather than a verified target-date compilation.",
+      "linkedFrom": "esea-bie-authority"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "2019 final consensus report",
+      "reason": "Later publication.",
+      "url": "https://www.bie.edu/topic-page/nrmc"
+    },
+    {
+      "title": "DOI–ED memorandum of agreement",
+      "reason": "Agency cooperation context overlaps the two selected statutory sources and offers weaker support for the two narrow topics.",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-089255.pdf"
+    },
+    {
+      "title": "Waivers Subcommittee Report",
+      "reason": "Separate workstream for this compact pack. The general statutory waiver boundary is already represented.",
+      "url": "https://www.bie.edu/sites/default/files/documents/idc2-090082.pdf"
+    }
+  ]
+}

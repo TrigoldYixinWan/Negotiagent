@@ -1,0 +1,23 @@
+% Synthetic readable labels only. Internal TikZ identifiers never appear in the PDF.
+\begin{tikzpicture}[
+ x=1cm,y=1cm,>=Stealth,font=\sffamily\fontsize{9}{10.5}\selectfont,
+ unit/.style={draw=accent,fill=bluefill,rounded corners=2pt,text width=3.65cm,
+   align=center,inner sep=4pt,minimum height=1.05cm},
+ index/.style={unit,fill=black!3,draw=linegray},
+ arr/.style={->,draw=linegray,line width=.7pt},
+ member/.style={draw=linegray,dashed,line width=.7pt},
+ lab/.style={fill=white,inner sep=1.5pt,font=\sffamily\fontsize{9}{10.5}\selectfont}
+]
+\node[unit] (prerequisite) at (0,0) {\textbf{Prerequisite}\\Buyer provides an\\additional guarantee};
+\node[unit] (commitment) at (5.75,0) {\textbf{Supplier commitment}\\Accept extension if\\prerequisite holds};
+\node[unit] (request) at (11.5,0) {\textbf{Buyer request}\\Extend the\\delivery deadline};
+\node[unit] (requirement) at (0,-1.8) {\textbf{Buyer requirement}\\No additional guarantee};
+\node[align=center,text width=4cm] (scope) at (5.75,-1.8)
+ {\textbf{Commitment scope}\\This delivery extension};
+\node[index] (retrieval) at (11.5,-1.8) {\textbf{Retrieval group}\\Delivery terms};
+\draw[arr] (prerequisite) -- node[lab,above]{required for} (commitment);
+\draw[arr] (commitment) -- node[lab,above]{targets} (request);
+\draw[arr,<->] (prerequisite) -- node[lab,right]{incompatible} (requirement);
+\draw[member] (retrieval) -- node[lab,right]{member} (request);
+\draw[member] (retrieval.south) -- (11.5,-2.55) -- (0,-2.55) -- (requirement.south);
+\end{tikzpicture}

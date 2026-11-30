@@ -1,0 +1,27 @@
+Accountability in Higher Education and Access through Demand- driven Workforce Pell (AHEAD) Negotiated Rulemaking Preliminary Discussion Guide: Student Tuition and Transparency System (STATS) and Earnings Accountability
+
+Background: The One Big Beautiful Bill Act (OBBB), signed into law by President Trump on July 4, 2025, includes provisions modifying the Higher Education Act of 1965, as amended (HEA) that establish an accountability framework for all postsecondary programs of study that participate in the Direct Loan Program. This framework will compare the median earnings of graduates to those of working adults and will discontinue a program’s Direct Loan Program eligibility if its graduates earn less than the comparison group. Although certain elements of the statutory framework resemble elements of the Department’s existing Financial Value Transparency (FVT) and Gainful Employment (GE) regulations, there are key differences in the populations of institutions and programs covered by the new framework, in the methodology used to evaluate program outcomes, and in consequences for failing programs.
+
+Proposal Summary: To implement the required OBBB framework, provide the most consistent and helpful information to students, families, and other stakeholders, and prevent additional costs and administrative burden from competing frameworks for program accountability, the Department seeks to revise the existing FVT/GE regulations to align with the OBBB requirements and to provide a simplified transparency and accountability framework that would—
+
+• Adapt the transparency framework under 34 CFR Part 668, Subpart Q and the accountability framework under Part 668, Subpart S to align with the requirements in HEA Sec. 454(c), as revised by OBBB Sec. 84001, and apply both frameworks consistently across Title IV-eligible GE and non-GE programs, regardless of institutional sector and program type;
+
+• Remove the debt-to-earnings (D/E) rate metric, including all references and definitions under Part 668, Subparts Q and S specific to that metric;
+
+o NOTE: We seek to discuss with negotiators the positive and negative consequences of eliminating the debt-to-earnings rates given the limited number of programs that would be captured by this metric and not the revised earnings premium metric.
+
+• Limit the consequences under Part 668, Subpart S for GE programs failing the earnings premium measure to loss of Direct Loan Program eligibility only;
+
+• Amend the earnings threshold used in calculating the earnings premium under Part 668, Subpart Q to align with the earnings comparison group codified in HEA Sec. 454(c), as revised by OBBB Sec. 84001;
+
+o NOTE: We seek to discuss with negotiators the limitations of the metric as it pertains to programs offered by institutions in the U.S. Territories, Freely Associated States, and foreign institutions.
+
+• Establish cohort expansion procedures for small programmatic cohorts, first by aggregating additional years of program completers, then by aggregating similar programs at the same credential level if needed;
+
+• Streamline reporting requirements under Part 668, Subpart Q to more narrowly collect information needed to calculate the earnings premium measure and information needed to produce informational disclosures of net price;
+
+• Reduce the period of ineligibility for failing programs under Part 668, Subpart S from three years to two years
+
+• Tailor the student warning requirements under Part 668, Subpart S for programs at risk of losing Direct Loan Program eligibility to more closely reflect the student notice information required under HEA Sec. 454(c), as revised by OBBB Sec. 84001; and
+
+• Remove student acknowledgment requirements under Part 668, Subpart Q for programs other than undergraduate degree programs that fail the D/E rates metric

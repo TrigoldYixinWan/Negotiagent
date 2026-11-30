@@ -1,0 +1,44 @@
+schema_version: hierarchical-1
+seed: 42
+parsing:
+  language: en
+purification:
+  enabled: true
+  profile_path: purification.yaml
+  reviewed_routes_path: null
+  attach_limit: 3
+  protected_sentence_ids: []
+topics:
+  count: 8
+  iterations: 20
+  max_features: 2000
+  keywords_per_sentence: 8
+  max_fit_paragraphs_per_doc: 24
+  token_pattern: "(?u)\\b[a-zA-Z][a-zA-Z'-]{2,}\\b"
+  stop_words: english
+exploration:
+  budget: 48
+  epsilon: 0.25
+  ucb_c: 1.0
+  review_batch_size: 12
+  lexical_weight: 0.45
+  topic_weight: 0.45
+  scope_weight: 0.10
+  anchor_balance: document
+  max_pending_per_scope: 4
+  rewards:
+    no_relation: 0.0
+    context_or_topic: 0.25
+    typed_relation: 1.0
+semantics:
+  prompt_dir: ../prompts/hierarchy
+  max_order: 3
+  execution_mode: assistant_review_import
+  require_evidence: true
+  contexts: all_local
+expansion:
+  max_hops: 2
+  max_results: 40
+ui:
+  title: "FWB · 句元与反事实主题图"
+  initial_sentence_limit: 40

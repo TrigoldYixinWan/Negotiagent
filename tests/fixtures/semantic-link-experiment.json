@@ -1,0 +1,417 @@
+{
+  "sentences": [
+    {
+      "id": "d01:p001:s001",
+      "text": "🚚 Logistics: The gate screenshot proves that the warehouse release is approved.",
+      "propositions": [
+        {
+          "text": "The gate screenshot proves that the warehouse release is approved.",
+          "speaker": "Logistics",
+          "polarity": "positive",
+          "modality": "asserted",
+          "evidence": [
+            {
+              "sentence_id": "d01:p001:s001",
+              "start": 13,
+              "end": 79,
+              "quote": "The gate screenshot proves that the warehouse release is approved."
+            }
+          ],
+          "conditions": [
+            {
+              "sentence_id": "d01:p001:s003",
+              "quote": "a live verifier signature"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d01:p001:s002",
+      "text": "Finance: The warehouse release is not approved."
+    },
+    {
+      "id": "d01:p001:s003",
+      "text": "Policy: Release approval requires a live verifier signature."
+    },
+    {
+      "id": "d01:p001:s004",
+      "text": "Legal: A gate screenshot does not establish that the verifier signed."
+    },
+    {
+      "id": "d01:p001:s005",
+      "text": "Inventory: Dock paint is blue."
+    },
+    {
+      "id": "d01:p001:s006",
+      "text": "Confidential annex: approval applies only to the eastern warehouse."
+    },
+    {
+      "id": "d01:p001:s007",
+      "text": "Operations: The red seal is mandatory. I will release the shipment only under the annex condition."
+    },
+    {
+      "id": "d01:p001:s008",
+      "text": "Auditor: Archive thumbnails are not signed."
+    },
+    {
+      "id": "d01:p001:s009",
+      "text": "Draft: The approval authority is still disputed."
+    },
+    {
+      "id": "d02:p001:s001",
+      "text": "Dispatch: The inspection queue was open on Monday."
+    },
+    {
+      "id": "d02:p001:s002",
+      "text": "Dispatch: The inspection queue was closed on Tuesday."
+    }
+  ],
+  "semantic_edges": [
+    {
+      "edge_id": "warehouse-conflict",
+      "source": "d01:p001:s001",
+      "target": "d01:p001:s002",
+      "relation_type": "contradiction",
+      "direction": "symmetric",
+      "status": "reviewed",
+      "resolution_status": "resolved",
+      "scope_sentence_ids": [
+        "d01:p001:s001",
+        "d01:p001:s002",
+        "d01:p001:s003"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "d01:p001:s001",
+          "start": 13,
+          "end": 79,
+          "quote": "The gate screenshot proves that the warehouse release is approved."
+        },
+        {
+          "sentence_id": "d01:p001:s002",
+          "start": 9,
+          "end": 47,
+          "quote": "The warehouse release is not approved."
+        }
+      ]
+    },
+    {
+      "edge_id": "warehouse-rebuttal",
+      "source": "d01:p001:s001",
+      "target": "d01:p001:s004",
+      "relation_type": "correction",
+      "direction": "target_to_source",
+      "status": "reviewed",
+      "resolution_status": "resolved",
+      "scope_sentence_ids": [
+        "d01:p001:s001",
+        "d01:p001:s004"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "d01:p001:s001",
+          "start": 13,
+          "end": 79,
+          "quote": "The gate screenshot proves that the warehouse release is approved."
+        },
+        {
+          "sentence_id": "d01:p001:s004",
+          "start": 7,
+          "end": 69,
+          "quote": "A gate screenshot does not establish that the verifier signed."
+        }
+      ]
+    },
+    {
+      "edge_id": "topic-only",
+      "source": "d01:p001:s001",
+      "target": "d01:p001:s005",
+      "relation_type": "topic_association",
+      "direction": "source_to_target",
+      "status": "reviewed",
+      "resolution_status": "resolved",
+      "scope_sentence_ids": [
+        "d01:p001:s001",
+        "d01:p001:s005"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "d01:p001:s001",
+          "start": 13,
+          "end": 79,
+          "quote": "The gate screenshot proves that the warehouse release is approved."
+        },
+        {
+          "sentence_id": "d01:p001:s005",
+          "start": 11,
+          "end": 30,
+          "quote": "Dock paint is blue."
+        }
+      ]
+    },
+    {
+      "edge_id": "requirement-under-hidden-scope",
+      "source": "d01:p001:s001",
+      "target": "d01:p001:s007",
+      "relation_type": "requirement",
+      "direction": "source_to_target",
+      "status": "reviewed",
+      "resolution_status": "resolved",
+      "scope_sentence_ids": [
+        "d01:p001:s001",
+        "d01:p001:s007",
+        "d01:p001:s006"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "d01:p001:s001",
+          "start": 13,
+          "end": 79,
+          "quote": "The gate screenshot proves that the warehouse release is approved."
+        },
+        {
+          "sentence_id": "d01:p001:s007",
+          "start": 12,
+          "end": 38,
+          "quote": "The red seal is mandatory."
+        }
+      ]
+    },
+    {
+      "edge_id": "broken-source-offset",
+      "source": "d01:p001:s001",
+      "target": "d01:p001:s008",
+      "relation_type": "condition",
+      "direction": "source_to_target",
+      "status": "reviewed",
+      "resolution_status": "resolved",
+      "scope_sentence_ids": [
+        "d01:p001:s001",
+        "d01:p001:s008"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "d01:p001:s001",
+          "start": 13,
+          "end": 79,
+          "quote": "The gate screenshot proves that the warehouse release is approved."
+        },
+        {
+          "sentence_id": "d01:p001:s008",
+          "start": 10,
+          "end": 44,
+          "quote": "Archive thumbnails are not signed."
+        }
+      ]
+    },
+    {
+      "edge_id": "unresolved-target",
+      "source": "d01:p001:s001",
+      "target": "d01:p001:s009",
+      "relation_type": "explanation",
+      "direction": "none",
+      "status": "unresolved",
+      "resolution_status": "unresolved",
+      "scope_sentence_ids": [
+        "d01:p001:s001",
+        "d01:p001:s009"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "d01:p001:s001",
+          "start": 13,
+          "end": 79,
+          "quote": "The gate screenshot proves that the warehouse release is approved."
+        },
+        {
+          "sentence_id": "d01:p001:s009",
+          "start": 7,
+          "end": 48,
+          "quote": "The approval authority is still disputed."
+        }
+      ]
+    },
+    {
+      "edge_id": "different-days",
+      "source": "d02:p001:s001",
+      "target": "d02:p001:s002",
+      "relation_type": "temporal",
+      "direction": "source_to_target",
+      "status": "reviewed",
+      "resolution_status": "resolved",
+      "scope_sentence_ids": [
+        "d02:p001:s001",
+        "d02:p001:s002"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "d02:p001:s001",
+          "start": 10,
+          "end": 50,
+          "quote": "The inspection queue was open on Monday."
+        },
+        {
+          "sentence_id": "d02:p001:s002",
+          "start": 10,
+          "end": 53,
+          "quote": "The inspection queue was closed on Tuesday."
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "function_id": "warehouse-rebuttal-act",
+      "function_type": "rejection",
+      "source_sentence_id": "d01:p001:s004",
+      "target_sentence_ids": [
+        "d01:p001:s001"
+      ],
+      "scope_sentence_ids": [
+        "d01:p001:s004",
+        "d01:p001:s001"
+      ],
+      "source_quote": "A gate screenshot does not establish that the verifier signed.",
+      "condition_quotes": [],
+      "status": "resolved",
+      "speaker": "Legal",
+      "speaker_resolution": "resolved",
+      "speaker_evidence": [
+        {
+          "sentence_id": "d01:p001:s004",
+          "start": 0,
+          "end": 5,
+          "quote": "Legal"
+        }
+      ]
+    },
+    {
+      "function_id": "conditional-act",
+      "function_type": "conditional_commitment",
+      "source_sentence_id": "d01:p001:s007",
+      "target_sentence_ids": [
+        "d01:p001:s001"
+      ],
+      "scope_sentence_ids": [
+        "d01:p001:s007",
+        "d01:p001:s001",
+        "d01:p001:s006"
+      ],
+      "source_quote": "I will release the shipment only under the annex condition.",
+      "condition_quotes": [
+        "approval applies only to the eastern warehouse"
+      ],
+      "status": "resolved",
+      "speaker": "Operations",
+      "speaker_resolution": "resolved",
+      "speaker_evidence": [
+        {
+          "sentence_id": "d01:p001:s007",
+          "start": 0,
+          "end": 10,
+          "quote": "Operations"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "pricing-demonstration",
+      "family": "pricing-training",
+      "query": "Identify any conflict over the proposed price.",
+      "sources": [
+        {
+          "id": "d03:p001:s001",
+          "text": "Buyer: The price must be at most $100."
+        },
+        {
+          "id": "d03:p001:s002",
+          "text": "Supplier: The price must be at least $120."
+        }
+      ],
+      "output": {
+        "conflicts": [
+          {
+            "type": "incompatible_requirements",
+            "left": "d03:p001:s001",
+            "right": "d03:p001:s002",
+            "leftQuote": "The price must be at most $100.",
+            "rightQuote": "The price must be at least $120.",
+            "evidenceIds": [
+              "d03:p001:s001",
+              "d03:p001:s002"
+            ]
+          }
+        ],
+        "rebuttals": []
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "warehouse-conflict-and-rebuttal",
+      "family": "warehouse-release",
+      "query": "Identify contradictory approval claims and whether any reply challenges the screenshot inference.",
+      "allowedSourceIds": [
+        "d01:p001:s001",
+        "d01:p001:s002",
+        "d01:p001:s003",
+        "d01:p001:s004",
+        "d01:p001:s005",
+        "d01:p001:s007",
+        "d01:p001:s008",
+        "d01:p001:s009"
+      ],
+      "rankedSourceIds": [
+        "d01:p001:s001"
+      ],
+      "gold": {
+        "conflicts": [
+          {
+            "type": "contradiction",
+            "left": "d01:p001:s001",
+            "right": "d01:p001:s002",
+            "leftQuote": "The gate screenshot proves that the warehouse release is approved.",
+            "rightQuote": "The warehouse release is not approved.",
+            "evidenceIds": [
+              "d01:p001:s001",
+              "d01:p001:s002"
+            ]
+          }
+        ],
+        "rebuttals": [
+          {
+            "from": "d01:p001:s004",
+            "to": "d01:p001:s001",
+            "fromQuote": "A gate screenshot does not establish that the verifier signed.",
+            "targetQuote": "The gate screenshot proves that the warehouse release is approved.",
+            "target": "inference",
+            "evidenceIds": [
+              "d01:p001:s004",
+              "d01:p001:s001",
+              "d01:p001:s003"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "different-days-without-conflict",
+      "family": "inspection-queue",
+      "query": "Do these status records contradict each other?",
+      "allowedSourceIds": [
+        "d02:p001:s001",
+        "d02:p001:s002"
+      ],
+      "rankedSourceIds": [
+        "d02:p001:s001",
+        "d02:p001:s002"
+      ],
+      "gold": {
+        "conflicts": [],
+        "rebuttals": []
+      }
+    }
+  ]
+}

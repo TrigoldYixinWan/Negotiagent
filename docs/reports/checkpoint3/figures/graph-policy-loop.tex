@@ -1,0 +1,33 @@
+% State transitions and parameter updates are deliberately separate loops.
+\begin{tikzpicture}[
+ x=1cm,y=1cm,>=Stealth,font=\sffamily\fontsize{9}{10.5}\selectfont,
+ box/.style={draw=accent,fill=bluefill,rounded corners=2pt,text width=3.25cm,
+   align=center,inner sep=4pt,minimum height=.85cm},
+ learn/.style={box,fill=greenfill,draw=green!40!black},
+ data/.style={box,fill=white,draw=linegray},
+ arr/.style={->,draw=linegray,line width=.7pt},
+ lab/.style={fill=white,inner sep=1pt,font=\sffamily\fontsize{9}{10.5}\selectfont}
+]
+\node[box] (preprocess) at (0,0) {\textbf{Fixed preprocessing}\\Graph, bundles, Skill};
+\node[data] (sources) at (5.4,0) {Pre-negotiation source text\\for selected evidence};
+\node[data] (transcript) at (10.8,0) {Actual transcript $H_j$\\Evaluation only};
+\node[learn] (policy) at (0,-1.55) {\textbf{Selector $\pi_\theta$}\\Action probabilities};
+\node[box] (generator) at (5.4,-1.55) {\textbf{Fixed generator}\\Cards / brief};
+\node[box] (evaluator) at (10.8,-1.55) {\textbf{Fixed evaluator}\\Grounded matching};
+\node[box] (state) at (0,-3.25) {Update selected set $I_t$\\and budgets $b_t$};
+\node[learn,text width=7.4cm] (update) at (8.45,-3.25)
+ {\textbf{After 4 independent episodes on the same case}\\
+ Advantage = own reward $-$ mean(other 3 rewards)\\
+ Hold advantage constant; update $\theta$ once};
+\draw[arr] (preprocess) -- (policy);
+\draw[arr] (sources) -- (generator);
+\draw[arr] (transcript) -- (evaluator);
+\draw[arr] (policy) -- node[lab,above]{STOP} (generator);
+\draw[arr] (generator) -- node[lab,above]{brief} (evaluator);
+\draw[arr] ($(policy.south)+(-.9,0)$) -- node[lab,left]{SELECT} ($(state.north)+(-.9,0)$);
+\draw[arr] ($(state.north)+(.9,0)$) -- node[lab,right]{decide again} ($(policy.south)+(.9,0)$);
+\draw[arr] (evaluator.south) -- node[lab,right]{numeric $R_i$} (evaluator.south |- update.north);
+\draw[arr,dashed] (update.south) -- (8.45,-4.35) --
+ node[lab,below]{Training loop: new $\theta$; resample four independent trajectories} (-2.6,-4.35)
+ -- (-2.6,-1.55) -- (policy.west);
+\end{tikzpicture}

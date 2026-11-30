@@ -1,0 +1,167 @@
+{
+  "schema_version": "graded-ui-performance-1",
+  "recorded_at_utc": "2026-11-16T08:57:09.380272+00:00",
+  "scope": "Offline JavaScript execution and minimal mock-DOM timing. This is not browser rendering, layout, visual QA, or a semantic-accuracy measurement.",
+  "snapshot": {
+    "source_graph_path": "D:\\CursorRepos\\Shell4Simu1\\semantic-graph-pipeline\\runs\\shared_graded_release_v2\\graph.json",
+    "method": "Read graph.json once and copied its text to one fixed temporary snapshot. Before and after scripts both read that identical copy.",
+    "queries": 10945,
+    "counterfactuals": 8992,
+    "sentences": 604,
+    "snapshot_retained": false,
+    "snapshot_hash": null,
+    "note": "The live source graph continued processing after this snapshot. No content hash was captured, so its exact source revision is not independently identified by this record."
+  },
+  "method": {
+    "runtime": "Node.js v22.19.0 on Windows",
+    "renderer_path": "D:\\CursorRepos\\Shell4Simu1\\semantic-graph-pipeline\\src\\semgraph\\graded_ui.py",
+    "mock_dom_harness_path": "D:\\CursorRepos\\Shell4Simu1\\semantic-graph-pipeline\\tests\\test_graded_ui.py",
+    "mock_dom_harness_function": "execute",
+    "clock": "performance.now() from Node perf_hooks",
+    "filter_sample_count_per_case_per_version": 3,
+    "filter_statistic": "Median of three consecutive samples, in milliseconds. No independent process repetitions or confidence intervals.",
+    "case_order": [
+      "all",
+      "corpus-reviewed",
+      "text-condition"
+    ],
+    "filter_timed_operation": "applyFilters(), including source-tree/list, query-list, and counterfactual-list mock-DOM updates at the existing pagination limits.",
+    "initialization_timed_operation": "UI script execution from immediately before the embedded script through its default initialization; includes JSON parsing, index creation, initial filtering, coverage, and selected-source mock-DOM rendering.",
+    "initialization_sample_count_per_version": 1,
+    "navigation_timed_operation": "Select the last stored counterfactual, then select its pair query. Both calls include their mock-DOM detail/list updates.",
+    "navigation_sample_count_per_version": 1,
+    "warmup": "The default UI initialization ran before the three-sample filter cases. No additional explicit warmup.",
+    "benchmark_script_path": null,
+    "benchmark_scripts_retained": false,
+    "temporary_script_paths_removed": [
+      "C:/Users/crinw/AppData/Local/Temp/graded-ui-benchmark-p4m25x1e/before.js",
+      "C:/Users/crinw/AppData/Local/Temp/graded-ui-benchmark-p4m25x1e/after.js"
+    ],
+    "cleanup": "The verified temporary directory, fixed graph copy, generated benchmark scripts, and copied harness were removed after measurement.",
+    "limitations": [
+      "A lightweight mock DOM does not measure actual browser layout, painting, event scheduling, or memory use.",
+      "Single before and after process measurements can vary with runtime warmup and machine load.",
+      "These timings describe one fixed partial run snapshot, not the final v3 graph."
+    ]
+  },
+  "initialization_ms": {
+    "before": 959.1088000000001,
+    "after": 478.25120000000004
+  },
+  "filter_cases": [
+    {
+      "label": "all",
+      "controls": {
+        "search": "",
+        "tier": "",
+        "status": ""
+      },
+      "before": {
+        "median_ms": 514.7691000000002,
+        "samples_ms": [
+          504.8320000000001,
+          514.7691000000002,
+          533.9827
+        ]
+      },
+      "after": {
+        "median_ms": 17.857999999999947,
+        "samples_ms": [
+          25.48350000000005,
+          17.857999999999947,
+          16.054500000000075
+        ]
+      },
+      "before_result_counts": {
+        "queries": 10945,
+        "counterfactuals": 8992,
+        "sentences": 604
+      },
+      "after_result_counts": {
+        "queries": 10945,
+        "counterfactuals": 8992,
+        "sentences": 604
+      },
+      "equal_result_counts": true
+    },
+    {
+      "label": "corpus-reviewed",
+      "controls": {
+        "search": "",
+        "tier": "corpus",
+        "status": "reviewed"
+      },
+      "before": {
+        "median_ms": 474.67360000000053,
+        "samples_ms": [
+          776.6946000000003,
+          474.67360000000053,
+          470.1201999999994
+        ]
+      },
+      "after": {
+        "median_ms": 18.01120000000003,
+        "samples_ms": [
+          22.54239999999993,
+          18.01120000000003,
+          15.937900000000013
+        ]
+      },
+      "before_result_counts": {
+        "queries": 5270,
+        "counterfactuals": 545,
+        "sentences": 503
+      },
+      "after_result_counts": {
+        "queries": 5270,
+        "counterfactuals": 545,
+        "sentences": 503
+      },
+      "equal_result_counts": true
+    },
+    {
+      "label": "text-condition",
+      "controls": {
+        "search": "condition",
+        "tier": "",
+        "status": ""
+      },
+      "before": {
+        "median_ms": 590.4029,
+        "samples_ms": [
+          676.0190000000002,
+          573.6322999999993,
+          590.4029
+        ]
+      },
+      "after": {
+        "median_ms": 79.08979999999997,
+        "samples_ms": [
+          88.61399999999992,
+          79.08979999999997,
+          72.8578
+        ]
+      },
+      "before_result_counts": {
+        "queries": 317,
+        "counterfactuals": 254,
+        "sentences": 191
+      },
+      "after_result_counts": {
+        "queries": 317,
+        "counterfactuals": 254,
+        "sentences": 191
+      },
+      "equal_result_counts": true
+    }
+  ],
+  "last_pair_navigation_ms": {
+    "before": 6.166699999999764,
+    "after": 1.4188000000001466
+  },
+  "equal_result_counts_all_cases": true,
+  "engineering_validation": {
+    "ui_and_checker_tests_passed": 59,
+    "note": "Targeted test count at the time of this benchmark; the final full-suite count is recorded separately by Agent A."
+  }
+}

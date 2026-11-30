@@ -1,0 +1,5 @@
+The W3C note organizes website-level evaluation under WCAG 2.0. The evaluator specifies the site and target level, maps the site, selects representative pages or states, tests the sample and reports the results.
+
+The evaluator and commissioner agree on scope. It can include language and mobile variants, third-party services, and sections with separate owners. The report identifies the assumed baseline of browsers and assistive technology.
+
+The method combines a structured sample with a random sample. The structured sample considers key functions, different page or content types and relevant technologies. When a sampled item is part of a complete process, the method includes all its required steps. The random sample helps detect features or failures the structured selection missed. Findings and their locations must be reported in a way a reviewer can follow. The note explains why evaluating selected pages by this method alone does not establish conformance for all unsampled pages or justify a standalone aggregate accessibility score.

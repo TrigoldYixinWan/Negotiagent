@@ -1,0 +1,110 @@
+{
+  "snapshot": {
+    "caseId": "brief-fixture",
+    "snapshotId": "pre-meeting",
+    "roleId": "owner",
+    "asOfTurn": 2
+  },
+  "sources": [
+    {
+      "id": "owner-proposal",
+      "text": "🧭甲方：同意周三交付。\n仅限收到许可后。",
+      "availableAtTurn": 1,
+      "roleIds": ["owner"]
+    },
+    {
+      "id": "other-proposal",
+      "text": "乙方：建议改到周四。",
+      "availableAtTurn": 2,
+      "roleIds": ["owner", "other"]
+    }
+  ],
+  "bundle": {
+    "id": "delivery-date",
+    "caseId": "brief-fixture",
+    "snapshotId": "pre-meeting",
+    "topicId": "schedule",
+    "focus": {
+      "ioa": "contested_facts",
+      "anchors": [
+        {
+          "documentId": "owner-proposal",
+          "start": 4,
+          "end": 11,
+          "quote": "同意周三交付。"
+        },
+        {
+          "documentId": "other-proposal",
+          "start": 3,
+          "end": 10,
+          "quote": "建议改到周四。"
+        }
+      ],
+      "actors": [
+        {
+          "label": "甲方",
+          "anchor": {
+            "documentId": "owner-proposal",
+            "start": 1,
+            "end": 3,
+            "quote": "甲方"
+          }
+        },
+        {
+          "label": "乙方",
+          "anchor": {
+            "documentId": "other-proposal",
+            "start": 0,
+            "end": 2,
+            "quote": "乙方"
+          }
+        }
+      ]
+    },
+    "conditions": [
+      {
+        "appliesTo": "source",
+        "status": "open_dependency",
+        "anchor": {
+          "documentId": "owner-proposal",
+          "start": 12,
+          "end": 20,
+          "quote": "仅限收到许可后。"
+        }
+      }
+    ],
+    "moves": [
+      {
+        "kind": "verify",
+        "response": "ask_evidence",
+        "anchors": [
+          {
+            "documentId": "other-proposal",
+            "start": 3,
+            "end": 10,
+            "quote": "建议改到周四。"
+          }
+        ]
+      },
+      {
+        "kind": "if_then",
+        "baseline": [
+          {
+            "documentId": "owner-proposal",
+            "start": 4,
+            "end": 11,
+            "quote": "同意周三交付。"
+          }
+        ],
+        "trigger": [
+          {
+            "documentId": "owner-proposal",
+            "start": 12,
+            "end": 20,
+            "quote": "仅限收到许可后。"
+          }
+        ]
+      }
+    ]
+  }
+}

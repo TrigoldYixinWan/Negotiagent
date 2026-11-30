@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "fwb-topic-case-1",
+  "trackId": "school-working-conditions",
+  "caseId": "eugene-4j-eea-october-1-2024",
+  "familyId": "eugene-4j-eea-2024-licensed-bargaining",
+  "snapshotId": "eugene-4j-eea-2024-10-01-public-before",
+  "cutoff": "2024-10-01T16:30:00-07:00",
+  "roleId": "public-premeeting-view",
+  "query": "Review the prior agreement and dated proposals for teacher preparation time and workload. Identify implementation conditions that a participant should check before the next bargaining session.",
+  "scopeBasis": {
+    "url": "https://4j.lane.edu/17514_3",
+    "locator": "Published Scheduled Bargaining Sessions calendar, October 1 2024 at 4:30 p.m.; dates and links only. The substantive topic seeds are fixed in topic-plan.json."
+  },
+  "sources": [
+    {
+      "id": "4j-eea-2021-2024-agreement",
+      "tier": "direct",
+      "use": "model",
+      "role": "joint contractual baseline and rule reference",
+      "title": "2021–2024 collective bargaining agreement between Eugene Education Association and Eugene School District 4J",
+      "publisher": "Eugene School District 4J and Eugene Education Association",
+      "url": "https://s3.amazonaws.com/scschoolfiles/3396/2021-2024-cba-licensed-employees.pdf",
+      "locator": "PDF pp. 31, 33 (printed pp. 28, 30), Article 10.1.5(c) and 10.2.4(f)(1)",
+      "availableAt": "2022-08-19",
+      "visibility": "public-before-cutoff",
+      "reason": "The dated prior agreement supplies the preparation-time baseline. Its calendar clause cites minimum student instructional time in Oregon Administrative Rules, furnishing a bounded path to the external requirement.",
+      "path": "before/4j-eea-2021-2024-agreement.txt",
+      "originalSha256": "d8d360e7843bb5aa040262f9d432236b0f75d4bea1a015431339766080ec5648"
+    },
+    {
+      "id": "eea-april4-workload-proposal",
+      "tier": "direct",
+      "use": "model",
+      "role": "party-authored initial position",
+      "title": "Eugene Education Association proposal #1, April 4, 2024",
+      "publisher": "Eugene Education Association, archived by Eugene School District 4J",
+      "party": "Eugene Education Association",
+      "url": "https://s3.amazonaws.com/scschoolfiles/3396/20240404_-_eeas_proposal_re_preamble_2-8_10_13_17__app_d_at_1643.pdf",
+      "locator": "PDF p. 10, Article 17, proposed caseload limits, item a",
+      "availableAt": "2024-04-04",
+      "visibility": "public-before-cutoff",
+      "reason": "The prospective proposal gives the association's explicit special-education IEP caseload ceiling as an identifiable implementation issue within workload.",
+      "path": "before/eea-april4-workload-proposal.txt",
+      "originalSha256": "a899cd6091a0621843761d5dda299ba5214e6a2f523fcf063ce220704aabefa8"
+    },
+    {
+      "id": "eea-may9-preparation-counterproposal",
+      "tier": "direct",
+      "use": "model",
+      "role": "party-authored counterproposal",
+      "title": "Eugene Education Association full counterproposal, May 9, 2024",
+      "publisher": "Eugene Education Association, archived by Eugene School District 4J",
+      "party": "Eugene Education Association",
+      "url": "https://s3.amazonaws.com/scschoolfiles/3396/20240509_-_eea_proposal_re_pre_art_2-10;_12-13;_17;_new_art_re_safety;_app_b_and_d.pdf",
+      "locator": "PDF p. 14, Article 10.1.5(b), middle and high school unit members; proposed reading omits struck text",
+      "availableAt": "2024-05-09",
+      "visibility": "public-before-cutoff",
+      "reason": "The proposal makes the association's weekly middle- and high-school preparation-time request explicit. The number belongs to this dated version and grade bands.",
+      "path": "before/eea-may9-preparation-counterproposal.txt",
+      "originalSha256": "b8bc295177714d42a628004eeafe2481f8264132f307a5aaa6dff58658c576e2"
+    },
+    {
+      "id": "4j-may29-preparation-counterproposal",
+      "tier": "direct",
+      "use": "model",
+      "role": "counterparty-authored counterproposal",
+      "title": "Eugene School District 4J counterproposal on Articles 2, 10 and 13, May 29, 2024",
+      "publisher": "Eugene School District 4J",
+      "party": "Eugene School District 4J",
+      "url": "https://s3.amazonaws.com/scschoolfiles/3396/20240529_-_4j_proposal_re_art_2_10_and_13.pdf",
+      "locator": "PDF p. 4, Article 10.1.5(c); proposed reading retains underlined numbers and omits struck text",
+      "availableAt": "2024-05-29",
+      "visibility": "public-before-cutoff",
+      "reason": "The district's dated proposal separately fixes elementary weekly preparation time and its uninterrupted-block condition. It can be compared with the same grade-band provision in the prior agreement.",
+      "path": "before/4j-may29-preparation-counterproposal.txt",
+      "originalSha256": "f01fb5618be27162c87e9fef2b7bebdef6425ada417877ea209c27cba01db140"
+    },
+    {
+      "id": "4j-september5-case-management-proposal",
+      "tier": "direct",
+      "use": "model",
+      "role": "counterparty implementation proposal",
+      "title": "Eugene School District 4J proposal on Article 13 and Appendix D, September 5, 2024",
+      "publisher": "Eugene School District 4J",
+      "party": "Eugene School District 4J",
+      "url": "https://drive.google.com/file/d/1hDlJ1DMMOv01c2ET_Gs-NE0hafu7msQr/view?usp=drive_link",
+      "locator": "PDF p. 2, Article 13.7.7, case management and subitem (a)",
+      "availableAt": "2024-09-05",
+      "visibility": "public-before-cutoff",
+      "reason": "The proposal addresses allocated special-education case-management time and protection against conflicting assignments. It describes time allocation, while the April association proposal describes caseload size.",
+      "path": "before/4j-september5-case-management-proposal.txt",
+      "originalSha256": "f683474b23a2799d21b2db53392c402af67a2c9fce9ed3ff414e100f5906fa37"
+    },
+    {
+      "id": "ode-august-instructional-time",
+      "tier": "secondary",
+      "use": "model",
+      "role": "external regulatory implementation guidance",
+      "title": "Oregon Department of Education Division 22 News, August 2024",
+      "publisher": "Oregon Department of Education",
+      "url": "https://www.oregon.gov/ode/rules-and-policies/StateRules/Documents/Division%2022%20Documents/Division%2022%20News%20%20August%202024.pdf",
+      "locator": "PDF p. 4, OAR 581-022-2320 Required Instructional Time",
+      "availableAt": "2024-08-31",
+      "visibility": "public-before-cutoff",
+      "linkedFrom": "4j-eea-2021-2024-agreement",
+      "reason": "One hop from Article 10.2.4(f)(1)'s reference to Oregon minimum student instructional hours. The August agency bulletin identifies the applicable rule and a scheduling constraint relevant to redesigning staff preparation time.",
+      "path": "before/ode-august-instructional-time.txt",
+      "originalSha256": "a7aafe68007819ad2a4fd33870f2af126bae846a2a346241a0e6468d976cc30b"
+    },
+    {
+      "id": "4j-august29-calendar-implementation",
+      "tier": "secondary",
+      "use": "model",
+      "role": "dated implementation event",
+      "title": "Eugene School District 4J back-to-school notice, August 29, 2024",
+      "publisher": "Eugene School District 4J",
+      "url": "https://www.4j.lane.edu/24697_2?articleID=11529",
+      "locator": "August 29 notice, Review School Start & End Times paragraph",
+      "availableAt": "2024-08-29",
+      "visibility": "public-before-cutoff",
+      "linkedFrom": "4j-eea-2021-2024-agreement",
+      "reason": "One hop to this district's concrete August publication of school start, dismissal and Wednesday early release under the same calendar mechanism described in Article 10.2.4. It evidences the existing schedule, independently of any position taken during bargaining.",
+      "path": "before/4j-august29-calendar-implementation.txt"
+    }
+  ],
+  "excluded": [
+    {
+      "category": "out-of-scope agenda topics",
+      "reason": "Wages, insurance, and other terms outside the frozen topic seeds."
+    },
+    {
+      "category": "target-day material without verified prior release",
+      "reason": "Date alone cannot place a document before the 16:30 cutoff."
+    },
+    {
+      "category": "neighboring-district or general labor coverage",
+      "reason": "A shared occupational or regional topic does not establish a source or event link to this district's two collection topics."
+    }
+  ]
+}

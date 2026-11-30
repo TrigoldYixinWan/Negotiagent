@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Shared v3 · Semantic relationships across the corpus</title>
+<style>
+:root{font:16px/1.5 Inter,"Segoe UI",sans-serif;color:#142e3b;background:#fdfdf9}
+*{box-sizing:border-box}body{margin:0}main{max-width:1580px;margin:auto}.controls,section,nav{margin:0 3%;padding:1rem 0}.controls{display:flex;align-items:end;gap:.6rem 1rem;flex-wrap:wrap;border-bottom:1px solid #c9d6d4}.controls label{font-size:.82rem;color:#435b64}
+select,button,input{font:inherit;padding:.38rem .55rem;border:1px solid #a8b8b8;border-radius:4px;background:white;color:#142e3b}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}label select{max-width:16rem;display:block;font-size:.95rem}input{width:6rem}a{color:#006d66}section{border-top:1px solid #c9d6d4;padding-bottom:2rem}.chart{overflow-x:auto}.chart>svg{width:100%;height:auto;display:block}.note,small{color:#4a606a}.note{margin:.35rem 0 .9rem}
+.chart [id^=mini-],.chart [id^=mini-] path,.chart [id^=cell-],.chart [id^=kind-],.chart [id^=sentence-],.chart [id^=cell-] path,.chart [id^=kind-] path,.chart [id^=sentence-] path{cursor:pointer;pointer-events:all}
+.chart [id^=cell-]:is(:hover,:focus-visible) path,.chart [id^=kind-]:is(:hover,:focus-visible) path{fill:#213949!important;opacity:.16!important}
+h1,h2,h3{line-height:1.23}h2{margin:1rem 0 .3rem}h3{margin:.8rem 0 .3rem;font-size:1.05rem}p{margin:.4rem 0}.reader-nav,.anchors{display:flex;align-items:baseline;flex-wrap:wrap;gap:.5rem 1rem}.reader-nav{margin:1rem 0}.endpoints{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center}.unit,.cf{background:white;padding:1rem;border:1px solid #ccd7d6;border-radius:5px}.unit q{display:block;margin:.65rem 0}.unit small,.unit strong{display:block}.flow{color:#007968;text-align:center;font-weight:600}.flow::before{display:block;content:"→";font-size:1.45rem}.symmetric::before{content:"┄┄"}.cf{margin:1rem 0}del{color:#854a32}ins{color:#006c5f}summary{cursor:pointer}code{overflow-wrap:anywhere}.anchors a{white-space:nowrap}:focus-visible{outline:2px solid #007968;outline-offset:2px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+@media(max-width:740px){.chart>svg{min-width:990px}.endpoints{grid-template-columns:1fr}.flow::before{content:"↓"}.symmetric::before{content:"┆"}.controls label{flex:1 1 9rem}.controls select{max-width:100%;width:100%}}
+</style>
+<main>
+<h1 class="sr">Semantic relationships in the Shared negotiation corpus</h1>
+<div class="controls" id="filters">
+  <label>Relation type<select id="type"></select></label>
+  <label>Document<select id="doc"></select></label>
+  <label>Paired document<select id="partner"></select></label>
+  <label>Direction<select id="dir"><option value="">All directions</option><option value="source_to_target">Forward</option><option value="target_to_source">Reverse</option><option value="symmetric">Symmetric</option></select></label>
+  <label>Source unit<select id="sid"></select></label>
+  <label>Screening outcome<select id="status"><option value="">All outcomes</option><option>validated</option><option>unresolved</option><option>invalid</option><option>not_applicable</option></select></label>
+  <button id="reset">Show all edges</button>
+  <a href="#reader">Read matching edges</a>
+</div>
+<div class="chart" aria-label="Corpus-wide sentence network, relation types, document matrix and counterfactual outcomes"><!-- CHART --></div>
+<section id="reader">
+  <h2>Edge evidence</h2>
+  <p class="note">Select a type, a document-pair cell or a sentence on the figure. Teal marks the matching edges, and amber marks the current record. The tables retain their release-wide totals.</p>
+  <div class="reader-nav"><span id="matches" aria-live="polite"></span><button id="prev">Previous</button><label>Record <input id="index" type="number" min="1" step="1"></label><button id="next">Next</button><a href="#filters">Back to filters</a></div>
+  <div id="detail" aria-live="polite"></div>
+  <p class="anchors"><a href="shared_graded_v3_casebook.html#stage=counterfactuals" target="casebook">Browse all 10,976 screenings in the casebook</a>
+  <a href="shared_graded_v3_casebook.html#stage=files" target="casebook">Open original run files</a></p>
+</section>
+</main>
+<script type="application/json" id="payload"><!-- DATA --></script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('payload').textContent);
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US');
+const title=s=>s.replaceAll('_',' ').replace(/^./,t=>t.toUpperCase());
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
+const addOption=(select,value,label)=>select.add(new Option(label,value));
+const filters=['type','doc','partner','dir','sid','status'];
+for(const [id,text] of [['type','All types'],['doc','All documents'],['partner','Any partner'],['sid','All source units']]) addOption($(id),'',text);
+for(const k of D.types)addOption($('type'),k,title(k));
+for(const [id,label] of Object.entries(D.titles))for(const field of ['doc','partner'])addOption($(field),id,id.toUpperCase()+' · '+label);
+for(const [id,t] of Object.entries(D.sentences))addOption($('sid'),id,id+' · '+t.slice(0,58));
+const functionsBySource=new Map();
+for(const f of D.functions){if(!functionsBySource.has(f.source_sentence_id))functionsBySource.set(f.source_sentence_id,[]);functionsBySource.get(f.source_sentence_id).push(f)}
+const ns='http://www.w3.org/2000/svg', graphic=document.querySelector('.chart svg');
+const svg=(tag,attrs)=>{const elem=document.createElementNS(ns,tag);for(const [key,val] of Object.entries(attrs))elem.setAttribute(key,val);return elem};
+const initial=$('initial-edges');
+initial.style.display='none';$('initial-type-row').style.display='none';
+graphic.querySelectorAll('[id^="initial-mark-"]').forEach(g=>g.style.display='none');
+const overlay=svg('g',{transform:'scale('+graphic.viewBox.baseVal.width/1680+')','pointer-events':'none'});
+initial.after(overlay);
+const selectedCurves=svg('path',{fill:'none',stroke:'#007968'}),dots=svg('g',{}),current=svg('path',{fill:'none',stroke:'#c67323','stroke-width':2.5});
+overlay.append(selectedCurves,dots,current);
+const locationText=$('selection-name').querySelector('text'),selectionText=$('selection-count').querySelector('text');
+const baseStyle=locationText.style.fontSize;
+let subset=[],cursor=0,activeRow=null;
+function pathFor(e){
+  const a=D.positions[e.source],b=D.positions[e.target];
+  if(e.source.slice(0,3)===e.target.slice(0,3))return 'M'+a[0]+'C'+a[1]+' '+b[1]+' '+b[0];
+  return 'M'+a[0]+'Q'+a[1]+' '+a[2]+'C'+a[3]+' '+b[3]+' '+b[2]+'Q'+b[1]+' '+b[0];
+}
+const paths=D.edges.map(pathFor);
+function clearFilters(){for(const field of filters)$(field).value=''}
+function rebuild(preferred=-1){
+  const [kind,doc,partner,direction,sid,status]=filters.map(id=>$(id).value);
+  $('partner').disabled=!doc;
+  subset=[];
+  for(let i=0;i<D.edges.length;i++){
+    const e=D.edges[i],a=e.source.slice(0,3),b=e.target.slice(0,3);
+    if(kind&&e.relation_type!==kind||direction&&e.direction!==direction||sid&&e.source!==sid&&e.target!==sid)continue;
+    if(doc&&a!==doc&&b!==doc)continue;
+    if(doc&&partner&&!((a===doc&&b===partner)||(b===doc&&a===partner)))continue;
+    if(status&&D.cf[e.pair_id].status!==status)continue;
+    subset.push(i);
+  }
+  cursor=Math.max(0,subset.indexOf(preferred));
+  const touched=new Set();
+  for(const i of subset){touched.add(D.edges[i].source);touched.add(D.edges[i].target)}
+  const all=subset.length===D.edges.length;
+  selectedCurves.setAttribute('d',all?'':subset.map(i=>paths[i]).join(''));
+  selectedCurves.setAttribute('stroke-width',subset.length>350?.55:1.25);
+  selectedCurves.setAttribute('opacity',subset.length>350?.38:.86);
+  dots.replaceChildren();
+  if(!all)for(const s of touched){
+    const [cx,cy]=D.positions[s][0];dots.append(svg('circle',{cx,cy,r:2.2,fill:'#007968'}));
+  }
+  const name=kind?title(kind):sid?sid:doc&&partner?doc.toUpperCase()+' × '+partner.toUpperCase():doc?doc.toUpperCase():all?'All types':'Filtered edges';
+  locationText.textContent=name;locationText.style.fontSize=name.length>15?'11px':baseStyle;
+  selectionText.textContent=fmt(subset.length)+' edges · '+fmt(touched.size)+' incident units';
+  if(activeRow){activeRow.style.removeProperty('fill');activeRow.style.removeProperty('opacity');activeRow=null}
+  if(kind){activeRow=$('kind-'+kind).querySelector('path');activeRow.style.fill='#16826e';activeRow.style.opacity='.12'}
+  $('matches').textContent=fmt(subset.length)+' matching edges of '+fmt(D.edges.length);
+  display();
+}
+function caseLink(stage,id,label){
+  const a=el('a',label);a.href='shared_graded_v3_casebook.html#'+new URLSearchParams({stage,id});a.target='casebook';return a;
+}
+function unit(id){
+  const box=el('div',undefined,'unit');
+  box.append(el('strong',D.docs[id.slice(0,3)]),el('small',id),el('q',D.sentences[id]),caseLink('source',id,'Read the full paragraph'));
+  const funcs=functionsBySource.get(id)||[];
+  if(funcs.length){
+    const details=el('details');details.append(el('summary',funcs.length+' annotated '+(funcs.length===1?'act':'acts')));
+    for(const f of funcs){const p=el('p');p.append(caseLink('speakers',f.function_id,title(f.function_type)),document.createTextNode(' · '+f.speaker+' · '+f.status));details.append(p)}
+    box.append(details);
+  }
+  return box;
+}
+function display(){
+  const e=D.edges[subset[cursor]];
+  $('prev').disabled=!e||cursor===0;$('next').disabled=!e||cursor===subset.length-1;
+  $('index').disabled=!e;$('index').max=Math.max(1,subset.length);$('index').value=e?cursor+1:'';
+  current.setAttribute('d',e?paths[subset[cursor]]:'');
+  const detail=$('detail');detail.replaceChildren();
+  if(!e){detail.append(el('p','No semantic edge matches these filters.'));if($('sid').value)detail.append(unit($('sid').value));return}
+  const cf=D.cf[e.pair_id],sym=e.direction==='symmetric',rev=e.direction==='target_to_source';
+  detail.append(el('h3',title(e.relation_type)),el('p',[e.primary?'Primary claim':'Additional claim',title(e.status),{paragraph:'Same paragraph',document:'Separate paragraphs in one document',corpus:'Cross-document'}[e.tier],'Assertor: '+e.assertor].join(' · '),'note'));
+  const endpoints=el('div',undefined,'endpoints');
+  endpoints.append(unit(rev?e.target:e.source),el('span',sym?'Symmetric':title(e.relation_type),'flow'+(sym?' symmetric':'')),unit(rev?e.source:e.target));detail.append(endpoints,el('p',e.rationale));
+  const evidence=el('details');evidence.append(el('summary','Evidence cited for this edge ('+e.evidence.length+')'));
+  for(const span of e.evidence)evidence.append(el('p',span.sentence_id+' · “'+span.quote+'”'));detail.append(evidence);
+  const box=el('div',undefined,'cf');box.append(el('h3','Counterfactual screening · '+title(cf.status)));
+  if(cf.probe)box.append(el('p','Fixed probe: '+cf.probe));
+  if(cf.old_text){const p=el('p');p.append(document.createTextNode(cf.edit_sentence_id+' · '),el('del',cf.old_text),document.createTextNode(' → '),el('ins',cf.new_text||'[deleted]'));box.append(p)}
+  if(cf.status==='validated'){
+    box.append(el('p','Support '+cf.original_support+' → '+cf.edited_support+'   ·   Refutation '+cf.original_refutation+' → '+cf.edited_refutation));
+  }else box.append(el('p','No validated numeric effect.','note'));
+  box.append(el('p',cf.review||cf.rationale),caseLink('counterfactuals',e.pair_id,'Inspect the complete comparison record'));
+  detail.append(box,caseLink('edges',e.edge_id,'Open the released semantic edge'));
+}
+for(const id of filters)$(id).onchange=()=>{if(id==='doc')$('partner').value='';rebuild()};
+$('reset').onclick=()=>{clearFilters();rebuild()};
+$('prev').onclick=()=>{if(cursor>0){cursor--;display()}};
+$('next').onclick=()=>{if(cursor+1<subset.length){cursor++;display()}};
+$('index').onchange=()=>{cursor=Math.min(subset.length-1,Math.max(0,(parseInt($('index').value,10)||1)-1));display()};
+for(const g of graphic.querySelectorAll('g[id^="kind-"],g[id^="cell-"],g[id^="sentence-"],g[id^="mini-"]')){
+  const parts=g.id.split('-'),mode=parts[0],val=parts[1];
+  const label=mode==='kind'?'Show '+title(val)+' edges':mode==='cell'?'Show edges between '+val+' and '+parts[2]:mode==='mini'?'Read the '+title(D.edges[+val].relation_type)+' example':'Inspect '+val;
+  const cue=svg('title',{});cue.textContent=label;g.prepend(cue);g.setAttribute('role','button');g.setAttribute('aria-label',label);
+  if(mode!=='sentence')g.setAttribute('tabindex','0');
+  function activate(){clearFilters();if(mode==='mini'){$('type').value=D.edges[+val].relation_type;rebuild(+val);$('reader').scrollIntoView();return}if(mode==='kind')$('type').value=val;
+    else if(mode==='cell'){$('doc').value=val;$('partner').value=parts[2]}else $('sid').value=val;rebuild();}
+  g.addEventListener('click',activate);
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate()}});
+}
+$('type').value='condition';rebuild(D.edges.findIndex(e=>e.pair_id===D.example&&e.relation_type==='condition'));
+</script>
+</html>

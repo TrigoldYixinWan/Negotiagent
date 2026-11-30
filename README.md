@@ -4,6 +4,8 @@ Open **Graph** for the graded negotiation release. Select a document or concept,
 
 Accord Desk helps users prepare for a negotiation, understand the issues worth discussing, and trace arguments back to source documents. The main workspace combines a topic browser, goal filters, result recording, and a contextual AI assistant.
 
+The research program studies whether explicit, source-grounded semantic links improve the trade-off among answering-model size, latency, and grounded proposition feedback in ICL. Debate and human–AI negotiation are evaluation settings. See the [research direction](docs/nlp-argument-annotation.zh.md) and [evaluation protocol](docs/reports/nlp-argument-annotation-experiments.zh.md).
+
 > **Use Live Session in Smart mode.** This is the current supported user workflow. **Do not use Professional mode or the standalone Assistant page yet**: they remain experimental/legacy surfaces and are not the intended entry points for this version. The Assistant panel **inside Live Session** is part of the recommended workflow.
 
 ## Recommended workflow: Live Session + Smart
@@ -166,6 +168,7 @@ The repository-wide `npm run lint` currently reports outstanding issues in legac
 
 Further documentation:
 
+- [Dialectical assistance pipeline and module guides](dialectical-pipeline/README.md)
 - [Live Session architecture and persistence](LIVE_SESSION.md)
 - [Local filesystem workspace](LOCAL_WORKSPACE.md)
 - [Research Sandbox setup, contracts, and limitations](SANDBOX.md)

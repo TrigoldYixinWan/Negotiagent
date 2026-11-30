@@ -121,3 +121,7 @@ python run.py run --input runs/demo/documents.jsonl --config configs/default.yam
 
 若只想放宽门槛或减少调用，应同时报告覆盖率、弃权、人工介入和冲突召回的变化。调整框架保证变更可定位、可追踪；它不自动证明质量保持不变。
 
+# Functional bindings and scopes
+
+The functional overlay is configured independently in `configs/hierarchy.functional.fwb.yaml`; experiment recipes and budgets are in `configs/functional-experiments.fwb.yaml`. See `docs/FUNCTIONAL_PIPELINE.md` for the adjustment/impact table, exact review snapshots and fresh-run commands. Run `python scripts/run_functional.py plan-change --run runs/fwb_functional_release_v2` before a revision. Source text, probe or edit-contract changes require matching new reviews; display folding alone does not remove an act.
+

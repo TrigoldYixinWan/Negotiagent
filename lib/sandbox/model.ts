@@ -9,7 +9,9 @@ export type ModelOperation =
   | 'task_assistant'
   | 'preference_judge'
   | 'evidence_relation'
-  | 'node_match';
+  | 'node_match'
+  | 'skill_reflection'
+  | 'subgraph_selection';
 export type ModelRequest = {
   operation: ModelOperation;
   promptVersion: string;

@@ -1,5 +1,21 @@
 # Negotiation graph
 
+For all intermediate cases and raw inference artifacts, launch the separate
+read-only [Pipeline Casebook](../semantic-graph-pipeline/docs/PIPELINE_CASEBOOK.md):
+
+The generated [complete offline casebook](../exports/shared_graded_v3_casebook.html)
+can also be opened directly in Chrome or Edge. It embeds every original run
+file and needs no local HTTP service. Download it first if the preview disables
+scripts.
+
+```powershell
+python semantic-graph-pipeline/scripts/review_graded.py
+```
+
+Open <http://127.0.0.1:8790/>. It browses the entire original v3 run, including
+extraction, attribution, concepts, candidates, judgments, counterfactuals, raw
+requests/results, retries, manager logs and downloadable original files.
+
 Open `/graph`, the default landing page. For server-backed access, run the following in separate terminals from the project root.
 
 ```powershell

@@ -1,0 +1,28 @@
+% Synthetic graph; no real case text. Included by main.tex.
+\resizebox{0.93\linewidth}{!}{%
+\begin{tikzpicture}[
+  x=1cm,y=1cm,>=Stealth,
+  font=\sffamily\fontsize{8}{9}\selectfont,
+  unit/.style={draw=accent,fill=bluefill,rounded corners=2pt,
+    minimum height=0.65cm,text width=2.65cm,align=center,inner sep=4pt},
+  meta/.style={unit,draw=green!40!black,fill=greenfill,text width=4.2cm},
+  index/.style={unit,draw=linegray,fill=black!3},
+  edge/.style={->,draw=linegray,line width=0.65pt},
+  link/.style={edge,dashed},
+  lab/.style={fill=white,inner sep=1.5pt,font=\sffamily\fontsize{7.5}{8.5}\selectfont}
+]
+\node[unit] (condition) at (0,0) {N3: Prerequisite};
+\node[unit] (commitment) at (5,0) {N2: Conditional commitment};
+\node[unit] (request) at (10,0) {N1: Request};
+\node[unit] (requirement) at (0,-1.4) {N4: Requirement};
+\node[meta] (function) at (5,-1.4) {F1: source N2; target N1\\condition N3; required scope};
+\node[index] (concept) at (10,-1.4) {C01: Retrieval group};
+\draw[edge] (condition) -- node[lab,above]{condition} (commitment);
+\draw[edge] (commitment) -- node[lab,above]{commitment} (request);
+\draw[edge,<->] (condition) -- node[lab,right]{incompatible} (requirement);
+\draw[link] (commitment) -- node[lab,right]{binding} (function);
+\draw[link] (concept) -- node[lab,right]{membership} (request);
+\draw[link] (concept.south) -- (10,-2.25) --
+  node[lab,below]{retrieval membership, not agreement} (0,-2.25) -- (requirement.south);
+\end{tikzpicture}%
+}

@@ -1,0 +1,76 @@
+{
+  "prep": {
+    "caseId": "synthetic-renewal",
+    "snapshotId": "before-meeting",
+    "sources": [
+      {
+        "id": "s1",
+        "text": "The draft allows an extension if approval is recorded."
+      },
+      {
+        "id": "s2",
+        "text": "Only the finance board can approve the extension."
+      }
+    ],
+    "budgets": { "maxCards": 2, "maxSources": 2, "maxBriefBytes": 500 },
+    "bundles": [
+      {
+        "id": "extension",
+        "sourceIds": ["s1", "s2"],
+        "card": {
+          "text": "Confirm whether the conditional extension is on the agenda. [s1]",
+          "atoms": [{ "id": "extension-issue", "sourceIds": ["s1"] }]
+        }
+      },
+      {
+        "id": "duplicate",
+        "sourceIds": ["s1"],
+        "card": {
+          "text": "Put the conditional extension on the list of issues to check. [s1]",
+          "atoms": [{ "id": "extension-issue", "sourceIds": ["s1"] }]
+        }
+      },
+      {
+        "id": "authority",
+        "sourceIds": ["s1", "s2"],
+        "card": {
+          "text": "Ask who has recorded approval. If the board has not acted, the extension remains conditional. [s1,s2]",
+          "atoms": [{ "id": "approval-issue", "sourceIds": ["s2"] }],
+          "branches": [
+            {
+              "id": "approval-branch",
+              "topicId": "approval",
+              "sourceIds": ["s1", "s2"]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "gold": {
+    "caseId": "synthetic-renewal",
+    "snapshotId": "before-meeting",
+    "issues": [
+      { "id": "issue-extension" },
+      { "id": "issue-approval" },
+      { "id": "issue-price" }
+    ],
+    "questions": [{ "id": "who-approves", "side": "buyer" }],
+    "disputes": [{ "topicId": "approval", "turnCount": 2 }],
+    "issueMatches": [
+      { "atomId": "extension-issue", "issueId": "issue-extension", "score": 1 },
+      { "atomId": "approval-issue", "issueId": "issue-approval", "score": 1 }
+    ],
+    "questionMatches": [
+      {
+        "branchId": "approval-branch",
+        "questionId": "who-approves",
+        "score": 1
+      }
+    ]
+  },
+  "runs": [
+    { "id": "repeat-topic", "bundleIds": ["extension", "duplicate"] },
+    { "id": "add-condition", "bundleIds": ["extension", "authority"] }
+  ]
+}

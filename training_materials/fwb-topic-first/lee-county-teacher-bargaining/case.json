@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "fwb-topic-case-1",
+  "trackId": "lee-county-teacher-bargaining",
+  "caseId": "lee-county-talc-february-12-2024",
+  "familyId": "lee-county-talc-2024-instructional-bargaining",
+  "snapshotId": "lee-county-talc-2024-02-12-public-before",
+  "cutoff": "2024-02-12",
+  "roleId": "public-premeeting-view",
+  "query": "Review the premeeting public documents for the School District of Lee County and Teachers Association of Lee County. What do they establish about teacher work schedules and employee benefits, and what remains to be established?",
+  "scopeBasis": {
+    "url": "https://het.leeschools.net/common/pages/DownloadFileByUrl.aspx?key=lxs6oSZ38JUmBYpmaconE0EYowhgGMlBgBd42bwp06n%2FIjVhZ4NzFeIVx2xJHn6Y%2FkXEYODQSZBl86safXARJ5mzGQDfeH%2B9318tqHgCZy36BdnSHvYO7oDyExBGRMtAy4YMCHJV745UslF4b1E6XQd6vhqiIXXmlogIf4evA9na6uvvsBtDaup9Mz%2BwPiyumpi8mQ%3D%3D",
+    "locator": "Cover, Articles 7 and 11, and Article 15 signature page. The signed November 2023 joint agreement identifies both parties and supplies the documentary scope for teacher work schedules and employee benefits. February 12, 2024 is the fixed calendar-date cutoff."
+  },
+  "sources": [
+    {
+      "id": "talc-november-2023-agreement",
+      "tier": "direct",
+      "use": "model",
+      "role": "joint contractual baseline",
+      "title": "FY24–FY26 TALC Collective Bargaining Agreement, November 2023",
+      "publisher": "School District of Lee County and Teachers Association of Lee County",
+      "url": "https://teacherquality.nctq.org/dmsView/Lee_County_2023-2026_Contract",
+      "locator": "PDF pp. 37, 67, 69 (printed pp. 32, 62, 64), §§ 7.01, 11.01(1), 11.10. Links to the annual school calendar are at § 7.03, PDF p. 41 (printed p. 36), and to the Instructional Calendar Committee at § 13.03(3), PDF pp. 85–86. The signed agreement on PDF p. 94 bears the November 7, 2023 school board approval stamp.",
+      "availableAt": "2023-11",
+      "visibility": "public-before-cutoff",
+      "reason": "The executed agreement establishes the instructional employees’ workday on student-attendance days and the regular-hours threshold for Board-provided medical and life insurance, subject to the rest of § 11.01(1). It names the Florida Retirement System in § 11.10 and connects teacher workdays to the annual school calendar in § 7.03. Contemporaneous approval is corroborated by November 9 reporting. The archived PDF was last modified on November 10, 2023.",
+      "path": "before/talc-november-2023-agreement.txt",
+      "originalSha256": "3bccac2b2c500b75b8c21389b65b410b864a9f20eadbd5d7b44a47eff1e7ae20"
+    },
+    {
+      "id": "lee-fy2023-financial-report",
+      "tier": "direct",
+      "use": "model",
+      "role": "district financial disclosure documenting benefit administration",
+      "title": "The School District of Lee County Annual Comprehensive Financial Report, fiscal year ended June 30, 2023",
+      "publisher": "School District of Lee County, published by the Florida Auditor General",
+      "party": "School District of Lee County",
+      "url": "https://flauditor.gov/pages/pdf_files/2024-101.pdf",
+      "locator": "PDF p. 99 (printed p. 88), Note 19, Risk Management Programs. The Florida Auditor General’s fiscal year 2023–24 report archive lists release date December 22, 2023 for report 2024-101.",
+      "availableAt": "2023-12-22",
+      "visibility": "public-before-cutoff",
+      "reason": "The district’s own financial statements document its health self-insurance arrangement and where it reports the program. The statement describes the districtwide funding and administration baseline.",
+      "path": "before/lee-fy2023-financial-report.txt",
+      "originalSha256": "826a09d1099522747b372a8c1a248ff1953504bb4ddeea4d8f85926af4eb39e6"
+    },
+    {
+      "id": "lee-2023-2024-instructional-calendar",
+      "tier": "secondary",
+      "use": "model",
+      "role": "dated implementation of district calendar categories",
+      "title": "School District of Lee County 2023–2024 A/B Instructional Calendar",
+      "publisher": "School District of Lee County",
+      "party": "School District of Lee County",
+      "url": "https://www.leeschools.net/common/pages/DisplayFile.aspx?itemId=103275902",
+      "locator": "PDF p. 1, January 2024 entries, calendar legend, and dated approval footer. Board approval is December 6, 2022. The archived PDF shows a September 2023 modification.",
+      "availableAt": "2023-09",
+      "visibility": "public-before-cutoff",
+      "linkedFrom": "talc-november-2023-agreement",
+      "reason": "One hop from the annual school calendar named in § 7.03 and the calendar review mechanism in § 13.03(3). The district calendar supplies a concrete professional duty day and identifies the student-attendance status of that category.",
+      "path": "before/lee-2023-2024-instructional-calendar.txt",
+      "originalSha256": "359bd6153218d93b0330ecc80b1e2101a07de757a13519e69a040a5740187067"
+    },
+    {
+      "id": "frs-july-2023-employer-newsletter",
+      "tier": "secondary",
+      "use": "model",
+      "role": "state retirement program implementation guidance",
+      "title": "FRS Employer Newsletter, third quarter, July 2023",
+      "publisher": "Florida Retirement System",
+      "url": "https://www.myfrs.com/pdf/newsletters/es/newsletter_072023.pdf",
+      "locator": "PDF p. 1, opening sentence and Investment Plan account contribution bullet under Florida Legislature Approves New FRS Employer Contribution Rates.",
+      "availableAt": "2023-07",
+      "visibility": "public-before-cutoff",
+      "linkedFrom": "talc-november-2023-agreement",
+      "reason": "One hop from the Florida Retirement System explicitly named in § 11.10. The program’s employer bulletin records the effective date and change to employer contributions credited to member Investment Plan accounts.",
+      "path": "before/frs-july-2023-employer-newsletter.txt"
+    }
+  ],
+  "excluded": [
+    {
+      "category": "target-day material",
+      "reason": "The cutoff has date precision. Admission requires public availability on an earlier calendar date."
+    },
+    {
+      "category": "later terms and current contract pages",
+      "reason": "The current FY25–FY27 TALC contract is a different agreement. The November 2023 executed agreement is the contractual baseline collected here."
+    },
+    {
+      "category": "distinct employee units and other subjects",
+      "reason": "This dossier covers TALC instructional staff and the two fixed collection topics."
+    }
+  ]
+}

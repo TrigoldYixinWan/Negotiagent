@@ -1,0 +1,112 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.67in,headheight=12pt,footskip=20pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[font=small,labelfont=bf,skip=3pt]{caption}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{203346}
+\definecolor{accent}{HTML}{245675}
+\definecolor{bluefill}{HTML}{EAF2FA}
+\definecolor{greenfill}{HTML}{E8F3EE}
+\definecolor{amberfill}{HTML}{FCF0E3}
+\definecolor{linegray}{HTML}{627889}
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlist{nosep,leftmargin=*,topsep=3pt}
+\titleformat{\section}{\bfseries\large\color{accent}}{\thesection}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\captionsetup{justification=raggedright,singlelinecheck=false,hypcap=false}
+\pagestyle{plain}
+\begin{document}
+{\LARGE\bfseries\color{accent} From Skill Editing to Anonymous Graph Control\par}
+{\small A two-page reflection on Checkpoint2 and a lightweight RL design \hfill 18 November 2026\par}
+\vspace{3pt}
+\textbf{Proposal.}
+Use an information graph as an intermediate representation: expose typed dependencies and bounded statistics, keep source text internal, and learn which evidence bundles to show. This creates a testable trade-off between learnability and transfer, not a guarantee of generalization or formal privacy.
+
+\section{What Checkpoint2 establishes, and what needs revision}
+Checkpoint2 [1] proposed fixed-LLM Skill search (Route A) and a group-relative, clipped RL \emph{editor} (Route B). It already restricted editors to aggregate scores and explicitly did not require a full POMDP. Thus, text leakage, complete failure to generalize, and an implemented POMDP algorithm are \emph{not} established findings.
+
+Three risks remain. \textbf{Text-rich feedback} can encourage memorization of entities, wording, or case-specific rules; exposing text does not necessarily eliminate generalization. \textbf{A scalar score} supports policy gradients but poorly identifies whether a miss came from missing evidence, selection, generation, or evaluation. Editing an entire Skill makes this credit problem harder with few cases. \textbf{Partial-observability modeling} cannot create independent cases or reliable labels: sparse terminal rewards and scarce scenarios are different problems.
+
+The original metric scored preparation repository $T_j$, whereas the user sees subset $I_j$. Once the graph is frozen, reward must depend on the selected material or generated brief. Preserve scenario-level splits, frozen evaluators, and human checks; replace whole-Skill editing with traceable graph operations.
+
+\section{Graph construction and the abstraction boundary}
+The existing v3 pipeline [2] uses structured model calls and deterministic checks, not RL:
+\textbf{(1)} preserve document--paragraph--sentence/fragment hierarchy and source spans;
+\textbf{(2)} extract attributed propositions and functional acts with targets, conditions, and scope;
+\textbf{(3)} build retrieval concept groups;
+\textbf{(4)} enumerate every within-paragraph pair, shared-concept cross-paragraph pair, and additional explicit function-target pair;
+\textbf{(5)} review typed, directed relations and retain \texttt{none}/\texttt{unresolved} outcomes;
+\textbf{(6)} validate, freeze, and project to an anonymous view.
+
+The graph separates source units, retrieval concepts, functional bindings, semantic edges, and review ledgers. Shared concepts are retrieval cues, not equivalence or agreement; unexamined pairs are not negatives. Optional textual counterfactuals are not real-world causal effects. The release contains 604 source units, 328 functional acts, and 8,442 semantic edges; these counts do not establish semantic accuracy.
+\begin{center}
+\input{figures/anonymous-graph.tex}
+\captionof{figure}{Synthetic anonymous graph. Solid arrows denote semantic relations; dashed arrows denote retrieval membership or a function record. A commitment requires its target and condition; the condition may reveal a conflicting requirement. No real text is shown.}
+\end{center}
+Write $\widetilde G_j=\mathcal A(G_j)$ for the no-text view and $B(v)=\operatorname{Closure}_S(v)$ for a complete evidence bundle. Retain types, direction, bindings, uncertainty, and costs; random IDs are references, not learned features. Bare topology may discard distinctions needed for good decisions. If two candidates have identical visible features but different utility, this policy cannot distinguish them.
+
+\section{Policy Skill and the learning problem}
+For case $j$, $D_j$ is pre-negotiation material, $H_j$ the actual transcript (evaluator only), $C_j$ the candidate pool, $I_t$ the selected bundles, and $b_t$ the remaining source/text budget. Skill $S$ fixes evidence closure, valid intents, and legal actions $\mathcal A_S(o)$; $\theta$ learns selection preferences:
+\begin{equation}
+o_t=(\widetilde G_j,C_j,I_t,b_t),\qquad
+\pi_\theta(a\mid o)\propto\exp\!\bigl(\theta^\top\phi(o,a)\bigr),
+\quad a\in\mathcal A_S(o).
+\end{equation}
+Actions are $\operatorname{SELECT}(B)$ and $\operatorname{STOP}$, with at most $K$ displayed cards. Features $\phi$ encode relation/intent types, condition status, incremental cost, overlap with selected bundles, and remaining budget. Freeze candidate discovery and the generator first; learn \texttt{EXPAND} only in a later phase. Observations are not automatically Markov; retain history when neighborhoods are revealed incrementally.
+
+\newpage
+\section{Reward: similarity to actual negotiation issues}
+An internal generator reads selected pre-negotiation evidence and produces cards containing an anticipated issue, supporting evidence, and a suggested action. It never sees $H_j$. An internal evaluator extracts deduplicated actual issues $Q_j$ from $H_j$ and atomic preparation points $X_j$ from the brief. Compare anticipated issues, not copied quotations or whether advice imitates the eventual concession.
+
+A frozen, human-calibrated judge assigns $s(x,q)\in\{0,0.5,1\}$ for no, partial, or accurate grounded anticipation. Wrong actors, necessary conditions, stance, or unsupported claims receive zero. Let $n=|X_j|$, $m=|Q_j|$, and let $W$ be the best one-to-one matching score:
+\begin{equation}
+W=\max_{\mathcal M}\sum_{(x,q)\in\mathcal M}s(x,q),\qquad
+P=\frac{W}{n},\quad \mathrm{Rec}=\frac{W}{m},\qquad
+\boxed{R=\frac{2P\,\mathrm{Rec}}{P+\mathrm{Rec}}=\frac{2W}{n+m}.}
+\end{equation}
+This combines soft coverage with precision, limiting irrelevant lists and repeated credit. Set $R=0$ for an empty output when $m>0$; report $m=0$ cases separately. For three actual issues and two preparation points, a matching total $W=1$ yields $R=0.4$, while $W=2$ yields $R=0.8$ (synthetic example). Similarity measures retrospective preparation coverage, not improved bargaining outcomes.
+
+\begin{center}
+\input{figures/graph-policy-loop.tex}
+\captionof{figure}{Graph inspection and learning, using the same synthetic nodes as Figure~1. Candidate discovery is fixed in v1. Only the internal evaluator accesses the transcript; the learner receives numeric reward. Search discovers a set, not a required display path.}
+\end{center}
+\section{Training: small-policy REINFORCE with a leave-one-out baseline}
+Use a shared linear scorer and softmax policy rather than fine-tuning the LLM editor. REINFORCE needs no value network and can use a non-differentiable internal evaluator. The leave-one-out baseline follows the variance-reduction idea in [3]; our actions are bundles, not generated tokens.
+
+\begin{enumerate}[label=\arabic*.,itemsep=1pt]
+\item \textbf{Freeze and split.} Freeze graph, Skill constraints, candidate pool, generator, judge, and budgets. Keep all variants, roles, and transcripts of one scenario family in the same split.
+\item \textbf{Sample.} For each training case, sample $M=4$ independent trajectories from the current policy. Select legal complete bundles, then stop. Intermediate rewards are zero; terminal reward is $R_i$, with discount $\gamma=1$.
+\item \textbf{Compare and update once.} Compute each trajectory's advantage against the other samples, treating advantages as constants; take one gradient update and then resample:
+\end{enumerate}
+\vspace{-3pt}
+\begin{equation}
+A_i=R_i-\frac{1}{M-1}\sum_{k\ne i}R_k,\qquad
+\mathcal L(\theta)=-\frac1M\sum_i A_i\sum_t\log\pi_\theta(a_{it}\mid o_{it}).
+\end{equation}
+\textbf{Efficiency and diagnosis.}
+Cache fixed per-bundle cards and internal matching scores, then recompute the final set score cheaply. Cross-card rewriting requires fresh evaluation. On development cases, delete or replace one bundle under the same budget and inspect $\Delta R$; send only aggregated structural patterns and rule-level diagnostics to the outer Skill editor. Change one soft rule at a time, not reward, generator, and policy simultaneously.
+
+\textbf{Validation and status.}
+Compare fixed Skill, random legal selection, and learned selection at equal budgets; ablate topology, typed bindings, and statistics. Report per-case F1/recall, evidence errors, cost, and three training seeds. Repeated rollouts or relabeled graphs are not new independent cases. The graph and anonymous adapter exist; the internal reward pipeline and RL trainer remain proposed. Current role-free diagnostics do not establish personalization or generalization.
+
+\vspace{2pt}
+{\scriptsize
+\textbf{Sources.}
+[1] \emph{Checkpoint2}, user-provided report, pp.~1--2.
+[2] Project v3 \texttt{INTEGRATION\_REPORT.md} and \texttt{SHARED\_GRADED\_WORKFLOW.md}.
+[3] Ahmadian et al.\ (ACL 2024), \href{https://aclanthology.org/2024.acl-long.662/}{\emph{Back to Basics: Revisiting REINFORCE-Style Optimization}}.
+Full local source paths and build instructions are in \texttt{README.md}.
+}
+\end{document}

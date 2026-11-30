@@ -1,0 +1,51 @@
+laid out, I guess something that a couple of us had discussed offline is just a recognition on my part, at least, that where we draw the lines will change certainly how I and maybe others feel about various topics, some of them that we've discussed around Pell, around what disclosures are needed, etc. and I guess I just wonder, like, I don't know if it's a conscious decision, but the data does currently say that 1% of bachelor's programs fail, 4% of master's programs fail, 29% of undergrad certs fail. And I would hate to wait to catch and discuss the undergrad certs item in the, in the future only to find that if we do make a change there, it's going to kind of change a little bit of the way we all think about every one of these ingredients, or at least it will for me. So I'm just curious, is that something at least the Department can just opine on is like, what was the thinking around having such a higher bar, especially given that that was not the area that Congress actually, you know drafted in OB3?
+
+MR. MUSSER: Go ahead.
+
+MS. MACK: Please, Jeff.
+
+MR. ANDRADE: So I think what you're seeing there on the undergrad certificates is GE was already there, but it's GE under the regulations as proposed as opposed to GE on current regs. So there was
+
+always going to be an elimination of programs in that category.
+
+MR. KAFAFIAN: Certainly, but I think the design decisions around maintaining 25 to 34 and basically around every -- like you can't do a lesser of concept for the same field because that doesn't really exist there. So there's all these kind of design decisions that the Department has made elsewhere, appropriately so, that also had to be made here, the results of those being a 29X higher bar. I think we would all expect direction that would be higher. I don't know that I expected it to be that much higher. And so I guess I just wanted to posit early, is that something that we can talk about? Because if there's going to be changes there, that -- I mean, when we look at the programs that fail, they are disproportionately undergrad certs. So you know, all of the other debate is, I'm not going to say irrelevant, but it's much smaller magnitude if we're looking at bachelor's and master's. So a lot of the game, as it relates to this, is in undergrad certs. And so if we're going to make tweaks there, I think it changes the way many of us would feel about other aspects.
+
+MR. MUSSER: Understood. So I'll go back to first to what I said earlier, which was that -- I mean, the first and foremost reason was harmonization in
+
+the treatment of all programs alike. And that's -- you know, what you described is also part of why the Department will find it challenging to accept tweaks to the metric that would only affect the one sector. In our view, parity among sectors is valuable unto itself and is an important part of how we designed these proposed regulations. You know, the Department had two options that we could have pursued as well. We could have pursued -- we could have left them alone with the debt-to- earnings and the earnings premium. Or we could have eliminated them entirely. We felt that including the certificates under the statutory framework made the most sense. Cody will give some explanation of -- sort of what the data showed when we went through that, and you guys know already quite a bit about that and we'll also talk a lot more -- Jason Delisle, our Chief Economist, will talk a lot more about why we chose -- why the debt-to-earnings ratio we felt -- we feel is not worth keeping from a policy perspective. But once we did that analysis and we realized that the debt-to-earnings was not giving us that much given the complexity that it entails, the parody became the strongest argument for maintaining that across all sectors.
+
+MS. MACK: Thank you, David. And for the reactions, Jeff and Dave. Jeff?
+
+MR. ARTHUR: Yeah, just a quick question. If it's in the code book and I missed it, I apologize. But when you determine the institutions that - - or when you built the cohorts, because there's a lot of programs that aren't measured, did you use the new methodology to aggregate cohorts or did you use like the traditional, the two-year cohort period or one year?
+
+MR. MUSSER: I'm going to let Cody actually answer this. I think he's -- yeah.
+
+MR. CHRISTENSEN: Yes. Thank you for the question. And I know there's lots of questions about the data. Preston, for example, raised questions on the definitions that are used. We are going to have -- that presentation is upcoming. So just be waiting for that. The short answer to your question is no. The existing PD data set that was published is not using an aggregation - - is not doing that -- the aggregation.
+
+MR. ARTHUR: Okay. So to David -- along David's lines then, we're representing an X percent that have failed. And I think some people are -- I think in some ways we're looking at a failure rate percentage over the entire number of programs, including those that weren't counted. And I would say we should be looking at the -- of those that were measured, the percent that failed to understand the impact. And it could be that
+
+when we -- it's very likely we expand these cohorts, we're going to capture a lot of those that we didn't have data on. And that could change -- significantly change the failure rates and the impact of the rule.
+
+MR. CHRISTENSEN: That's exactly the analysis that we'll show you. The denominator will be the programs that are measured, as you're saying. We do not have visibility, though, at this moment into how the aggregation process would actually change the earnings. So we have very little ability to speak to that specific issue. But as you said, the denominator for the analysis we're going to show are among programs that are measured, not the total 209,000 programs that are in the data.
+
+MS. MACK: Thank you, Cody. Aaron, please.
+
+MR. LACEY: Just David started with the question and I'll just ask it for the Department now. I think a lot of I mean, you all have solicited conversation around debt-to-earnings rate. I think there are a number of people who have thoughts about the sort of metric that is being used to assess non-degree programs. My question is, just when do you want to have that conversation?
+
+MR. MUSSER: Yeah. We will first have our Chief Economist give the presentation about our
+
+analysis and how we got to the decision that we got to. And I think at that point, it's -- we should have the full conversation about debt-to-earnings and the pros and cons of removing it.
+
+MS. MACK: Thank you. That is all the comments and questions. So we're going to conclude our discussion around topic one at this juncture, and move into topic two. I believe we have a presentation to tee this up. So Dave, I'll hand it over to you to introduce Cody in this presentation.
+
+MR. MUSSER: Thank you, Kayla. And yep, we'll bring Cody back up to the podium for a couple of presentations -- for a presentation on cohort aggregation.
+
+MR. CHRISTENSEN: All right. Hello, everybody. The topic we are about to enter into is discussing how the cohort aggregation process works for when programs are small, as everybody here probably knows, the One Big Beautiful Bill Act specifically directs the Department to aggregate programs that have -- that are small, and that threshold is defined as fewer than 30 Title IV completers. So this presentation is going to explain and provide some analysis on how the cohort aggregation process that we've proposed in the amendatory text would work. And then we can answer
+
+very high percentage are very low income, I think that helps us get to a place where we can recognize the lift.
+
+MS. MACK: Thank you, Jeff. Thank you again, Cody. Dave, I'll turn it back over to you.
+
+MR. MUSSER: I think we are just about at time today, so we will postpone the final presentation until tomorrow morning to make sure we have ample time for, for questions and discussion about debt-to-earnings. The other thing I wanted to mention is that we have already received a number of data requests. We are going to do our absolute best to fulfill those requests. I believe we will be able to fulfill, either partially or fully, a number of the ones that you guys have requested, because the Department has done some work to prepare for the session. There may be some that we can't fulfill, but we will do our best and I'll give you guys updates as we go along this week. Otherwise, I'd like to thank you guys for a fantastic discussion today. Really appreciate the deep interest in the details, especially when this is one of the most complicated topics that we work on here at the Department, so thanks to everybody.
+
+MS. MACK: Thank you, everyone. We'll pick up tomorrow. Have a good evening.

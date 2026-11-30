@@ -1,0 +1,606 @@
+{
+  "download_date": "2026-11-28",
+  "language": "en",
+  "case_count": 10,
+  "file_count": 44,
+  "byte_count": 18104819,
+  "cases": {
+    "1": {
+      "folder": "01-student-loan-hardship-2024",
+      "files": 13,
+      "before": 3,
+      "record": 6,
+      "reference": 4
+    },
+    "2": {
+      "folder": "02-creswell-teacher-bargaining-2024",
+      "files": 5,
+      "before": 3,
+      "record": 1,
+      "reference": 1
+    },
+    "3": {
+      "folder": "03-occupied-europe-relief-1944",
+      "files": 2,
+      "before": 1,
+      "record": 1,
+      "reference": 0
+    },
+    "4": {
+      "folder": "04-paris-vietnam-1972",
+      "files": 3,
+      "before": 2,
+      "record": 1,
+      "reference": 0
+    },
+    "5": {
+      "folder": "05-twitter-merger-data-access-2022",
+      "files": 3,
+      "before": 1,
+      "record": 1,
+      "reference": 1
+    },
+    "6": {
+      "folder": "06-russia-relief-1919",
+      "files": 5,
+      "before": 1,
+      "record": 3,
+      "reference": 1
+    },
+    "7": {
+      "folder": "07-panama-canal-treaty-1977",
+      "files": 3,
+      "before": 2,
+      "record": 1,
+      "reference": 0
+    },
+    "8": {
+      "folder": "08-beijing-zhou-kissinger-1971",
+      "files": 3,
+      "before": 1,
+      "record": 1,
+      "reference": 1
+    },
+    "9": {
+      "folder": "09-spokane-collective-bargaining-2022",
+      "files": 3,
+      "before": 2,
+      "record": 1,
+      "reference": 0
+    },
+    "10": {
+      "folder": "10-tribal-self-governance-2023",
+      "files": 4,
+      "before": 2,
+      "record": 1,
+      "reference": 1
+    }
+  },
+  "files": [
+    {
+      "case": 1,
+      "phase": "before",
+      "path": "01-student-loan-hardship-2024/before/2024-02-02-federal-register-session-notice.pdf",
+      "original_url": "https://www.govinfo.gov/content/pkg/FR-2024-02-02/pdf/2024-02107.pdf",
+      "downloaded_from": "https://www.govinfo.gov/content/pkg/FR-2024-02-02/pdf/2024-02107.pdf",
+      "format": "publisher_pdf",
+      "notes": "Official announcement of negotiating session four.",
+      "bytes": 190668,
+      "sha256": "a595a1635d4ff44d65ea3737ecaea8cf612f128a636ecc8f322ce390de29c22b",
+      "pages": 2
+    },
+    {
+      "case": 1,
+      "phase": "before",
+      "path": "01-student-loan-hardship-2024/before/section-30-91-hardship-draft-v1.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v-1.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240708032430id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v-1.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Text circulated before session four.",
+      "bytes": 220734,
+      "sha256": "68e1b5351d12cb698b76bbf1c22a4adce73519bcfbfceda8e31282a8380a7c3c",
+      "pages": 4
+    },
+    {
+      "case": 1,
+      "phase": "before",
+      "path": "01-student-loan-hardship-2024/before/session-4-agenda.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-negotiated-rulemaking-hardship-agenda-session-4.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240917122027id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-negotiated-rulemaking-hardship-agenda-session-4.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Agenda circulated before the February 22-23 session.",
+      "bytes": 124589,
+      "sha256": "848361cb18547b1c9886a13073f7eff3bdf4eff9d216c7ba5ddf92927361daa8",
+      "pages": 1
+    },
+    {
+      "case": 1,
+      "phase": "record",
+      "path": "01-student-loan-hardship-2024/record/2024-02-22-am-transcript.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-am.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240708032257id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-am.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Session 4, day 1, morning; official transcript.",
+      "bytes": 412363,
+      "sha256": "a286c0394b697890f4f33b92025f52b1f1ba4ad441003d7b76a29fa496c06d47",
+      "pages": 82
+    },
+    {
+      "case": 1,
+      "phase": "record",
+      "path": "01-student-loan-hardship-2024/record/2024-02-22-pm-transcript.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-pm.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240716111630id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-pm.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Session 4, day 1, afternoon; official transcript.",
+      "bytes": 467553,
+      "sha256": "f0b06a1f82ca5b7e98cc71255a5ebf86b600c3e365c75d922a3eea6508025c2e",
+      "pages": 110
+    },
+    {
+      "case": 1,
+      "phase": "record",
+      "path": "01-student-loan-hardship-2024/record/2024-02-23-am-transcript.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-am.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240917183041id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-am.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Session 4, day 2, morning; official transcript.",
+      "bytes": 293085,
+      "sha256": "f9a71591533b0a269c72b49db010e0f7b08725baf54e949f5868ce7c81fb3993",
+      "pages": 48
+    },
+    {
+      "case": 1,
+      "phase": "record",
+      "path": "01-student-loan-hardship-2024/record/2024-02-23-pm-transcript.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-pm.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240917171338id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-pm.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Session 4, day 2, afternoon; official transcript. Drafting is on pp. 2-4, consensus check on pp. 7-9.",
+      "bytes": 177999,
+      "sha256": "24129a3b84850f53af9ca25c1e5538b31234c38182f24705bc3631d51d849a33",
+      "pages": 11
+    },
+    {
+      "case": 1,
+      "phase": "record",
+      "path": "01-student-loan-hardship-2024/record/section-30-91-hardship-draft-v2.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v2.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240917155930id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v2.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Version circulated during session four.",
+      "bytes": 264958,
+      "sha256": "bf3ec1e675cefd6521aa6cacd6e118c436e9c9edc26d5e5c505888f071b17c54",
+      "pages": 4
+    },
+    {
+      "case": 1,
+      "phase": "record",
+      "path": "01-student-loan-hardship-2024/record/section-30-91-hardship-draft-v3.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v3.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240917161109id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v3.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Version circulated during session four.",
+      "bytes": 221561,
+      "sha256": "122417f863964f54f7dfd0e3c38360ebf41b19952aafef41e5f9be96f52914c1",
+      "pages": 4
+    },
+    {
+      "case": 1,
+      "phase": "reference",
+      "path": "01-student-loan-hardship-2024/reference/2024-02-23-final-consensus-text.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/sdr-negotiated-rulemaking-section-30-91-final-text-consensus-reached.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240918040126id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/sdr-negotiated-rulemaking-section-30-91-final-text-consensus-reached.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Consensus draft at the end of the session.",
+      "bytes": 230625,
+      "sha256": "efb51cdbba011c9ab6d56bc940fd1a1c99a185c6900373cbac4cae8aef073194",
+      "pages": 4
+    },
+    {
+      "case": 1,
+      "phase": "reference",
+      "path": "01-student-loan-hardship-2024/reference/2024-02-27-session-4-summary.pdf",
+      "original_url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/final-session-4-summary-2-27-24.pdf",
+      "downloaded_from": "https://web.archive.org/web/20240913203926id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/final-session-4-summary-2-27-24.pdf",
+      "format": "publisher_pdf_archived",
+      "notes": "Facilitators' later session summary with roster.",
+      "bytes": 174539,
+      "sha256": "15d1e73e5cb4a9deb5871071c4019b3d021318168eb3f4daef8d37b6a96b3e1a",
+      "pages": 4
+    },
+    {
+      "case": 1,
+      "phase": "reference",
+      "path": "01-student-loan-hardship-2024/reference/2024-10-31-notice-of-proposed-rulemaking.pdf",
+      "original_url": "https://www.govinfo.gov/content/pkg/FR-2024-10-31/pdf/2024-25067.pdf",
+      "downloaded_from": "https://www.govinfo.gov/content/pkg/FR-2024-10-31/pdf/2024-25067.pdf",
+      "format": "publisher_pdf",
+      "notes": "Post-meeting proposal and account of the rulemaking.",
+      "bytes": 569639,
+      "sha256": "8fe4936cf6fe76e12cea7948cff75c3de3d237e5b7edfc43b3747ea79fa2f4e4",
+      "pages": 34
+    },
+    {
+      "case": 1,
+      "phase": "reference",
+      "path": "01-student-loan-hardship-2024/reference/2024-12-26-withdrawal-notice.pdf",
+      "original_url": "https://www.govinfo.gov/content/pkg/FR-2024-12-26/pdf/2024-30605.pdf",
+      "downloaded_from": "https://www.govinfo.gov/content/pkg/FR-2024-12-26/pdf/2024-30605.pdf",
+      "format": "publisher_pdf",
+      "notes": "Post-meeting withdrawal, not visible during negotiation.",
+      "bytes": 210137,
+      "sha256": "b13e79dfa8b46777f1709b345ca6e312ca29fe0647b0af33ecce1dc5486dff20",
+      "pages": 2
+    },
+    {
+      "case": 2,
+      "phase": "before",
+      "path": "02-creswell-teacher-bargaining-2024/before/2024-03-14-prior-negotiation-minutes.pdf",
+      "original_url": "https://creswell.k12.or.us/wp-content/uploads/2024/03/FINAL_Creswell-School-District-CEA-Bargaining-Session-Notes-03.14.2024.pdf",
+      "downloaded_from": "https://creswell.k12.or.us/wp-content/uploads/2024/03/FINAL_Creswell-School-District-CEA-Bargaining-Session-Notes-03.14.2024.pdf",
+      "format": "publisher_pdf",
+      "notes": "Prior session notes approved on March 21.",
+      "bytes": 238175,
+      "sha256": "677937873b37460c5d11caf1f1af57f632043a6f1130ac68a40113e9414c5cf6",
+      "pages": 8
+    },
+    {
+      "case": 2,
+      "phase": "before",
+      "path": "02-creswell-teacher-bargaining-2024/before/2024-05-15-budget-committee-agenda.html",
+      "original_url": "https://meetings.boardbook.org/Public/Agenda/1558?meeting=636311",
+      "downloaded_from": "https://meetings.boardbook.org/Public/Agenda/1558?meeting=636311",
+      "format": "publisher_html",
+      "notes": "Public May 15 budget committee agenda.",
+      "bytes": 36232,
+      "sha256": "46d5f2405a1ac74797ad2d01d2e09f2652d6777ca3f9044e71677e4890398074"
+    },
+    {
+      "case": 2,
+      "phase": "before",
+      "path": "02-creswell-teacher-bargaining-2024/before/2024-05-creswell-fy-2024-25-proposed-budget.pdf",
+      "original_url": "https://creswell.k12.or.us/wp-content/uploads/2024/05/24-25-Proposed-Budget.pdf",
+      "downloaded_from": "https://creswell.k12.or.us/wp-content/uploads/2024/05/24-25-Proposed-Budget.pdf",
+      "format": "publisher_pdf",
+      "notes": "District budget proposal. Numbers first presented in the negotiation should follow the meeting chronology.",
+      "bytes": 3465899,
+      "sha256": "a65032882af06a6c8d7dddc9f3c1eb9769c156ea7ac84c7f09f181824cb0394b",
+      "pages": 171
+    },
+    {
+      "case": 2,
+      "phase": "record",
+      "path": "02-creswell-teacher-bargaining-2024/record/2024-05-16-creswell-cea-negotiation-minutes.pdf",
+      "original_url": "https://creswell.k12.or.us/wp-content/uploads/2024/06/FINAL_Creswell-School-District-CEA-Bargaining-Session-Notes-05.16.2024.pdf",
+      "downloaded_from": "https://creswell.k12.or.us/wp-content/uploads/2024/06/FINAL_Creswell-School-District-CEA-Bargaining-Session-Notes-05.16.2024.pdf",
+      "format": "publisher_pdf",
+      "notes": "Approved speaker-attributed notes, 16 pages.",
+      "bytes": 194683,
+      "sha256": "f072b0091b48d6983243801dfd68f747834afc63807bbd9693eda2a1b45c1bda",
+      "pages": 16
+    },
+    {
+      "case": 2,
+      "phase": "reference",
+      "path": "02-creswell-teacher-bargaining-2024/reference/2024-06-collective-bargaining-agreement-2024-2027.pdf",
+      "original_url": "https://creswell.k12.or.us/wp-content/uploads/2024/06/CSD-LUBC-Collective-Bargaining-Agreement-2024-2027.pdf",
+      "downloaded_from": "https://creswell.k12.or.us/wp-content/uploads/2024/06/CSD-LUBC-Collective-Bargaining-Agreement-2024-2027.pdf",
+      "format": "publisher_pdf",
+      "notes": "Later ratified agreement.",
+      "bytes": 811075,
+      "sha256": "a9375a8840cab9621b2c74afd37a47bdadf5565e919c99c4a9f87d0525307462",
+      "pages": 64
+    },
+    {
+      "case": 3,
+      "phase": "before",
+      "path": "03-occupied-europe-relief-1944/before/1944-05-27-hull-to-winant.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1944v02/d201",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1944v02/d201",
+      "format": "frus_text_extract",
+      "notes": "Internal U.S. cable to Ambassador Winant; underlying proposal was intended for Britain.",
+      "bytes": 4960,
+      "sha256": "74b4997f73211bbc17b5101f469b1896a353042e9d2a2e1523b56511a1f73184"
+    },
+    {
+      "case": 3,
+      "phase": "record",
+      "path": "03-occupied-europe-relief-1944/record/1944-06-08-stettinius-foot-meeting.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1944v02/d202",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1944v02/d202",
+      "format": "frus_text_extract",
+      "notes": "U.S. summary of the real bilateral meeting; indirect speech.",
+      "bytes": 2457,
+      "sha256": "775768edf6d93a108936ce23d6d6f42a06779b61711109ee1f70b6e08c39a080"
+    },
+    {
+      "case": 4,
+      "phase": "before",
+      "path": "04-paris-vietnam-1972/before/1972-09-28-kissinger-to-nixon.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1969-76v08/d267",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1969-76v08/d267",
+      "format": "frus_text_extract",
+      "notes": "Internal U.S. memorandum on the prior round.",
+      "bytes": 35639,
+      "sha256": "9d472f2a42e34b84f995c7f4c444b62fa5e25f455778119f0e476ea3607a5770"
+    },
+    {
+      "case": 4,
+      "phase": "before",
+      "path": "04-paris-vietnam-1972/before/1972-10-05-bunker-to-kissinger.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1969-76v08/d280",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1969-76v08/d280",
+      "format": "frus_text_extract",
+      "notes": "Internal U.S. backchannel reporting a conversation with President Thieu.",
+      "bytes": 6372,
+      "sha256": "71b753e99ee5b315a8af9c83fb728912ef75656c1ff7c9673ae9fb4f941dc7c4"
+    },
+    {
+      "case": 4,
+      "phase": "record",
+      "path": "04-paris-vietnam-1972/record/1972-10-08-kissinger-le-duc-tho-meeting.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1969-76v09/d1",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1969-76v09/d1",
+      "format": "frus_text_extract",
+      "notes": "U.S. memorandum with speaker-attributed passages and explicit omissions.",
+      "bytes": 61120,
+      "sha256": "8ad826f624dd84e32725a0818db6cad42683e5288944af4fe3afa41f6913a887"
+    },
+    {
+      "case": 5,
+      "phase": "before",
+      "path": "05-twitter-merger-data-access-2022/before/2022-04-25-executed-merger-agreement.htm",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1418091/000119312522120461/d310843dex21.htm",
+      "downloaded_from": "https://cdn.yahoofinance.com/prod/sec-filings/0001418091/000119312522120461/d310843dex21.htm",
+      "format": "filing_html_mirror",
+      "notes": "SEC Exhibit 2.1, exact filing HTML from a public EDGAR mirror. Sections 6.4 and 6.11 are most relevant.",
+      "bytes": 492033,
+      "sha256": "6615a922effc261eb7e1e4b01dc7f3b2aab6523caec8481f788b2d53dd54707d"
+    },
+    {
+      "case": 5,
+      "phase": "record",
+      "path": "05-twitter-merger-data-access-2022/record/2022-07-26-definitive-proxy-with-original-correspondence.htm",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1418091/000119312522202163/d283119ddefm14a.htm",
+      "downloaded_from": "https://cdn.yahoofinance.com/prod/sec-filings/0001418091/000119312522202163/d283119ddefm14a.htm",
+      "format": "filing_html_mirror",
+      "notes": "SEC accession 0001193125-22-202163. Filed in July, it reproduces the original dated letters between counsel in Background of the Merger. Do not use the enclosing filing as evidence before a letter was sent.",
+      "bytes": 1871200,
+      "sha256": "99a0adb210165b42115c7bf0ca3682057a35551b40c03f4a00f7970d8afa9265"
+    },
+    {
+      "case": 5,
+      "phase": "reference",
+      "path": "05-twitter-merger-data-access-2022/reference/2022-07-26-definitive-proxy-print-copy.pdf",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1418091/000119312522202163/d283119ddefm14a.htm",
+      "downloaded_from": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001418091/172f4b60-c9e5-49fb-b358-efbabdba5d03.pdf",
+      "format": "filing_pdf_copy",
+      "notes": "Same later definitive proxy in print layout, including annexed merger agreement and pagination.",
+      "bytes": 2594143,
+      "sha256": "c67b9f1084a63241d84548449260090b8ad5ed8e424597fe454bf2c904e06477",
+      "pages": 264
+    },
+    {
+      "case": 6,
+      "phase": "before",
+      "path": "06-russia-relief-1919/before/1919-04-03-nansen-to-wilson.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1919Russia/d72",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1919Russia/d72",
+      "format": "frus_text_extract",
+      "notes": "Shared with the participating Allied leaders; Soviet reply refers to this proposal.",
+      "bytes": 1983,
+      "sha256": "0ee9262be60bb65902bd577784419eff402dd53556268a570cb940cad60afe91"
+    },
+    {
+      "case": 6,
+      "phase": "record",
+      "path": "06-russia-relief-1919/record/1919-04-17-allied-leaders-to-nansen.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1919Russia/d76",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1919Russia/d76",
+      "format": "frus_text_extract",
+      "notes": "Written reply to Nansen.",
+      "bytes": 3358,
+      "sha256": "d0d5e5bfedc575630dffde98045d4adfc1b275e86395b03643a50b2d53d70042"
+    },
+    {
+      "case": 6,
+      "phase": "record",
+      "path": "06-russia-relief-1919/record/1919-05-14-soviet-reply-transmitted.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1919Russia/d80",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1919Russia/d80",
+      "format": "frus_text_extract",
+      "notes": "Swenson transmits the Soviet reply in English; includes a postscript from Nansen.",
+      "bytes": 11875,
+      "sha256": "c18d39e8f9d586c0f9734754e0624f48331294b2e6be6acd25334e281d8bd6b7"
+    },
+    {
+      "case": 6,
+      "phase": "record",
+      "path": "06-russia-relief-1919/record/1919-05-20-council-of-four-item-7.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1919Parisv05/d76",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1919Parisv05/d76",
+      "format": "frus_text_extract",
+      "notes": "Council of Four internal deliberation; Soviet representatives absent. Item 7 only.",
+      "bytes": 8225,
+      "sha256": "5ff5e944c86585e157be497da07ae82d73a48884940c13315f131eeb41dda3a5"
+    },
+    {
+      "case": 6,
+      "phase": "reference",
+      "path": "06-russia-relief-1919/reference/1919-05-09-wallace-cable-with-nansen-letter.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1919Russia/d79",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1919Russia/d79",
+      "format": "frus_text_extract",
+      "notes": "Wallace transmission includes Nansen's April 17 letter to Lenin, a record of how the earlier proposal was relayed.",
+      "bytes": 1522,
+      "sha256": "7f98b3d9b7b4eb0e14e2a607a0f66d6461fd807a65bdffdbafd37d2b0e160cec"
+    },
+    {
+      "case": 7,
+      "phase": "before",
+      "path": "07-panama-canal-treaty-1977/before/1977-02-25-bunker-linowitz-briefing.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1977-80v29/d20",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1977-80v29/d20",
+      "format": "frus_text_extract",
+      "notes": "Internal U.S. briefing summarizing prior rounds and the Panamanian position.",
+      "bytes": 8742,
+      "sha256": "4dc77abc690a8487eadcd3f4152dbb8b81775b40ce2aa8433a356e67f7ba435a"
+    },
+    {
+      "case": 7,
+      "phase": "before",
+      "path": "07-panama-canal-treaty-1977/before/1977-03-09-carter-to-torrijos.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1977-80v29/d25",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1977-80v29/d25",
+      "format": "frus_text_extract",
+      "notes": "Letter dated before the meeting; only use as preparation for roles known to have seen it before the cutoff.",
+      "bytes": 3036,
+      "sha256": "2cd348e2bd3ee23952dc2978923b73742b4ff7148bd76f210f328f6560ea7e31"
+    },
+    {
+      "case": 7,
+      "phase": "record",
+      "path": "07-panama-canal-treaty-1977/record/1977-03-13-us-panama-negotiation.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1977-80v29/d27",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1977-80v29/d27",
+      "format": "frus_text_extract",
+      "notes": "U.S. memorandum with speaker attribution. Drafted by interpreters after the March 13 meeting.",
+      "bytes": 42995,
+      "sha256": "86d7930087f3b566638fd66093d7c4f092f292f6948e86cd84e684a96512dade"
+    },
+    {
+      "case": 8,
+      "phase": "before",
+      "path": "08-beijing-zhou-kissinger-1971/before/1971-05-29-zhou-enlai-message-to-nixon.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1969-76v17/d130",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1969-76v17/d130",
+      "format": "frus_text_extract",
+      "notes": "Message sent to Nixon through the Pakistani channel, in the English archival version.",
+      "bytes": 3906,
+      "sha256": "da03d2eeb90fc66d62d84b903cecf9e8c94a16a70c3904592b5493eed89e10a2"
+    },
+    {
+      "case": 8,
+      "phase": "record",
+      "path": "08-beijing-zhou-kissinger-1971/record/1971-07-09-zhou-kissinger-negotiation.txt",
+      "original_url": "https://history.state.gov/historicaldocuments/frus1969-76v17/d139",
+      "downloaded_from": "https://history.state.gov/historicaldocuments/frus1969-76v17/d139",
+      "format": "frus_text_extract",
+      "notes": "Speaker-attributed U.S. memorandum of the Beijing session.",
+      "bytes": 94378,
+      "sha256": "6ba63f5706c55b698ab6bd72b765e9a1f6ef9c5d0cb3c4a4a49e0411be58d67e"
+    },
+    {
+      "case": 8,
+      "phase": "reference",
+      "path": "08-beijing-zhou-kissinger-1971/reference/1971-07-09-zhou-kissinger-declassified-scan.pdf",
+      "original_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB66/ch-34.pdf",
+      "downloaded_from": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB66/ch-34.pdf",
+      "format": "archive_pdf",
+      "notes": "Original declassified record scan hosted by the National Security Archive.",
+      "bytes": 1967977,
+      "sha256": "6b7e3ff92c365146be0ba8bbb9d38cb0b2358403eaf42d156a2e5a9b47895a80",
+      "pages": 47
+    },
+    {
+      "case": 9,
+      "phase": "before",
+      "path": "09-spokane-collective-bargaining-2022/before/2022-03-16-prior-negotiation-minutes.pdf",
+      "original_url": "https://www.spokanecounty.gov/DocumentCenter/View/42002/Minutes-031622",
+      "downloaded_from": "https://wa-spokanecounty.civicplus.com/DocumentCenter/View/42002/Minutes-031622",
+      "format": "publisher_pdf_mirror",
+      "notes": "Same-round prior March 16 minutes documenting the responses to county economic proposals. Additional background alongside the March 23 minutes.",
+      "bytes": 155574,
+      "sha256": "73a125c9b960d12be61f34c4e839fc451eb35449309e97c649024a2f41eecdcc",
+      "pages": 13
+    },
+    {
+      "case": 9,
+      "phase": "before",
+      "path": "09-spokane-collective-bargaining-2022/before/2022-03-23-prior-negotiation-minutes.pdf",
+      "original_url": "https://www.spokanecounty.gov/DocumentCenter/View/42538/Minutes-032322",
+      "downloaded_from": "https://wa-spokanecounty.civicplus.com/DocumentCenter/View/42538/Minutes-032322",
+      "format": "publisher_pdf_mirror",
+      "notes": "Official county notes of the prior session.",
+      "bytes": 92975,
+      "sha256": "0e8f0d41a96c4ddc59beef68394a9a10f42c896f09ca5d7b060bd987b4985391",
+      "pages": 6
+    },
+    {
+      "case": 9,
+      "phase": "record",
+      "path": "09-spokane-collective-bargaining-2022/record/2022-03-30-master-contract-negotiations-minutes.pdf",
+      "original_url": "https://www.spokanecounty.gov/DocumentCenter/View/42677/Minutes-033022",
+      "downloaded_from": "https://wa-spokanecounty.civicplus.com/DocumentCenter/View/42677/Minutes-033022",
+      "format": "publisher_pdf_mirror",
+      "notes": "Official county notes of the target session, with speaker initials and caucus gaps.",
+      "bytes": 97910,
+      "sha256": "755b25538db7ffebabc610d838388b439641667354c736cd89bdbcca8c61dc00",
+      "pages": 7
+    },
+    {
+      "case": 10,
+      "phase": "before",
+      "path": "10-tribal-self-governance-2023/before/2020-10-21-progress-act.pdf",
+      "original_url": "https://www.govinfo.gov/content/pkg/PLAW-116publ180/pdf/PLAW-116publ180.pdf",
+      "downloaded_from": "https://www.govinfo.gov/content/pkg/PLAW-116publ180/pdf/PLAW-116publ180.pdf",
+      "format": "publisher_pdf",
+      "notes": "Enabling law issued by the U.S. government.",
+      "bytes": 260710,
+      "sha256": "36778ad40902b35ecae4267f223bc9915255bede746397582f66363d339b8214",
+      "pages": 25
+    },
+    {
+      "case": 10,
+      "phase": "before",
+      "path": "10-tribal-self-governance-2023/before/2023-02-02-plenary-agenda.pdf",
+      "original_url": "https://www.bia.gov/sites/default/files/media_document/2023_02_02_progress_act_plenary_agenda_dfo_final.pdf",
+      "downloaded_from": "https://www.bia.gov/sites/default/files/media_document/2023_02_02_progress_act_plenary_agenda_dfo_final.pdf",
+      "format": "publisher_pdf",
+      "notes": "Agenda posted for meeting no. 5 ahead of the session; date denotes scheduled meeting.",
+      "bytes": 171879,
+      "sha256": "4bef6781329155006883653725e8c40f43ee065664be3d477161341709089160",
+      "pages": 1
+    },
+    {
+      "case": 10,
+      "phase": "record",
+      "path": "10-tribal-self-governance-2023/record/2023-02-02-certified-minutes.pdf",
+      "original_url": "https://www.bia.gov/sites/default/files/media_document/2023_02.02_committee_meeting_%235_minutes_certified.pdf",
+      "downloaded_from": "https://www.bia.gov/sites/default/files/media_document/2023_02.02_committee_meeting_%235_minutes_certified.pdf",
+      "format": "publisher_pdf",
+      "notes": "Federally authored, speaker-attributed minutes. Pages 7 to 10 cover the drafting exchanges and caucuses.",
+      "bytes": 1758452,
+      "sha256": "b9158948267acdfef5528004021215e03a34dfbed4eb763b868c616fb03ef16b",
+      "pages": 14
+    },
+    {
+      "case": 10,
+      "phase": "reference",
+      "path": "10-tribal-self-governance-2023/reference/2023-02-02-bia-meeting-change-notice.html",
+      "original_url": "https://www.bia.gov/events/2022023-notice-meeting-change-self-governance-progress-act-negotiated-rulemaking-committee",
+      "downloaded_from": "https://www.bia.gov/events/2022023-notice-meeting-change-self-governance-progress-act-negotiated-rulemaking-committee",
+      "format": "publisher_html",
+      "notes": "BIA web announcement describing the meeting changes and pre-meeting draft exchanges.",
+      "bytes": 46884,
+      "sha256": "4c6296e12c8a22a284ac73af0d9745d5a0a70bb773a772e7341959965b544687"
+    }
+  ],
+  "unavailable": [
+    {
+      "case": 9,
+      "phase": "before",
+      "name": "2022-03-23-county-amended-economic-proposals.pdf",
+      "original_url": "https://www.spokanecounty.gov/DocumentCenter/View/42536/MASTER-Contract-County-Amended-Economic-Proposals---Given-to-the-Union-on-03-23-2022",
+      "attempted_url": "https://wa-spokanecounty.civicplus.com/DocumentCenter/View/42536/MASTER-Contract-County-Amended-Economic-Proposals---Given-to-the-Union-on-03-23-2022",
+      "error": "404 Client Error: Not Found for url: https://wa-spokanecounty.civicplus.com/DocumentCenter/View/42536/MASTER-Contract-County-Amended-Economic-Proposals---Given-to-the-Union-on-03-23-2022",
+      "status": "not_downloaded",
+      "available_background": [
+        "09-spokane-collective-bargaining-2022/before/2022-03-16-prior-negotiation-minutes.pdf",
+        "09-spokane-collective-bargaining-2022/before/2022-03-23-prior-negotiation-minutes.pdf"
+      ],
+      "notes": "The county URL returned HTTP 403; its CivicPlus hosted version returned HTTP 404. The Internet Archive exact-URL availability check found no capture."
+    }
+  ]
+}

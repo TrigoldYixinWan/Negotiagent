@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "fwb-topic-case-1",
+  "trackId": "ucf-faculty-salaries",
+  "caseId": "ucf-uff-bargaining-2024-09-27",
+  "familyId": "ucf-uff-2024-2027-full-book",
+  "snapshotId": "ucf-uff-public-before-2024-09-27",
+  "cutoff": "2024-09-27",
+  "roleId": "public-premeeting-view",
+  "scopeBasis": {
+    "url": "https://www.collectivebargaining.ucf.edu/Proposals2024-2027.asp",
+    "locator": "Article 23 and handout rows with catalog dates before September 27, 2024"
+  },
+  "sources": [
+    {
+      "id": "baseline-cba",
+      "tier": "direct",
+      "use": "model",
+      "role": "shared prior agreement",
+      "title": "2022–2024 UCF–UFF Collective Bargaining Agreement",
+      "publisher": "UCF Board of Trustees and United Faculty of Florida",
+      "url": "https://collectivebargaining.ucf.edu/CBA/2022-2024%20Full%20Book.pdf",
+      "locator": "PDF page 115, Article 23, section 23.1(a), promotion increase clause",
+      "availableAt": "2023-02-24",
+      "visibility": "public-before-cutoff",
+      "reason": "The earlier joint agreement supplies a promotion-linked percentage and a base version to distinguish from newer proposals. Ratification date as marked in Article 23.",
+      "path": "before/baseline-cba.txt",
+      "originalSha256": "fa03169b785362bb595e68de7e3330fe84036ab14499e69ed8f6f1494af0dcae"
+    },
+    {
+      "id": "uff-august-14-salary",
+      "tier": "direct",
+      "use": "model",
+      "role": "union salary proposal",
+      "title": "Article 23 UFF salary proposal dated August 14, 2024",
+      "publisher": "United Faculty of Florida, UCF chapter",
+      "url": "https://www.collectivebargaining.ucf.edu/proposals/2024-2027FB/A23UFF03.pdf",
+      "locator": "PDF page 2, section 23.3, 2024–2025 salary increase and annual evaluation clauses. PDF header A23 UFF 02, archive row Proposal #3",
+      "availableAt": "2024-08-14",
+      "visibility": "public-before-cutoff",
+      "reason": "The dated union draft supplies its proposal for eligible E&G employees and the review threshold. The file's visible styling identifies inserted and deleted terms. The printed date identifies the version despite the ordinal discrepancy.",
+      "path": "before/uff-august-14-salary.txt",
+      "party": "UFF",
+      "originalSha256": "c0191230c045c4c7036ac5e18d889bd47c6dc9df5b4e12bc61acbe99bfb43f2d",
+      "excerptMethod": "visual redline; retain unstruck text"
+    },
+    {
+      "id": "bot-september-25-salary",
+      "tier": "direct",
+      "use": "model",
+      "role": "employer salary counterproposal",
+      "title": "Article 23 BOT salary proposal 04 dated September 25, 2024",
+      "publisher": "UCF Board of Trustees (BOT)",
+      "url": "https://www.collectivebargaining.ucf.edu/proposals/2024-2027FB/A23BOT04.pdf",
+      "locator": "PDF page 1, section 23.3 salary increase clause. Section 23.5 on page 3 names comprehensive post-tenure review categories",
+      "availableAt": "2024-09-25",
+      "visibility": "public-before-cutoff",
+      "reason": "The employer draft supplies an alternative general raise percentage for eligible E&G employees. The same version has separate payment conditions based on comprehensive post-tenure review ratings.",
+      "path": "before/bot-september-25-salary.txt",
+      "party": "BOT",
+      "originalSha256": "b3fca29c66ae9c8f780ba7749f0e9a24d9b940cbfff4f61620b870a3d4a1d0c6",
+      "excerptMethod": "visual redline; retain unstruck text"
+    },
+    {
+      "id": "bot-comparative-raises",
+      "tier": "direct",
+      "use": "model",
+      "role": "employer-provided comparative evidence",
+      "title": "UFF Raise Summary by SUS Institution",
+      "publisher": "UCF Board of Trustees (BOT)",
+      "url": "https://www.collectivebargaining.ucf.edu/proposals/2024-2027FB/BOTHandout02.pdf",
+      "locator": "Page 1, UCF column of the CY 2023 table, row labels and UCF values. April 17 date in official tracker, Handout 2",
+      "availableAt": "2024-04-17",
+      "visibility": "public-before-cutoff",
+      "reason": "The employer handout distinguishes historical base, merit and one-time compensation categories. The values describe CY 2023.",
+      "path": "before/bot-comparative-raises.txt",
+      "party": "BOT",
+      "originalSha256": "b92420bc5f8788f672480f7b28e033901febdb6e9491de11feca8e2a6a061468",
+      "excerptMethod": "visual table transcription"
+    },
+    {
+      "id": "uff-review-rating-handout",
+      "tier": "direct",
+      "use": "model",
+      "role": "union-provided eligibility evidence",
+      "title": "2023-2024 Comprehensive Post-Tenure Review",
+      "publisher": "United Faculty of Florida, UCF chapter",
+      "url": "https://www.collectivebargaining.ucf.edu/proposals/2024-2027FB/UFF-H13.pdf",
+      "locator": "Page 1, Provost Performance Rating header and Grand Total row. September 25 date in official tracker, Handout 13",
+      "availableAt": "2024-09-25",
+      "visibility": "public-before-cutoff",
+      "reason": "The dated union-provided table distinguishes the four ratings for the affected cohort, directly relevant to proposed rating-based payments.",
+      "path": "before/uff-review-rating-handout.txt",
+      "party": "UFF",
+      "originalSha256": "74647fbc6cc5c9b74d340620ee0bbf057d83e315f75c7255333f46c2e317f880",
+      "excerptMethod": "visual table transcription"
+    },
+    {
+      "id": "ucf-post-tenure-report",
+      "tier": "secondary",
+      "linkedFrom": "bot-september-25-salary",
+      "use": "model",
+      "role": "implementation evidence for proposed eligibility",
+      "title": "2024 UCF Post-Tenure Review, executive summary",
+      "publisher": "UCF Academic Excellence and Student Success Committee",
+      "url": "https://bot.ucf.edu/wp-content/uploads/sites/31/2023/02/AESC-Agenda-Packet_06.24.2024.pdf",
+      "locator": "June 24, 2024 public Board packet, PDF page 7, 2024 UCF Post-Tenure Review Executive Summary, Additional Background",
+      "availableAt": "2024-06-24",
+      "visibility": "public-before-cutoff",
+      "reason": "The BOT salary draft names comprehensive post-tenure review as a payment condition. The earlier implementation report explains the review's cohort cycle for that same process.",
+      "path": "before/ucf-post-tenure-report.txt",
+      "originalSha256": "7d474bf8aec90f91a86c3a69cedd08a07df42dac7eb2d5304ff5547d8e7d10fc"
+    }
+  ],
+  "screeningExclusions": [
+    {
+      "resource": "Article 23 tracker status-quo PDF, page 1",
+      "url": "https://www.collectivebargaining.ucf.edu/proposals/2024-2027FB/A23SQ.pdf",
+      "stage": "second_pass_read",
+      "reason": "The 9.0% numerical clause matches the ratified earlier CBA, which is the retained base version. This is duplicate evidence for the scoped excerpt."
+    },
+    {
+      "resource": "September 12 BOT draft 03, clauses 23.1 and 23.3",
+      "url": "https://www.collectivebargaining.ucf.edu/proposals/2024-2027FB/A23BOT03.pdf",
+      "stage": "second_pass_read",
+      "reason": "Authentic prior variant for the same employer and salary article. The later September 25 proposal is the latest pre-target variant and adds the relevant review-payment context. Including both employer versions as current evidence could misstate its position."
+    },
+    {
+      "resource": "Earlier proposal index rows not selected for close reading",
+      "url": "https://www.collectivebargaining.ucf.edu/Proposals2024-2027.asp",
+      "stage": "first_pass_catalog",
+      "reason": "Contribute to the link-depth count. The earliest dated versions and unrelated articles were not needed for the scoped topic."
+    },
+    {
+      "resource": "Any files dated September 27 or later",
+      "stage": "first_pass_catalog",
+      "reason": "The dated public view does not establish availability before the target."
+    }
+  ]
+}

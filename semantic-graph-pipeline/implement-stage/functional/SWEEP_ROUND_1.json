@@ -1,0 +1,61 @@
+{
+  "undeclared": [
+    {
+      "site": "src/semgraph/functional_counterfactual.py:113",
+      "decision": "Every lower-order effect holds all other factors at their on level.",
+      "why_it_matters": "For HFA, the affirmative-answer support effect is 0 with the positive refinement present and 1 with it absent. The reported 0 is conditional on the selected corner.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/functional_counterfactual.py:190",
+      "decision": "The edit-validity total counts unchanged originals and edited diagnostics together with edited factorial worlds.",
+      "why_it_matters": "The staged run has 22 valid out of 25 worlds, including 6 unchanged originals. Among 19 actual edits, 16 are valid, 1 invalid and 2 unresolved.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/functional.py:198",
+      "decision": "The critical-case denominator pools every protected function type and counts distinct source and target sentence IDs. It includes questions, answers and quantity refinements.",
+      "why_it_matters": "The reported 39 protected sentences differs from the 12 distinct source sentences annotated as condition, conditional threat, conditional commitment or commitment. Both groups had zero demotions before and after.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/functional.py:124",
+      "decision": "Bindings and scopes are confined to one document, including when an explicit cross-document reference might exist.",
+      "why_it_matters": "F-A04 excludes cross-document similarity as evidence. The implementation places a stricter limit on admissible records.",
+      "class": "interface"
+    }
+  ],
+  "stale_rows": [
+    {
+      "id": "F-A10",
+      "site": "src/semgraph/functional.py:15",
+      "mismatch": "The supported taxonomy is a Python constant. The configuration makes its protection subset adjustable. The exposed functional.prompt_path also has no consumer in the queue builder or live review command, which instead requires a separate --prompt."
+    }
+  ],
+  "semantic_undeclared": 3,
+  "verdict": "gaps",
+  "actual_defects": [
+    {
+      "site": "src/semgraph/hierarchical_ui.py:80",
+      "evidence": "The FWB keyword view adds annotation:d01:p004:s001 because it shares a document with matching D01 header records at p001 and p002. The mayor-call qualification's declared scope contains only p004:s001–s003. The UI keyword path leaks scoped qualifications."
+    },
+    {
+      "site": "examples/fwb_functional_review.json, f:donor_prerequisite",
+      "evidence": "The bound donor requirement covers the entire sentence, including the independent clause about pressure to move quickly. The corresponding probe explicitly treats the pressure as a separate preserved clause."
+    },
+    {
+      "site": "examples/fwb_functional_experiments.json, fcf:update_timing, fcf:donor_prerequisite and fcf:hfa_answer_redundancy",
+      "evidence": "These probes name a particular author or role. The evidence-only semantic judge sees current sentences prefixed only by opaque IDs and 'reported source'. The Country Director's signature is available at d03:p008:s003 but absent from both D03 experiments. The HFA excerpt likewise omits its author attribution. The named speaker is being supplied by the question itself."
+    },
+    {
+      "site": "scripts/run_functional.py, import_measurements; runs/fwb_functional_staging/functional_comparison.json",
+      "evidence": "The comparison reports only the new cohort's validity counts. The original artifact contains 44/44 legacy worlds reviewed valid. The cohorts and edit contracts differ, so a relative validity improvement is unestablished."
+    },
+    {
+      "site": "src/semgraph/functional_counterfactual.py:197",
+      "evidence": "The summary hardcodes zero external model completions even for rows produced by the supported review-api command with execution='external_api'. Zero is accurate for the supplied FWB pilot."
+    }
+  ],
+  "review_independence": "same-family",
+  "acceptance_status": "provisional"
+}

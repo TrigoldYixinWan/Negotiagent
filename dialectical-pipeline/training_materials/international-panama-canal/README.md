@@ -1,0 +1,9 @@
+# U.S.–Panama Canal Treaty Negotiations
+
+Targets bilateral negotiations recorded on March 13, 1977, scoped by pre-meeting written records to Canal neutrality and treaty transition under the U.S. executive branch negotiator view. Internal U.S. assessments, President Carter's correspondence, and joint bilateral principles retain distinct authorship and evidentiary status; the target conversation memorandum remains metadata-only. [Official FRUS Volume](https://history.state.gov/historicaldocuments/frus1977-80v29) · [Screening Notes](../international-screen.md)
+
+Five direct documents cover State Department policy options, the Joint Chiefs of Staff Chairman's assessment of transition language, the negotiation team briefing, legislative coordination plans, and Carter's letter (recording March 10 dispatch instructions with actual receipt date left unassumed). [Policy Assessment](https://history.state.gov/historicaldocuments/frus1977-80v29/d3) · [Negotiation Brief](https://history.state.gov/historicaldocuments/frus1977-80v29/d20) · [Carter Letter](https://history.state.gov/historicaldocuments/frus1977-80v29/d25)
+
+Four one-hop instruments trace explicit legal and diplomatic citations: the 1903 Hay–Bunau-Varilla Convention, the 1974 Kissinger–Tack Joint Principles, January 27 written presidential guidance, and the regional diplomatic letter preserved in Ambassador Bunker's files. [1903 Convention](https://avalon.law.yale.edu/20th_century/pan001.asp) · [1974 Principles](https://nsarchive.gwu.edu/sites/default/files/documents/PanCanNixon6.pdf) · [Written Guidance](https://history.state.gov/historicaldocuments/frus1977-80v29/d8) · [Regional Letter](https://history.state.gov/historicaldocuments/frus1969-76v22/d70)
+
+[case.json](case.json) logs exact archival locators, historical visibility dates, and modern retrieval metadata separately from [target-metadata.json](target-metadata.json).

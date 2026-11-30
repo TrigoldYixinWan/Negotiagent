@@ -1,0 +1,38 @@
+[
+  {
+    "file": "prompts/agent_b_extract.md",
+    "repository_source": "semantic-graph-pipeline/prompts/graded/agent_b_extract.md",
+    "sha256": "af7a9950ea06fe1052b70a33623fe681ae2e0894d0c041b2c9972204843e4bbb",
+    "verified_excerpt_count": 2
+  },
+  {
+    "file": "prompts/agent_b_function_speakers.md",
+    "repository_source": "semantic-graph-pipeline/prompts/graded/agent_b_function_speakers.md",
+    "sha256": "dfc8ce03148a909bf837f3815bacbd228235f7d9d36a1c6d316811a67293d51a",
+    "verified_excerpt_count": 1
+  },
+  {
+    "file": "prompts/agent_c_match.md",
+    "repository_source": "semantic-graph-pipeline/prompts/graded/agent_c_match.md",
+    "sha256": "ee8439a65a3a5066c81f73a2c9f71a575ae6ee43ddf5f273eff88d6a37778cad",
+    "verified_excerpt_count": 3
+  },
+  {
+    "file": "prompts/agent_b_relations.md",
+    "repository_source": "semantic-graph-pipeline/prompts/graded/agent_b_relations.md",
+    "sha256": "0927eaec89e32c412129bb8a8cbbc6d336b7cbb95dd1941658fab3abd2ec695e",
+    "verified_excerpt_count": 3
+  },
+  {
+    "file": "prompts/agent_d_counterfactual.md",
+    "repository_source": "semantic-graph-pipeline/prompts/graded/agent_d_counterfactual.md",
+    "sha256": "32d2e286508b38688014123adc4ae39cbda8c45aa8fe122428daeffd141db25d",
+    "verified_excerpt_count": 3
+  },
+  {
+    "file": "prompts/agent_b_counterfactual_review.md",
+    "repository_source": "semantic-graph-pipeline/prompts/graded/agent_b_counterfactual_review.md",
+    "sha256": "e1b49f4c82a3d5217679c84a37be9e3c23c9a64fc77528f530d6efde490578dc",
+    "verified_excerpt_count": 4
+  }
+]

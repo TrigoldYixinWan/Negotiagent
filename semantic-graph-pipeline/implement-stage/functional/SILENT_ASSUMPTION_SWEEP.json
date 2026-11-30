@@ -1,0 +1,18 @@
+{
+  "rounds": 2,
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "last_reviewer_verdict": "gaps",
+  "semantic_undeclared_last_round": 0,
+  "verbatim_reports": [
+    "SWEEP_ROUND_1.json",
+    "SWEEP_ROUND_2.json"
+  ],
+  "post_review_fixes": [
+    "Direct keyword selection of scoped mandatory records is allowed without sentence-anchor leakage.",
+    "World selector distinguishes originals/edits/diagnostics; effect rows expose fixed factor states."
+  ],
+  "post_review_verification": "Executor-only targeted and full regression tests; no third fresh-agent sweep.",
+  "unresolved_actual_defects_after_executor_checks": 0,
+  "browser_visual_acceptance": "not performed: tool denied local file protocol"
+}

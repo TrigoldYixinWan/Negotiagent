@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "fwb-evidence-case-1",
+  "caseId": "north-andover-ta-2026-oct07",
+  "familyId": "north-andover-ta-2026",
+  "snapshotId": "north-andover-ta-2026-oct07-union-before",
+  "roleId": "unit-c-union-bargaining-team",
+  "cutoff": "2026-10-07T16:00:00-04:00",
+  "target": "North Andover School Committee and Unit C teaching assistant successor-contract bargaining, October 7, 2026",
+  "recordKind": "recording_transcript",
+  "query": "Prepare the Unit C union bargaining team for negotiation over parental leave and compensation. Identify proposed changes, terms that still need clarification, and which before materials support each point.",
+  "sources": [
+    {
+      "id": "current-agreement",
+      "phase": "before",
+      "path": "before/current-agreement.txt",
+      "title": "Teaching Assistant Contract 2023–2026",
+      "publisher": "North Andover Public Schools and the teaching assistant bargaining unit",
+      "url": "https://www.northandoverpublicschools.com/fs/resource-manager/view/3951d307-a096-4746-9872-21cb2a80a44a",
+      "locator": "PDF p. 20, Article X, section 3 heading and paragraph B",
+      "accessBasis": "An agreement of both parties; the August 25 School Committee update identifies the existing agreement as governing until a successor agreement is reached.",
+      "availableAt": "2026-08-25T23:59:59-04:00",
+      "sourceType": "collective_agreement",
+      "extraction": "Two short, nonadjacent text-layer excerpts separated by a newline; whitespace normalized."
+    },
+    {
+      "id": "union-leave-slides",
+      "phase": "before",
+      "path": "before/union-leave-slides.txt",
+      "title": "Parental Leave for Educators",
+      "publisher": "North Andover Educators Association",
+      "party": "NAEA",
+      "url": "https://docs.google.com/presentation/d/1co1c3FEBmWoC3AB7VhmqyjDqxwl5Y5Dy/export/pdf",
+      "locator": "PDF slide 3, 'NAEA Proposals', Union Proposal #2",
+      "accessBasis": "The selected role's own union presentation, dated September 16 on the cover; the district archive files it under September 15.",
+      "availableAt": "2026-09-16T23:59:59-04:00",
+      "sourceType": "union_proposal",
+      "extraction": "Two short, nonadjacent bullet texts; bullet symbols removed and whitespace normalized."
+    },
+    {
+      "id": "committee-september-letter",
+      "phase": "before",
+      "path": "before/committee-september-letter.txt",
+      "title": "September 14 School Committee response on the bargaining teams and Unit A",
+      "publisher": "North Andover Public Schools",
+      "party": "School Committee",
+      "url": "https://resources.finalsite.net/images/v1789655660/northandoverpublicschoolscom/fouowjoj8isfzz617wok/9_14_26-ResponsetoNAEA.pdf",
+      "locator": "PDF p. 1, paragraph 1 following the salutation",
+      "accessBasis": "The document is dated September 14 and marked as an email to the union representative with the NAEA bargaining team copied.",
+      "availableAt": "2026-09-14T23:59:59-04:00",
+      "sourceType": "counterparty_letter",
+      "extraction": "One sentence; whitespace normalized."
+    },
+    {
+      "id": "committee-wage-questions",
+      "phase": "before",
+      "path": "before/committee-wage-questions.txt",
+      "title": "School Committee Questions Regarding Wage Proposals",
+      "publisher": "North Andover School Committee",
+      "party": "School Committee",
+      "url": "https://www.northandoverpublicschools.com/fs/resource-manager/view/808a571f-a9fd-4622-89ea-7931e5c2605d",
+      "locator": "PDF p. 1, numbered question 1",
+      "accessBasis": "The official archive dates the questions September 16. The recipient union reproduced the question and answered it in its September 22 document, confirming receipt by September 22.",
+      "availableAt": "2026-09-22T23:59:59-04:00",
+      "sourceType": "counterparty_questions",
+      "extraction": "One question; whitespace normalized."
+    },
+    {
+      "id": "union-wage-response",
+      "phase": "before",
+      "path": "before/union-wage-response.txt",
+      "title": "NAEA Response to School Committee Salary Questions",
+      "publisher": "North Andover Educators Association",
+      "party": "NAEA",
+      "url": "https://www.northandoverpublicschools.com/fs/resource-manager/view/f1daf19e-457b-4361-8393-ea05910fd063",
+      "locator": "PDF p. 1, answers to questions 2 and 3d, dated 9-22-26",
+      "accessBasis": "Own-side response from the selected role's bargaining team, explicitly dated September 22.",
+      "availableAt": "2026-09-22T23:59:59-04:00",
+      "sourceType": "union_written_response",
+      "extraction": "Two short, nonadjacent answers separated by a newline; whitespace normalized."
+    },
+    {
+      "id": "meeting-audio",
+      "phase": "record",
+      "path": "record/recording-cues.txt",
+      "title": "School Committee Teaching Assistant Negotiations, October 7, 2026",
+      "publisher": "North Andover CAM / GOVCAM",
+      "url": "https://www.youtube.com/watch?v=jdPSvgWXfOQ",
+      "captureUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-9-8/fb47f3f5-d52b-e7d0-d676-e4e6a76286e1.mp3",
+      "captureSha256": "5b22ac90fe1837c124d41b1cdb36b5cbd348d0484e85fd23e834716dfcdc5b7d",
+      "locator": "GOVCAM audio offsets listed per excerpt, 00:04:16–00:05:56, 00:12:39–00:12:48, and 00:20:00–00:20:35",
+      "accessBasis": "Recorded public meeting speech beginning after the opening cutoff; retained on the record side.",
+      "sourceType": "public_meeting_audio",
+      "extraction": "Short machine-transcribed excerpts from local faster-whisper small.en, with an independent base.en decode checking relevant phrases. The recording is authoritative for exact wording. Time ranges refer to the direct GOVCAM MP3, and speaker names are not inferred."
+    },
+    {
+      "id": "meeting-redline",
+      "phase": "record",
+      "path": "record/committee-redline.txt",
+      "title": "School Committee Response to Teaching Assistant Union, October 7, 2026",
+      "publisher": "North Andover School Committee",
+      "url": "https://www.northandoverpublicschools.com/fs/resource-manager/view/326e784e-9a0b-4cd5-8c4a-1274d1ad0205",
+      "locator": "PDF p. 3, Committee Response on 10/7/26, Article X section 3(B) and 3(D)",
+      "accessBasis": "The committee describes the document as distributed in the October 7 public recording before presenting its marked replacement wording. No separate before-session distribution was verified.",
+      "sourceType": "meeting_counterproposal",
+      "extraction": "Two short text excerpts starting with inserted numerals, with adjacent struck-out numerals excluded; see the source PDF markup."
+    },
+    {
+      "id": "patch-report",
+      "phase": "context",
+      "title": "North Andover Teaching Assistants Face New School Year With Expiring Deal",
+      "publisher": "Patch, Scott Souza",
+      "url": "https://patch.com/massachusetts/northandover/amp/34714161/north-andover-teaching-assistants-face-new-school-year-with-expiring-deal",
+      "locator": "August 26, 2026, paragraphs describing the August 24 proposal exchange and the expiring agreement",
+      "accessBasis": "Published before the target meeting. The report identifies the pending successor agreement and attributes accounts of the proposal exchange to the participants. No evidence establishes that the selected role received this article.",
+      "availableAt": "2026-08-26T11:19:00-04:00",
+      "sourceType": "local_news"
+    },
+    {
+      "id": "cam-calendar",
+      "phase": "context",
+      "title": "October 2026 events calendar",
+      "publisher": "North Andover CAM",
+      "url": "https://northandovercam.org/events/month/2026-10/",
+      "locator": "October 7 entry, SC/NAEA Negotiations—Teaching Assistant, 4:00–6:00 pm",
+      "accessBasis": "Calendar corroborates the scheduled meeting and the cutoff hour.",
+      "sourceType": "meeting_calendar"
+    }
+  ],
+  "topics": [
+    {
+      "id": "parental-leave-sick-time-split",
+      "label": "Employer-funded parental leave versus leave drawn from personal sick time",
+      "relation": "direct",
+      "before": [
+        {
+          "sourceId": "current-agreement",
+          "quote": "The first four (4) weeks of parental leave will not come from the employee's own sick time."
+        },
+        {
+          "sourceId": "union-leave-slides",
+          "quote": "First 12 weeks: paid leave - not from personal sick leave"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "meeting-audio",
+          "quote": "going from the four weeks you would ask for 12 we're countering with six weeks."
+        },
+        {
+          "sourceId": "meeting-redline",
+          "quote": "six (6) additional weeks of accrued personal sick leave"
+        }
+      ],
+      "rationale": "The existing four-week entitlement and the union's twelve-week proposal establish a concrete gap before the meeting. The six-week figure and allocation of the remaining six weeks are the recorded counter, not a before fact."
+    },
+    {
+      "id": "adoptive-foster-coverage",
+      "label": "Whether adoption and fostering remain within the parental-leave provision",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "current-agreement",
+          "quote": "Parental Leave (Birth, Non-Birth & Adoptive/Foster Parent)"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "meeting-audio",
+          "quote": "but just so you know, when you see those cross outs, it's not that we're disagreeing, that people should be entitled to that type of leave."
+        }
+      ],
+      "rationale": "Existing covered categories give a concrete question to check. At the meeting the committee said its deletions were a proposed consolidation, not opposition to those categories of leave."
+    },
+    {
+      "id": "extended-unpaid-leave",
+      "label": "Duration of extended unpaid parental leave",
+      "relation": "direct",
+      "before": [
+        {
+          "sourceId": "union-leave-slides",
+          "quote": "Employees entitled to unpaid leave up to two years."
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "meeting-audio",
+          "quote": "we're pushing back with one school year on that."
+        }
+      ],
+      "rationale": "The union defined the length before the meeting. The one-school-year counter is observed in the recording and is not supplied as preparation input."
+    },
+    {
+      "id": "stipends-and-package",
+      "label": "Duty stipends and their relationship to the wage proposal",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "union-wage-response",
+          "quote": "Stipends are not rolled into our proposal."
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "meeting-audio",
+          "quote": "with your specialized program and duty stipends, that will be a part of our comprehensive proposal."
+        }
+      ],
+      "rationale": "The union's dated clarification establishes the need to track stipends separately from the salary table. The committee's choice to address them in a later package is learned from the meeting."
+    },
+    {
+      "id": "union-defers-comprehensive-reply",
+      "label": "Union waits for the committee's package before responding to all outstanding offers",
+      "relation": "new_in_record",
+      "before": [],
+      "record": [
+        {
+          "sourceId": "meeting-audio",
+          "quote": "our preference would be to then once received that, be able to give you a comprehensive response to all outstanding proposals on both sides."
+        }
+      ],
+      "rationale": "The prior compensation questions show open financial variables. They do not establish the union's after-caucus decision to postpone a comprehensive response until it has the committee package."
+    }
+  ]
+}

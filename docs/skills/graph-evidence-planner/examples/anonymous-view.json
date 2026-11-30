@@ -1,0 +1,31 @@
+{
+  "schema_version": "graded-control-view-draft-1",
+  "synthetic": true,
+  "task": {"goal_ref": "G1", "seed_refs": ["N1"], "source_budget": 4, "max_plans": 2},
+  "actors": [
+    {"ref": "A0", "role": "self"},
+    {"ref": "A1", "role": "counterpart"},
+    {"ref": "A2", "role": "counterpart"}
+  ],
+  "nodes": [
+    {"ref": "N1", "doc_ref": "D1", "unit_kind": "sentence", "goal_refs": ["G1"], "context_refs": [], "cost": 1, "evidence_state": "locatable"},
+    {"ref": "N2", "doc_ref": "D1", "unit_kind": "sentence", "goal_refs": ["G1"], "context_refs": [], "cost": 1, "evidence_state": "locatable"},
+    {"ref": "N3", "doc_ref": "D1", "unit_kind": "sentence", "goal_refs": ["G1"], "context_refs": [], "cost": 1, "evidence_state": "locatable"},
+    {"ref": "N4", "doc_ref": "D2", "unit_kind": "sentence", "goal_refs": ["G1"], "context_refs": [], "cost": 1, "evidence_state": "locatable"},
+    {"ref": "N5", "doc_ref": "D1", "unit_kind": "sentence", "goal_refs": ["G1"], "context_refs": [], "cost": 1, "evidence_state": "locatable"}
+  ],
+  "functions": [
+    {"ref": "F1", "function_type": "request", "source": "N1", "target_refs": ["N1"], "scope_refs": ["N1"], "condition_refs": [], "condition_binding": "not_applicable", "evidence_refs": ["N1"], "status": "resolved", "speaker_ref": "A0", "speaker_resolution": "resolved"},
+    {"ref": "F2", "function_type": "conditional_commitment", "source": "N2", "target_refs": ["N1"], "scope_refs": ["N1", "N2", "N3"], "condition_refs": ["N3"], "condition_binding": "resolved", "evidence_refs": ["N2"], "status": "resolved", "speaker_ref": "A1", "speaker_resolution": "resolved"},
+    {"ref": "F3", "function_type": "condition", "source": "N3", "target_refs": ["N2"], "scope_refs": ["N2", "N3"], "condition_refs": [], "condition_binding": "not_applicable", "evidence_refs": ["N3"], "status": "resolved", "speaker_ref": "A1", "speaker_resolution": "resolved"},
+    {"ref": "F4", "function_type": "prohibition", "source": "N4", "target_refs": ["N4"], "scope_refs": ["N4"], "condition_refs": [], "condition_binding": "not_applicable", "evidence_refs": ["N4"], "status": "resolved", "speaker_ref": "A2", "speaker_resolution": "resolved"},
+    {"ref": "F5", "function_type": "timed_request", "source": "N5", "target_refs": ["N1"], "scope_refs": ["N1", "N5"], "condition_refs": [], "condition_binding": "not_applicable", "evidence_refs": ["N5"], "status": "resolved", "speaker_ref": "A1", "speaker_resolution": "resolved"}
+  ],
+  "relations": [
+    {"ref": "E1", "source": "N1", "target": "N2", "relation_type": "commitment", "direction": "target_to_source", "status": "reviewed", "resolution_status": "resolved", "scope_refs": ["N1", "N2", "N3"], "evidence_refs": ["N1", "N2"]},
+    {"ref": "E2", "source": "N2", "target": "N3", "relation_type": "condition", "direction": "target_to_source", "status": "reviewed", "resolution_status": "resolved", "scope_refs": ["N2", "N3"], "evidence_refs": ["N2", "N3"]},
+    {"ref": "E3", "source": "N3", "target": "N4", "relation_type": "incompatible_requirements", "direction": "symmetric", "status": "reviewed", "resolution_status": "resolved", "scope_refs": ["N3", "N4"], "evidence_refs": ["N3", "N4"]},
+    {"ref": "E4", "source": "N1", "target": "N5", "relation_type": "requirement", "direction": "target_to_source", "status": "reviewed", "resolution_status": "resolved", "scope_refs": ["N1", "N5"], "evidence_refs": ["N1", "N5"]}
+  ],
+  "coverage": {"assessed_pairs_exhaustive": false}
+}

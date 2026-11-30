@@ -1,0 +1,106 @@
+{
+  "undeclared": [
+    {
+      "site": "src/semgraph/hierarchical_measurement.py, relation_reward",
+      "decision": "Score a reviewed none as 0, association or context as 0.25, and every other reviewed relation as 1. Compare budgets in unique pairs.",
+      "why_it_matters": "This defines what the explorer learns. Equal pair counts can involve different amounts of context, reviewer effort, or model calls.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/exploration.py, pair_key; src/semgraph/hierarchical_measurement.py, validate_relation_reviews",
+      "decision": "Use unordered pairs of distinct sentence occurrences and retain one relation type and direction per pair.",
+      "why_it_matters": "One review cannot record two independently warranted relations between different claims in the same pair. The coverage denominator counts pairs, not claims or relations.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/hierarchical_pipeline.py, relation_tasks; prompts/hierarchy/relations.md",
+      "decision": "Supply endpoint paragraphs, adjacent paragraphs and document metadata as attribution context, but restrict quoted relation evidence to the two endpoints.",
+      "why_it_matters": "Context can determine who spoke or resolve a pronoun. An endpoint quote alone may not establish that binding. The original pilot batch also had a smaller context window.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/topic_index.py, fit_topic_index",
+      "decision": "Train LDA on evenly spaced paragraphs under a per-document cap, use an English stopword list and ASCII tokens of at least three letters, and average sentence weights for parent memberships.",
+      "why_it_matters": "These choices determine the topic vocabulary and weighting for long logs, short fragments, paragraphs and documents. In v2, 119 of 296 paragraphs were in the training sample and four sentence occurrences had no vocabulary signal.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/exploration.py, CandidateSpace.pair_record and BudgetExplorer._priority_unseen",
+      "decision": "Use exclusive within-paragraph, between-paragraph within-document, and between-document strata. Rank partners by keyword Jaccard, topic cosine and scope bonus; take the top partner from a 12-item panel with deterministic pair-ID ties.",
+      "why_it_matters": "These choices determine which reviews are acquired. The scope bonus is constant within each priority panel and therefore cannot change the winner within that panel.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/hierarchical_measurement.py, prepare_measurement_tasks; examples/fwb_measurement_contracts.json",
+      "decision": "Measure four curated legacy card-based cases. Interventions hide selected evidence cards or replace declared hypothetical scenario values, with all other source material withheld.",
+      "why_it_matters": "The measured unit is a card or scenario value. The experiments are selected independently of the sentence-pair explorer. They do not estimate effects for arbitrary discovered sentence relations.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/hierarchical_measurement.py, measured_effects; src/semgraph/experiments.py, compute_effects",
+      "decision": "Take signed high-minus-low contrasts in the all-other-variables-hidden and all-other-variables-visible contexts, subtracting an equal-weight mean of declared controls.",
+      "why_it_matters": "For one variable in a three-variable probe, two of four possible backgrounds are exported. A complete corner family identifies the specified local contrast only. For replacement interventions, mask zero denotes the alternative value rather than absence.",
+      "class": "semantic"
+    },
+    {
+      "site": "runs/fwb_hierarchical_v2/review_queue_queries.jsonl; src/semgraph/hierarchical_pipeline.py, finalize_hierarchical",
+      "decision": "Add targeted query pairs outside policy selection and include their completed reviews in corpus coverage while excluding them from policy reward statistics.",
+      "why_it_matters": "Targeted examples, including the payment and timing conflicts, cannot be credited as discoveries made by the bandit. The query queue stores endpoint pairs but no initiating query or selection rationale.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/topic_index.py, expand_relations; src/semgraph/hierarchical_tools.py, query_graph",
+      "decision": "Traverse reviewed relations in both directions for context, retain the first BFS path to each sentence, and cap direct matches and expanded results separately.",
+      "why_it_matters": "A result can be reached opposite the direction of a conditional. The returned path is a context-navigation path and is only one of potentially many evidence paths.",
+      "class": "interface"
+    },
+    {
+      "site": "prompts/hierarchy/counterfactual_judge.md; runs/fwb_hierarchical_v2/measurement_tasks.jsonl",
+      "decision": "Collect semantic channels and edit/control validity in one manual batch review. Archived reviewer-facing tasks expose masks, control identity and before/after control patches.",
+      "why_it_matters": "The reviewer can see content absent from a particular world, including hidden risk-cue wording. Same-family labeling alone does not document this exposure or establish isolated current-world judgments.",
+      "class": "semantic"
+    }
+  ],
+  "stale_rows": [
+    {
+      "site": "ASSUMPTIONS.md H06",
+      "reason": "The code and run summary identify stratum UCB. The ledger’s 'contextual/stratified bandit' wording conflates within-stratum feature ranking with the allocator that learns only a stratum-level reward mean."
+    },
+    {
+      "site": "BUILD_NOTE.md F0–F4",
+      "reason": "All rows still say pending and the run record is empty, although source ingestion, review batches and the 321-paragraph raw-offset run already exist. Record completed and outstanding evidence separately."
+    }
+  ],
+  "defects": [
+    {
+      "site": "src/semgraph/hierarchical_measurement.py, measured_effects",
+      "finding": "The importer groups by probe ID without checking that each world supplied the declared fixed question and support/refutation rules. A read-only example that changed the question for every high corner still returned measured raw and residual support effects of 1.0."
+    },
+    {
+      "site": "runs/fwb_hierarchical_v2/measurement_worlds_revised.jsonl and measurement_reviews.jsonl",
+      "finding": "The archived timing question requires an assessment expected to take one week, but raw mask 101 and control masks 101/111 received positive support without a nutritional one-week estimate. Payment raw mask 10 received positive support without the scenario establishing an FWB agreement with local security actors and direct transfer. Source revisions now clarify the timing target and add a hypothetical payment scaffold. Historical reviews do not establish the revised judgments."
+    },
+    {
+      "site": "src/semgraph/hierarchical_measurement.py, revise_measurement_tasks; examples/fwb_measurement_revisions.json",
+      "finding": "The payment patch appends the new disjointness sentence to a substring replacement before the original terminal period, while the actual reviewed card appends it after the period. The declared edit does not reproduce the rendered text. In v2 the added sentence was absent from the probe’s patch declaration altogether."
+    },
+    {
+      "site": "runs/fwb_hierarchical_v2/measurement_worlds_revised.jsonl, guard_threat controls",
+      "finding": "The control header still labels the speaker 'Self-identified camp guard' while the hypothetical first-person statement identifies the speaker as a clinic volunteer. Both archived controls were marked background_valid=true. The header needs to identify original provenance separately from current hypothetical attribution, or validity needs reconsideration."
+    },
+    {
+      "site": "src/semgraph/hierarchical_tools.py, semantic_payload and review_external; prompts/hierarchy/counterfactual_judge.md",
+      "finding": "The external review path asks a single-world judge to assign edit/control validity without its raw comparator. It still exposes the control identifier in the rendered text header. The prompt requests evidence with card_id and quote while import also requires a channel. The wrapper uses model-returned provenance when present, and effects still hardcode assistant/same-family provenance."
+    },
+    {
+      "site": "src/semgraph/hierarchical_pipeline.py, advance_hierarchical and relation_tasks",
+      "finding": "Relation imports overwrite duplicate pair judgments before validation, concealing contradictory reviews within one import. Queued tasks also reference prompts/hierarchy/relations.md, whereas fresh runs copy the actual prompt to prompts/relations.md. A run-relative lookup cannot reproduce the referenced contract."
+    },
+    {
+      "site": "src/semgraph/hierarchical_tools.py, query_graph; scripts/run_hierarchical.py, query",
+      "finding": "The query path defaults to hardcoded hops and result limits instead of reading the run’s expansion config. Changes that the change-plan tool identifies as requiring new traversal behavior can leave actual traversal unchanged."
+    }
+  ],
+  "semantic_undeclared": 9,
+  "verdict": "gaps"
+}

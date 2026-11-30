@@ -1,0 +1,155 @@
+{
+  "train3": {
+    "source": "train-pareto-v2/coverage-report.json",
+    "paretoKnee": {
+      "id": "purify_0.22_pareto_knee",
+      "label": "Pareto Knee: Substantive + dedup (<0.22)",
+      "totalUnits": 246,
+      "plainRecall": 0.4778,
+      "weightedRecall": 0.464,
+      "precision": 0.1573,
+      "f1": 0.2215,
+      "cases": [
+        {
+          "name": "Osage",
+          "units": 79,
+          "matched": 16,
+          "hotspots": 60,
+          "plainRecall": 0.26666666666666666,
+          "weightedRecall": 0.27586206896551735,
+          "precision": 0.20253164556962025,
+          "f1": 0.23357664233576647
+        },
+        {
+          "name": "EPA",
+          "units": 87,
+          "matched": 18,
+          "hotspots": 24,
+          "plainRecall": 0.75,
+          "weightedRecall": 0.7457627118644066,
+          "precision": 0.20689655172413793,
+          "f1": 0.3239263803680982
+        },
+        {
+          "name": "Port St. Lucie",
+          "units": 80,
+          "matched": 5,
+          "hotspots": 12,
+          "plainRecall": 0.4166666666666667,
+          "weightedRecall": 0.37037037037037024,
+          "precision": 0.0625,
+          "f1": 0.10695187165775401
+        }
+      ]
+    },
+    "graph_only_purified_beam_lofo": {
+      "cards": 4,
+      "sources": 3,
+      "briefBytes": 1984.3,
+      "plainRecall": 0.1556,
+      "weightedRecall": 0.1749,
+      "precision": 0.8333,
+      "f1": 0.2793,
+      "cardF1": 0.2793,
+      "allPointsF1": 0.2341,
+      "faithfulness": 0.625
+    },
+    "raw_retrieval_beam_lofo": {
+      "cards": 4,
+      "sources": 3,
+      "briefBytes": 2006.3,
+      "plainRecall": 0.1139,
+      "weightedRecall": 0.1209,
+      "precision": 0.6667,
+      "f1": 0.1989,
+      "cardF1": 0.1989,
+      "allPointsF1": 0.1698,
+      "faithfulness": 0.625
+    }
+  },
+  "blindOod2": {
+    "source": "blind-ood-v2/blind-report.json",
+    "paretoKnee": {
+      "id": "purify_0.22_pareto_knee",
+      "label": "Frozen Train-3 Pareto Knee: Substantive + dedup (<0.22)",
+      "totalUnits": 176,
+      "plainRecall": 0.625,
+      "weightedRecall": 0.6662,
+      "precision": 0.1332,
+      "f1": 0.1966,
+      "cases": [
+        {
+          "name": "W3C AGWG",
+          "units": 86,
+          "matched": 21,
+          "hotspots": 36,
+          "plainRecall": 0.5833,
+          "weightedRecall": 0.618,
+          "precision": 0.2442,
+          "f1": 0.3501
+        },
+        {
+          "name": "FDA PDUFA7",
+          "units": 90,
+          "matched": 2,
+          "hotspots": 3,
+          "plainRecall": 0.6667,
+          "weightedRecall": 0.7143,
+          "precision": 0.0222,
+          "f1": 0.0431
+        }
+      ]
+    },
+    "graph_only_purified_beam": {
+      "cards": 4,
+      "sources": 3,
+      "briefBytes": 2080,
+      "plainRecall": 0.2083,
+      "weightedRecall": 0.2536,
+      "precision": 0.5,
+      "f1": 0.2291,
+      "cardF1": 0.2291,
+      "allPointsF1": 0.1618,
+      "faithfulness": 0.5
+    },
+    "raw_retrieval_beam": {
+      "cards": 4,
+      "sources": 3.5,
+      "briefBytes": 2086,
+      "plainRecall": 0.1944,
+      "weightedRecall": 0.1653,
+      "precision": 0.375,
+      "f1": 0.1746,
+      "cardF1": 0.1746,
+      "allPointsF1": 0.1251,
+      "faithfulness": 0.5
+    }
+  },
+  "labor2": {
+    "source": "same-domain-blind/same-domain-report.json",
+    "graph_only_purified_cv2Fold_beam": {
+      "cards": 4,
+      "sources": 2.5,
+      "briefBytes": 2642.5,
+      "plainRecall": 0.2083,
+      "weightedRecall": 0.1852,
+      "precision": 0.325,
+      "f1": 0.2274,
+      "cardF1": 0.2857,
+      "allPointsF1": 0.1975,
+      "faithfulness": 0.5962
+    },
+    "raw_retrieval_cv2Fold_beam": {
+      "cards": 4,
+      "sources": 3,
+      "briefBytes": 2008.5,
+      "plainRecall": 0.125,
+      "weightedRecall": 0.1296,
+      "precision": 0.375,
+      "f1": 0.1912,
+      "cardF1": 0.1912,
+      "allPointsF1": 0.1518,
+      "faithfulness": 0.5
+    }
+  }
+}

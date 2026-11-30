@@ -1,0 +1,71 @@
+{
+  "round": 2,
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "scope": "Final bounded implementation sweep. The audited artifact snapshot is runs/shared_graded_release on 2026-11-16 at approximately 07:57 UTC. It is an in-progress, superseded revision. The replacement shared_graded_release_v2 was not independently audited.",
+  "undeclared": [
+    {
+      "site": "src/semgraph/graded_extraction.py:466-471; prompts/graded/agent_b_relations.md:5",
+      "decision": "Each relation type and direction may appear at most once per sentence pair, even when two claims have different assertors, conditions or evidence.",
+      "why_it_matters": "G15 permits additional grounded relationships but does not state this multiplicity limit. The stored edge inventory cannot distinguish same-type, same-direction claims that differ in those other fields. No count of lost claims was inferred.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/graded_pipeline.py, publish(); src/semgraph/graded_ui.py, relationState()",
+      "decision": "The primary relation alone determines whether a pair is counted or filtered as unresolved. Additional claims retain their own status.",
+      "why_it_matters": "The pair-level unresolved denominator measures primary judgments. It does not count every pair with an unresolved claim. The distinction did not affect the audited paragraph snapshot.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/semgraph/graded_counterfactual.py, apply_reviews(); src/semgraph/graded_pipeline.py, process_task()",
+      "decision": "The outer counterfactual uses the global pair ID; the nested verbatim validation retains its batch-local pair ID.",
+      "why_it_matters": "The nested validation ID is reusable across requests. Seven different exported comparisons contained validation.pair_id=P0001 in one snapshot. A consumer must join through the outer pair ID or the originating request.",
+      "class": "interface"
+    }
+  ],
+  "stale_rows": [
+    {
+      "row": "G11/G19",
+      "finding": "A partial extraction restart takes the per-document files found by extract() through structural validation only. It bypasses the live source/prompt/model check used by load_extraction() when extraction.json already exists. The present 15 accepted files did match live B responses."
+    },
+    {
+      "row": "G21/G23",
+      "finding": "At the inspection cutoff the standard matching() route made full-response attempts and raised after exhaustion. The actual incremental repair came from run-specific scripts. Generic recovery was being implemented after the sweep."
+    }
+  ],
+  "actual_defects": [
+    {
+      "site": "src/semgraph/graded_counterfactual.py, context_for_pair() and construction_task(); runs/shared_graded_release",
+      "finding": "In the audited revision, separate B function-speaker judgments and their source paragraphs were absent from D's input. Of the 662 published paragraph pairs, 39 omitted at least one cited actor source from a rendered world; 23 of those had validated comparisons. For d07:p008:s001 and d07:p008:s002, the missing d07:p004:s001 was the byline used to establish the function actor. This establishes missing premises, not 23 incorrect outcomes.",
+      "disposition": "Actor enrichment and inclusion of speaker-evidence paragraphs appeared in source during the sweep. Reprocessed v2 artifacts were not verified by this sweep."
+    },
+    {
+      "site": "src/semgraph/graded_ui.py, selectCounterfactual()",
+      "finding": "The inspected renderer initially showed only support change. Fourteen validated paragraph comparisons in the audited graph had zero support change and nonzero refutation change. Their primary comparison view omitted the changed channel.",
+      "disposition": "The renderer was observed being updated to display both channels. Final v2 publication was not verified by this sweep."
+    },
+    {
+      "site": "src/semgraph/graded_pipeline.py, publish(); scripts/check_graded_release.py",
+      "finding": "The audited artifact exported two resolved none judgments as semantic edges, producing 698 exported rows for 696 non-none relations. For example, pair_4771915d41f2c76810c36bee9823fa67448ef3e63706857d9808cdbb45d29041:0 was counted as an edge despite being a reviewed negative in the UI.",
+      "disposition": "The publisher was observed gaining a none filter. The revised export and checker were not independently verified on a finished run."
+    },
+    {
+      "site": "src/semgraph/graded_pipeline.py, matching(); runs/shared_graded_release/c_incremental_repair.py",
+      "finding": "Replaying the three normal global C outputs from this run produced an unknown term, an assigned/unresolved conflict, and an incomplete vocabulary, respectively. The successful recovery required a script tied to the recorded response paths and the omitted term residents. The merged result itself was genuine and complete.",
+      "disposition": "Generic entry-point recovery was under implementation when the sweep closed."
+    },
+    {
+      "site": "src/semgraph/graded_pipeline.py, extract() and run_graded()",
+      "finding": "If a run is interrupted after individual document checkpoints exist and before the combined extraction is written, resuming under a changed extraction prompt can reuse those checkpoints and return success without verifying their originating prompt. The audited release's completed document files matched logged live responses; no stale document was observed."
+    }
+  ],
+  "semantic_undeclared": 2,
+  "verdict": "gaps",
+  "verified": {
+    "source": "604 unique source sentence IDs matched the extraction; 328 function-speaker rows were present. The previously misattributed government rejection now has the government actor.",
+    "matching": "Reconstructing postings from the 1,218 normalized terms and the C lexicon, then adding all paragraph pairs, gave precisely 10,945 stored candidates: 662 paragraph, 2,992 same-document cross-paragraph, 7,291 cross-document. The merged lexicon reproduced exactly from logged C outputs. All 604 source sentences were present in the full C request and the single-term repair.",
+    "execution": "Inspected execution logs used gpt-6-sol medium for B/C and low for D. The current review prompts matched the sealed original revision. None of the published nonvalidated comparisons contained a numeric raw change.",
+    "processing": "The original revision's structural checker reported pending with zero structural errors: 662 assessed paragraph pairs, 662 screenings, 364 constructions, 325 validated comparisons and 10,283 pending candidates. Missing outcomes in the running revision were not treated as a defect or a completed release."
+  },
+  "post_sweep": "The executor reported a fresh v2 ledger and an actor-context protocol revision. Fixes and completed artifacts after this audit are executor-verified only if the executor verifies them. There was no third or cross-family sweep."
+}

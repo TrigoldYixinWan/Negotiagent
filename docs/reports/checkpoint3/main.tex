@@ -1,0 +1,117 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.67in,headheight=12pt,footskip=20pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,booktabs,array,tabularx}
+\usepackage{graphicx,xcolor,tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit}
+\usepackage{enumitem,titlesec}
+\usepackage[font=small,labelfont=bf,skip=3pt]{caption}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{245675}
+\definecolor{bluefill}{HTML}{EAF2FA}
+\definecolor{greenfill}{HTML}{E8F3EE}
+\definecolor{linegray}{HTML}{627889}
+\color{black}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlist{nosep,leftmargin=*,topsep=3pt}
+\titleformat{\section}{\normalfont\bfseries\large\color{black}}{\thesection}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\titleformat{\subsection}{\normalfont\bfseries\normalsize\color{black}}{\thesubsection}{0.5em}{}
+\captionsetup{justification=raggedright,singlelinecheck=false,hypcap=false}
+\hypersetup{pdftitle={Checkpoint 3: Improving Preparation Coverage in a Negotiation Assistant},pdfauthor={Ruoxi An, Yixin Wan, Alvena Prakash},pdfsubject={Evidence selection and grounded negotiation coverage}}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\Large\bfseries Improving Preparation Coverage in a Negotiation Assistant\par}
+\vspace{2pt}
+{\small Ruoxi An, Yixin Wan, Alvena Prakash \quad\textbar\quad Checkpoint 3 Report\par}
+\end{center}
+\vspace{-3pt}
+
+\section{Reflection on Checkpoint 2}
+We defer Checkpoint 2's Research Question 3---evaluating how well multi-agent reinforcement learning (MARL) simulates human negotiation behavior---and focus on improving similarity between generated preparation and actual negotiation dialogue through grounded issue coverage. Checkpoint 2 proposed aggregate-score Skill editing without requiring a POMDP. Scalar rewards permit gradients but weakly locate errors; a POMDP cannot create independent cases. Text feedback risks memorization, not proven complete non-generalization; hiding text alone guarantees neither transfer nor privacy.
+
+\section{Information graph and fixed candidate discovery}
+The pipeline preserves source spans, extracts attributed acts with target/condition/scope bindings, groups retrieval concepts, enumerates pairs, and reviews typed relations. Fixed discovery closes candidates over required evidence/context. The selector receives anonymous graph $\widetilde G_j$: types, bindings, costs, bounded statistics, and unresolved states; no source strings or learned ID embeddings.
+\begin{center}
+\input{figures/anonymous-graph.tex}
+\captionof{figure}{Synthetic illustration. Solid arrows: typed relations. Dashed links: retrieval membership, not agreement or equivalence. The commitment targets the request, requires the guarantee, and concerns this extension. Readable text is explanatory; policy inputs remain anonymous.}
+\end{center}
+
+\section{Learning to Select Evidence under a Budget}
+Learn to select useful evidence bundles within a budget or stop. Only weights $\theta$ of a \textbf{shared linear scorer with softmax} are trained. Skill $S$ admits unselected, complete, affordable bundles; policy $\pi_\theta$ assigns action probabilities. A fixed generator turns selected sources into cards. \emph{Fixed} means unchanged rules/parameters during training, not identical inputs or outputs across cases.
+
+\textbf{One episode is one complete selection.} Assume one source unit per evidence box in Figure~1, no extra scope units, five units of budget, card cap $K=2$, and a nonbinding text limit. Two fixed candidates: condition bundle = request, commitment, prerequisite; conflict bundle = prerequisite, opposing requirement. These teaching costs are three and two units, respectively.
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}l l X c@{}}
+\toprule
+Step & Action & Selected bundles $I_t$ (after action) & Source budget left \\
+\midrule
+Start & Initialize & $\emptyset$ & 5 \\
+1 & SELECT(condition bundle) & $\{\text{condition bundle}\}$ & $5-3=2$ \\
+2 & STOP & $\{\text{condition bundle}\}$ & 2 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+SELECT updates the set, budget, and legal actions. Selecting the conflict bundle next would cost \emph{one new} unit (shared prerequisite), leaving one. STOP is always legal; the card cap or no feasible bundle also ends selection. Evidence then goes to the generator. Intermediate rewards are zero, followed by one terminal reward. State changes now; $\theta$ changes after a training batch.
+
+For case $j$, pool $C_j$ contains bundle records (closure, intent, status). Observation $o_t$ includes $\widetilde G_j,C_j,I_t$ and remaining source/text budgets $b_t$; the table shows its source-unit component. $K$ caps cards. The v1 proposal generates one card per selected bundle, potentially several preparation points per card. Final display-text accounting remains pending: current diagnostics count source characters.
+
+\textbf{Score, then normalize.} Are conditions complete? What is the added cost and overlap? Features $\phi$ encode these, intent/relation types, uncertainty, source statistics, and budgets; STOP uses an indicator and candidate count. Take a shared weighted sum for each legal action, then normalize exponentials over legal actions $\mathcal A_S(o)$:
+\begin{equation}
+\begin{aligned}
+o_t&=(\widetilde G_j,C_j,I_t,b_t), & z_\theta(o,a)&=\theta^\top\phi(o,a),\\
+\pi_\theta(a\mid o)&=\frac{\exp z_\theta(o,a)}{\sum_{a'\in\mathcal A_S(o)}\exp z_\theta(o,a')}, & a&\in\mathcal A_S(o).
+\end{aligned}
+\end{equation}
+No graph encoder, builder, or LLM is trained. EXPAND and history-dependent discovery are future work.
+
+\newpage
+\section{Reward: Grounded Coverage of Actual Negotiation Issues}
+Score \emph{generated preparation}. Two internal streams meet: selected bundles $\to$ source-grounded cards/brief $\to$ atomic preparation points $X_j$; completed transcript $H_j$ $\to$ deduplicated actual issues $Q_j$. The generator never sees $H_j$. A bundle collects sources; a card presents advice; a preparation point is one assessable anticipation; an actual issue is one distinct negotiation matter. These units are not generally one-to-one.
+
+\textbf{1. Score each pair.} Proposed rubric: $s(x,q)=1$ for accurate, grounded anticipation; $0.5$ for missing nonessential detail with actor, stance, and necessary conditions intact; $0$ for unsupported content, topic-only overlap, wrong actor/stance, or omitted necessary conditions. Anticipating supplier acceptance \emph{only with the buyer's guarantee} covers conditional acceptance; claiming unconditional acceptance scores zero despite the shared topic. These examples are synthetic; human calibration is pending.
+
+\textbf{2. Match without duplicate credit.} Each point and issue enters at most one scoring pair; unmatched items are allowed. Let $\mathfrak M$ be all such matchings and $W$ their maximum total score. \textbf{3. Compute reward} using $n=|X_j|$ preparation points and $m=|Q_j|$ deduplicated issues:
+\begin{equation}
+W=\max_{\mu\in\mathfrak M}\sum_{(x,q)\in\mu}s(x,q),\qquad \boxed{R=\frac{2W}{n+m}.}
+\end{equation}
+Assume the selected bundle's single card yields two distinct points. Illustrative scores against three hypothetical transcript issues are:
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Preparation point & Extension request & Conditional acceptance & No-guarantee objection \\
+\midrule
+Prepare buyer's extension request & $\mathbf{1}$ & 0 & 0 \\
+Check supplier's guarantee condition & 0 & $\mathbf{1}$ & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus $n=2$, $m=3$, $W=1+1=2$, $R=4/5=0.8$. One unrelated point leaves $W=2$ but reduces $R$ to $4/6\approx0.667$. Soft precision $P=W/n$ measures relevance; recall $\mathrm{Rec}=W/m$ measures coverage. Their F1 equals $2P\mathrm{Rec}/(P+\mathrm{Rec})=R$ (zero if both are zero). Empty output with $m>0$ scores zero; report $m=0$ cases separately.
+
+Completed transcripts provide rewards during training/offline evaluation, not live preparation. The learner receives numbers, not text or matching matrices. Reward measures grounded coverage, not wording similarity, quotation volume, imitation of concessions, or bargaining success. Section~5 compares terminal rewards to update $\theta$.
+
+\begin{center}
+\input{figures/graph-policy-loop.tex}
+\captionof{figure}{Inner loop: SELECT updates state; STOP produces a brief and episode reward $R_i$. Outer loop: after four independent episodes, update only $\theta$ once and resample. Blue: fixed components. Green: policy and parameter update. White: internal data.}
+\end{center}
+
+\section{Training: Leave-One-Out REINFORCE}
+Hold $\theta$ fixed while independently sampling $M=4$ trajectories for one case with identical budgets. Each gets terminal reward $R_i$ ($\gamma=1$). Subtract the mean reward of the other three, hold advantage $A_i$ constant, and make one gradient update before resampling:
+\begin{equation}
+A_i=R_i-\frac{1}{M-1}\sum_{k\ne i}R_k,\qquad
+\mathcal L(\theta)=-\frac1M\sum_i A_i\sum_t\log\pi_\theta(a_{it}\mid o_{it}).
+\end{equation}
+Graph, Skill, discovery, generator, and evaluator stay fixed. The outer Skill editor uses aggregated structural diagnostics \emph{between runs}; freeze revised rules before retraining. Split by scenario family; compare equal-budget baselines. Graph and anonymous adapter exist; reward pipeline and RL trainer remain \textbf{proposed}. No training/calibration results are claimed.
+
+\clearpage
+\appendix
+\input{appendix.tex}
+\end{document}
+

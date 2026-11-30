@@ -1,0 +1,292 @@
+{
+  "sentences": [
+    {
+      "id": "proposal",
+      "text": "Move delivery to Monday because the permit covers Monday; pay by bank transfer."
+    },
+    {
+      "id": "challenge",
+      "text": "Dana: I dispute whether the permit covers Monday; bank transfer is fine."
+    },
+    {
+      "id": "challenge-copy",
+      "text": "Dana: I dispute whether the permit covers Monday; bank transfer is fine."
+    },
+    {
+      "id": "permit",
+      "text": "Eli: The permit covers Monday only if the extension is signed."
+    },
+    {
+      "id": "finance",
+      "text": "Eli: Finance signed, so the extension is in force."
+    },
+    {
+      "id": "check",
+      "text": "Dana: I have no record that Finance signed."
+    },
+    {
+      "id": "hidden",
+      "text": "This private note discusses the signature."
+    }
+  ],
+  "argument_instances": [
+    {
+      "id": "direct-challenge",
+      "from": "challenge",
+      "to": "proposal",
+      "type": "rejection",
+      "status": "resolved",
+      "directed": true,
+      "scope_ids": [
+        "challenge",
+        "proposal"
+      ],
+      "source_anchor": {
+        "sentence_id": "challenge",
+        "start": 6,
+        "end": 48,
+        "quote": "I dispute whether the permit covers Monday"
+      },
+      "target_anchor": {
+        "sentence_id": "proposal",
+        "start": 32,
+        "end": 56,
+        "quote": "the permit covers Monday"
+      },
+      "actor": "Dana",
+      "actor_evidence": [
+        {
+          "sentence_id": "challenge",
+          "start": 0,
+          "end": 4,
+          "quote": "Dana"
+        }
+      ],
+      "target_kind": "premise"
+    },
+    {
+      "id": "direct-challenge-copy",
+      "from": "challenge-copy",
+      "to": "proposal",
+      "type": "rejection",
+      "status": "resolved",
+      "directed": true,
+      "scope_ids": [
+        "challenge-copy",
+        "proposal"
+      ],
+      "source_anchor": {
+        "sentence_id": "challenge-copy",
+        "start": 6,
+        "end": 48,
+        "quote": "I dispute whether the permit covers Monday"
+      },
+      "target_anchor": {
+        "sentence_id": "proposal",
+        "start": 32,
+        "end": 56,
+        "quote": "the permit covers Monday"
+      },
+      "actor": "Dana",
+      "actor_evidence": [
+        {
+          "sentence_id": "challenge-copy",
+          "start": 0,
+          "end": 4,
+          "quote": "Dana"
+        }
+      ],
+      "target_kind": "premise"
+    },
+    {
+      "id": "direct-reverse",
+      "from": "proposal",
+      "to": "challenge",
+      "type": "explanation",
+      "status": "resolved",
+      "directed": true,
+      "scope_ids": [
+        "proposal",
+        "challenge"
+      ]
+    },
+    {
+      "id": "permit-condition",
+      "from": "permit",
+      "to": "proposal",
+      "type": "condition",
+      "status": "resolved",
+      "directed": true,
+      "scope_ids": [
+        "permit",
+        "proposal"
+      ],
+      "source_anchor": {
+        "sentence_id": "permit",
+        "start": 30,
+        "end": 61,
+        "quote": "only if the extension is signed"
+      },
+      "target_anchor": {
+        "sentence_id": "proposal",
+        "start": 32,
+        "end": 56,
+        "quote": "the permit covers Monday"
+      },
+      "actor": "Eli",
+      "actor_evidence": [
+        {
+          "sentence_id": "permit",
+          "start": 0,
+          "end": 3,
+          "quote": "Eli"
+        }
+      ],
+      "conditions": [
+        {
+          "sentence_id": "permit",
+          "start": 30,
+          "end": 61,
+          "quote": "only if the extension is signed",
+          "applies_to": "target"
+        }
+      ]
+    },
+    {
+      "id": "finance-objection",
+      "from": "check",
+      "to": "finance",
+      "type": "rejection",
+      "status": "resolved",
+      "directed": true,
+      "scope_ids": [
+        "check",
+        "finance"
+      ],
+      "source_anchor": {
+        "sentence_id": "check",
+        "start": 6,
+        "end": 42,
+        "quote": "I have no record that Finance signed"
+      },
+      "target_anchor": {
+        "sentence_id": "finance",
+        "start": 5,
+        "end": 19,
+        "quote": "Finance signed"
+      },
+      "actor": "Dana",
+      "actor_evidence": [
+        {
+          "sentence_id": "check",
+          "start": 0,
+          "end": 4,
+          "quote": "Dana"
+        }
+      ],
+      "target_kind": "premise"
+    },
+    {
+      "id": "blocked-by-scope",
+      "from": "finance",
+      "to": "proposal",
+      "type": "explanation",
+      "status": "resolved",
+      "directed": true,
+      "scope_ids": [
+        "finance",
+        "proposal",
+        "hidden"
+      ],
+      "evidence": [
+        {
+          "sentence_id": "hidden",
+          "start": 5,
+          "end": 17,
+          "quote": "private note"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "query": "Identify the reason Jan challenges.",
+      "sources": [
+        {
+          "id": "dev-reason",
+          "text": "The carrier accepted the rate, so we should sign."
+        },
+        {
+          "id": "dev-response",
+          "text": "Jan: I dispute that the carrier accepted the rate."
+        }
+      ],
+      "output": {
+        "arguments": [
+          {
+            "sourceId": "dev-response",
+            "targetId": "dev-reason",
+            "sourceQuote": "I dispute that the carrier accepted the rate",
+            "targetQuote": "The carrier accepted the rate",
+            "actor": "Jan",
+            "targetKind": "premise",
+            "conditions": []
+          }
+        ]
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "synthetic-permit",
+      "family": "synthetic-delivery",
+      "query": "Identify what Dana challenges in the proposal, and any cited condition on that claim.",
+      "allowedSourceIds": [
+        "proposal",
+        "challenge",
+        "challenge-copy",
+        "permit",
+        "finance",
+        "check",
+        "hidden"
+      ],
+      "evidenceSourceIds": [
+        "proposal",
+        "challenge",
+        "challenge-copy",
+        "permit",
+        "finance",
+        "check"
+      ],
+      "maskedSourcePairs": [
+        [
+          "proposal",
+          "challenge"
+        ],
+        [
+          "challenge-copy",
+          "proposal"
+        ]
+      ],
+      "gold": {
+        "arguments": [
+          {
+            "sourceId": "challenge",
+            "targetId": "proposal",
+            "sourceQuote": "I dispute whether the permit covers Monday",
+            "targetQuote": "the permit covers Monday",
+            "actor": "Dana",
+            "targetKind": "premise",
+            "conditions": [
+              {
+                "sourceId": "permit",
+                "quote": "only if the extension is signed",
+                "appliesTo": "target"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

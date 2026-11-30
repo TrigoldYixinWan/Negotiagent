@@ -8,6 +8,13 @@ import {
   type MappingGraph,
 } from './negotiation-graph';
 
+export {
+  buildDecisionCard,
+  buildDecisionBrief,
+  decisionCardText,
+  renderDecisionBrief,
+} from './decision-cards.mjs';
+
 export const PREPARED_GRAPH_ADAPTER_VERSION = 'prepared-brief-graph-v1';
 
 // Adapter for the existing batched preparation pipeline. It does not claim that a retrieved

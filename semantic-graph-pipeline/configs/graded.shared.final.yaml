@@ -1,0 +1,28 @@
+schema_version: graded-1
+archive: C:/Users/crinw/Downloads/Shared-20261116T064516Z-1-001.zip
+run_dir: ../runs/shared_graded_release_v3
+prompt_dir: ../prompts/graded
+models:
+  B:
+    model: gpt-6-sol
+    effort: medium
+  C:
+    model: gpt-6-sol
+    effort: medium
+  D:
+    model: gpt-6-sol
+    effort: low
+execution:
+  extraction_workers: 4
+  review_workers: 16
+  relation_batch_size: 48
+  retries: 3
+  timeout_seconds: 900
+  graph_refresh_seconds: 30
+matching:
+  minimum_shared_concepts: 1
+  top_k: null
+  include_all_within_paragraph: true
+  include_function_binding_pairs: true
+ui:
+  title: Shared documents - graded semantic and counterfactual graph

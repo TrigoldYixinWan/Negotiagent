@@ -35,3 +35,13 @@ Decision / remaining questions:
 
 任务文字和中文解释可以使用中文，实际LLM指令与示例继续仅在英文prompt文件维护。若需求跨越模块边界，先更新合同与假设记录，再改代码。
 
+# Functional overlay follow-up
+
+- [ ] Independently adjudicate the 68 imported functional records, especially the unresolved `Yeah` binding and acceptance force of `You got it`.
+- [ ] Extend the current single-document act-binding contract to explicit cross-document references, preserving source attribution.
+- [ ] Validate matched functional backgrounds before enabling residual effects; retain raw effects for familiar but valid relations.
+- [ ] Evaluate effect directions and edit validity on held-out human-labeled cases; the 25 authored versions do not estimate generation success rate.
+- [ ] Complete visual browser acceptance when local artifact navigation is available; offline DOM/JavaScript checks are recorded for this release.
+
+Adjustment ownership and impact paths: `docs/FUNCTIONAL_PIPELINE.md`. No changes to model weights are required.
+

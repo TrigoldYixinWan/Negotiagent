@@ -1,0 +1,1 @@
+How will we specifically move from 12 steps (current salary table) to 6 steps (proposed salary table)?

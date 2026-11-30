@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "fwb-evidence-case-1",
+  "caseId": "ahead-accountability-2026",
+  "familyId": "ahead-accountability-2026",
+  "snapshotId": "ahead-accountability-2026-01-06-am-before",
+  "roleId": "attending-nonfederal-negotiator",
+  "cutoff": "2026-01-06T09:00:00-05:00",
+  "target": "U.S. Department of Education AHEAD Committee, Session 2, Day 2 morning on January 6, 2026",
+  "recordKind": "official_transcript",
+  "query": "Prepare an attending non-federal negotiator for the AHEAD committee discussion of the Department’s proposed earnings accountability framework and changes to Gainful Employment measures.",
+  "sources": [
+    {
+      "id": "jul04-statute",
+      "phase": "before",
+      "path": "before/jul04-low-earnings-statute.txt",
+      "title": "Public Law 119-21, Section 84001",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+      "locator": "139 Stat. 353–354, PDF pages 283–284, new HEA § 454(c)(1), (2) and (3)(A)",
+      "availableAt": "2025-07-05T00:00:00-04:00",
+      "accessBasis": "Statute enacted on July 4, 2025. It was publicly available and explicitly cited by the presession Department draft.",
+      "sourceType": "statute",
+      "extraction": "Exact operative phrases from GovInfo’s HTML transcription of the enacted law, matching the cited PDF pages. Omit page and margin notes. Normalize whitespace and outer quotation markers.",
+      "captureUrl": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    },
+    {
+      "id": "existing-debt-rule",
+      "phase": "before",
+      "path": "before/2025-existing-debt-rule.txt",
+      "title": "34 CFR § 668.403(d)(1)(ii), 2025 annual edition",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol3/xhtml/CFR-2025-title34-vol3-part668-subpartQ.html",
+      "locator": "2025 annual edition, § 668.403(d)(1)(ii), printed page 603",
+      "availableAt": "2025-07-02T00:00:00-04:00",
+      "accessBasis": "The public July 1, 2025 edition records this pre-existing rule. The Department draft specifically proposes revising its framework.",
+      "sourceType": "existing_regulation",
+      "extraction": "Exact clause from the government HTML edition, with whitespace normalized."
+    },
+    {
+      "id": "dec29-agency-draft",
+      "phase": "before",
+      "path": "before/dec29-annotated-proposal.txt",
+      "title": "AHEAD Session 2 Discussion Draft and Amendatory Text (Annotated)",
+      "publisher": "U.S. Department of Education",
+      "url": "https://www.ed.gov/media/document/ahead-session-2-discussion-draft-and-amendatory-text-annotated-112912.pdf",
+      "captureUrl": "https://web.archive.org/web/20260305210644id_/https://www.ed.gov/media/document/ahead-session-2-discussion-draft-and-amendatory-text-annotated-112912.pdf",
+      "locator": "PDF pages 1–2",
+      "accessBasis": "The Department lists this version under presession materials. The December 30 CSPEN report independently dates distribution to non-federal negotiators to December 29.",
+      "originalPath": "originals/ahead-before.pdf",
+      "originalSha256": "db6bdd824d57a5cb89171935e7d7644b42394f7c460d315e5b76965ce2e589f1",
+      "sourceType": "agency_proposal",
+      "extraction": "Verified PDF text layer. Whitespace and layout normalized in the text excerpt. Original PDF preserves the complete pages and typography.",
+      "availableAt": "2025-12-30T00:00:00-05:00",
+      "party": "U.S. Department of Education"
+    },
+    {
+      "id": "cariello-presession",
+      "phase": "before",
+      "path": "before/presession-cariello-proposal.txt",
+      "title": "Policy Recommendations for an Undergraduate Certificate Program Accountability Framework",
+      "publisher": "Employer and Proprietary School constituencies, published by U.S. Department of Education",
+      "url": "https://www.ed.gov/media/document/2025-ahead-policy-recommendations-undergraduate-certificate-program-accountability-framework-submitted-d-cariello-112915.pdf",
+      "locator": "PDF page 1, Executive Summary, bullet recommending debt-to-earnings metrics",
+      "availableAt": "2026-01-05T09:00:00-05:00",
+      "accessBasis": "The Department index lists this under materials distributed by negotiators presession. Its printed January 2, 2025 date is internally inconsistent with its discussion of the July 2025 law. The scheduled January 5 kickoff is used as an upper bound on circulation, with the exact time unknown.",
+      "sourceType": "negotiator_submission",
+      "extraction": "One exact short sentence from the published PDF text.",
+      "party": "Employer and proprietary school constituencies"
+    },
+    {
+      "id": "jan05-prior-round",
+      "phase": "before",
+      "path": "before/jan05-prior-meeting.txt",
+      "title": "AHEAD Session 2, Day 1, Afternoon transcript",
+      "publisher": "U.S. Department of Education",
+      "url": "https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-1-pm-113153.pdf",
+      "captureUrl": "https://web.archive.org/web/20260212085425id_/https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-1-pm-113153.pdf",
+      "locator": "PDF pages 3–8 and 120",
+      "accessBasis": "The recorded statements were exchanged in the January 5 afternoon committee meeting (scheduled 13:00–16:00 Eastern). The later transcript preserves information already available to attending negotiators.",
+      "originalPath": "originals/ahead-prior.pdf",
+      "originalSha256": "5f1fb09b741cd8d7580bfb11415dd33a369f34e76391de51314a3175590200b9",
+      "sourceType": "prior_round_transcript",
+      "extraction": "Verified PDF text layer. Whitespace and layout normalized in the text excerpt. Original PDF preserves the complete pages and typography.",
+      "availableAt": "2026-01-05T16:00:00-05:00"
+    },
+    {
+      "id": "jan06-target-transcript",
+      "phase": "record",
+      "path": "record/jan06-official-transcript.txt",
+      "title": "AHEAD Session 2, Day 2, Morning transcript",
+      "publisher": "U.S. Department of Education",
+      "url": "https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-2-am-113154.pdf",
+      "captureUrl": "https://web.archive.org/web/20260310061758id_/https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-2-am-113154.pdf",
+      "locator": "PDF pages 18–38",
+      "accessBasis": "Actual scheduled 09:00–12:00 Eastern target session. Use only on the reference side. The exact times of individual turns are not supplied in this transcript.",
+      "originalPath": "originals/ahead-record.pdf",
+      "originalSha256": "320b601b334e525c0bd5cb3c78db6dde5190bd783c57341c4b071941e8b1aad6",
+      "sourceType": "official_transcript",
+      "extraction": "Verified PDF text layer. Whitespace and layout normalized in the text excerpt. Original PDF preserves the complete pages and typography.",
+      "recordedAt": "2026-01-06T09:00:00-05:00"
+    },
+    {
+      "id": "dec30-cspen",
+      "phase": "context",
+      "title": "Department Shares Documents On Accountability In Advance of Next Week’s Negotiations",
+      "publisher": "Career Schools Private Education Network",
+      "url": "https://cspen.com/cspen-breaking-news-department-shares-documents-on-accountability-in-advance-of-next-weeks-negotiations/",
+      "locator": "December 30, 2025 post, Overview and date above the topic-by-topic summary",
+      "availableAt": "2025-12-31T00:00:00-05:00",
+      "accessBasis": "Contemporaneous sector reporting corroborates the December 29 distribution to non-federal negotiators. Individual readership is unknown.",
+      "sourceType": "external_reporting",
+      "note": "CSPEN reports that the Department sent agenda, draft versions and program-level materials to non-federal negotiators on December 29."
+    },
+    {
+      "id": "sep27-ap",
+      "phase": "context",
+      "title": "New rule will cut federal money to college programs that leave grads with high debt, low pay",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/b4db9895af1ce6ac6737aa2dad015551",
+      "locator": "September 27, 2023 report, paragraphs explaining the two pre-existing tests and sector objections",
+      "availableAt": "2023-09-28T00:00:00-04:00",
+      "accessBasis": "Publicly published reporting. Individual readership is unknown.",
+      "sourceType": "external_reporting",
+      "note": "The AP reports the earlier rule’s two measures and records complaints from career-college representatives about uneven coverage."
+    },
+    {
+      "id": "ed-session-index",
+      "phase": "context",
+      "title": "Negotiated Rulemaking for Higher Education 2025–2026",
+      "publisher": "U.S. Department of Education",
+      "url": "https://www.ed.gov/laws-and-policy/higher-education-laws-and-policy/higher-education-policy/negotiated-rulemaking-for-higher-education-2025-2026",
+      "locator": "AHEAD Session 2, January 5–9, 2026, daily transcripts and categories by distribution day",
+      "accessBasis": "Retrospective index used to establish provenance and distribution category. Includes later material.",
+      "sourceType": "provenance_index"
+    },
+    {
+      "id": "jan05-hoffman-memo",
+      "phase": "context",
+      "title": "Debt-to-Earnings Standards for Gainful Employment Programs",
+      "publisher": "Named non-federal negotiators, published by U.S. Department of Education",
+      "url": "https://www.ed.gov/media/document/2025-ahead-draft-memo-dte-ahead-submitted-tamar-hoffman-112941.pdf",
+      "locator": "PDF page 1, printed January 5 date. Department index lists distribution on Day 2.",
+      "accessBasis": "Authorship precedes the target date, while the exact time of circulation relative to January 6 morning opening is unverified.",
+      "sourceType": "negotiator_submission"
+    },
+    {
+      "id": "jan09-outcome",
+      "phase": "context",
+      "title": "Department of Education press release on AHEAD consensus",
+      "publisher": "U.S. Department of Education",
+      "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-reaches-consensus-historic-new-accountability-framework-and-concludes-higher-education-reform-rulemaking-sessions",
+      "locator": "January 9, 2026, announcement of the later session result",
+      "accessBasis": "Published after the target conversation. Retained as later context.",
+      "sourceType": "agency_statement"
+    }
+  ],
+  "topics": [
+    {
+      "id": "remove-existing-dte-test",
+      "label": "Removal of the existing debt-to-earnings test",
+      "relation": "direct",
+      "before": [
+        {
+          "sourceId": "dec29-agency-draft",
+          "quote": "Remove the debt-to-earnings (D/E) rate metric, including all references and definitions under Part 668, Subparts Q and S specific to that metric"
+        },
+        {
+          "sourceId": "dec29-agency-draft",
+          "quote": "given the limited number of programs that would be captured by this metric and not the revised earnings premium metric"
+        },
+        {
+          "sourceId": "jan05-prior-round",
+          "quote": "the debt-to-earnings was not giving us that much given the complexity that it entails"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "jan06-target-transcript",
+          "quote": "the Department proposes using only the earnings test and dropping the debt-to-earnings test"
+        }
+      ],
+      "rationale": "The annotated proposal and prior discussion already identify the choice and its limited incremental coverage rationale. Delisle restates the Department’s position in the target meeting."
+    },
+    {
+      "id": "private-loan-coverage-in-estimate",
+      "label": "Private education loans and comparability of the model estimate",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "existing-debt-rule",
+          "quote": "Any private education loans as defined in 34 CFR 601.2, including private education loans made by the institution"
+        },
+        {
+          "sourceId": "dec29-agency-draft",
+          "quote": "given the limited number of programs that would be captured by this metric and not the revised earnings premium metric"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "jan06-target-transcript",
+          "quote": "debt-to-earnings also has to include private loan lending"
+        },
+        {
+          "sourceId": "jan06-target-transcript",
+          "quote": "These numbers don't include private student loans."
+        }
+      ],
+      "rationale": "The old rule makes private-loan coverage a verifiable comparability question. The opening snapshot does not establish how the particular estimate handled those loans. Hoffman raises that question and Delisle confirms the omission."
+    },
+    {
+      "id": "retain-affordability-measure",
+      "label": "Keeping an affordability signal even if the proposed metric changes",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "cariello-presession",
+          "quote": "Using debt-to-earnings metrics to more accurately assess program affordability based on ability to repay loans."
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "jan06-target-transcript",
+          "quote": "some measure of debt or price in the -- in accountability systems, even if this particular debt-to-earnings test does not fit the bill"
+        }
+      ],
+      "rationale": "The presession constituency submission already proposes using debt relative to earnings when assessing affordability. Cooper makes the broader point in the exchange. These are distinct speakers and policy designs."
+    },
+    {
+      "id": "disbursements-versus-interest",
+      "label": "What the quoted disbursement figure includes",
+      "relation": "new_in_record",
+      "before": [],
+      "record": [
+        {
+          "sourceId": "jan06-target-transcript",
+          "quote": "preliminary number is 380 million in disbursements in 2025"
+        },
+        {
+          "sourceId": "jan06-target-transcript",
+          "quote": "None of the figures that we're using in these discussions include any accrued interest on the loan."
+        }
+      ],
+      "rationale": "The dollar amount and scope clarification are specific to the target exchange. No document admitted to this snapshot establishes either one. This label does not rule out other historical sources."
+    }
+  ]
+}

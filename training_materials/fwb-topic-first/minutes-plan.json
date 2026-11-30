@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "fwb-topic-collection-plan-1",
+  "phase": "minutes-topic-collection",
+  "evaluationContentAccess": "topics-only",
+  "perCase": {
+    "maxTopics": 2,
+    "maxDirectSources": 5,
+    "maxSecondarySources": 4,
+    "maxSourceHops": 1
+  },
+  "tracks": [
+    {
+      "id": "lee-county-teacher-bargaining",
+      "topicSeeds": ["teacher work schedules", "employee benefits"],
+      "terms": ["School District of Lee County", "Teachers Association of Lee County", "teacher work schedules", "employee benefits"]
+    }
+  ]
+}

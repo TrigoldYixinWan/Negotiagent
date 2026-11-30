@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pipeline Casebook · Original artifacts</title>
+  <link rel="stylesheet" href="/review.css">
+  <script src="/review.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">ACCORD DESK / RESEARCH</div>
+    <h1>Pipeline Casebook</h1>
+    <p>Follow every source, interpretation and hypothetical edit back to the original record.</p>
+    <div id="summary" class="metrics" aria-live="polite">Loading the selected run…</div>
+  </header>
+  <div id="error" role="alert" hidden></div>
+  <main>
+    <aside><nav id="stages" aria-label="Pipeline stages"></nav></aside>
+    <section class="workspace">
+      <section id="welcome" class="card">
+        <div class="eyebrow">START WITH A COMPLETE CASE</div>
+        <h2>From source to reviewed edit</h2>
+        <p>This view reads the existing run. It does not rerun inference or change judgments.</p>
+        <div id="examples" class="examples"></div>
+        <details><summary>Scope and open review items</summary><div id="limits"></div></details>
+      </section>
+      <section class="card browser">
+        <div class="section-heading"><div><h2 id="stage-title">Original artifacts</h2><p id="stage-description"></p></div><button id="reset" type="button">Clear filters</button></div>
+        <form id="filters" role="search">
+          <label class="search">Search text or ID<input id="search" type="search" placeholder="Sentence, pair, speaker, probe, path…" autocomplete="off"></label>
+          <label>Document<select id="document"><option value="">All documents</option></select></label>
+          <label>Status<select id="status"><option value="">All states</option></select></label>
+          <label>Tier<select id="tier"><option value="">All tiers</option><option value="paragraph">Paragraph</option><option value="document">Document</option><option value="corpus">Corpus</option></select></label>
+        </form>
+        <div class="results-heading"><span id="result-count" aria-live="polite"></span><div class="pager"><button id="previous" type="button">Previous</button><span id="page-count"></span><button id="next" type="button">Next</button></div></div>
+        <div id="rows" class="rows"></div>
+      </section>
+      <article id="detail" class="card" tabindex="-1" hidden></article>
+    </section>
+  </main>
+  <footer>Local, read-only access · No new model calls · Original files remain unchanged</footer>
+</body>
+</html>

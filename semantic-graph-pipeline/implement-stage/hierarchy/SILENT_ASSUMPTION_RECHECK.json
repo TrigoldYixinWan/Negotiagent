@@ -1,0 +1,47 @@
+{
+  "scope": "Bounded same-family recheck of release 44-world cohort, source text, H01–H26, role-specific queues, signed effects and finalized-run evolution. No legacy scores were used as reference.",
+  "verdict": "gaps",
+  "semantic_undeclared": 1,
+  "undeclared": [
+    {
+      "site": "examples/fwb_measurement_contracts.json, assessment_timing; release raw/control masks 101 and 111",
+      "class": "semantic",
+      "decision": "Interpret the immediate three-month program as the same large-scale program covered by the donor prerequisite.",
+      "why_it_matters": "The a016 card restricts the prerequisite to large-scale distribution. The a035 demand establishes immediacy and three-month duration, but does not establish scale. The question describes the demanded distribution as large-scale while asking what current cards establish. The four positive judgments identify a timing tension conditional on the shared scale stipulation. They do not independently establish the demand's scale."
+    }
+  ],
+  "verified": [
+    "Compared each of 321 release paragraphs directly with the corresponding OOXML document paragraph in all 17 ZIP members. No text or ordering mismatches. The 25 empty paragraphs and leading whitespace are present.",
+    "All four raw-offset role files contain exactly the release's 44 unique world IDs. Every semantic input has the release world's exact current text. All merged support/refutation, evidence, rationale and validity values agree with the respective role records. The reviewer names are distinct.",
+    "All tested source cards have specific source-sentence links. Hypothetical scenario values have separate basis provenance. All 44 relation records' endpoint quotes occur in the release hierarchy. Eight query-enrichment pairs have query provenance.",
+    "Independently checked every raw mask against the declared variable/fixed sets, checked hide/replace consistency and constant fixed text, and replayed every current matched-control card-body patch against its raw card. Found no errors across 22 raw states and 22 controls, including payment punctuation and the current-speaker revision.",
+    "Independently recomputed raw, background and residual signed differences and used/expected world IDs for all 88 unique member/context/channel combinations. All values and corner-ID sets matched. 57 are identified. All 31 unidentified records occur in the risk-cue case.",
+    "Changing a single current world's embedded question triggered mixed-contract rejection. The current payment scaffold supplies counterparty and direct transfer. The timing target no longer requires evidence of a one-week duration.",
+    "Advanced the finalized release in a temporary directory with no changed reviews. No stale final exports were inherited. Explicit re-finalization with measurement_tasks_final.jsonl and measurement_reviews_merged.jsonl reproduced all 88 effect rows byte-for-byte."
+  ],
+  "defects": [
+    {
+      "site": "runs/fwb_hierarchical_release/review_queue.jsonl",
+      "finding": "At inspection 36 of 44 retained historical tasks reference a prompt path missing from the release; two endpoint occurrences in d14:p005 use historical trimmed offsets and 12 tasks have historical parent text differing in whitespace. The sentence IDs, endpoint texts and quoted evidence still resolve. Current executable tasks and historical reviewer inputs should be identified separately."
+    },
+    {
+      "site": "src/semgraph/hierarchical_pipeline.py, advance_hierarchical and finalize_hierarchical",
+      "finding": "Explicit re-finalization works. Default finalization of an unchanged relation-only fork produced a sealed graph with 44 relations and 8 frames but 0 worlds and 0 effects, although both complete measurement input files were present."
+    },
+    {
+      "site": "runs/fwb_hierarchical_release/prompts; runs/fwb_hierarchical_raw_offsets/edit_tasks_final.jsonl and judge_tasks_final.jsonl",
+      "finding": "At inspection the release omits the two maintained split-role prompts and includes the original combined judge prompt. The current-text semantic review hid separate masks and patches, but the 22 matched texts include the literal control name in their header. All 22 raw edit reviews compare the raw text to an identical same-mask copy rather than independently checking the intended hide/replacement set. The separate all-mask/card/replay checks reported above support the release structure; the review evidence alone does not verify raw intervention fidelity or treatment blinding."
+    }
+  ],
+  "stale_rows": [
+    {
+      "site": "implement-stage/hierarchy/BUILD_NOTE.md",
+      "reason": "At inspection F0–F4 still say pending and the run record is empty despite completed release artifacts."
+    },
+    {
+      "site": "runs/fwb_hierarchical_release/manifest.json",
+      "reason": "The prepare-stage manifest still reports awaiting_semantic_review; the release validation reports 44 current reviews. Mark it as a historical preparation record or update the final status."
+    }
+  ],
+  "limits": "The revised ledger covers the original nine semantic assumptions and traversal interface choice. Numerical reproduction establishes the local computation, not corpus-level accuracy, independent corroboration, policy superiority or real-world causal effects."
+}

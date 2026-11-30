@@ -6,6 +6,7 @@ type LlmInput = {
   maxTokens?: number;
   temperature?: number;
   responseFormat?: 'json_object';
+  signal?: AbortSignal;
 };
 
 export class LlmResponseError extends Error {
@@ -56,13 +57,16 @@ async function endpointError(response: Response) {
   );
 }
 
-export async function requestLlmText(config: LlmConfig, input: LlmInput) {
+export async function requestLlmCompletion(config: LlmConfig, input: LlmInput) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 45_000);
+  const signal = input.signal
+    ? AbortSignal.any([input.signal, controller.signal])
+    : controller.signal;
   try {
     const response = await fetch(config.apiUrl, {
       method: 'POST',
-      signal: controller.signal,
+      signal,
       headers: {
         'content-type': 'application/json',
         authorization: `Bearer ${config.apiKey}`,
@@ -87,6 +91,11 @@ export async function requestLlmText(config: LlmConfig, input: LlmInput) {
         message?: { content?: string; refusal?: string };
       }[];
       output_text?: string;
+      usage?: {
+        prompt_tokens?: number;
+        completion_tokens?: number;
+        completion_tokens_details?: { reasoning_tokens?: number };
+      };
     } | null;
     if (!data || typeof data !== 'object')
       throw new LlmResponseError(
@@ -110,7 +119,20 @@ export async function requestLlmText(config: LlmConfig, input: LlmInput) {
         'The model endpoint returned an empty response.',
         'response',
       );
-    return content.trim();
+    const usage: Record<string, number> = {};
+    for (const [name, count] of Object.entries({
+      inputTokens: data.usage?.prompt_tokens,
+      outputTokens: data.usage?.completion_tokens,
+      reasoningTokens: data.usage?.completion_tokens_details?.reasoning_tokens,
+    })) {
+      if (
+        typeof count === 'number' &&
+        Number.isSafeInteger(count) &&
+        count >= 0
+      )
+        usage[name] = count;
+    }
+    return { text: content.trim(), usage };
   } catch (error) {
     if (error instanceof Error && error.name === 'AbortError')
       throw new Error('The model endpoint timed out.');
@@ -118,6 +140,10 @@ export async function requestLlmText(config: LlmConfig, input: LlmInput) {
   } finally {
     clearTimeout(timeout);
   }
+}
+
+export async function requestLlmText(config: LlmConfig, input: LlmInput) {
+  return (await requestLlmCompletion(config, input)).text;
 }
 
 // Preparation only: bounded retries preserve the entire input and regenerate a

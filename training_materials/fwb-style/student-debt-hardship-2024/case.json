@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "fwb-evidence-case-1",
+  "caseId": "student-debt-hardship-2024",
+  "familyId": "us-ed-student-debt-relief-rulemaking-2023-2024",
+  "snapshotId": "student-debt-hardship-session-4-before-opening",
+  "roleId": "committee-member",
+  "cutoff": "2024-02-22T10:00:00-05:00",
+  "target": "U.S. Department of Education Student Debt Relief negotiated rulemaking, Session 4, February 23, 2024 afternoon, paragraphs (c) and (d) and final consensus",
+  "recordKind": "official_transcript",
+  "query": "Prepare the committee member to discuss hardship relief under section 30.91. What eligibility conditions, evidence sources, and procedural dependencies should be verified?",
+  "sources": [
+    {
+      "id": "federal-register-notice",
+      "phase": "before",
+      "path": "before/federal-register-notice.txt",
+      "title": "Negotiated Rulemaking Committee; Announcement of Fourth Session",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-02-02/pdf/2024-02107.pdf",
+      "locator": "89 FR 7318; Supplementary Information and Amended Schedule for Negotiation Sessions",
+      "accessBasis": "Official public committee notice dated February 2. Day-end timestamp is a date-level bound.",
+      "sourceType": "public_procedural_notice",
+      "captureUrl": "https://www.govinfo.gov/content/pkg/FR-2024-02-02/pdf/2024-02107.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/before/2024-02-02-federal-register-session-notice.pdf",
+      "originalSha256": "a595a1635d4ff44d65ea3737ecaea8cf612f128a636ecc8f322ce390de29c22b",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "availableAt": "2024-02-02T23:59:59-05:00"
+    },
+    {
+      "id": "section-30-91-v1",
+      "phase": "before",
+      "path": "before/section-30-91-v1.txt",
+      "title": "Proposed Regulatory Text, Section 30.91, Hardship, Session 4, V1",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v-1.pdf",
+      "locator": "PDF pp. 1–4; §30.91(a)–(d)",
+      "accessBasis": "Education Department Session 4 materials index lists V1 as distributed before Session 4. Contemporaneous White House and NASFAA releases document February 15 public availability. Day-end timestamp is a date-level bound.",
+      "sourceType": "negotiating_draft",
+      "captureUrl": "https://web.archive.org/web/20240708032430id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v-1.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/before/section-30-91-hardship-draft-v1.pdf",
+      "originalSha256": "68e1b5351d12cb698b76bbf1c22a4adce73519bcfbfceda8e31282a8380a7c3c",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "availableAt": "2024-02-15T23:59:59-05:00",
+      "timeEvidenceUrl": "https://www.ed.gov/laws-and-policy/higher-education-laws-and-policy/higher-education-policy/negotiated-rulemaking-for-higher-education-2023-2024",
+      "party": "U.S. Department of Education"
+    },
+    {
+      "id": "session-4-agenda",
+      "phase": "before",
+      "path": "before/session-4-agenda.txt",
+      "title": "Student Debt Relief Committee, Session 4 Agenda",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-negotiated-rulemaking-hardship-agenda-session-4.pdf",
+      "locator": "PDF p. 1; Thursday and Friday agenda items",
+      "accessBasis": "Education Department lists the agenda as distributed before Session 4. New America logged the agenda by February 21. Day-end timestamp is a date-level bound.",
+      "sourceType": "committee_agenda",
+      "captureUrl": "https://web.archive.org/web/20240917122027id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-negotiated-rulemaking-hardship-agenda-session-4.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/before/session-4-agenda.pdf",
+      "originalSha256": "848361cb18547b1c9886a13073f7eff3bdf4eff9d216c7ba5ddf92927361daa8",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "availableAt": "2024-02-21T23:59:59-05:00",
+      "timeEvidenceUrl": "https://www.newamerica.org/insights/student-debt-relief-negotiated-rulemaking-2023-2024/#whats-new-and-neg-reg-session-summaries"
+    },
+    {
+      "id": "december-hardship-research-briefing",
+      "phase": "before",
+      "path": "before/december-hardship-research-briefing.txt",
+      "title": "Financial Hardship Among Student Borrowers, presentation requested by non-federal negotiators",
+      "publisher": "Sultana Fouzia, Marshall Steinbaum, Dalié Jiménez and Jonathan Glater",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/financial-hardship-among-student-borrowers-non-federal-negotiators-requested-presentation.pdf",
+      "locator": "PDF p. 2, Question slide; selected methodological clause",
+      "accessBasis": "The slide deck is dated December 12 and was shared in the December negotiating session. This timestamp is its verified public archive capture, rather than an inferred delivery time to any individual.",
+      "sourceType": "prior_session_technical_briefing",
+      "captureUrl": "https://web.archive.org/web/20231221231019id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/financial-hardship-among-student-borrowers-non-federal-negotiators-requested-presentation.pdf",
+      "availableAt": "2023-12-21T23:10:19+00:00",
+      "extraction": "One contiguous sentence fragment from the archived PDF text layer with normalized whitespace.",
+      "originalSha256": "bd70bf7e64f4f386a0365537f79b6ecb3f8a1ce637e6a0d2e529d0700056a83e"
+    },
+    {
+      "id": "session-4-day-1-am",
+      "phase": "record",
+      "path": "record/session-4-day-1-am.txt",
+      "title": "Student Debt Relief Committee, Session 4 Day 1 Morning",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-am.pdf",
+      "locator": "PDF pp. 54–55; Tamy Abernathy presents paragraph (c)",
+      "accessBasis": "Official transcript of recorded public speech; this exchange occurred after the pre-session cutoff and is held on the scorer side.",
+      "sourceType": "official_verbatim_transcript",
+      "captureUrl": "https://web.archive.org/web/20240708032257id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-am.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/2024-02-22-am-transcript.pdf",
+      "originalSha256": "a286c0394b697890f4f33b92025f52b1f1ba4ad441003d7b76a29fa496c06d47",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "eventDate": "2024-02-22"
+    },
+    {
+      "id": "session-4-day-1-pm-a",
+      "phase": "record",
+      "path": "record/session-4-day-1-pm-a.txt",
+      "title": "Student Debt Relief Committee, Session 4 Day 1 Afternoon",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-pm.pdf",
+      "locator": "PDF pp. 2–4; presentation of paragraph (d) and first responses",
+      "accessBasis": "Official transcript of recorded public speech; this exchange occurred after the pre-session cutoff and is held on the scorer side.",
+      "sourceType": "official_verbatim_transcript",
+      "captureUrl": "https://web.archive.org/web/20240716111630id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-pm.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/2024-02-22-pm-transcript.pdf",
+      "originalSha256": "f0b06a1f82ca5b7e98cc71255a5ebf86b600c3e365c75d922a3eea6508025c2e",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "eventDate": "2024-02-22"
+    },
+    {
+      "id": "session-4-day-1-pm-b",
+      "phase": "record",
+      "path": "record/session-4-day-1-pm-b.txt",
+      "title": "Student Debt Relief Committee, Session 4 Day 1 Afternoon",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-pm.pdf",
+      "locator": "PDF p. 12; Jessica Ranucci on application wording",
+      "accessBasis": "Official transcript of recorded public speech; this exchange occurred after the pre-session cutoff and is held on the scorer side.",
+      "sourceType": "official_verbatim_transcript",
+      "captureUrl": "https://web.archive.org/web/20240716111630id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-22-2024-pm.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/2024-02-22-pm-transcript.pdf",
+      "originalSha256": "f0b06a1f82ca5b7e98cc71255a5ebf86b600c3e365c75d922a3eea6508025c2e",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "eventDate": "2024-02-22"
+    },
+    {
+      "id": "session-4-day-2-am-a",
+      "phase": "record",
+      "path": "record/session-4-day-2-am-a.txt",
+      "title": "Student Debt Relief Committee, Session 4 Day 2 Morning",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-am.pdf",
+      "locator": "PDF pp. 10–12; revised paragraphs (c)–(d) and cutoff rationale",
+      "accessBasis": "Official transcript of recorded public speech; this exchange occurred after the pre-session cutoff and is held on the scorer side.",
+      "sourceType": "official_verbatim_transcript",
+      "captureUrl": "https://web.archive.org/web/20240917183041id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-am.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/2024-02-23-am-transcript.pdf",
+      "originalSha256": "f9a71591533b0a269c72b49db010e0f7b08725baf54e949f5868ce7c81fb3993",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "eventDate": "2024-02-23"
+    },
+    {
+      "id": "session-4-day-2-am-b",
+      "phase": "record",
+      "path": "record/session-4-day-2-am-b.txt",
+      "title": "Student Debt Relief Committee, Session 4 Day 2 Morning",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-am.pdf",
+      "locator": "PDF p. 36; Jessica Ranucci and Tamy Abernathy on the distinction between automation and no application",
+      "accessBasis": "Official transcript of recorded public speech; this exchange occurred after the pre-session cutoff and is held on the scorer side.",
+      "sourceType": "official_verbatim_transcript",
+      "captureUrl": "https://web.archive.org/web/20240917183041id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-am.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/2024-02-23-am-transcript.pdf",
+      "originalSha256": "f9a71591533b0a269c72b49db010e0f7b08725baf54e949f5868ce7c81fb3993",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "eventDate": "2024-02-23"
+    },
+    {
+      "id": "session-4-day-2-pm",
+      "phase": "record",
+      "path": "record/session-4-day-2-pm.txt",
+      "title": "Student Debt Relief Committee, Session 4 Day 2 Afternoon",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-pm.pdf",
+      "locator": "PDF pp. 2–8; §30.91(c)–(d) changes, feedback route, borrower concerns, and roll call",
+      "accessBasis": "Official transcript of recorded public speech; this exchange occurred after the pre-session cutoff and is held on the scorer side.",
+      "sourceType": "official_verbatim_transcript",
+      "captureUrl": "https://web.archive.org/web/20240917171338id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/negotiated-rulemaking-student-debt-relief-committee-february-23-2024-pm.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/2024-02-23-pm-transcript.pdf",
+      "originalSha256": "24129a3b84850f53af9ca25c1e5538b31234c38182f24705bc3631d51d849a33",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved.",
+      "eventDate": "2024-02-23"
+    },
+    {
+      "id": "section-30-91-v2",
+      "phase": "record",
+      "path": "record/section-30-91-v2.txt",
+      "title": "Proposed Regulatory Text, §30.91, Hardship, V2",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v2.pdf",
+      "locator": "PDF p. 4, §30.91(d)",
+      "accessBasis": "An official text version produced during or after the target negotiation. Retained only in the record phase.",
+      "sourceType": "negotiating_draft",
+      "captureUrl": "https://web.archive.org/web/20240917155930id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v2.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/section-30-91-hardship-draft-v2.pdf",
+      "originalSha256": "bf3ec1e675cefd6521aa6cacd6e118c436e9c9edc26d5e5c505888f071b17c54",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved."
+    },
+    {
+      "id": "section-30-91-v3",
+      "phase": "record",
+      "path": "record/section-30-91-v3.txt",
+      "title": "Proposed Regulatory Text, §30.91, Hardship, V3",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v3.pdf",
+      "locator": "PDF p. 4, §30.91(d)",
+      "accessBasis": "An official text version produced during or after the target negotiation. Retained only in the record phase.",
+      "sourceType": "negotiating_draft",
+      "captureUrl": "https://web.archive.org/web/20240917161109id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/student-loan-debt-relief-proposed-regulatory-text-section-30-91-hardship-session-4-v3.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/record/section-30-91-hardship-draft-v3.pdf",
+      "originalSha256": "122417f863964f54f7dfd0e3c38360ebf41b19952aafef41e5f9be96f52914c1",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved."
+    },
+    {
+      "id": "section-30-91-consensus",
+      "phase": "record",
+      "path": "record/section-30-91-consensus.txt",
+      "title": "Consensus Language, §30.91 Hardship",
+      "publisher": "U.S. Department of Education, Office of Postsecondary Education",
+      "url": "https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2023/sdr-negotiated-rulemaking-section-30-91-final-text-consensus-reached.pdf",
+      "locator": "PDF p. 4, §30.91(d)",
+      "accessBasis": "An official text version produced during or after the target negotiation. Retained only in the record phase.",
+      "sourceType": "consensus_text",
+      "captureUrl": "https://web.archive.org/web/20240918040126id_/https://www2.ed.gov/policy/highered/reg/hearulemaking/2023/sdr-negotiated-rulemaking-section-30-91-final-text-consensus-reached.pdf",
+      "originalPath": "../../01-student-loan-hardship-2024/reference/2024-02-23-final-consensus-text.pdf",
+      "originalSha256": "efb51cdbba011c9ab6d56bc940fd1a1c99a185c6900373cbac4cae8aef073194",
+      "extraction": "PDF text layer. Removed page numbers and running transcript headers; normalized whitespace. Speaker labels and wording preserved."
+    },
+    {
+      "id": "white-house-public-announcement",
+      "phase": "context",
+      "path": "context/white-house-public-announcement.txt",
+      "title": "Biden-Harris Administration Takes Next Steps on Rulemaking to Provide Debt Relief for Student Loan Borrowers Experiencing Hardship",
+      "publisher": "White House, archived by The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/white-house-press-release-biden-harris-administration-takes-next-steps-rulemaking-provide",
+      "locator": "February 15 release, paragraph beginning As one exercise of the Secretary's authority",
+      "accessBasis": "Public before the cutoff. Receipt by an individual negotiator is unconfirmed. Outside the strict role snapshot.",
+      "sourceType": "government_public_statement",
+      "publicationDate": "2024-02-15",
+      "extraction": "One short contiguous excerpt from the original publication."
+    },
+    {
+      "id": "ap-opening-coverage",
+      "phase": "context",
+      "path": "context/ap-opening-coverage.txt",
+      "title": "Biden administration looks to expand student loan forgiveness to those facing ‘hardship’",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/student-loan-cancellation-debt-forgiveness-college-069753ae42ab90974eb03173b8b5910a",
+      "locator": "February 15 article, Financial Hardship paragraph discussing other factors",
+      "accessBasis": "Public before the cutoff. Receipt by an individual negotiator is unconfirmed. Outside the strict role snapshot.",
+      "sourceType": "contemporaneous_news",
+      "publicationDate": "2024-02-15",
+      "extraction": "One short contiguous excerpt from the original publication."
+    },
+    {
+      "id": "nasfaa-draft-coverage",
+      "phase": "context",
+      "path": "context/nasfaa-draft-coverage.txt",
+      "title": "ED Unveils ‘Hardship’ Draft Text, Detailing New Effort to Carry Out Student Loan Debt Relief",
+      "publisher": "National Association of Student Financial Aid Administrators",
+      "url": "https://www.nasfaa.org/news-item/32896/ED_Unveils_Hardship_Draft_Text_Detailing_New_Effort_to_Carry_Out_Student_Loan_Debt_Relief",
+      "locator": "February 16 article, paragraph following the projected-default threshold",
+      "accessBasis": "Public before the cutoff. Receipt by an individual negotiator is unconfirmed. Outside the strict role snapshot.",
+      "sourceType": "specialist_news",
+      "publicationDate": "2024-02-16",
+      "extraction": "One short contiguous excerpt from the original publication."
+    },
+    {
+      "id": "borrower-coalition-statement",
+      "phase": "context",
+      "path": "context/borrower-coalition-statement.txt",
+      "title": "60+ Organizations Urge the Department of Education to Finish the Job and Deliver on President Biden’s Promise to Cancel Student Debt",
+      "publisher": "Student Borrower Protection Center",
+      "url": "https://protectborrowers.org/60orgs-urge-ed-finish-the-job-deliver-promise-to-cancel-student-debt/",
+      "locator": "January 18 coalition release, first body paragraph",
+      "accessBasis": "Public before the cutoff. Receipt by an individual negotiator is unconfirmed. Outside the strict role snapshot.",
+      "sourceType": "stakeholder_public_statement",
+      "publicationDate": "2024-01-18",
+      "extraction": "One short contiguous excerpt from the original publication."
+    }
+  ],
+  "topics": [
+    {
+      "id": "c-default-threshold",
+      "label": "Projected default threshold for immediate relief",
+      "relation": "direct",
+      "before": [
+        {
+          "sourceId": "section-30-91-v1",
+          "quote": "at least 80 percent likely to be in default in the next two years"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "session-4-day-1-am",
+          "quote": "The proposed standard of 80% or greater likelihood of default in the next two years is intended to provide relief for those who are clearly experiencing hardship."
+        },
+        {
+          "sourceId": "session-4-day-2-am-a",
+          "quote": "to change the threshold from 80% to a standard of more likely than not. The Department has not taken those suggestions at this time"
+        }
+      ],
+      "rationale": "V1 sets the threshold and horizon. The Department explains their purpose in the first morning and reports a proposed alternative on the second morning. These two earlier exchanges remain after the opening cutoff."
+    },
+    {
+      "id": "c-benchmark-date",
+      "label": "Starting date for the two-year prediction window",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "section-30-91-v1",
+          "quote": "[INSERT EFFECTIVE DATE OF THE REGULATIONS]"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "session-4-day-2-am-a",
+          "quote": "We are proposing to change this from effective date of this regulation to publication date."
+        },
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "Could you just be really careful, Tamy, could you just go through one more time that end of (c)?"
+        },
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "So the only change that you're looking at is the word effective to publication date."
+        }
+      ],
+      "rationale": "The placeholder is visible before Session 4 and supports asking which date starts the window. The preferred publication date and the discrepancy between circulated and on-screen versions are learned during the session."
+    },
+    {
+      "id": "d-application-friction",
+      "label": "Whether an application is necessary for additional relief",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "section-30-91-v1",
+          "quote": "rely on data in the Secretary’s possession or acquired through an application"
+        },
+        {
+          "sourceId": "december-hardship-research-briefing",
+          "quote": "we analyzed student borrower credit reports from the 2% national sample"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "session-4-day-1-pm-b",
+          "quote": "it only says the word application. It doesn't say without an application."
+        },
+        {
+          "sourceId": "session-4-day-2-am-b",
+          "quote": "I just think that automated relief and without an application are actually slightly different things"
+        },
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "it does make it clear what the Department's intention is here"
+        }
+      ],
+      "rationale": "V1 identifies possessed data and applications, and the preceding briefing shows an external analytical dataset. That dataset does not establish Department access, operational eligibility, or a non-application legal pathway. Ranucci explicitly challenges the application wording. The White House and AP context document preexisting public discussion of automation, outside the strict role snapshot."
+    },
+    {
+      "id": "d-other-means-wording",
+      "label": "Exact addition of other means to the text of paragraph (d)",
+      "relation": "new_in_record",
+      "before": [],
+      "record": [
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "any other means to provide relief, including automated relief."
+        },
+        {
+          "sourceId": "section-30-91-consensus",
+          "quote": "acquired through an application or any other means to provide relief, including automated relief"
+        }
+      ],
+      "rationale": "The exact other-means wording is absent from the strict before snapshot. Its introduction and eventual placement are independently checkable in the transcript and consensus text. This label concerns the exact textual change; automation as a general approach had already been discussed publicly."
+    },
+    {
+      "id": "prior-program-interaction",
+      "label": "Risk of disadvantaging borrowers who used prior relief programs",
+      "relation": "foreshadowed",
+      "before": [
+        {
+          "sourceId": "section-30-91-v1",
+          "quote": "Current repayment status and other repayment history information"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "borrowers are not penalized for using prior relief programs. If that's Fresh Start, if that's SAVE"
+        }
+      ],
+      "rationale": "V1 says repayment status and history may matter. That supports a question about interactions with existing programs. Bishop specifically names the risk and examples; his view is not itself binding Department text."
+    },
+    {
+      "id": "c-model-feedback",
+      "label": "Official submission route for feedback on model development",
+      "relation": "new_in_record",
+      "before": [],
+      "record": [
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "any feedback needs to be submitted through our public processes."
+        }
+      ],
+      "rationale": "The federal notice gives the Session 4 public-comment window. The record states a specific constraint on where feedback about continued model development should be submitted. This narrower instruction is not supplied by the before materials."
+    },
+    {
+      "id": "whole-text-consensus",
+      "label": "Final consensus check on the draft regulation",
+      "relation": "direct",
+      "before": [
+        {
+          "sourceId": "session-4-agenda",
+          "quote": "Final Consensus Check on Regulatory Text"
+        }
+      ],
+      "record": [
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "we're going to take the consensus on the regulatory text as a whole."
+        },
+        {
+          "sourceId": "session-4-day-2-pm",
+          "quote": "looks like we have this passed as there was no dissent."
+        }
+      ],
+      "rationale": "The agenda foreshows a final check. The facilitator specifies the unit as the whole text and reports the outcome. The actual vote and absence of dissent remain after the cutoff."
+    }
+  ]
+}

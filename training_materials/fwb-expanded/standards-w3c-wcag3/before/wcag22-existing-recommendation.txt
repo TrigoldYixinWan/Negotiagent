@@ -1,0 +1,5 @@
+The October 2023 Recommendation defines three cumulative levels, A, AA and AAA. A claim to a higher level includes the success criteria of the preceding levels. The document treats its success criteria as normative and its advisory techniques and explanations as informative.
+
+Conformance applies to an entire web page. Removing a troublesome component from the assessment does not make the original page conform, and a responsive page may need each automatically presented variant to satisfy the requirements. If pages form a sequence required to complete an activity, such as a purchase, conformance applies to the whole sequence. A failure on a required step prevents conformance for the complete process.
+
+Only accessibility-supported uses of technologies can be relied upon, and material implemented in other ways is still subject to the non-interference rule. Making a public claim is optional. A claim that is made includes its date, the version of WCAG, the level, the pages covered and the technologies relied upon. These are the baseline distinctions between a formal scope, the implementation choices, and a report about testing.

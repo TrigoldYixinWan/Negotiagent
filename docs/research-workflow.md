@@ -1,5 +1,9 @@
 # Accord Desk 研究流程与工程边界
 
+项目的 NLP 主线是用显式语义链接组织命题反馈的 ICL 上下文，检验模型规模、时限和质量的权衡。反事实负责核验链接，辩论和人机协作谈判提供验证语境。以下记录 Accord Desk 和 Sandbox 的既有运行流程。 [研究主线](nlp-argument-annotation.zh.md) · [实验协议](reports/nlp-argument-annotation-experiments.zh.md)
+
+当前 Plan A 主实验使用独立的训练纪要自动评分。下文的 Critic 人工偏好环保留为 Sandbox 的历史实验。 [Plan A 自动评分试点](../dialectical-pipeline/pilot/README.md#主实验自动评分)
+
 本轮工程围绕谈判前准备展开：材料形成主题，主题组织论点，论点链接证据，证据可以回到原文。主题标题承担浏览顺序的角色。谈判中的聊天继续使用准备结果；点击、浏览和实时对话不会自动成为学习信号。
 
 ## 两个迭代环

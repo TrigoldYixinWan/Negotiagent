@@ -1,0 +1,85 @@
+{
+  "undeclared": [
+    {
+      "site": "graded_matching.py:138-143,172-195",
+      "decision": "C classifies normalized keyword strings globally. Every occurrence inherits every concept assigned to its spelling. The keyword itself is the only quotation C receives.",
+      "why_it_matters": "C cannot distinguish two contextual meanings of the same spelling from the supplied text. This affects which cross-paragraph pairs enter the ledger.",
+      "class": "semantic"
+    },
+    {
+      "site": "graded_extraction.py:57-67,315-367",
+      "decision": "B records one relation type and one direction per unordered sentence pair.",
+      "why_it_matters": "When sentences contain multiple propositions or speakers, a second relationship between the same endpoints cannot be represented.",
+      "class": "semantic"
+    },
+    {
+      "site": "graded_counterfactual.py:16-25,75-89",
+      "decision": "Each constructed candidate gets one fixed probe, one opposing target and one literal edit of a single endpoint.",
+      "why_it_matters": "The result describes that specific intervention. Other edits and probes for the same pair remain unmeasured.",
+      "class": "semantic"
+    },
+    {
+      "site": "graded_counterfactual.py:21-25,106-126",
+      "decision": "B scores support and refutation independently as 0, 1 or unknown in each world. Four known channel values and three affirmative validity judgments qualify a comparison as validated.",
+      "why_it_matters": "This defines the meaning of both the published score and the validated-comparison denominator.",
+      "class": "semantic"
+    }
+  ],
+  "stale_rows": [
+    {
+      "row": "G02",
+      "finding": "SPEC.md:4 requires semantically related keyword matches. The C prompt restricts grouping to synonyms or aliases. G02 describes the resulting narrower rule as user-specified."
+    },
+    {
+      "row": "G10",
+      "finding": "A record labelled unresolved can contain a numeric raw change."
+    },
+    {
+      "row": "G11",
+      "finding": "The low-level model cache compares requests, but higher-level checkpoints bypass this check."
+    },
+    {
+      "row": "Coverage contract",
+      "finding": "graded_pipeline.py:222-229 provides counterfactual counts only corpus-wide. The paragraph, document and corpus rows omit screened, validated and not_applicable counts."
+    }
+  ],
+  "actual_defects": [
+    {
+      "site": "prompts/graded/agent_c_match.md:7; graded_matching.py:192-218",
+      "finding": "A related cross-paragraph pair whose terms share no alias group cannot enter the query ledger. The actual extraction contains distinct related phrases such as patient referrals and specialized treatment. Whether another keyword retrieves a particular pair requires the completed C output."
+    },
+    {
+      "site": "graded_matching.py:232-242; graded_extraction.py:295-298; graded_pipeline.py:129-135",
+      "finding": "The registered query asks B to use matched keyword evidence. The submitted B payload retains only pair ID and endpoint IDs from each query. The stored question and C's matching evidence never reach B."
+    },
+    {
+      "site": "graded_pipeline.py:218-220",
+      "finding": "The graph assigns each function the speaker of the sentence's first proposition. In accepted live row d05:p015:s003, the function quote is 'a charge the government denies', yet this rule attributes the rejection to opposition leaders. Of 328 functions, 27 occur in sentences with multiple proposition speakers and 10 have no proposition speaker."
+    },
+    {
+      "site": "graded_counterfactual.py:28-36,95-97",
+      "finding": "Counterfactual worlds omit some cited proposition evidence. Replaying the actual primed d02:p030:s001 and d02:p030:s002 pair excluded d02:p029:s001, the question 'Who may receive a deferment?' that supplies the student-eligibility fragment's meaning."
+    },
+    {
+      "site": "graded_counterfactual.py:120-126",
+      "finding": "An in-memory replay of the existing counterfactual test with edited_refutation=null returned status=unresolved and raw_support_change=-1. The UI describes this record as lacking a validated numeric effect."
+    },
+    {
+      "site": "graded_pipeline.py:53-59,84-85,245-247",
+      "finding": "Resume loads hierarchy, extraction and matching by file existence, then overwrites the released config and prompt snapshot. Changing a source archive, prompt or model and rerunning in the same directory can associate existing judgments with the new protocol."
+    },
+    {
+      "site": "graded_backend.py:32-41; graded_pipeline.py:143-145; graded_counterfactual.py:74,124",
+      "finding": "The backend permits any configured model and either low or medium effort for every role, while published relation and counterfactual records hard-code the approved identities. The current config specifies the correct routes. The normal configurable entry point permits execution and publication to disagree."
+    },
+    {
+      "site": "graded_pipeline.py:195-204; scripts/run_graded.py:12",
+      "finding": "A review batch failure leaves pending rows and a pending graph state, but the command returns exit code 0. The success command can therefore pass while required candidate reviews remain outstanding."
+    }
+  ],
+  "semantic_undeclared": 4,
+  "verdict": "gaps",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "verified": "All 604 unique extracted sentence IDs matched the hierarchy, and all 604 sentence spans replayed against their paragraphs. The 15 accepted per-document raw extraction files each matched a logged B result. Independently recomputed pair universes were 662, 14415 and 167029. Live matching and review were in progress."
+}

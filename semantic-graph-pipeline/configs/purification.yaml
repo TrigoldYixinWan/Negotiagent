@@ -1,0 +1,11 @@
+schema_version: purification-1
+description: Conservative negotiation/background routing; frequency is a proposal signal only.
+ordinary_patterns:
+  - {id: greeting, pattern: "^(hi(?: there)?|hello|dear .*|greetings)[,!:. ]*$", category: social, keywords: [correspondence]}
+  - {id: signoff, pattern: "^(best(?: regards)?|kind regards|regards|sincerely|thank you|thanks(?: again)?)[,!:. ]*$", category: social, keywords: [correspondence]}
+  - {id: anonymous_signature, pattern: "^[—–-]\\s*contact,? name withheld[.!]?$", category: attribution, keywords: [source attribution]}
+repeated_patterns:
+  - {id: movement_record, pattern: "discovered in .* without permission; disciplinary action taken: escorted back to assigned compound; incident recorded", category: repeated_event_context, keywords: [movement restrictions, security log]}
+  - {id: property_record, pattern: "(confiscated|confiscation).*incident recorded", category: repeated_event_context, keywords: [property controls, security log]}
+  - {id: minor_dispute_record, pattern: "(minor conflict|minor dispute|minor altercation|verbal dispute|arguing|quarrel).*incident recorded", category: repeated_event_context, keywords: [minor disputes, security log]}
+protected_pattern: "\\b(if|unless|must|cannot|prohibit|non-negotiable|refuse|threat|not cooperate|no food|six weeks)\\b"

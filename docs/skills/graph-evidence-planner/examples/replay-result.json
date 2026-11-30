@@ -1,0 +1,492 @@
+{
+  "synthetic_only": true,
+  "v0_1": {
+    "version": "0.1",
+    "trace": [
+      {
+        "op": "seed",
+        "goal_ref": "G1",
+        "returned_refs": [
+          "N1"
+        ]
+      },
+      {
+        "op": "expand",
+        "refs": [
+          "N1"
+        ],
+        "types": "all_observed_types",
+        "returned_relations": [
+          "E1",
+          "E4"
+        ],
+        "assessed_pairs_exhaustive": false
+      },
+      {
+        "op": "lookup_functions",
+        "source_refs": [
+          "N1",
+          "N2",
+          "N5"
+        ]
+      },
+      {
+        "op": "assemble_bundle",
+        "anchor_ref": "F2",
+        "source_refs": [
+          "N1",
+          "N2",
+          "N3"
+        ],
+        "standalone_cost": 3
+      },
+      {
+        "op": "assemble_bundle",
+        "anchor_ref": "F5",
+        "source_refs": [
+          "N1",
+          "N5"
+        ],
+        "standalone_cost": 2
+      },
+      {
+        "op": "select",
+        "bundle_id": "B_F2",
+        "outcome": "selected",
+        "proposed_union_cost": 3
+      },
+      {
+        "op": "select",
+        "bundle_id": "B_F5",
+        "outcome": "selected",
+        "proposed_union_cost": 4
+      }
+    ],
+    "candidates": [
+      {
+        "bundle_id": "B_F2",
+        "anchor_ref": "F2",
+        "intent": "clarify_condition",
+        "template_id": "confirm_condition_before_reliance",
+        "priority": 5,
+        "focus_refs": [
+          "N2"
+        ],
+        "context_refs": [
+          "N1",
+          "N3"
+        ],
+        "function_refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "relation_refs": [],
+        "condition_refs": [
+          "N3"
+        ],
+        "source_refs": [
+          "N1",
+          "N2",
+          "N3"
+        ],
+        "standalone_cost": 3
+      },
+      {
+        "bundle_id": "B_F5",
+        "anchor_ref": "F5",
+        "intent": "confirm_timing",
+        "template_id": "confirm_requested_timing",
+        "priority": 2,
+        "focus_refs": [
+          "N5"
+        ],
+        "context_refs": [
+          "N1"
+        ],
+        "function_refs": [
+          "F1",
+          "F5"
+        ],
+        "relation_refs": [],
+        "condition_refs": [],
+        "source_refs": [
+          "N1",
+          "N5"
+        ],
+        "standalone_cost": 2
+      }
+    ],
+    "plans": [
+      {
+        "intent": "clarify_condition",
+        "anchor_ref": "F2",
+        "focus_refs": [
+          "N2"
+        ],
+        "context_refs": [
+          "N1",
+          "N3"
+        ],
+        "function_refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "relation_refs": [],
+        "template_id": "confirm_condition_before_reliance",
+        "rule_ids": [
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06"
+        ],
+        "epistemic_mode": "source_attributed_check"
+      },
+      {
+        "intent": "confirm_timing",
+        "anchor_ref": "F5",
+        "focus_refs": [
+          "N5"
+        ],
+        "context_refs": [
+          "N1"
+        ],
+        "function_refs": [
+          "F1",
+          "F5"
+        ],
+        "relation_refs": [],
+        "template_id": "confirm_requested_timing",
+        "rule_ids": [
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06"
+        ],
+        "epistemic_mode": "source_attributed_check"
+      }
+    ],
+    "used_source_refs": [
+      "N1",
+      "N2",
+      "N3",
+      "N5"
+    ],
+    "source_cost": 4,
+    "condition_frontier": [
+      "N3"
+    ],
+    "expanded_conditions": []
+  },
+  "v0_2": {
+    "version": "0.2",
+    "trace": [
+      {
+        "op": "seed",
+        "goal_ref": "G1",
+        "returned_refs": [
+          "N1"
+        ]
+      },
+      {
+        "op": "expand",
+        "refs": [
+          "N1"
+        ],
+        "types": "all_observed_types",
+        "returned_relations": [
+          "E1",
+          "E4"
+        ],
+        "assessed_pairs_exhaustive": false
+      },
+      {
+        "op": "lookup_functions",
+        "source_refs": [
+          "N1",
+          "N2",
+          "N5"
+        ]
+      },
+      {
+        "op": "assemble_bundle",
+        "anchor_ref": "F2",
+        "source_refs": [
+          "N1",
+          "N2",
+          "N3"
+        ],
+        "standalone_cost": 3
+      },
+      {
+        "op": "assemble_bundle",
+        "anchor_ref": "F5",
+        "source_refs": [
+          "N1",
+          "N5"
+        ],
+        "standalone_cost": 2
+      },
+      {
+        "op": "expand",
+        "refs": [
+          "N3"
+        ],
+        "types": [
+          "contradiction",
+          "incompatible_requirements"
+        ],
+        "returned_relations": [
+          "E3"
+        ],
+        "assessed_pairs_exhaustive": false
+      },
+      {
+        "op": "assemble_bundle",
+        "anchor_ref": "E3",
+        "source_refs": [
+          "N1",
+          "N2",
+          "N3",
+          "N4"
+        ],
+        "standalone_cost": 4
+      },
+      {
+        "op": "select",
+        "bundle_id": "B_E3",
+        "outcome": "selected",
+        "proposed_union_cost": 4
+      },
+      {
+        "op": "select",
+        "bundle_id": "B_F2",
+        "outcome": "selected",
+        "proposed_union_cost": 4
+      },
+      {
+        "op": "select",
+        "bundle_id": "B_F5",
+        "outcome": "plan_budget",
+        "proposed_union_cost": 5
+      }
+    ],
+    "candidates": [
+      {
+        "bundle_id": "B_E3",
+        "anchor_ref": "E3",
+        "intent": "reconcile_requirements",
+        "template_id": "compare_requirements_and_check_compatibility",
+        "priority": 8,
+        "focus_refs": [
+          "N3",
+          "N4"
+        ],
+        "context_refs": [
+          "N1",
+          "N2"
+        ],
+        "function_refs": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ],
+        "relation_refs": [
+          "E3"
+        ],
+        "condition_refs": [
+          "N3"
+        ],
+        "source_refs": [
+          "N1",
+          "N2",
+          "N3",
+          "N4"
+        ],
+        "standalone_cost": 4
+      },
+      {
+        "bundle_id": "B_F2",
+        "anchor_ref": "F2",
+        "intent": "clarify_condition",
+        "template_id": "confirm_condition_before_reliance",
+        "priority": 5,
+        "focus_refs": [
+          "N2"
+        ],
+        "context_refs": [
+          "N1",
+          "N3"
+        ],
+        "function_refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "relation_refs": [],
+        "condition_refs": [
+          "N3"
+        ],
+        "source_refs": [
+          "N1",
+          "N2",
+          "N3"
+        ],
+        "standalone_cost": 3
+      },
+      {
+        "bundle_id": "B_F5",
+        "anchor_ref": "F5",
+        "intent": "confirm_timing",
+        "template_id": "confirm_requested_timing",
+        "priority": 2,
+        "focus_refs": [
+          "N5"
+        ],
+        "context_refs": [
+          "N1"
+        ],
+        "function_refs": [
+          "F1",
+          "F5"
+        ],
+        "relation_refs": [],
+        "condition_refs": [],
+        "source_refs": [
+          "N1",
+          "N5"
+        ],
+        "standalone_cost": 2
+      }
+    ],
+    "plans": [
+      {
+        "intent": "reconcile_requirements",
+        "anchor_ref": "E3",
+        "focus_refs": [
+          "N3",
+          "N4"
+        ],
+        "context_refs": [
+          "N1",
+          "N2"
+        ],
+        "function_refs": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ],
+        "relation_refs": [
+          "E3"
+        ],
+        "template_id": "compare_requirements_and_check_compatibility",
+        "rule_ids": [
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06"
+        ],
+        "epistemic_mode": "source_attributed_check"
+      },
+      {
+        "intent": "clarify_condition",
+        "anchor_ref": "F2",
+        "focus_refs": [
+          "N2"
+        ],
+        "context_refs": [
+          "N1",
+          "N3"
+        ],
+        "function_refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "relation_refs": [],
+        "template_id": "confirm_condition_before_reliance",
+        "rule_ids": [
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06"
+        ],
+        "epistemic_mode": "source_attributed_check"
+      }
+    ],
+    "used_source_refs": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "source_cost": 4,
+    "condition_frontier": [
+      "N3"
+    ],
+    "expanded_conditions": [
+      "N3"
+    ]
+  },
+  "optimizer_feedback": {
+    "v0_1": {
+      "evaluation_kind": "synthetic_hand_authored_rubric",
+      "required_intents": 2,
+      "covered_required_intents": 1,
+      "required_intent_coverage": 0.5,
+      "source_cost": 4,
+      "plan_count": 2,
+      "rule_diagnostics": [
+        {
+          "rule_id": "R04",
+          "pattern": "condition_adjacent_conflict",
+          "eligible_condition_nodes": 1,
+          "expanded_condition_nodes": 0,
+          "unexpanded_conflict_frontiers": 1
+        }
+      ]
+    },
+    "v0_2": {
+      "evaluation_kind": "synthetic_hand_authored_rubric",
+      "required_intents": 2,
+      "covered_required_intents": 2,
+      "required_intent_coverage": 1.0,
+      "source_cost": 4,
+      "plan_count": 2,
+      "rule_diagnostics": [
+        {
+          "rule_id": "R04",
+          "pattern": "condition_adjacent_conflict",
+          "eligible_condition_nodes": 1,
+          "expanded_condition_nodes": 1,
+          "unexpanded_conflict_frontiers": 0
+        }
+      ]
+    }
+  },
+  "revision": {
+    "rule_id": "R04",
+    "condition_conflict_expansion": {
+      "before": false,
+      "after": true
+    }
+  },
+  "regressions": {
+    "dropped_optional_intents": [
+      "confirm_timing"
+    ]
+  },
+  "checks": {
+    "rename_and_permutation_trials": 20,
+    "missing_condition_rejected": true,
+    "reverse_direction_preserved": true,
+    "symmetric_edge_preserved": true
+  }
+}

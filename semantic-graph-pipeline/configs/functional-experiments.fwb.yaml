@@ -1,0 +1,7 @@
+recipes_path: ../examples/fwb_functional_experiments.json
+semantic_reviews_path: ../examples/fwb_functional_semantic_reviews.jsonl
+validity_reviews_path: ../examples/fwb_functional_edit_reviews.jsonl
+max_order: 2
+max_worlds: 64
+include_diagnostics: true
+effect_contexts: [empty, full]

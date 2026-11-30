@@ -1,0 +1,118 @@
+{
+  "constraintsScope": "per-case",
+  "caseLimits": {
+    "minDocuments": 5,
+    "maxDocuments": 25,
+    "minWords": 1500,
+    "maxWords": 8000
+  },
+  "cases": 8,
+  "documents": 80,
+  "words": 13562,
+  "byCase": [
+    {
+      "caseId": "bia-osage-minerals-2013-03-13",
+      "familyId": "bia-osage-minerals-negotiation-2012-2013",
+      "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+      "sourceSha256": "51977156b0828e6ebb20a817dc150447d754d19a63e9d2cf45bb995249af17b5",
+      "direct": 8,
+      "secondary": 2,
+      "bytes": 11581,
+      "directory": "industry-bia-osage-minerals",
+      "domain": "mineral-leasing",
+      "backgroundDocuments": 10,
+      "words": 1678
+    },
+    {
+      "caseId": "epa-cdr-byproducts-2017-09-13",
+      "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+      "snapshotId": "epa-cdr-public-before-2017-09-13",
+      "sourceSha256": "40b5383a75a342b0f140877c31b35cfe8c2c5de45c2531fa46acdc7b9a25e855",
+      "direct": 7,
+      "secondary": 3,
+      "bytes": 12056,
+      "directory": "industry-epa-cdr-byproducts",
+      "domain": "environmental-reporting",
+      "backgroundDocuments": 10,
+      "words": 1704
+    },
+    {
+      "caseId": "fda-pdufa7-finance-2021-01-27",
+      "familyId": "fda-pdufa7-negotiation-2020-2021",
+      "snapshotId": "fda-pdufa7-finance-before-2021-01-27",
+      "sourceSha256": "77dcf4db0112c2c8b0c122b61deb44cf13fc84af35c71ae374ce69e014402553",
+      "direct": 7,
+      "secondary": 3,
+      "bytes": 12148,
+      "directory": "industry-fda-pdufa7-finance",
+      "domain": "drug-regulation",
+      "backgroundDocuments": 10,
+      "words": 1692
+    },
+    {
+      "caseId": "unfccc-cop3-opening-1997-12-01",
+      "familyId": "unfccc-kyoto-protocol-negotiations-1997",
+      "snapshotId": "unfccc-cop3-public-before-1997-12-01",
+      "sourceSha256": "6eadb84bcf720bd3fcaf179187f87fc6609a614b0b80828b775f7ee7cc46fb88",
+      "direct": 8,
+      "secondary": 2,
+      "bytes": 12331,
+      "directory": "international-kyoto-climate",
+      "domain": "climate-governance",
+      "backgroundDocuments": 10,
+      "words": 1728
+    },
+    {
+      "caseId": "panama-canal-bilateral-negotiators-1977-03-13",
+      "familyId": "panama-canal-treaty-negotiations-1977",
+      "snapshotId": "panama-canal-us-policy-side-before-1977-03-13",
+      "sourceSha256": "5b2242c3108f6da3cd8c2930ea54be056bf6ca6c844b59eec089539c64aa3f4b",
+      "direct": 5,
+      "secondary": 4,
+      "bytes": 11054,
+      "directory": "international-panama-canal",
+      "domain": "diplomatic-treaties",
+      "backgroundDocuments": 9,
+      "words": 1586
+    },
+    {
+      "caseId": "port-st-lucie-local298-feb2-2026",
+      "familyId": "port-st-lucie-local298-civilian-2026",
+      "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+      "sourceSha256": "3e7de252d7f2d762308a412c37054adf4acde37fdf5f43b62f1c45ac2be1c18a",
+      "direct": 4,
+      "secondary": 6,
+      "bytes": 12327,
+      "directory": "labor-port-st-lucie-representation",
+      "domain": "public-sector-labor",
+      "backgroundDocuments": 10,
+      "words": 1686
+    },
+    {
+      "caseId": "spokane-county-master-coalition-mar30-2022",
+      "familyId": "spokane-county-council2-master-coalition-2022",
+      "snapshotId": "spokane-county-master-coalition-before-2022-03-30",
+      "sourceSha256": "4465bcea11551db0fe1def6856c7cbe16c325de214ba214c29a2e65f8f14df7a",
+      "direct": 4,
+      "secondary": 7,
+      "bytes": 12588,
+      "directory": "labor-spokane-county-payroll",
+      "domain": "public-sector-labor",
+      "backgroundDocuments": 11,
+      "words": 1743
+    },
+    {
+      "caseId": "w3c-agwg-tpac-2024-09-24",
+      "familyId": "w3c-agwg-wcag3-conformance-2024",
+      "snapshotId": "w3c-agwg-public-2024-09-24-before",
+      "sourceSha256": "1cc1cc2bdedda8c85ebca264194e4ece180bd82454312bdd35287da9959b6984",
+      "direct": 7,
+      "secondary": 3,
+      "bytes": 11904,
+      "directory": "standards-w3c-wcag3",
+      "domain": "digital-accessibility-standards",
+      "backgroundDocuments": 10,
+      "words": 1745
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Shared v3 · 语义边类型与原文</title>
+<style>
+  :root{font-family:Inter,"Microsoft YaHei",sans-serif;color:#19313a;background:#fcfcf8;line-height:1.5}
+  *{box-sizing:border-box}body{margin:0}main{max-width:1420px;margin:auto;padding:0 1rem 3rem}
+  .chart{overflow-x:auto}.chart>svg{width:100%;height:auto;display:block}
+  .chart [id^=hit-],.chart [id^=hit-] path{pointer-events:all;cursor:pointer}
+  .chart [id^=hit-]:is(:hover,:focus-visible) path{fill:#487d83!important;opacity:.13!important}
+  .chart [id^=hit-]:focus-visible{outline:2px solid #0072b2}
+  .hint,small{color:#50646b}.hint{margin:.3rem 0 1.2rem}
+  .inspector{margin:0 4.2%;padding-top:1rem;border-top:1px solid #bdcac7}
+  .filters{display:flex;align-items:baseline;flex-wrap:wrap;gap:.6rem 1rem}
+  button,select,input{color:#19313a;background:#fff;border:1px solid #aebfbd;border-radius:5px;padding:.35rem .55rem;font:inherit}
+  button{cursor:pointer}button:disabled{opacity:.4;cursor:default}input{width:5.2rem}a{color:#006c91}
+  section h2{font-size:1.25rem;margin:1.1rem 0 .4rem}p{margin:.4rem 0}
+  .endpoints{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1rem;align-items:center;margin:1rem 0}
+  .endpoint{padding:.8rem 1rem;background:#fff;border:1px solid #c4d0cf;border-radius:.45rem;overflow-wrap:anywhere}
+  .sid{font-family:monospace;font-size:.9rem}blockquote{margin:.55rem 0;line-height:1.55}
+  .arrow{text-align:center;font-size:1.35rem;font-weight:bold}.arrow small{display:block;font-size:.75rem;font-weight:normal}
+  .direction::before{content:"→"}.symmetric::before{content:"┄┄"}
+  :focus-visible{outline:2px solid #0072b2;outline-offset:2px}
+  @media(max-width:760px){.chart>svg{min-width:830px}.inspector{margin:0}.endpoints{grid-template-columns:1fr}.direction::before{content:"↓"}.symmetric::before{content:"┆"}.hint{font-size:.92rem}}
+</style>
+<main>
+  <div class="chart" aria-label="七条局部语义边与十五种语义边的全图计数"><!-- figure --></div>
+  <section class="inspector" aria-label="原文记录">
+    <p class="hint">点左图的节点查原句，点连线查判断依据。点右图的类型可逐条浏览该类全部边。</p>
+    <div class="filters">
+      <label>边类型 <select id="kind"></select></label>
+      <button id="prev" type="button">上一条</button>
+      <label>第 <input id="position" type="number" min="1" step="1"> 条 / <span id="total"></span></label>
+      <button id="next" type="button">下一条</button>
+    </div>
+    <div id="detail" aria-live="polite"></div>
+  </section>
+</main>
+<script id="data" type="application/json"><!-- records --></script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const groups=new Map(Object.keys(data.types).map(t=>[t,[]]));
+data.edges.forEach((e,i)=>groups.get(e.relation_type).push(i));
+let cursor=0,active='';
+const make=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
+function caseLink(stage,id,label){
+  const a=make('a',label); a.href='shared_graded_v3_casebook.html#'+new URLSearchParams({stage,id});a.target='casebook';return a;
+}
+function endpoint(id){
+  const el=make('div',undefined,'endpoint');
+  el.append(make('strong',data.docs[id.split(':')[0]]),make('div',id,'sid'),
+    make('blockquote',data.sentences[id]),caseLink('source',id,'查看原段落'));
+  return el;
+}
+function show(kind,position){
+  const ids=groups.get(kind); active=kind;cursor=Math.max(0,Math.min(ids.length-1,position));
+  $('kind').value=kind;$('position').value=cursor+1;$('position').max=ids.length;
+  $('total').textContent=ids.length.toLocaleString('en-US');$('prev').disabled=cursor===0;$('next').disabled=cursor===ids.length-1;
+  const e=data.edges[ids[cursor]], [label,color]=data.types[kind];
+  const h=make('h2',label+' · '+kind);h.style.color=color;
+  const resolved=e.status==='unresolved'?'未决':'已评审';
+  const meta=make('p',(e.primary?'主要关系':'附加关系')+'　/　'+resolved+'　/　主张者：'+e.assertor);
+  const symmetric=e.direction==='symmetric',reverse=e.direction==='target_to_source';
+  const flow=make('div',undefined,'endpoints'), arrow=make('div',undefined,'arrow '+(symmetric?'symmetric':'direction'));
+  arrow.style.color=color;arrow.append(make('small',symmetric?'对称':label));
+  flow.append(endpoint(reverse?e.target:e.source),arrow,endpoint(reverse?e.source:e.target));
+  const evidence=make('p','发布记录的判断依据');
+  const links=make('p');links.append(caseLink('edges',e.edge_id,'查看这条边的证据引文'),document.createTextNode('　·　'),caseLink('counterfactuals',e.pair_id,'查看该句对的反事实筛查'));
+  $('detail').replaceChildren(h,meta,flow,evidence,make('blockquote',e.rationale),links);
+}
+function selectEdge(i){const k=data.edges[i].relation_type;show(k,groups.get(k).indexOf(i))}
+function selectFromFigure(id){
+  if(id.startsWith('hit-type-'))show(id.slice(9),0);
+  if(id.startsWith('hit-edge-'))selectEdge(Number(id.slice(9)));
+  if(id.startsWith('hit-node-')){
+    const sid=id.slice(9);$('detail').replaceChildren(make('h2','节点原文'),endpoint(sid));
+  }
+  document.querySelector('.inspector').scrollIntoView({block:'start'});
+}
+for(const [k,ids] of [...groups].sort((a,b)=>b[1].length-a[1].length)){
+  const option=make('option',data.types[k][0]+' · '+ids.length.toLocaleString('en-US'));option.value=k;$('kind').append(option);
+}
+for(const g of document.querySelectorAll('.chart g[id^="hit-"]')){
+  const id=g.id, ref=id.slice(9);
+  const label=id.startsWith('hit-type-')?'浏览全部'+data.types[ref][0]+'边':id.startsWith('hit-node-')?'查看原句 '+ref:'查看'+data.types[data.edges[Number(ref)].relation_type][0]+'边的依据';
+  g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',label);
+  const title=document.createElementNS('http://www.w3.org/2000/svg','title');title.textContent=label;g.prepend(title);
+  g.addEventListener('click',()=>selectFromFigure(id));
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectFromFigure(id)}});
+}
+$('kind').onchange=()=>show($('kind').value,0);
+$('position').onchange=()=>show(active,(Number.parseInt($('position').value,10)||1)-1);
+$('prev').onclick=()=>show(active,cursor-1);$('next').onclick=()=>show(active,cursor+1);
+selectEdge(data.focus[1]);
+</script>
+</html>

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "fwb-topic-collection-plan-1",
+  "phase": "before-only-collection",
+  "allowedDiscovery": [
+    "Public agendas and schedules for choosing a target date and broad issue",
+    "Documents, drafts, and dated party statements issued before the cutoff",
+    "One-hop sources cited by a direct document or tied to a specific dated antecedent",
+    "Recording catalog metadata for future independent evaluation"
+  ],
+  "evaluationContentAccess": "closed",
+  "perCase": {
+    "maxTopics": 2,
+    "maxDirectSources": 5,
+    "maxSecondarySources": 4,
+    "maxSourceHops": 1,
+    "sourceRoles": [
+      "shared background or mandate",
+      "party-authored terms or prior agreement",
+      "independent coverage or implementation evidence with a concrete link",
+      "unconfirmed perspective only when a real, attributed source exists"
+    ]
+  },
+  "tracks": [
+    {
+      "id": "prison-education-rulemaking",
+      "topicSeeds": ["program eligibility", "oversight and quality review"],
+      "terms": ["Prison Education Programs", "program eligibility", "oversight", "negotiated rulemaking", "draft", "session agenda"]
+    },
+    {
+      "id": "school-working-conditions",
+      "topicSeeds": ["teacher preparation time", "workload and its implementation conditions"],
+      "terms": ["school collective bargaining", "teacher preparation time", "workload", "current agreement", "dated proposals", "meeting recording index"]
+    }
+  ]
+}

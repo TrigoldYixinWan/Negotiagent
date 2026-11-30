@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "fwb-topic-collection-plan-1",
+  "phase": "catalog-screened-collection",
+  "evaluationContentAccess": "closed",
+  "perCase": {
+    "maxTopics": 2,
+    "maxDirectSources": 5,
+    "maxSecondarySources": 4,
+    "maxSourceHops": 1
+  },
+  "tracks": [
+    {
+      "id": "bie-tribal-school-standards",
+      "topicSeeds": ["academic standards", "student assessments"],
+      "terms": ["Bureau of Indian Education negotiated rulemaking", "academic standards", "student assessments", "ESSA"]
+    },
+    {
+      "id": "ucf-faculty-salaries",
+      "topicSeeds": ["faculty salaries", "salary adjustment eligibility"],
+      "terms": ["University of Central Florida", "UCF-UFF", "Article 23", "salary proposals"]
+    }
+  ]
+}
