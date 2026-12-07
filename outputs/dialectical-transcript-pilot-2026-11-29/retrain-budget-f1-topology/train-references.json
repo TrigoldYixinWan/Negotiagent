@@ -1,0 +1,3029 @@
+{
+  "schemaVersion": "train-downstream-utility-1",
+  "frozenCandidatesSha256": "78753407393297520a71b5911a79494c61ee6e6220f3095751812c38d6b0562a",
+  "calibration": {
+    "displayTextBytes": 3500,
+    "verificationUnits": 8,
+    "documentHops": 8
+  },
+  "bySnapshot": {
+    "bia-osage-minerals-public-before-2013-03-13": {
+      "caseId": "bia-osage-minerals-2013-03-13",
+      "familyId": "bia-osage-minerals-negotiation-2012-2013",
+      "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+      "sourceSha256": "51977156b0828e6ebb20a817dc150447d754d19a63e9d2cf45bb995249af17b5",
+      "candidateSha256": "07517176d9a9e74c0d80780a8b95b4a824e9badc219c08190f63aa68a4a22952",
+      "hotspots": [
+        {
+          "id": "h001",
+          "weight": 3
+        },
+        {
+          "id": "h002",
+          "weight": 3
+        },
+        {
+          "id": "h003",
+          "weight": 3
+        },
+        {
+          "id": "h004",
+          "weight": 3
+        },
+        {
+          "id": "h005",
+          "weight": 3
+        },
+        {
+          "id": "h006",
+          "weight": 2
+        },
+        {
+          "id": "h007",
+          "weight": 2
+        },
+        {
+          "id": "h008",
+          "weight": 2
+        },
+        {
+          "id": "h009",
+          "weight": 2
+        },
+        {
+          "id": "h010",
+          "weight": 2
+        },
+        {
+          "id": "h011",
+          "weight": 2
+        },
+        {
+          "id": "h012",
+          "weight": 2
+        },
+        {
+          "id": "h013",
+          "weight": 3
+        },
+        {
+          "id": "h014",
+          "weight": 2
+        },
+        {
+          "id": "h015",
+          "weight": 3
+        },
+        {
+          "id": "h016",
+          "weight": 2
+        },
+        {
+          "id": "h017",
+          "weight": 3
+        },
+        {
+          "id": "h018",
+          "weight": 3
+        },
+        {
+          "id": "h019",
+          "weight": 2
+        },
+        {
+          "id": "h020",
+          "weight": 3
+        },
+        {
+          "id": "h021",
+          "weight": 2
+        },
+        {
+          "id": "h022",
+          "weight": 2
+        },
+        {
+          "id": "h023",
+          "weight": 3
+        },
+        {
+          "id": "h024",
+          "weight": 3
+        },
+        {
+          "id": "h025",
+          "weight": 3
+        },
+        {
+          "id": "h026",
+          "weight": 3
+        },
+        {
+          "id": "h027",
+          "weight": 2
+        },
+        {
+          "id": "h028",
+          "weight": 3
+        },
+        {
+          "id": "h029",
+          "weight": 3
+        },
+        {
+          "id": "h030",
+          "weight": 3
+        },
+        {
+          "id": "h031",
+          "weight": 2
+        },
+        {
+          "id": "h032",
+          "weight": 2
+        },
+        {
+          "id": "h033",
+          "weight": 3
+        },
+        {
+          "id": "h034",
+          "weight": 2
+        },
+        {
+          "id": "h035",
+          "weight": 3
+        },
+        {
+          "id": "h036",
+          "weight": 2
+        },
+        {
+          "id": "h037",
+          "weight": 3
+        },
+        {
+          "id": "h038",
+          "weight": 3
+        },
+        {
+          "id": "h039",
+          "weight": 3
+        },
+        {
+          "id": "h040",
+          "weight": 3
+        },
+        {
+          "id": "h041",
+          "weight": 3
+        },
+        {
+          "id": "h042",
+          "weight": 2
+        },
+        {
+          "id": "h043",
+          "weight": 3
+        },
+        {
+          "id": "h044",
+          "weight": 2
+        },
+        {
+          "id": "h045",
+          "weight": 2
+        },
+        {
+          "id": "h046",
+          "weight": 2
+        },
+        {
+          "id": "h047",
+          "weight": 2
+        },
+        {
+          "id": "h048",
+          "weight": 2
+        },
+        {
+          "id": "h049",
+          "weight": 3
+        },
+        {
+          "id": "h050",
+          "weight": 3
+        },
+        {
+          "id": "h051",
+          "weight": 2
+        },
+        {
+          "id": "h052",
+          "weight": 1
+        },
+        {
+          "id": "h053",
+          "weight": 2
+        },
+        {
+          "id": "h054",
+          "weight": 2
+        },
+        {
+          "id": "h055",
+          "weight": 2
+        },
+        {
+          "id": "h056",
+          "weight": 1
+        },
+        {
+          "id": "h057",
+          "weight": 2
+        },
+        {
+          "id": "h058",
+          "weight": 2
+        },
+        {
+          "id": "h059",
+          "weight": 2
+        },
+        {
+          "id": "h060",
+          "weight": 2
+        }
+      ],
+      "assessments": [
+        {
+          "id": "card:edge:c8815d1a112bc961b3ae2f91ace9a22c79cfacce40deea259c821d2dee2ce39f:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:c8815d1a112bc961b3ae2f91ace9a22c79cfacce40deea259c821d2dee2ce39f:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:914fba76c99b611bbdffb27f2aa59f6afefc72f0f1d3244cf8eaa3effa93f1da:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:914fba76c99b611bbdffb27f2aa59f6afefc72f0f1d3244cf8eaa3effa93f1da:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:d27be4cff14dde6f9227e1df9d8dda1cdb4cd414d0bd8e9f7b41ee394e21b9cf:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:d27be4cff14dde6f9227e1df9d8dda1cdb4cd414d0bd8e9f7b41ee394e21b9cf:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:d27be4cff14dde6f9227e1df9d8dda1cdb4cd414d0bd8e9f7b41ee394e21b9cf:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:d27be4cff14dde6f9227e1df9d8dda1cdb4cd414d0bd8e9f7b41ee394e21b9cf:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:move2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:0c6f4631b72c271a1d8daf1a0e06a6d0fd878b2b4a181e0136d798b925b1a320:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:0c6f4631b72c271a1d8daf1a0e06a6d0fd878b2b4a181e0136d798b925b1a320:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057:condition1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:unresolved:pair:0:35:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:0:35:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:unresolved:pair:6:10:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:6:10:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:12:44:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:12:44:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:unresolved:pair:16:44:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:16:44:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:18:34:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:18:34:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:27:30:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:27:30:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:minerals-council-proposal:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:minerals-council-proposal:p2:0:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:prop:minerals-council-proposal:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:minerals-council-proposal:p4:0:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:prop:gbc-comment:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:gbc-comment:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:gbc-comment:p9:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:gbc-comment:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p7:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:committee-establishment:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:settlement-section-nine:p2:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:settlement-section-nine:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:settlement-section-nine:p3:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:settlement-section-nine:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:settlement-section-nine:p7:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:settlement-section-nine:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p1:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p2:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p4:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p5:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p8:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p9:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p10:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:operating-procedures:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p5:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p7:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p9:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p10:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:onrr-verification:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:graham-glenn-letters:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:graham-glenn-letters:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:graham-glenn-letters:p6:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:graham-glenn-letters:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:graham-glenn-letters:p9:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:graham-glenn-letters:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cattlemens-position:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cattlemens-position:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cattlemens-position:p6:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cattlemens-position:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:february-discussion-draft:p9:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:february-discussion-draft:p9:0:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p1:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p4:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p4:0:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p6:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p6:0:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p7:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cfr-2012-part226:p7:0:move1",
+          "grounded": true,
+          "actionable": false
+        }
+      ],
+      "hotspotMatches": [
+        {
+          "atomId": "card:edge:c8815d1a112bc961b3ae2f91ace9a22c79cfacce40deea259c821d2dee2ce39f:focus",
+          "hotspotId": "h016",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:d27be4cff14dde6f9227e1df9d8dda1cdb4cd414d0bd8e9f7b41ee394e21b9cf:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:0:35:focus",
+          "hotspotId": "h001",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:0:35:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:18:34:focus",
+          "hotspotId": "h054",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:27:30:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:minerals-council-proposal:p2:0:focus",
+          "hotspotId": "h001",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:minerals-council-proposal:p2:0:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:minerals-council-proposal:p4:0:focus",
+          "hotspotId": "h002",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:committee-establishment:p4:0:focus",
+          "hotspotId": "h058",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:committee-establishment:p5:0:focus",
+          "hotspotId": "h059",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:settlement-section-nine:p2:0:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:settlement-section-nine:p3:0:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:settlement-section-nine:p7:0:focus",
+          "hotspotId": "h059",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:operating-procedures:p3:0:focus",
+          "hotspotId": "h059",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:operating-procedures:p4:0:focus",
+          "hotspotId": "h059",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:onrr-verification:p9:0:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:graham-glenn-letters:p5:0:focus",
+          "hotspotId": "h054",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:graham-glenn-letters:p6:0:focus",
+          "hotspotId": "h001",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:graham-glenn-letters:p6:0:focus",
+          "hotspotId": "h037",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:graham-glenn-letters:p9:0:focus",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:february-discussion-draft:p9:0:focus",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:cfr-2012-part226:p6:0:focus",
+          "hotspotId": "h005",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:cfr-2012-part226:p7:0:focus",
+          "hotspotId": "h016",
+          "score": 1
+        }
+      ]
+    },
+    "epa-cdr-public-before-2017-09-13": {
+      "caseId": "epa-cdr-byproducts-2017-09-13",
+      "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+      "snapshotId": "epa-cdr-public-before-2017-09-13",
+      "sourceSha256": "40b5383a75a342b0f140877c31b35cfe8c2c5de45c2531fa46acdc7b9a25e855",
+      "candidateSha256": "9f22f6720d3a489334a15eea71fb23c36d5edb1f6ab248959daadf21d1c6611e",
+      "hotspots": [
+        {
+          "id": "h001",
+          "weight": 3
+        },
+        {
+          "id": "h002",
+          "weight": 2
+        },
+        {
+          "id": "h003",
+          "weight": 3
+        },
+        {
+          "id": "h004",
+          "weight": 3
+        },
+        {
+          "id": "h005",
+          "weight": 2
+        },
+        {
+          "id": "h006",
+          "weight": 2
+        },
+        {
+          "id": "h007",
+          "weight": 3
+        },
+        {
+          "id": "h008",
+          "weight": 2
+        },
+        {
+          "id": "h009",
+          "weight": 2
+        },
+        {
+          "id": "h010",
+          "weight": 3
+        },
+        {
+          "id": "h011",
+          "weight": 2
+        },
+        {
+          "id": "h012",
+          "weight": 1
+        },
+        {
+          "id": "h013",
+          "weight": 3
+        },
+        {
+          "id": "h014",
+          "weight": 3
+        },
+        {
+          "id": "h015",
+          "weight": 2
+        },
+        {
+          "id": "h016",
+          "weight": 2
+        },
+        {
+          "id": "h017",
+          "weight": 3
+        },
+        {
+          "id": "h018",
+          "weight": 3
+        },
+        {
+          "id": "h019",
+          "weight": 2
+        },
+        {
+          "id": "h020",
+          "weight": 3
+        },
+        {
+          "id": "h021",
+          "weight": 3
+        },
+        {
+          "id": "h022",
+          "weight": 3
+        },
+        {
+          "id": "h023",
+          "weight": 2
+        },
+        {
+          "id": "h024",
+          "weight": 2
+        }
+      ],
+      "assessments": [
+        {
+          "id": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:846b82b1b5fd02f0ee7776e18807575974faedc7fdf79e3b404e26473812aea3:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:846b82b1b5fd02f0ee7776e18807575974faedc7fdf79e3b404e26473812aea3:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6a5636f8b55d63f4d242cfc9907c35fbbf55f1fc795ca9ab5b20cc4a18931602:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6a5636f8b55d63f4d242cfc9907c35fbbf55f1fc795ca9ab5b20cc4a18931602:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:dee0a4c9fb9e513d46ecbf8709a4e4ac6fafa132a17c137e8ddd5b4cdcc115c9:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:dee0a4c9fb9e513d46ecbf8709a4e4ac6fafa132a17c137e8ddd5b4cdcc115c9:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:cce0ab1b9832396d436e98bd3460f078f947eca909217a473e6cf2683dc810ed:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:cce0ab1b9832396d436e98bd3460f078f947eca909217a473e6cf2683dc810ed:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:50a954300801e21a13e58e5387f7de75eddea41d9ccb8e63eb0f18c770427e60:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:50a954300801e21a13e58e5387f7de75eddea41d9ccb8e63eb0f18c770427e60:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:816acaec7b41b884f1cf3bcaa711d443cf7da6df18b953085805b2142481108c:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:816acaec7b41b884f1cf3bcaa711d443cf7da6df18b953085805b2142481108c:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:4996e0925f712eddd913f5374e3707dc6a9513e4a47f5e9dc64bae0e756b6e2e:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:4996e0925f712eddd913f5374e3707dc6a9513e4a47f5e9dc64bae0e756b6e2e:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:7:8:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:7:8:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:9:13:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:9:13:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:5:24:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:5:24:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:13:28:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:13:28:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:33:50:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:33:50:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:39:51:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:39:51:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:12:40:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:12:40:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:37:41:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:37:41:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:8:44:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:8:44:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p8:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p10:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p11:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:meeting-notice:p11:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p5:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p7:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p11:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:draft-approaches:p11:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:epa-data-purpose:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:epa-data-purpose:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:epa-data-purpose:p3:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:epa-data-purpose:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:epa-data-purpose:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:epa-data-purpose:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p1:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p2:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p3:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p8:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:state-data-use:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p1:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p6:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p7:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:pcb-industry-examples:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p2:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p8:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p9:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:precious-metals-comments:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p8:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p9:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:byproduct-legal-history:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:tsca-amendment:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:tsca-amendment:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:tsca-amendment:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:tsca-amendment:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:tsca-amendment:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:tsca-amendment:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p7:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:cdr-2016-instructions:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p9:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:primary-form-u:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        }
+      ],
+      "hotspotMatches": [
+        {
+          "atomId": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:focus",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:condition1",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:move1",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04:move2",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:focus",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:condition1",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:move1",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb:move2",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:focus",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:condition2",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:move2",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:6a5636f8b55d63f4d242cfc9907c35fbbf55f1fc795ca9ab5b20cc4a18931602:focus",
+          "hotspotId": "h016",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:dee0a4c9fb9e513d46ecbf8709a4e4ac6fafa132a17c137e8ddd5b4cdcc115c9:focus",
+          "hotspotId": "h013",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:dee0a4c9fb9e513d46ecbf8709a4e4ac6fafa132a17c137e8ddd5b4cdcc115c9:focus",
+          "hotspotId": "h015",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:4996e0925f712eddd913f5374e3707dc6a9513e4a47f5e9dc64bae0e756b6e2e:focus",
+          "hotspotId": "h016",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:7:8:focus",
+          "hotspotId": "h019",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:7:8:focus",
+          "hotspotId": "h020",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:33:50:focus",
+          "hotspotId": "h013",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:33:50:focus",
+          "hotspotId": "h015",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:39:51:focus",
+          "hotspotId": "h005",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:8:44:focus",
+          "hotspotId": "h019",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:8:44:focus",
+          "hotspotId": "h020",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:meeting-notice:p10:0:focus",
+          "hotspotId": "h002",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:draft-approaches:p7:0:focus",
+          "hotspotId": "h007",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:pcb-industry-examples:p3:0:focus",
+          "hotspotId": "h013",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:pcb-industry-examples:p3:0:focus",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:pcb-industry-examples:p4:0:focus",
+          "hotspotId": "h013",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:precious-metals-comments:p2:0:focus",
+          "hotspotId": "h013",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:precious-metals-comments:p2:0:focus",
+          "hotspotId": "h014",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:precious-metals-comments:p8:0:focus",
+          "hotspotId": "h006",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:precious-metals-comments:p8:0:focus",
+          "hotspotId": "h013",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:byproduct-legal-history:p2:0:focus",
+          "hotspotId": "h011",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:byproduct-legal-history:p6:0:focus",
+          "hotspotId": "h005",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:cdr-2016-instructions:p7:0:focus",
+          "hotspotId": "h005",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:primary-form-u:p9:0:focus",
+          "hotspotId": "h017",
+          "score": 1
+        }
+      ]
+    },
+    "port-st-lucie-local298-public-before-2026-02-02": {
+      "caseId": "port-st-lucie-local298-feb2-2026",
+      "familyId": "port-st-lucie-local298-civilian-2026",
+      "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+      "sourceSha256": "3e7de252d7f2d762308a412c37054adf4acde37fdf5f43b62f1c45ac2be1c18a",
+      "candidateSha256": "5b46be170cc8dfcc7b1fe5f392a1a1dd932a1484093bf1f88930348196b7787c",
+      "hotspots": [
+        {
+          "id": "h001",
+          "weight": 3
+        },
+        {
+          "id": "h002",
+          "weight": 3
+        },
+        {
+          "id": "h003",
+          "weight": 3
+        },
+        {
+          "id": "h004",
+          "weight": 3
+        },
+        {
+          "id": "h005",
+          "weight": 2
+        },
+        {
+          "id": "h006",
+          "weight": 2
+        },
+        {
+          "id": "h007",
+          "weight": 2
+        },
+        {
+          "id": "h008",
+          "weight": 2
+        },
+        {
+          "id": "h009",
+          "weight": 2
+        },
+        {
+          "id": "h010",
+          "weight": 2
+        },
+        {
+          "id": "h011",
+          "weight": 2
+        },
+        {
+          "id": "h012",
+          "weight": 1
+        }
+      ],
+      "assessments": [
+        {
+          "id": "card:edge:6ba31c0ca927558620f4573a427e6968bf64de859618fa299c9d3f5cbdec04d3:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6ba31c0ca927558620f4573a427e6968bf64de859618fa299c9d3f5cbdec04d3:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:13dc2ec77b3ef5ae575f42eaee63c736dee9fd36a6e13eddd22af9328594588c:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:13dc2ec77b3ef5ae575f42eaee63c736dee9fd36a6e13eddd22af9328594588c:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:1f5b9f21bfc2da7f61f95a3537426321c9c9b88a8dc937bedcc34bb52a354d5a:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:1f5b9f21bfc2da7f61f95a3537426321c9c9b88a8dc937bedcc34bb52a354d5a:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9:condition3",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:3e3a0c1c6c94e3373fe4b3341435cfe2a74f687d05a4433bf0f88c86a41681a7:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:3e3a0c1c6c94e3373fe4b3341435cfe2a74f687d05a4433bf0f88c86a41681a7:condition1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:3e3a0c1c6c94e3373fe4b3341435cfe2a74f687d05a4433bf0f88c86a41681a7:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:3e3a0c1c6c94e3373fe4b3341435cfe2a74f687d05a4433bf0f88c86a41681a7:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:ce155c01054a769ce799b7f5fdf38913dbaff1c7c3f5d681d7ea2778b142de0f:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:ce155c01054a769ce799b7f5fdf38913dbaff1c7c3f5d681d7ea2778b142de0f:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:8077e92b4966c4b5a6f2d7306116fc86ea1bfffb35b1071e6c96429fd5f65ef0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:8077e92b4966c4b5a6f2d7306116fc86ea1bfffb35b1071e6c96429fd5f65ef0:condition1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:8077e92b4966c4b5a6f2d7306116fc86ea1bfffb35b1071e6c96429fd5f65ef0:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:8077e92b4966c4b5a6f2d7306116fc86ea1bfffb35b1071e6c96429fd5f65ef0:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:8077e92b4966c4b5a6f2d7306116fc86ea1bfffb35b1071e6c96429fd5f65ef0:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:9294633bc0d9d9c3a0ca24266a4728f0f986c580a650554548203084c94b9551:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:9294633bc0d9d9c3a0ca24266a4728f0f986c580a650554548203084c94b9551:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:9294633bc0d9d9c3a0ca24266a4728f0f986c580a650554548203084c94b9551:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:9294633bc0d9d9c3a0ca24266a4728f0f986c580a650554548203084c94b9551:condition3",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:9294633bc0d9d9c3a0ca24266a4728f0f986c580a650554548203084c94b9551:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:9294633bc0d9d9c3a0ca24266a4728f0f986c580a650554548203084c94b9551:move2",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:7381ab55dc21982bed9f07d79b382fa6c679126a7d509b87598ada8681444a02:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:7381ab55dc21982bed9f07d79b382fa6c679126a7d509b87598ada8681444a02:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:7381ab55dc21982bed9f07d79b382fa6c679126a7d509b87598ada8681444a02:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:7381ab55dc21982bed9f07d79b382fa6c679126a7d509b87598ada8681444a02:condition3",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:7381ab55dc21982bed9f07d79b382fa6c679126a7d509b87598ada8681444a02:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:7381ab55dc21982bed9f07d79b382fa6c679126a7d509b87598ada8681444a02:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:f032f6d45c99e30819bc29f927e8b913201c2f50c464aa6a1cfa7f3e2f2adb92:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f032f6d45c99e30819bc29f927e8b913201c2f50c464aa6a1cfa7f3e2f2adb92:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f032f6d45c99e30819bc29f927e8b913201c2f50c464aa6a1cfa7f3e2f2adb92:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f032f6d45c99e30819bc29f927e8b913201c2f50c464aa6a1cfa7f3e2f2adb92:condition3",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:f032f6d45c99e30819bc29f927e8b913201c2f50c464aa6a1cfa7f3e2f2adb92:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:f032f6d45c99e30819bc29f927e8b913201c2f50c464aa6a1cfa7f3e2f2adb92:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition3",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition4",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:move2",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6daa8674d8dd13a5cf7ea7a3f6efb79689e56456b48a42534bdb19d0197d98c6:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6daa8674d8dd13a5cf7ea7a3f6efb79689e56456b48a42534bdb19d0197d98c6:condition1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6daa8674d8dd13a5cf7ea7a3f6efb79689e56456b48a42534bdb19d0197d98c6:condition2",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6daa8674d8dd13a5cf7ea7a3f6efb79689e56456b48a42534bdb19d0197d98c6:condition3",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:edge:6daa8674d8dd13a5cf7ea7a3f6efb79689e56456b48a42534bdb19d0197d98c6:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:edge:6daa8674d8dd13a5cf7ea7a3f6efb79689e56456b48a42534bdb19d0197d98c6:move2",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:unresolved:pair:3:25:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:3:25:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:15:70:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:15:70:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:23:68:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:23:68:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:39:47:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:39:47:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:11:70:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:unresolved:pair:11:70:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p8:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p10:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:predecessor-agreement:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p10:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p11:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:local-298-employee-notice:p11:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p4:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p9:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p10:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-approval-statute:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p3:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p4:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p4:0:move1",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p5:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p10:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p11:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p11:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p12:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-fope-approval-docket:p12:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p4:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p7:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p8:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p9:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p10:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:fope-contract-change-summary:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p4:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p5:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p7:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p9:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-personnel-handbook:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p3:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p5:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p8:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:city-budget-ordinance:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p9:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p10:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p12:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-representation-certification:p12:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p3:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p3:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p5:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p5:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p6:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p6:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p9:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p9:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p10:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-dues-deduction:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p1:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p1:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p2:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p2:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p4:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p4:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p6:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p6:0:move1",
+          "grounded": true,
+          "actionable": true
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p7:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p7:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p8:0:focus",
+          "grounded": true,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p8:0:move1",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p10:0:focus",
+          "grounded": false,
+          "actionable": false
+        },
+        {
+          "id": "card:prop:florida-bargaining-impasse:p10:0:move1",
+          "grounded": false,
+          "actionable": false
+        }
+      ],
+      "hotspotMatches": [
+        {
+          "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:focus",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition2",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition3",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition4",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:move2",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:3:25:focus",
+          "hotspotId": "h008",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:23:68:focus",
+          "hotspotId": "h008",
+          "score": 1
+        },
+        {
+          "atomId": "card:unresolved:pair:39:47:focus",
+          "hotspotId": "h008",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:predecessor-agreement:p8:0:focus",
+          "hotspotId": "h007",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:florida-bargaining-approval-statute:p10:0:focus",
+          "hotspotId": "h008",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:city-fope-approval-docket:p4:0:focus",
+          "hotspotId": "h008",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:fope-contract-change-summary:p4:0:focus",
+          "hotspotId": "h002",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:fope-contract-change-summary:p9:0:focus",
+          "hotspotId": "h008",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:florida-dues-deduction:p2:0:focus",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:florida-dues-deduction:p3:0:focus",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:florida-dues-deduction:p4:0:focus",
+          "hotspotId": "h011",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:florida-dues-deduction:p5:0:focus",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:florida-dues-deduction:p6:0:focus",
+          "hotspotId": "h012",
+          "score": 1
+        },
+        {
+          "atomId": "card:prop:florida-dues-deduction:p9:0:focus",
+          "hotspotId": "h012",
+          "score": 1
+        }
+      ]
+    }
+  }
+}

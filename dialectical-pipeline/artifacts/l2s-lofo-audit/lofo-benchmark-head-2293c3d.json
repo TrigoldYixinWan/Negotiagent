@@ -1,0 +1,3545 @@
+{
+  "schemaVersion": "plan-a-lofo-benchmark-1",
+  "split": "train",
+  "evaluationRuns": 0,
+  "frozenCandidatesSha256": "78753407393297520a71b5911a79494c61ee6e6220f3095751812c38d6b0562a",
+  "seed": 1,
+  "iterations": 50,
+  "samples": 6,
+  "beamWidth": 4,
+  "planB": {
+    "cases": [
+      {
+        "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+        "caseId": "bia-osage-minerals-2013-03-13",
+        "familyId": "bia-osage-minerals-negotiation-2012-2013",
+        "bundleIds": [
+          "B000001",
+          "B000005",
+          "B000004",
+          "B000007"
+        ],
+        "expansions": 4,
+        "trace": [
+          {
+            "action": "EXPAND",
+            "bundleId": "B000002",
+            "revealed": [
+              "B000010",
+              "B000011"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000001",
+            "revealed": [
+              "B000009",
+              "B000004"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000005",
+            "revealed": [
+              "B000013",
+              "B000007"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000003",
+            "revealed": [
+              "B000037",
+              "B000036"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000001",
+            "costs": {
+              "cards": 1,
+              "sources": 1,
+              "documents": 1,
+              "textBytes": 879
+            },
+            "bridgePath": [
+              "B000001"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000005",
+            "costs": {
+              "cards": 2,
+              "sources": 2,
+              "documents": 2,
+              "textBytes": 1607
+            },
+            "bridgePath": [
+              "B000001",
+              "B000005"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000004",
+            "costs": {
+              "cards": 3,
+              "sources": 2,
+              "documents": 2,
+              "textBytes": 2266
+            },
+            "bridgePath": [
+              "B000001",
+              "B000004"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000007",
+            "costs": {
+              "cards": 4,
+              "sources": 4,
+              "documents": 4,
+              "textBytes": 3119
+            },
+            "bridgePath": [
+              "B000004",
+              "B000007"
+            ]
+          },
+          {
+            "action": "STOP",
+            "reason": "no_feasible_bundle"
+          }
+        ],
+        "reward": 0.6044159663865547,
+        "rawF1": 0.030612244897959193,
+        "weightedRecall": 0.0206896551724138,
+        "groundedRelevantPointRate": 0.11764705882352941
+      },
+      {
+        "snapshotId": "epa-cdr-public-before-2017-09-13",
+        "caseId": "epa-cdr-byproducts-2017-09-13",
+        "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+        "bundleIds": [
+          "B000000",
+          "B000001",
+          "B000002",
+          "B000025"
+        ],
+        "expansions": 4,
+        "trace": [
+          {
+            "action": "EXPAND",
+            "bundleId": "B000002",
+            "revealed": [
+              "B000001"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000011",
+            "revealed": [
+              "B000019",
+              "B000025",
+              "B000012"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000007",
+            "revealed": [
+              "B000008",
+              "B000061"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000055",
+            "revealed": [
+              "B000053",
+              "B000054",
+              "B000050",
+              "B000052"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000000",
+            "costs": {
+              "cards": 1,
+              "sources": 2,
+              "documents": 2,
+              "textBytes": 861
+            },
+            "bridgePath": [
+              "B000000"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000001",
+            "costs": {
+              "cards": 2,
+              "sources": 3,
+              "documents": 3,
+              "textBytes": 1799
+            },
+            "bridgePath": [
+              "B000000",
+              "B000001"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000002",
+            "costs": {
+              "cards": 3,
+              "sources": 4,
+              "documents": 4,
+              "textBytes": 2905
+            },
+            "bridgePath": [
+              "B000000",
+              "B000002"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000025",
+            "costs": {
+              "cards": 4,
+              "sources": 4,
+              "documents": 4,
+              "textBytes": 3200
+            },
+            "bridgePath": [
+              "B000000",
+              "B000011",
+              "B000025"
+            ]
+          },
+          {
+            "action": "STOP",
+            "reason": "no_feasible_bundle"
+          }
+        ],
+        "reward": 0.9534523809523809,
+        "rawF1": 0.0898876404494382,
+        "weightedRecall": 0.06779661016949151,
+        "groundedRelevantPointRate": 0.7333333333333333
+      },
+      {
+        "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+        "caseId": "port-st-lucie-local298-feb2-2026",
+        "familyId": "port-st-lucie-local298-civilian-2026",
+        "bundleIds": [
+          "B000004",
+          "B000010",
+          "B000006"
+        ],
+        "expansions": 4,
+        "trace": [
+          {
+            "action": "EXPAND",
+            "bundleId": "B000010",
+            "revealed": [
+              "B000006",
+              "B000007"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000003",
+            "revealed": [
+              "B000004",
+              "B000008",
+              "B000009"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000035",
+            "revealed": [
+              "B000033",
+              "B000032"
+            ]
+          },
+          {
+            "action": "EXPAND",
+            "bundleId": "B000039",
+            "revealed": [
+              "B000038",
+              "B000040",
+              "B000041",
+              "B000043"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000004",
+            "costs": {
+              "cards": 1,
+              "sources": 1,
+              "documents": 1,
+              "textBytes": 915
+            },
+            "bridgePath": [
+              "B000004"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000010",
+            "costs": {
+              "cards": 2,
+              "sources": 2,
+              "documents": 2,
+              "textBytes": 2302
+            },
+            "bridgePath": [
+              "B000004",
+              "B000011",
+              "B000010"
+            ]
+          },
+          {
+            "action": "SELECT",
+            "bundleId": "B000006",
+            "costs": {
+              "cards": 3,
+              "sources": 3,
+              "documents": 3,
+              "textBytes": 3302
+            },
+            "bridgePath": [
+              "B000010",
+              "B000006"
+            ]
+          },
+          {
+            "action": "STOP",
+            "reason": "no_feasible_bundle"
+          }
+        ],
+        "reward": 0.3546547619047618,
+        "rawF1": 0.04651162790697674,
+        "weightedRecall": 0.03703703703703703,
+        "groundedRelevantPointRate": 0.25
+      }
+    ],
+    "meanReward": 0.6375077030812325,
+    "meanRawF1": 0.05567050441812471,
+    "meanWeightedRecall": 0.041841100792980784,
+    "meanGroundedRelevantPointRate": 0.3669934640522876
+  },
+  "l2sGreedy": {
+    "algorithm": "l2s",
+    "decoding": "greedy",
+    "policy": {
+      "version": "subgraph-value-1",
+      "algorithm": "l2s",
+      "seed": 1,
+      "iterations": 50,
+      "samples": 6,
+      "weights": [
+        0.14180916338979116,
+        0.3979472080124347,
+        0.8625916059923633,
+        -0.696159670344227,
+        -0.4426321380286398,
+        0.27107682356787693,
+        -0.5369208496291714,
+        0.19192986667190198,
+        0.08617833484160685,
+        0.2962135025782837,
+        -0.060119764091485006,
+        -0.05427008203754523,
+        -0.3336432854369929,
+        0.22894509516000028,
+        0.4482905306730953
+      ],
+      "featureNames": [
+        "selectBias",
+        "dHotspotCoverage",
+        "dMeanAction",
+        "dMeanCertainty",
+        "dRepeatedTopics",
+        "dDocumentHops",
+        "dBriefBytes",
+        "expandBias",
+        "expandLookaheadGain",
+        "expandSourceHotspot",
+        "expandProximity",
+        "expandNovelty",
+        "stopBias",
+        "stopHasPicked",
+        "stopProgress"
+      ],
+      "rewardSource": "train-split-downstream-utility",
+      "trainingFamilyIds": [
+        "bia-osage-minerals-negotiation-2012-2013",
+        "epa-cdr-inorganic-byproducts-negotiation-2017",
+        "port-st-lucie-local298-civilian-2026"
+      ],
+      "meanTrainReward": [
+        0.7455531320531321,
+        0.7358272792022792,
+        0.7033386243386244,
+        0.9326880458722564
+      ],
+      "deployment": {
+        "emptyStopBias": 0,
+        "meanGreedyReward": 0.9326880458722564,
+        "rawMeanGreedyReward": 0.9326880458722564,
+        "scope": "train",
+        "candidateBiases": 7
+      }
+    },
+    "inSample": {
+      "cases": [
+        {
+          "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+          "caseId": "bia-osage-minerals-2013-03-13",
+          "familyId": "bia-osage-minerals-negotiation-2012-2013",
+          "bundleIds": [
+            "B000005",
+            "B000004",
+            "B000002"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000005",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 729
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000002",
+              "revealed": [
+                "B000010",
+                "B000011"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000001",
+              "revealed": [
+                "B000009",
+                "B000004"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000004",
+              "revealed": [
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000005",
+              "revealed": [
+                "B000013"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000004",
+              "costs": {
+                "cards": 2,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1388
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 3,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 1840
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.852904761904762,
+          "rawF1": 0.034285714285714294,
+          "weightedRecall": 0.0206896551724138,
+          "groundedRelevantPointRate": 0.2,
+          "localDecisionAudit": {
+            "totalRegret": 0.8414691876750702,
+            "errorCounts": {
+              "expansion_deficit": 1,
+              "selection_ranking_error": 0,
+              "premature_stop": 0,
+              "late_stop": 2,
+              "wrong_expansion": 1
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000005",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.3285422772725487,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.3440952380952382,
+                "regret": 0.044952380952380855,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000002",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.2556698481752983,
+                "bestAction": "STOP",
+                "bestQ": 1.2991428571428574,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000001",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.22171656852085264,
+                "bestAction": "STOP",
+                "bestQ": 1.2991428571428574,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000004",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.24166403401053393,
+                "bestAction": "EXPAND B000009",
+                "bestQ": 1.6494215686274514,
+                "regret": 0.350278711484594,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 5,
+                "chosenAction": "EXPAND B000005",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.21912970417028194,
+                "bestAction": "STOP",
+                "bestQ": 1.2991428571428574,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000004",
+                "chosenQ": 1.0493928571428572,
+                "chosenLogit": 0.2158717884280726,
+                "bestAction": "STOP",
+                "bestQ": 1.2991428571428574,
+                "regret": 0.24975000000000014,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 0.852904761904762,
+                "chosenLogit": 0.2207496452847018,
+                "bestAction": "STOP",
+                "bestQ": 1.0493928571428572,
+                "regret": 0.19648809523809518,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 0.852904761904762,
+                "chosenLogit": 0.23151970772782887,
+                "bestAction": "STOP",
+                "bestQ": 0.852904761904762,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "epa-cdr-public-before-2017-09-13",
+          "caseId": "epa-cdr-byproducts-2017-09-13",
+          "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+          "bundleIds": [
+            "B000002",
+            "B000011",
+            "B000001"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1107
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000002",
+              "revealed": [
+                "B000001"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000011",
+              "revealed": [
+                "B000019",
+                "B000025",
+                "B000012"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 2,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1497
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000007",
+              "revealed": [
+                "B000008",
+                "B000061"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000008",
+              "revealed": [
+                "B000053"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000001",
+              "costs": {
+                "cards": 3,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 2435
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 1.905468899521531,
+          "rawF1": 0.1653543307086614,
+          "weightedRecall": 0.11864406779661014,
+          "groundedRelevantPointRate": 0.7272727272727273,
+          "localDecisionAudit": {
+            "totalRegret": 0.7949799849273538,
+            "errorCounts": {
+              "expansion_deficit": 1,
+              "selection_ranking_error": 1,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 2
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 1.4117619047619043,
+                "chosenLogit": 0.40635655854573494,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.8334047619047615,
+                "regret": 0.4216428571428572,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000002",
+                "chosenQ": 1.905468899521531,
+                "chosenLogit": 0.30394885397316,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.905468899521531,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000011",
+                "chosenQ": 1.905468899521531,
+                "chosenLogit": 0.20969337360493562,
+                "bestAction": "SELECT B000001",
+                "bestQ": 1.905468899521531,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 4,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 2.0914597069597063,
+                "chosenLogit": 0.19306315820006612,
+                "bestAction": "SELECT B000001",
+                "bestQ": 2.0914597069597063,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 5,
+                "chosenAction": "EXPAND B000007",
+                "chosenQ": 2.0914597069597063,
+                "chosenLogit": 0.18859413011670295,
+                "bestAction": "EXPAND B000055",
+                "bestQ": 2.120245421245421,
+                "regret": 0.028785714285714636,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 6,
+                "chosenAction": "EXPAND B000008",
+                "chosenQ": 2.0914597069597063,
+                "chosenLogit": 0.19685111019655327,
+                "bestAction": "EXPAND B000061",
+                "bestQ": 2.250020313020313,
+                "regret": 0.15856060606060662,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000001",
+                "chosenQ": 2.0706263736263733,
+                "chosenLogit": 0.16805318546676348,
+                "bestAction": "SELECT B000019",
+                "bestQ": 2.0914597069597063,
+                "regret": 0.020833333333333037,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 1.905468899521531,
+                "chosenLogit": 0.23151970772782887,
+                "bestAction": "SELECT B000019",
+                "bestQ": 2.0706263736263733,
+                "regret": 0.16515747410484227,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+          "caseId": "port-st-lucie-local298-feb2-2026",
+          "familyId": "port-st-lucie-local298-civilian-2026",
+          "bundleIds": [
+            "B000004",
+            "B000011",
+            "B000006"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "EXPAND",
+              "bundleId": "B000010",
+              "revealed": [
+                "B000006",
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000011",
+              "revealed": [
+                "B000004"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000003",
+              "revealed": [
+                "B000008",
+                "B000009"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000008",
+              "revealed": [
+                "B000000"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000004",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 915
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2134
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000006",
+              "costs": {
+                "cards": 3,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 3134
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.039690476190476165,
+          "rawF1": 0,
+          "weightedRecall": 0,
+          "groundedRelevantPointRate": 0,
+          "localDecisionAudit": {
+            "totalRegret": 1.3218406593406593,
+            "errorCounts": {
+              "expansion_deficit": 0,
+              "selection_ranking_error": 2,
+              "premature_stop": 0,
+              "late_stop": 1,
+              "wrong_expansion": 3
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "EXPAND B000010",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.311322367713559,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000011",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.2936716725275217,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000003",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.2828134980619826,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000008",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.28156742894571324,
+                "bestAction": "SELECT B000010",
+                "bestQ": 0.6168058608058606,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 5,
+                "chosenAction": "SELECT B000004",
+                "chosenQ": 0.48531385281385275,
+                "chosenLogit": 0.2801388251413713,
+                "bestAction": "SELECT B000010",
+                "bestQ": 0.6168058608058606,
+                "regret": 0.1314920079920079,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 0.1618809523809524,
+                "chosenLogit": 0.1398640147140508,
+                "bestAction": "SELECT B000010",
+                "bestQ": 0.48531385281385275,
+                "regret": 0.32343290043290035,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000006",
+                "chosenQ": 0.039690476190476165,
+                "chosenLogit": 0.12566637271484318,
+                "bestAction": "STOP",
+                "bestQ": 0.1618809523809524,
+                "regret": 0.12219047619047624,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 0.039690476190476165,
+                "chosenLogit": 0.23151970772782887,
+                "bestAction": "STOP",
+                "bestQ": 0.039690476190476165,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        }
+      ],
+      "meanReward": 0.9326880458722564,
+      "meanRawF1": 0.0665466816647919,
+      "meanWeightedRecall": 0.04644457432300798,
+      "meanGroundedRelevantPointRate": 0.3090909090909091
+    },
+    "lofo": {
+      "cases": [
+        {
+          "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+          "caseId": "bia-osage-minerals-2013-03-13",
+          "familyId": "bia-osage-minerals-negotiation-2012-2013",
+          "bundleIds": [
+            "B000002",
+            "B000005",
+            "B000001",
+            "B000007"
+          ],
+          "expansions": 3,
+          "trace": [
+            {
+              "action": "EXPAND",
+              "bundleId": "B000002",
+              "revealed": [
+                "B000010",
+                "B000011"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 453
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000005",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 1181
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000001",
+              "costs": {
+                "cards": 3,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2059
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000001",
+              "revealed": [
+                "B000009",
+                "B000004"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000005",
+              "revealed": [
+                "B000013",
+                "B000007"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000007",
+              "costs": {
+                "cards": 4,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 2912
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "no_feasible_action"
+            }
+          ],
+          "reward": 0.6296666666666668,
+          "rawF1": 0.03157894736842106,
+          "weightedRecall": 0.0206896551724138,
+          "groundedRelevantPointRate": 0.06666666666666667,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 1.1345108225108222,
+            "errorCounts": {
+              "expansion_deficit": 2,
+              "selection_ranking_error": 0,
+              "premature_stop": 0,
+              "late_stop": 2,
+              "wrong_expansion": 2
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "EXPAND B000002",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.5255677913698263,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.3440952380952382,
+                "regret": 0.044952380952380855,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 2,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 1.069619047619048,
+                "chosenLogit": 0.4508837687093296,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.3440952380952382,
+                "regret": 0.2744761904761903,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 3,
+                "chosenAction": "SELECT B000005",
+                "chosenQ": 1.069619047619048,
+                "chosenLogit": 0.5928955731713011,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.1145714285714288,
+                "regret": 0.044952380952380855,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 4,
+                "chosenAction": "SELECT B000001",
+                "chosenQ": 0.8599480519480522,
+                "chosenLogit": 0.5088349804249306,
+                "bestAction": "STOP",
+                "bestQ": 1.069619047619048,
+                "regret": 0.20967099567099567,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 5,
+                "chosenAction": "EXPAND B000001",
+                "chosenQ": 0.8599480519480522,
+                "chosenLogit": 0.4391967011489768,
+                "bestAction": "STOP",
+                "bestQ": 0.8599480519480522,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 6,
+                "chosenAction": "EXPAND B000005",
+                "chosenQ": 0.8599480519480522,
+                "chosenLogit": 0.4406727917741692,
+                "bestAction": "EXPAND B000009",
+                "bestQ": 1.1901255411255414,
+                "regret": 0.3301774891774891,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000007",
+                "chosenQ": 0.6296666666666668,
+                "chosenLogit": 0.43762470361846706,
+                "bestAction": "STOP",
+                "bestQ": 0.8599480519480522,
+                "regret": 0.23028138528138542,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 0.6296666666666668,
+                "chosenLogit": 0.2501675324991446,
+                "bestAction": "STOP",
+                "bestQ": 0.6296666666666668,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "epa-cdr-public-before-2017-09-13",
+          "caseId": "epa-cdr-byproducts-2017-09-13",
+          "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+          "bundleIds": [
+            "B000002"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1107
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000055",
+              "revealed": [
+                "B000019",
+                "B000053",
+                "B000054",
+                "B000050",
+                "B000052"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000050",
+              "revealed": [
+                "B000016",
+                "B000006",
+                "B000018",
+                "B000049",
+                "B000051",
+                "B000063"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000049",
+              "revealed": [
+                "B000030",
+                "B000048",
+                "B000061"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000030",
+              "revealed": [
+                "B000012",
+                "B000014",
+                "B000003",
+                "B000029",
+                "B000031"
+              ]
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.6949725274725275,
+          "rawF1": 0.031249999999999993,
+          "weightedRecall": 0.016949152542372878,
+          "groundedRelevantPointRate": 0.6,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 2.5214590818538163,
+            "errorCounts": {
+              "expansion_deficit": 1,
+              "selection_ranking_error": 0,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 4
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 1.4117619047619043,
+                "chosenLogit": 0.515559394206712,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.8334047619047615,
+                "regret": 0.4216428571428572,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000055",
+                "chosenQ": 1.7353492063492062,
+                "chosenLogit": 0.2547080178951078,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.905468899521531,
+                "regret": 0.17011969317232478,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000050",
+                "chosenQ": 1.9106925647451964,
+                "chosenLogit": 0.40759804909841935,
+                "bestAction": "SELECT B000011",
+                "bestQ": 1.9605259740259735,
+                "regret": 0.04983340928077706,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000049",
+                "chosenQ": 1.9106925647451964,
+                "chosenLogit": 0.329396727252382,
+                "bestAction": "SELECT B000011",
+                "bestQ": 2.1320735930735926,
+                "regret": 0.22138102832839612,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 5,
+                "chosenAction": "EXPAND B000030",
+                "chosenQ": 1.9106925647451964,
+                "chosenLogit": 0.42646920873463223,
+                "bestAction": "SELECT B000011",
+                "bestQ": 2.1320735930735926,
+                "regret": 0.22138102832839612,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 6,
+                "chosenAction": "STOP",
+                "chosenQ": 0.6949725274725275,
+                "chosenLogit": 0.03836906392117409,
+                "bestAction": "SELECT B000011",
+                "bestQ": 2.1320735930735926,
+                "regret": 1.4371010656010652,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+          "caseId": "port-st-lucie-local298-feb2-2026",
+          "familyId": "port-st-lucie-local298-civilian-2026",
+          "bundleIds": [
+            "B000011",
+            "B000004",
+            "B000006"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1220
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000010",
+              "revealed": [
+                "B000006",
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000003",
+              "revealed": [
+                "B000004",
+                "B000008",
+                "B000009"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000035",
+              "revealed": [
+                "B000033",
+                "B000032"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000006",
+              "revealed": [
+                "B000045",
+                "B000060"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000004",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2134
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000006",
+              "costs": {
+                "cards": 3,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 3134
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.039690476190476165,
+          "rawF1": 0,
+          "weightedRecall": 0,
+          "groundedRelevantPointRate": 0,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 2.002317099567099,
+            "errorCounts": {
+              "expansion_deficit": 1,
+              "selection_ranking_error": 1,
+              "premature_stop": 0,
+              "late_stop": 1,
+              "wrong_expansion": 3
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.6437472720268538,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.38090476190476186,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000010",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.31068510541024014,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.827565476190476,
+                "regret": 0.34342261904761895,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000003",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.30416913432955295,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.827565476190476,
+                "regret": 0.34342261904761895,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000035",
+                "chosenQ": 0.827565476190476,
+                "chosenLogit": 0.2649071262390679,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.827565476190476,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 5,
+                "chosenAction": "EXPAND B000006",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.24064491218947945,
+                "bestAction": "EXPAND B000033",
+                "bestQ": 0.9742575757575758,
+                "regret": 0.49011471861471867,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000004",
+                "chosenQ": 0.1618809523809524,
+                "chosenLogit": 0.1935154182788263,
+                "bestAction": "SELECT B000010",
+                "bestQ": 0.4841428571428571,
+                "regret": 0.3222619047619047,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000006",
+                "chosenQ": 0.039690476190476165,
+                "chosenLogit": 0.18044211311510605,
+                "bestAction": "STOP",
+                "bestQ": 0.1618809523809524,
+                "regret": 0.12219047619047624,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 0.039690476190476165,
+                "chosenLogit": 0.2238687006805718,
+                "bestAction": "STOP",
+                "bestQ": 0.039690476190476165,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        }
+      ],
+      "meanReward": 0.4547765567765569,
+      "meanRawF1": 0.02094298245614035,
+      "meanWeightedRecall": 0.012546269238262226,
+      "meanGroundedRelevantPointRate": 0.2222222222222222
+    }
+  },
+  "l2sBeam": {
+    "algorithm": "l2s",
+    "decoding": "beam",
+    "policy": {
+      "version": "subgraph-value-1",
+      "algorithm": "l2s",
+      "seed": 1,
+      "iterations": 50,
+      "samples": 6,
+      "weights": [
+        0.14180916338979116,
+        0.3979472080124347,
+        0.8625916059923633,
+        -0.696159670344227,
+        -0.4426321380286398,
+        0.27107682356787693,
+        -0.5369208496291714,
+        0.19192986667190198,
+        0.08617833484160685,
+        0.2962135025782837,
+        -0.060119764091485006,
+        -0.05427008203754523,
+        -0.3336432854369929,
+        0.22894509516000028,
+        0.4482905306730953
+      ],
+      "featureNames": [
+        "selectBias",
+        "dHotspotCoverage",
+        "dMeanAction",
+        "dMeanCertainty",
+        "dRepeatedTopics",
+        "dDocumentHops",
+        "dBriefBytes",
+        "expandBias",
+        "expandLookaheadGain",
+        "expandSourceHotspot",
+        "expandProximity",
+        "expandNovelty",
+        "stopBias",
+        "stopHasPicked",
+        "stopProgress"
+      ],
+      "rewardSource": "train-split-downstream-utility",
+      "trainingFamilyIds": [
+        "bia-osage-minerals-negotiation-2012-2013",
+        "epa-cdr-inorganic-byproducts-negotiation-2017",
+        "port-st-lucie-local298-civilian-2026"
+      ],
+      "meanTrainReward": [
+        0.7455531320531321,
+        0.7295905067155067,
+        0.6869894179894181,
+        0.6758624338624338
+      ],
+      "deployment": {
+        "emptyStopBias": 0.6621855617095417,
+        "meanGreedyReward": 0.7165925925925927,
+        "rawMeanGreedyReward": 0.6758624338624338,
+        "scope": "train",
+        "candidateBiases": 7
+      }
+    },
+    "inSample": {
+      "cases": [
+        {
+          "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+          "caseId": "bia-osage-minerals-2013-03-13",
+          "familyId": "bia-osage-minerals-negotiation-2012-2013",
+          "bundleIds": [
+            "B000005",
+            "B000004",
+            "B000002"
+          ],
+          "expansions": 1,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000005",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 729
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000001",
+              "revealed": [
+                "B000009",
+                "B000004"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000004",
+              "costs": {
+                "cards": 2,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1388
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 3,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 1840
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.852904761904762,
+          "rawF1": 0.034285714285714294,
+          "weightedRecall": 0.0206896551724138,
+          "groundedRelevantPointRate": 0.2,
+          "localDecisionAudit": {
+            "totalRegret": 1.5153960108518936,
+            "errorCounts": {
+              "expansion_deficit": 3,
+              "selection_ranking_error": 0,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 0
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000005",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.3285422772725487,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.3440952380952382,
+                "regret": 0.044952380952380855,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000001",
+                "chosenQ": 1.2991428571428574,
+                "chosenLogit": 0.22171656852085264,
+                "bestAction": "STOP",
+                "bestQ": 1.2991428571428574,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 3,
+                "chosenAction": "SELECT B000004",
+                "chosenQ": 1.0493928571428572,
+                "chosenLogit": 0.2158717884280726,
+                "bestAction": "EXPAND B000009",
+                "bestQ": 1.6494215686274514,
+                "regret": 0.6000287114845941,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 4,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 0.852904761904762,
+                "chosenLogit": 0.2207496452847018,
+                "bestAction": "EXPAND B000009",
+                "bestQ": 1.3965512820512822,
+                "regret": 0.5436465201465202,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 5,
+                "chosenAction": "STOP",
+                "chosenQ": 0.852904761904762,
+                "chosenLogit": 0.23151970772782887,
+                "bestAction": "EXPAND B000009",
+                "bestQ": 1.1796731601731605,
+                "regret": 0.32676839826839843,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "epa-cdr-public-before-2017-09-13",
+          "caseId": "epa-cdr-byproducts-2017-09-13",
+          "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+          "bundleIds": [
+            "B000011",
+            "B000000",
+            "B000012"
+          ],
+          "expansions": 2,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 391
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000002",
+              "revealed": [
+                "B000001"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000011",
+              "revealed": [
+                "B000019",
+                "B000025",
+                "B000012"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000000",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 1251
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000012",
+              "costs": {
+                "cards": 3,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 1711
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 1.1349920634920634,
+          "rawF1": 0.10666666666666665,
+          "weightedRecall": 0.06779661016949151,
+          "groundedRelevantPointRate": 0.625,
+          "localDecisionAudit": {
+            "totalRegret": 1.472055555555555,
+            "errorCounts": {
+              "expansion_deficit": 2,
+              "selection_ranking_error": 1,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 1
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 1.4325952380952378,
+                "chosenLogit": 0.4029959068388369,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.8334047619047615,
+                "regret": 0.4008095238095237,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000002",
+                "chosenQ": 1.9263022328548642,
+                "chosenLogit": 0.33324948781930636,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.9263022328548642,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000011",
+                "chosenQ": 2.0409047619047618,
+                "chosenLogit": 0.21987690687384315,
+                "bestAction": "EXPAND B000055",
+                "bestQ": 2.069690476190476,
+                "regret": 0.028785714285714192,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "SELECT B000000",
+                "chosenQ": 2.0806904761904756,
+                "chosenLogit": 0.1965677660714896,
+                "bestAction": "SELECT B000019",
+                "bestQ": 2.122357142857142,
+                "regret": 0.04166666666666652,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 5,
+                "chosenAction": "SELECT B000012",
+                "chosenQ": 1.5785535714285714,
+                "chosenLogit": 0.17693792047357867,
+                "bestAction": "EXPAND B000055",
+                "bestQ": 2.1303095238095233,
+                "regret": 0.5517559523809519,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 6,
+                "chosenAction": "STOP",
+                "chosenQ": 1.1349920634920634,
+                "chosenLogit": 0.23151970772782887,
+                "bestAction": "EXPAND B000007",
+                "bestQ": 1.584029761904762,
+                "regret": 0.4490376984126987,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+          "caseId": "port-st-lucie-local298-feb2-2026",
+          "familyId": "port-st-lucie-local298-civilian-2026",
+          "bundleIds": [
+            "B000004",
+            "B000011"
+          ],
+          "expansions": 1,
+          "trace": [
+            {
+              "action": "EXPAND",
+              "bundleId": "B000011",
+              "revealed": [
+                "B000004"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000004",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 915
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2134
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.1618809523809524,
+          "rawF1": 0,
+          "weightedRecall": 0,
+          "groundedRelevantPointRate": 0,
+          "localDecisionAudit": {
+            "totalRegret": 1.725769175269175,
+            "errorCounts": {
+              "expansion_deficit": 2,
+              "selection_ranking_error": 0,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 1
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "EXPAND B000011",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.2936716725275217,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 2,
+                "chosenAction": "SELECT B000004",
+                "chosenQ": 0.48531385281385275,
+                "chosenLogit": 0.2801388251413713,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.3797337662337662,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 3,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 0.1618809523809524,
+                "chosenLogit": 0.1398640147140508,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.7742857142857141,
+                "regret": 0.6124047619047617,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 4,
+                "chosenAction": "STOP",
+                "chosenQ": 0.1618809523809524,
+                "chosenLogit": 0.11944707505955504,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.6472698412698412,
+                "regret": 0.4853888888888888,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        }
+      ],
+      "meanReward": 0.7165925925925927,
+      "meanRawF1": 0.04698412698412698,
+      "meanWeightedRecall": 0.029495421780635106,
+      "meanGroundedRelevantPointRate": 0.27499999999999997
+    },
+    "lofo": {
+      "cases": [
+        {
+          "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+          "caseId": "bia-osage-minerals-2013-03-13",
+          "familyId": "bia-osage-minerals-negotiation-2012-2013",
+          "bundleIds": [
+            "B000002",
+            "B000005",
+            "B000001",
+            "B000007"
+          ],
+          "expansions": 2,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 453
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000005",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 1181
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000001",
+              "costs": {
+                "cards": 3,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2059
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000005",
+              "revealed": [
+                "B000013",
+                "B000004",
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000002",
+              "revealed": [
+                "B000010",
+                "B000011"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000007",
+              "costs": {
+                "cards": 4,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 2912
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "no_feasible_action"
+            }
+          ],
+          "reward": 0.6296666666666668,
+          "rawF1": 0.03157894736842106,
+          "weightedRecall": 0.0206896551724138,
+          "groundedRelevantPointRate": 0.06666666666666667,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 0.7593809523809523,
+            "errorCounts": {
+              "expansion_deficit": 2,
+              "selection_ranking_error": 0,
+              "premature_stop": 0,
+              "late_stop": 2,
+              "wrong_expansion": 0
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 1.069619047619048,
+                "chosenLogit": 0.4508837687093296,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.3440952380952382,
+                "regret": 0.2744761904761903,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "SELECT B000005",
+                "chosenQ": 1.069619047619048,
+                "chosenLogit": 0.5928955731713011,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.1145714285714288,
+                "regret": 0.044952380952380855,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 3,
+                "chosenAction": "SELECT B000001",
+                "chosenQ": 0.8599480519480522,
+                "chosenLogit": 0.5088349804249306,
+                "bestAction": "STOP",
+                "bestQ": 1.069619047619048,
+                "regret": 0.20967099567099567,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000005",
+                "chosenQ": 0.8599480519480522,
+                "chosenLogit": 0.4366173946552291,
+                "bestAction": "STOP",
+                "bestQ": 0.8599480519480522,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 5,
+                "chosenAction": "EXPAND B000002",
+                "chosenQ": 0.8599480519480522,
+                "chosenLogit": 0.5429739820415194,
+                "bestAction": "STOP",
+                "bestQ": 0.8599480519480522,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000007",
+                "chosenQ": 0.6296666666666668,
+                "chosenLogit": 0.43762470361846706,
+                "bestAction": "STOP",
+                "bestQ": 0.8599480519480522,
+                "regret": 0.23028138528138542,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 7,
+                "chosenAction": "STOP",
+                "chosenQ": 0.6296666666666668,
+                "chosenLogit": 0.2501675324991446,
+                "bestAction": "STOP",
+                "bestQ": 0.6296666666666668,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "epa-cdr-public-before-2017-09-13",
+          "caseId": "epa-cdr-byproducts-2017-09-13",
+          "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+          "bundleIds": [
+            "B000002"
+          ],
+          "expansions": 0,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1107
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.6949725274725275,
+          "rawF1": 0.031249999999999993,
+          "weightedRecall": 0.016949152542372878,
+          "groundedRelevantPointRate": 0.6,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 1.6321392291918608,
+            "errorCounts": {
+              "expansion_deficit": 1,
+              "selection_ranking_error": 0,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 0
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 1.4117619047619043,
+                "chosenLogit": 0.515559394206712,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.8334047619047615,
+                "regret": 0.4216428571428572,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "STOP",
+                "chosenQ": 0.6949725274725275,
+                "chosenLogit": 0.03836906392117409,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.905468899521531,
+                "regret": 1.2104963720490036,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+          "caseId": "port-st-lucie-local298-feb2-2026",
+          "familyId": "port-st-lucie-local298-civilian-2026",
+          "bundleIds": [
+            "B000011",
+            "B000004",
+            "B000006"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1220
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000011",
+              "revealed": [
+                "B000004"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000003",
+              "revealed": [
+                "B000008",
+                "B000009"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000035",
+              "revealed": [
+                "B000033",
+                "B000032"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000010",
+              "revealed": [
+                "B000006",
+                "B000007"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000004",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2134
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000006",
+              "costs": {
+                "cards": 3,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 3134
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.039690476190476165,
+          "rawF1": 0,
+          "weightedRecall": 0,
+          "groundedRelevantPointRate": 0,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 2.002317099567099,
+            "errorCounts": {
+              "expansion_deficit": 1,
+              "selection_ranking_error": 1,
+              "premature_stop": 0,
+              "late_stop": 1,
+              "wrong_expansion": 3
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.6437472720268538,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.38090476190476186,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000011",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.29626476616402975,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.827565476190476,
+                "regret": 0.34342261904761895,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000003",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.29270657247325227,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.827565476190476,
+                "regret": 0.34342261904761895,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000035",
+                "chosenQ": 0.827565476190476,
+                "chosenLogit": 0.2649071262390679,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.827565476190476,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 5,
+                "chosenAction": "EXPAND B000010",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.31068510541024014,
+                "bestAction": "EXPAND B000033",
+                "bestQ": 0.9742575757575758,
+                "regret": 0.49011471861471867,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000004",
+                "chosenQ": 0.1618809523809524,
+                "chosenLogit": 0.1935154182788263,
+                "bestAction": "SELECT B000010",
+                "bestQ": 0.4841428571428571,
+                "regret": 0.3222619047619047,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000006",
+                "chosenQ": 0.039690476190476165,
+                "chosenLogit": 0.18044211311510605,
+                "bestAction": "STOP",
+                "bestQ": 0.1618809523809524,
+                "regret": 0.12219047619047624,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 0.039690476190476165,
+                "chosenLogit": 0.2238687006805718,
+                "bestAction": "STOP",
+                "bestQ": 0.039690476190476165,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        }
+      ],
+      "meanReward": 0.4547765567765569,
+      "meanRawF1": 0.02094298245614035,
+      "meanWeightedRecall": 0.012546269238262226,
+      "meanGroundedRelevantPointRate": 0.2222222222222222
+    }
+  },
+  "legacyReinforce": {
+    "algorithm": "reinforce",
+    "decoding": "greedy",
+    "policy": {
+      "version": "subgraph-value-1",
+      "algorithm": "reinforce",
+      "seed": 1,
+      "iterations": 50,
+      "samples": 6,
+      "weights": [
+        0.0974659135353344,
+        0.15103886492799304,
+        0.24333694779051868,
+        -0.3019132021017774,
+        -0.4955514856545712,
+        -0.18361733832061844,
+        0.37756218332346025,
+        0.20927513685209906,
+        0.8317832343060799,
+        0.1300705077357449,
+        -0.0398331306360329,
+        -0.11071493362296436,
+        -0.365090287278737,
+        0.12728725545518577,
+        0.8044640250218575
+      ],
+      "featureNames": [
+        "selectBias",
+        "dHotspotCoverage",
+        "dMeanAction",
+        "dMeanCertainty",
+        "dRepeatedTopics",
+        "dDocumentHops",
+        "dBriefBytes",
+        "expandBias",
+        "expandLookaheadGain",
+        "expandSourceHotspot",
+        "expandProximity",
+        "expandNovelty",
+        "stopBias",
+        "stopHasPicked",
+        "stopProgress"
+      ],
+      "rewardSource": "train-split-downstream-utility",
+      "trainingFamilyIds": [
+        "bia-osage-minerals-negotiation-2012-2013",
+        "epa-cdr-inorganic-byproducts-negotiation-2017",
+        "port-st-lucie-local298-civilian-2026"
+      ],
+      "meanTrainReward": [
+        0.48540493713349103,
+        0.22758898046398046,
+        0.33982139152604834,
+        0.5038216574184711,
+        0.34770336410593755,
+        0.3768778736241971,
+        0.5133862095602292,
+        0.5279548266276207,
+        0.37039899756198774,
+        0.48294115638355833,
+        0.4692568193879467,
+        0.3709752751106918,
+        0.40734031001678056,
+        0.357968344495918,
+        0.40884539015360094,
+        0.528258738447464,
+        0.6275790139190874,
+        0.46913787587684647,
+        0.3402450458492125,
+        0.339516510450334,
+        0.47959537680003367,
+        0.3941375653213888,
+        0.3746740326666797,
+        0.4777559600439502,
+        0.5075220495735201,
+        0.5046434371704624,
+        0.46782813829688824,
+        0.613639845063252,
+        0.37494419006919005,
+        0.4745967106604361,
+        0.42370269892144896,
+        0.3561415446844369,
+        0.3444207555335006,
+        0.3496681533335945,
+        0.40135313644688647,
+        0.39733692458140984,
+        0.4357702500159608,
+        0.40029083570750235,
+        0.3099566309235427,
+        0.39071109310079905,
+        0.337872380705714,
+        0.43721288569817984,
+        0.3490474467661968,
+        0.3310896918985154,
+        0.47386798951321,
+        0.5082997677023412,
+        0.48448791481757164,
+        0.40834790629214646,
+        0.3791198078881903,
+        0.36891774973392616
+      ],
+      "deployment": {
+        "emptyStopBias": 0,
+        "meanGreedyReward": 1.0755915867757972,
+        "rawMeanGreedyReward": 1.0755915867757972,
+        "scope": "train",
+        "candidateBiases": 7
+      }
+    },
+    "inSample": {
+      "cases": [
+        {
+          "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+          "caseId": "bia-osage-minerals-2013-03-13",
+          "familyId": "bia-osage-minerals-negotiation-2012-2013",
+          "bundleIds": [
+            "B000001",
+            "B000005",
+            "B000007"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "EXPAND",
+              "bundleId": "B000001",
+              "revealed": [
+                "B000009",
+                "B000004"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000004",
+              "revealed": [
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000009",
+              "revealed": [
+                "B000019",
+                "B000018"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000025",
+              "revealed": [
+                "B000011",
+                "B000023",
+                "B000024"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000001",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 879
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000005",
+              "costs": {
+                "cards": 2,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1607
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000007",
+              "costs": {
+                "cards": 3,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 2460
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.7955915750915752,
+          "rawF1": 0.03260869565217392,
+          "weightedRecall": 0.0206896551724138,
+          "groundedRelevantPointRate": 0.07692307692307693,
+          "localDecisionAudit": {
+            "totalRegret": 0.8779490411549238,
+            "errorCounts": {
+              "expansion_deficit": 0,
+              "selection_ranking_error": 2,
+              "premature_stop": 0,
+              "late_stop": 1,
+              "wrong_expansion": 1
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "EXPAND B000001",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 0.9780623775832927,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.3440952380952382,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000004",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 0.9968273112465406,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.3440952380952382,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000009",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 0.5780779239255859,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.3440952380952382,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000025",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 0.48400840746381846,
+                "bestAction": "EXPAND B000018",
+                "bestQ": 1.673540616246499,
+                "regret": 0.32944537815126074,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 5,
+                "chosenAction": "SELECT B000001",
+                "chosenQ": 1.0874365079365083,
+                "chosenLogit": 0.18424156652446333,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.3440952380952382,
+                "regret": 0.25665873015873,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000005",
+                "chosenQ": 1.0563730158730162,
+                "chosenLogit": 0.2031501772302441,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.0874365079365083,
+                "regret": 0.031063492063492015,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000007",
+                "chosenQ": 0.7955915750915752,
+                "chosenLogit": 0.18466371312537253,
+                "bestAction": "STOP",
+                "bestQ": 1.0563730158730162,
+                "regret": 0.26078144078144105,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 0.7955915750915752,
+                "chosenLogit": 0.3655449869428419,
+                "bestAction": "STOP",
+                "bestQ": 0.7955915750915752,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "epa-cdr-public-before-2017-09-13",
+          "caseId": "epa-cdr-byproducts-2017-09-13",
+          "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+          "bundleIds": [
+            "B000011",
+            "B000002",
+            "B000001"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "EXPAND",
+              "bundleId": "B000002",
+              "revealed": [
+                "B000001"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000007",
+              "revealed": [
+                "B000008",
+                "B000061"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000011",
+              "revealed": [
+                "B000019",
+                "B000025",
+                "B000012"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000019",
+              "revealed": [
+                "B000054"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 391
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 2,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1497
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000001",
+              "costs": {
+                "cards": 3,
+                "sources": 4,
+                "documents": 4,
+                "textBytes": 2435
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 1.9263022328548642,
+          "rawF1": 0.1653543307086614,
+          "weightedRecall": 0.11864406779661014,
+          "groundedRelevantPointRate": 0.7272727272727273,
+          "localDecisionAudit": {
+            "totalRegret": 0.5893498519024836,
+            "errorCounts": {
+              "expansion_deficit": 0,
+              "selection_ranking_error": 1,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 3
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "EXPAND B000002",
+                "chosenQ": 1.8334047619047615,
+                "chosenLogit": 1.001445279093767,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.8334047619047615,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000007",
+                "chosenQ": 1.8334047619047615,
+                "chosenLogit": 0.7101467430733976,
+                "bestAction": "SELECT B000001",
+                "bestQ": 1.9263022328548642,
+                "regret": 0.0928974709501027,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000011",
+                "chosenQ": 1.8334047619047615,
+                "chosenLogit": 0.5619461602557461,
+                "bestAction": "SELECT B000001",
+                "bestQ": 1.9263022328548642,
+                "regret": 0.0928974709501027,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000019",
+                "chosenQ": 1.8334047619047615,
+                "chosenLogit": 0.5837366934194,
+                "bestAction": "SELECT B000001",
+                "bestQ": 2.0409047619047618,
+                "regret": 0.20750000000000024,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 5,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 2.0409047619047618,
+                "chosenLogit": 0.24443655529600591,
+                "bestAction": "SELECT B000001",
+                "bestQ": 2.0409047619047618,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 2.0914597069597063,
+                "chosenLogit": 0.20086514430786473,
+                "bestAction": "SELECT B000019",
+                "bestQ": 2.122357142857142,
+                "regret": 0.030897435897435876,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000001",
+                "chosenQ": 2.0914597069597063,
+                "chosenLogit": 0.1742022623331897,
+                "bestAction": "SELECT B000001",
+                "bestQ": 2.0914597069597063,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 8,
+                "chosenAction": "STOP",
+                "chosenQ": 1.9263022328548642,
+                "chosenLogit": 0.3655449869428419,
+                "bestAction": "SELECT B000019",
+                "bestQ": 2.0914597069597063,
+                "regret": 0.16515747410484205,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+          "caseId": "port-st-lucie-local298-feb2-2026",
+          "familyId": "port-st-lucie-local298-civilian-2026",
+          "bundleIds": [
+            "B000010",
+            "B000003"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "EXPAND",
+              "bundleId": "B000011",
+              "revealed": [
+                "B000004"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000010",
+              "revealed": [
+                "B000006",
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000003",
+              "revealed": [
+                "B000008",
+                "B000009"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000008",
+              "revealed": [
+                "B000000"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000010",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 1388
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000003",
+              "costs": {
+                "cards": 2,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 2609
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.5048809523809523,
+          "rawF1": 0.04999999999999999,
+          "weightedRecall": 0.03703703703703703,
+          "groundedRelevantPointRate": 0.3076923076923077,
+          "localDecisionAudit": {
+            "totalRegret": 0.8566501831501833,
+            "errorCounts": {
+              "expansion_deficit": 0,
+              "selection_ranking_error": 0,
+              "premature_stop": 0,
+              "late_stop": 1,
+              "wrong_expansion": 3
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "EXPAND B000011",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 1.0092901494151576,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000010",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.9757318090297625,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000003",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.9552693068667325,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000008",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.7177566612514289,
+                "bestAction": "SELECT B000010",
+                "bestQ": 0.6168058608058606,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 5,
+                "chosenAction": "SELECT B000010",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.2489053155687194,
+                "bestAction": "SELECT B000010",
+                "bestQ": 0.6168058608058606,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000003",
+                "chosenQ": 0.5048809523809523,
+                "chosenLogit": 0.2526229049140683,
+                "bestAction": "STOP",
+                "bestQ": 0.6168058608058606,
+                "regret": 0.11192490842490832,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 7,
+                "chosenAction": "STOP",
+                "chosenQ": 0.5048809523809523,
+                "chosenLogit": 0.16442898068737755,
+                "bestAction": "STOP",
+                "bestQ": 0.5048809523809523,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        }
+      ],
+      "meanReward": 1.0755915867757972,
+      "meanRawF1": 0.08265434212027843,
+      "meanWeightedRecall": 0.058790253335353655,
+      "meanGroundedRelevantPointRate": 0.3706293706293706
+    },
+    "lofo": {
+      "cases": [
+        {
+          "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+          "caseId": "bia-osage-minerals-2013-03-13",
+          "familyId": "bia-osage-minerals-negotiation-2012-2013",
+          "bundleIds": [
+            "B000011",
+            "B000002",
+            "B000005",
+            "B000001"
+          ],
+          "expansions": 4,
+          "trace": [
+            {
+              "action": "EXPAND",
+              "bundleId": "B000005",
+              "revealed": [
+                "B000013",
+                "B000004",
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000025",
+              "revealed": [
+                "B000011",
+                "B000023",
+                "B000024"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000042",
+              "revealed": [
+                "B000041",
+                "B000033",
+                "B000030"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000033",
+              "revealed": [
+                "B000017",
+                "B000031",
+                "B000032",
+                "B000043"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 450
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 2,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 902
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000005",
+              "costs": {
+                "cards": 3,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 1630
+              }
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000001",
+              "costs": {
+                "cards": 4,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2508
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "no_feasible_action"
+            }
+          ],
+          "reward": 0.6818699633699634,
+          "rawF1": 0.03260869565217392,
+          "weightedRecall": 0.0206896551724138,
+          "groundedRelevantPointRate": 0.07692307692307693,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 0.6622252747252748,
+            "errorCounts": {
+              "expansion_deficit": 0,
+              "selection_ranking_error": 3,
+              "premature_stop": 0,
+              "late_stop": 1,
+              "wrong_expansion": 0
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "EXPAND B000005",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 1.3198237643579278,
+                "bestAction": "EXPAND B000001",
+                "bestQ": 1.3440952380952382,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000025",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 0.7178144327483904,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.3440952380952382,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000042",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 0.70180389218747,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.3440952380952382,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 4,
+                "chosenAction": "EXPAND B000033",
+                "chosenQ": 1.3440952380952382,
+                "chosenLogit": 0.8808254785854474,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.3440952380952382,
+                "regret": 0,
+                "errorType": null
+              },
+              {
+                "step": 5,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 1.052214285714286,
+                "chosenLogit": 0.295870661588674,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.3440952380952382,
+                "regret": 0.29188095238095224,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 6,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 0.8963511904761906,
+                "chosenLogit": 0.48631358608320185,
+                "bestAction": "SELECT B000004",
+                "bestQ": 1.052214285714286,
+                "regret": 0.15586309523809538,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 7,
+                "chosenAction": "SELECT B000005",
+                "chosenQ": 0.8618154761904763,
+                "chosenLogit": 0.5088163220670869,
+                "bestAction": "SELECT B000004",
+                "bestQ": 0.8963511904761906,
+                "regret": 0.034535714285714336,
+                "errorType": "selection_ranking_error"
+              },
+              {
+                "step": 8,
+                "chosenAction": "SELECT B000001",
+                "chosenQ": 0.6818699633699634,
+                "chosenLogit": 0.5482179349246323,
+                "bestAction": "STOP",
+                "bestQ": 0.8618154761904763,
+                "regret": 0.17994551282051285,
+                "errorType": "late_stop"
+              },
+              {
+                "step": 9,
+                "chosenAction": "STOP",
+                "chosenQ": 0.6818699633699634,
+                "chosenLogit": 0.3522543307727749,
+                "bestAction": "STOP",
+                "bestQ": 0.6818699633699634,
+                "regret": 0,
+                "errorType": null
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "epa-cdr-public-before-2017-09-13",
+          "caseId": "epa-cdr-byproducts-2017-09-13",
+          "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+          "bundleIds": [
+            "B000002"
+          ],
+          "expansions": 0,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000002",
+              "costs": {
+                "cards": 1,
+                "sources": 2,
+                "documents": 2,
+                "textBytes": 1107
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.6949725274725275,
+          "rawF1": 0.031249999999999993,
+          "weightedRecall": 0.016949152542372878,
+          "groundedRelevantPointRate": 0.6,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 1.6321392291918608,
+            "errorCounts": {
+              "expansion_deficit": 1,
+              "selection_ranking_error": 0,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 0
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000002",
+                "chosenQ": 1.4117619047619043,
+                "chosenLogit": 1.0637699959999691,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.8334047619047615,
+                "regret": 0.4216428571428572,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "STOP",
+                "chosenQ": 0.6949725274725275,
+                "chosenLogit": 0.2703103706979727,
+                "bestAction": "EXPAND B000000",
+                "bestQ": 1.905468899521531,
+                "regret": 1.2104963720490036,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        },
+        {
+          "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+          "caseId": "port-st-lucie-local298-feb2-2026",
+          "familyId": "port-st-lucie-local298-civilian-2026",
+          "bundleIds": [
+            "B000010",
+            "B000011"
+          ],
+          "expansions": 2,
+          "trace": [
+            {
+              "action": "SELECT",
+              "bundleId": "B000010",
+              "costs": {
+                "cards": 1,
+                "sources": 1,
+                "documents": 1,
+                "textBytes": 1388
+              }
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000010",
+              "revealed": [
+                "B000006",
+                "B000007"
+              ]
+            },
+            {
+              "action": "EXPAND",
+              "bundleId": "B000003",
+              "revealed": [
+                "B000004",
+                "B000008",
+                "B000009"
+              ]
+            },
+            {
+              "action": "SELECT",
+              "bundleId": "B000011",
+              "costs": {
+                "cards": 2,
+                "sources": 3,
+                "documents": 3,
+                "textBytes": 2607
+              }
+            },
+            {
+              "action": "STOP",
+              "reason": "policy_stop"
+            }
+          ],
+          "reward": 0.4841428571428571,
+          "rawF1": 0.04999999999999999,
+          "weightedRecall": 0.03703703703703703,
+          "groundedRelevantPointRate": 0.3076923076923077,
+          "foldEmptyStopBias": 0,
+          "localDecisionAudit": {
+            "totalRegret": 2.445268564768565,
+            "errorCounts": {
+              "expansion_deficit": 2,
+              "selection_ranking_error": 0,
+              "premature_stop": 1,
+              "late_stop": 0,
+              "wrong_expansion": 2
+            },
+            "stepAudits": [
+              {
+                "step": 1,
+                "chosenAction": "SELECT B000010",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 1.6237251070210599,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.865047619047619,
+                "regret": 0.24824175824175831,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 2,
+                "chosenAction": "EXPAND B000010",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.4181667277998949,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 1.1407936507936507,
+                "regret": 0.52398778998779,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 3,
+                "chosenAction": "EXPAND B000003",
+                "chosenQ": 0.6168058608058606,
+                "chosenLogit": 0.41520927294382803,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 1.1407936507936507,
+                "regret": 0.52398778998779,
+                "errorType": "wrong_expansion"
+              },
+              {
+                "step": 4,
+                "chosenAction": "SELECT B000011",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.4075786841408827,
+                "bestAction": "EXPAND B000008",
+                "bestQ": 1.143079365079365,
+                "regret": 0.6589365079365078,
+                "errorType": "expansion_deficit"
+              },
+              {
+                "step": 5,
+                "chosenAction": "STOP",
+                "chosenQ": 0.4841428571428571,
+                "chosenLogit": 0.5305496424485201,
+                "bestAction": "EXPAND B000035",
+                "bestQ": 0.9742575757575758,
+                "regret": 0.49011471861471867,
+                "errorType": "premature_stop"
+              }
+            ]
+          }
+        }
+      ],
+      "meanReward": 0.6203284493284493,
+      "meanRawF1": 0.03795289855072464,
+      "meanWeightedRecall": 0.024891948250607903,
+      "meanGroundedRelevantPointRate": 0.3282051282051282
+    }
+  },
+  "boundedOracles": [
+    {
+      "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+      "caseId": "bia-osage-minerals-2013-03-13",
+      "bestByCardCount": {
+        "1": {
+          "bundleIds": [
+            "B000004"
+          ],
+          "reward": 1.3440952380952382,
+          "expansions": [
+            "B000005"
+          ],
+          "discoveredCount": 9
+        },
+        "2": {
+          "bundleIds": [
+            "B000004",
+            "B000021"
+          ],
+          "reward": 1.673540616246499,
+          "expansions": [
+            "B000001",
+            "B000009",
+            "B000018"
+          ],
+          "discoveredCount": 13
+        },
+        "3": {
+          "bundleIds": [
+            "B000004",
+            "B000020",
+            "B000021"
+          ],
+          "reward": 1.9650814536340853,
+          "expansions": [
+            "B000001",
+            "B000009",
+            "B000018"
+          ],
+          "discoveredCount": 13
+        },
+        "4": {
+          "bundleIds": [
+            "B000004",
+            "B000020",
+            "B000021",
+            "B000002"
+          ],
+          "reward": 1.7049107142857147,
+          "expansions": [
+            "B000001",
+            "B000009",
+            "B000018"
+          ],
+          "discoveredCount": 13
+        }
+      },
+      "overallBest": {
+        "bundleIds": [
+          "B000004",
+          "B000020",
+          "B000021"
+        ],
+        "reward": 1.9650814536340853,
+        "expansions": [
+          "B000001",
+          "B000009",
+          "B000018"
+        ],
+        "discoveredCount": 13
+      },
+      "diagnostics": {
+        "statesVisited": 31,
+        "uniqueEvaluations": 731,
+        "expansionBeamWidth": 20,
+        "selectionBeamWidth": 5,
+        "selectionPoolLimit": 10,
+        "isGuaranteedLowerBound": true
+      }
+    },
+    {
+      "snapshotId": "epa-cdr-public-before-2017-09-13",
+      "caseId": "epa-cdr-byproducts-2017-09-13",
+      "bestByCardCount": {
+        "1": {
+          "bundleIds": [
+            "B000001"
+          ],
+          "reward": 1.3308095238095239,
+          "expansions": [
+            "B000000"
+          ],
+          "discoveredCount": 7
+        },
+        "2": {
+          "bundleIds": [
+            "B000001",
+            "B000063"
+          ],
+          "reward": 1.8586666666666665,
+          "expansions": [
+            "B000000",
+            "B000055",
+            "B000050"
+          ],
+          "discoveredCount": 18
+        },
+        "3": {
+          "bundleIds": [
+            "B000001",
+            "B000011",
+            "B000063"
+          ],
+          "reward": 2.2124523809523806,
+          "expansions": [
+            "B000000",
+            "B000055",
+            "B000050"
+          ],
+          "discoveredCount": 18
+        },
+        "4": {
+          "bundleIds": [
+            "B000001",
+            "B000005",
+            "B000063",
+            "B000011"
+          ],
+          "reward": 2.463714285714286,
+          "expansions": [
+            "B000000",
+            "B000055",
+            "B000050",
+            "B000016"
+          ],
+          "discoveredCount": 20
+        }
+      },
+      "overallBest": {
+        "bundleIds": [
+          "B000001",
+          "B000005",
+          "B000063",
+          "B000011"
+        ],
+        "reward": 2.463714285714286,
+        "expansions": [
+          "B000000",
+          "B000055",
+          "B000050",
+          "B000016"
+        ],
+        "discoveredCount": 20
+      },
+      "diagnostics": {
+        "statesVisited": 31,
+        "uniqueEvaluations": 891,
+        "expansionBeamWidth": 20,
+        "selectionBeamWidth": 5,
+        "selectionPoolLimit": 10,
+        "isGuaranteedLowerBound": true
+      }
+    },
+    {
+      "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+      "caseId": "port-st-lucie-local298-feb2-2026",
+      "bestByCardCount": {
+        "1": {
+          "bundleIds": [
+            "B000022"
+          ],
+          "reward": 0.8673333333333333,
+          "expansions": [
+            "B000082",
+            "B000084",
+            "B000067"
+          ],
+          "discoveredCount": 17
+        },
+        "2": {
+          "bundleIds": [
+            "B000022",
+            "B000036"
+          ],
+          "reward": 1.3453809523809521,
+          "expansions": [
+            "B000035",
+            "B000033",
+            "B000001",
+            "B000021"
+          ],
+          "discoveredCount": 16
+        },
+        "3": {
+          "bundleIds": [
+            "B000022",
+            "B000036",
+            "B000010"
+          ],
+          "reward": 1.5345362872421688,
+          "expansions": [
+            "B000035",
+            "B000033",
+            "B000001",
+            "B000021"
+          ],
+          "discoveredCount": 16
+        },
+        "4": {
+          "bundleIds": [
+            "B000010",
+            "B000022",
+            "B000036",
+            "B000081"
+          ],
+          "reward": 1.3681208791208788,
+          "expansions": [
+            "B000082",
+            "B000084",
+            "B000067",
+            "B000014"
+          ],
+          "discoveredCount": 19
+        }
+      },
+      "overallBest": {
+        "bundleIds": [
+          "B000022",
+          "B000036",
+          "B000010"
+        ],
+        "reward": 1.5345362872421688,
+        "expansions": [
+          "B000035",
+          "B000033",
+          "B000001",
+          "B000021"
+        ],
+        "discoveredCount": 16
+      },
+      "diagnostics": {
+        "statesVisited": 31,
+        "uniqueEvaluations": 1276,
+        "expansionBeamWidth": 20,
+        "selectionBeamWidth": 5,
+        "selectionPoolLimit": 10,
+        "isGuaranteedLowerBound": true
+      }
+    }
+  ],
+  "devReadinessGate": {
+    "lofoBeatsPlanB": false,
+    "allHeldOutPositive": true,
+    "lofoRelevantRateBeatsPlanB": false,
+    "boundedGeneralizationGap": false,
+    "passed": false
+  }
+}

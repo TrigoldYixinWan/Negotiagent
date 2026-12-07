@@ -1,0 +1,391 @@
+{
+  "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+  "familyId": "bia-osage-minerals-negotiation-2012-2013",
+  "sourceSha256": "51977156b0828e6ebb20a817dc150447d754d19a63e9d2cf45bb995249af17b5",
+  "candidateSha256": "c2fa263c4e3fffb107e401493ee55395dd80cd644f2b24fdc4ee5173ddeacf26",
+  "transcriptSha256": "a8bf3143c26fa6fc1a450d43c0f027e17304388908d22d4c2c2fdadb4b842d0d",
+  "transcriptBytes": 131136,
+  "transcriptChunks": 5,
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "Cushing NYMEX oil royalty benchmark despite producers’ lower realized prices",
+      "quote": "The NYMEX price is administratively easier to implement than the\n\npre-1994 systems. The Committee has heard from members of the public that producers often\n\ncannot get the NYMEX price.",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "15% royalty proposal for wells producing under 10 barrels per day",
+      "quote": "dropping the royalty on wells that produce less\n\n       than 10 barrels per day to a 15% royalty rate. This is an incentive that you need to\n\n       encourage the smaller operators to continue producing.",
+      "weight": 3
+    },
+    {
+      "id": "h003",
+      "label": "§226.5 deemed sufficient to keep existing leases outside the new 20% rate",
+      "quote": "Committee members discussed whether it would be necessary to clarify that existing leases\n\nwould not be subject to a royalty rate of 20% as a result of the adoption of the new regulations.\n\nThe Committee decided that the current language in §226.5 fully conveys this meaning",
+      "weight": 3
+    },
+    {
+      "id": "h004",
+      "label": "Federal gas-processing cost fallback with Superintendent approval when actual reasonable cost is unavailable",
+      "quote": "If the actual reasonable cost of processing cannot be obtained, upon approval by the\n\nSuperintendent, the lessee may determine such cost in accordance with the alternative\n\nmethodology and procedures set forth in 30 C.F.R. 1206.173.",
+      "weight": 3
+    },
+    {
+      "id": "h005",
+      "label": "LACT meter inspection and calibration twice yearly at least five months apart",
+      "quote": "Lessee must ensure that each\n\n      LACT meter is inspected, calibrated, and adjusted at least twice in each calendar year,\n\n       no less than five months apart.",
+      "weight": 3
+    },
+    {
+      "id": "h006",
+      "label": "Gas measurement under BLM Onshore Order 5 and its amendments",
+      "quote": "All gas, required to be measured,\n\n         shall be measured in accordance with the standards, procedures, and practices set forth\n\n          in Bureau of Land Management Onshore Oil and Gas Order 5, Measurement of Gas, and\n\n       any amendments thereto.",
+      "weight": 2
+    },
+    {
+      "id": "h007",
+      "label": "Other marketable product definition limited to non-hydrocarbons with a market",
+      "quote": "Other marketable product means a non-hydrocarbon product, including but not\n\nlimited to helium, nitrogen, and carbon-dioxide, for which there is a market.",
+      "weight": 2
+    },
+    {
+      "id": "h008",
+      "label": "Liability from oral Superintendent orders despite written confirmation within 10 working days",
+      "quote": "order has to be confirmed in writing within 10 working days. The staff member asked   a member\n\nof the public whether a time period shorter than 10 days would address the stated concern\nabout legal liability.",
+      "weight": 2
+    },
+    {
+      "id": "h009",
+      "label": "§226.11(c) volume and quality judgments require investigation and stated reasons",
+      "quote": "In the case of this\nclause, the Superintendent would have to do an investigation and articulate the reasoning for\nthe volume and quality judgment  that he or she is making.",
+      "weight": 2
+    },
+    {
+      "id": "h010",
+      "label": "Objection to raising gas lease rentals when oil exceeds $100 per barrel",
+      "quote": "and $20 per acres and adjusted  if oil is priced over $100/barrel.   | just want to know what\n\n       the price of oil has to do with gas wells.  It seems pretty severe to adjust gas lease rentals\n\n      upwards due to the price of oil. The two markets are different.",
+      "weight": 2
+    },
+    {
+      "id": "h011",
+      "label": "Feasibility of a 48-hour valve closure after oil removal at high-volume wells",
+      "quote": "shutting of production valves for 48 hours after removal of oil in order to address concerns\n\nfrom field inspectors. A suggestion was made that it may not be possible to close valves for\n\nwells with high production volumes.",
+      "weight": 2
+    },
+    {
+      "id": "h012",
+      "label": "Lessees perform gauging and give the Superintendent advance notice",
+      "quote": "clarified that it is the responsibility of the lessee to perform the gauging and to inform the\n\nSuperintendent in advance of any gauging.",
+      "weight": 2
+    },
+    {
+      "id": "h013",
+      "label": "§226.38 sale notice and penalties for missed calls",
+      "quote": "| accidentally screw up and don’t tell the Agency that I’m going to move the oil, then     |\n       don’t deserve a penalty for trying to sell oil.",
+      "weight": 3
+    },
+    {
+      "id": "h014",
+      "label": "§226.38 notice system with phone intake and prospective real-time electronic reporting",
+      "quote": "Right now, this will probably have to be a phone bank. But, the\n\n     OMC is hoping that the BIA will get up to date and people will be able to do it by\n\n      computer in real time.",
+      "weight": 2
+    },
+    {
+      "id": "h015",
+      "label": "NYMEX royalty pricing set monthly to reduce reporting burden",
+      "quote": "the Committee has refrained\n\n      from imposing daily NYMEX pricing and instead decided to implement monthly NYMEX\n\n        pricing so that it would be less of an administrative burden for producers.",
+      "weight": 3
+    },
+    {
+      "id": "h016",
+      "label": "§226.39 scope of the proposed measurement method for all gas",
+      "quote": "versus Section b of §226.39. Question about all gas being measured. Would all gas be\n\n      measured in the way that you’re proposing?",
+      "weight": 2
+    },
+    {
+      "id": "h017",
+      "label": "§226.39 priority for Osage rules when BLM Order 5 conflicts",
+      "quote": "“To the extent that Onshore Oil and Gas Order 5 conflicts with any provision of\n\nthese regulations, these regulations shall control.”",
+      "weight": 3
+    },
+    {
+      "id": "h018",
+      "label": "§226.6(c) 20-well cap applied across an operator’s leases",
+      "quote": "“...number of wells on the lessee’s leases, up to a\n\nmaximum of 20 wells” in order to clarify that the bonding requirement applies to the operator,\n\nnot to each lease that the operator holds.",
+      "weight": 3
+    },
+    {
+      "id": "h019",
+      "label": "Lessee liability for existing wellbores taken on with a lease",
+      "quote": "There are   a number of times when the Superintendent has given the\n\n       option of taking on existing well bores when you lease the land. The lessee should not\n\n       be liable for these existing wells.",
+      "weight": 2
+    },
+    {
+      "id": "h020",
+      "label": "$10,000-per-well bond availability and full collateral requirement",
+      "quote": "going to be almost impossible to get a performance bond for the amount of $10,000 per\n        well unless   | put up $10,000 in collateral myself.",
+      "weight": 3
+    },
+    {
+      "id": "h021",
+      "label": "Producer-funded bonding alternative at $100 per well",
+      "quote": "Or maybe give us an opportunity to get a fund together among the\n       producers, so that each producer puts up $100 per well.",
+      "weight": 2
+    },
+    {
+      "id": "h022",
+      "label": "Proposed bond-release deadline after delays of up to 14 months",
+      "quote": "they add a clause that speaks to the release of bonds.  It would specify timeframe.",
+      "weight": 2
+    },
+    {
+      "id": "h023",
+      "label": "Bonding cap at the lesser of 20 wells or a share of the operator’s wells",
+      "quote": "Would propose to the\n\n      committee to adopt an either/or provision so that operators would be required to bond\n\n        either 20 wells or X% (such as 50%), whichever is less.",
+      "weight": 3
+    },
+    {
+      "id": "h024",
+      "label": "Per-lease bond alternative for operators with multiple wells on a lease",
+      "quote": "If we could get language so that the bonding was per lease, then\n\n     we would be much better. The problem is coming in when we have multiple wells on a\n\n        lease.",
+      "weight": 3
+    },
+    {
+      "id": "h025",
+      "label": "Proposed $7,500 per quarter section falls short of well-plugging costs",
+      "quote": "$7500 per quarter section, explained that this latter amount would\n\n       not come close to raising sufficient funds for plugging the number of wells that need to\n\n       be plugged.",
+      "weight": 3
+    },
+    {
+      "id": "h026",
+      "label": "Per-well bonding replaces nationwide and per-lease coverage, with a contested 20-well cap",
+      "quote": "Removal of the 20-well cap on bonding.",
+      "weight": 3
+    },
+    {
+      "id": "h027",
+      "label": "Producers could pool risk to meet the bond required to operate",
+      "quote": "they would be open to having producers come together to create some sort of\n\n        collective bonding entity that would presumably lower the cost of bonding for each\n\n       producer by pooling risk.",
+      "weight": 2
+    },
+    {
+      "id": "h028",
+      "label": "BIA commits to releasing individual well bonds within 45 days of equipment removal",
+      "quote": "the Agency has 45 days after equipment is removed to release\nthe bond. A BIA official said that, if the regulations give the Agency 45 days to release the bond,\nthen the Agency will commit to meeting this timeframe.",
+      "weight": 3
+    },
+    {
+      "id": "h029",
+      "label": "OCCA habitat and air protections face federal objections over overlapping standards and public questions about enforcement",
+      "quote": "habitat or air quality. Those sorts of amendments would be contrary to the purpose of\n\n      §226 and could create different standards between the regulations and other applicable\n\n        laws.",
+      "weight": 3
+    },
+    {
+      "id": "h030",
+      "label": "Surface-owner approval of lessee actions challenged on mineral-estate dominance",
+      "quote": "approval by the surface owner. From the federal perspective, that sort of provision is a\n\n       cause for concern because the mineral estate is the dominant estate",
+      "weight": 3
+    },
+    {
+      "id": "h031",
+      "label": "Explicit adoption of Onshore Order #6 for hydrogen sulfide amid disputed local compliance",
+      "quote": "is proposing adopting onshore order #6 and has some proposed language about\n\n           when it applies and what needs to be done when it is applied.",
+      "weight": 2
+    },
+    {
+      "id": "h032",
+      "label": "Lease notice by agency posting within 30 business days versus direct or online notice",
+      "quote": "own office, then that’s not really notification. A list of landowners and their addresses\n\n       can be accessed over the internet on an Osage County website, and  it shouldn’t be\n\n       overly burdensome to send out a notice to these land owners.",
+      "weight": 2
+    },
+    {
+      "id": "h033",
+      "label": "Expanded pre-operation notice with proposed authority to proceed after owner silence and a requested 30-day deadline",
+      "quote": "authorize the lessee to proceed with development if the surface owner does not\n       respond to the meeting request from the producer.",
+      "weight": 3
+    },
+    {
+      "id": "h034",
+      "label": "Per-tank fee language retained despite competing siting, commencement, and $500 minimum proposals",
+      "quote": "We would like to see the $500 fee per tank in\n       §226.19(d) phrased as “no less than $500” or have it pegged to commencement fees.",
+      "weight": 2
+    },
+    {
+      "id": "h035",
+      "label": "Commencement fee due before operations, with $1,500 proposed instead of $2,500",
+      "quote": "Committee members agreed that this fee should be paid before\n\n       beginning operations, not at the time of permitting, and that this operational issue\n\n      would be resolved.",
+      "weight": 3
+    },
+    {
+      "id": "h036",
+      "label": "Same-day auction payment burden versus Treasury check-clearance delays",
+      "quote": "open to addressing the issue of needing to submit a cashier’s check or have a wire\n\n        transfer or   a money order on the day of sale in §226.2(b) as that would present an\n\n      undue burden.",
+      "weight": 2
+    },
+    {
+      "id": "h037",
+      "label": "NYMEX royalty benchmark challenged in favor of stronger BIA audits",
+      "quote": "What they do is have audit teams that constantly audit and monitor oil and gas\n\n       producers.   | spoke with Oklahoma Gas Commission office and they said that  if they did\n\n        as little auditing as the BIA does, then their prices would drift down.",
+      "weight": 3
+    },
+    {
+      "id": "h038",
+      "label": "§226.19(b) amended to require commencement payments before exploration or development",
+      "quote": "The Committee amended that language of §226.19(b) such that commencement money will be\n\npaid before exploration or development begins.",
+      "weight": 3
+    },
+    {
+      "id": "h039",
+      "label": "Separate BIA permit fee proposed to begin compliance work before the $2,500 commencement payment",
+      "quote": "specifically the $2500 commencement fee. There is no process to start the permit\n\n       without the commencement money. So   | recommend that we have a permit fee paid to\n\n       the BIA and that would allow us to complete required regulatory compliance",
+      "weight": 3
+    },
+    {
+      "id": "h040",
+      "label": "§226.18(e) gives surface owners 30 calendar days to respond, concurrent with permitting",
+      "quote": "the surface owner to respond would add 30 days to the current 90-day permitting\n       process, said that the 30-day period would run concurrently with the permitting period.",
+      "weight": 3
+    },
+    {
+      "id": "h041",
+      "label": "Removal of the $150,000 nationwide bond option challenged against a $200,000 maximum",
+      "quote": "If the most that you’re\n       going to ask for is $200,000, and a nationwide bond is for $150,000, then why would\n\n      you take that out?",
+      "weight": 3
+    },
+    {
+      "id": "h042",
+      "label": "Applicability of new bonding requirements to existing wells questioned",
+      "quote": "is this bonding requirement going to be retroactive on existing wells?",
+      "weight": 2
+    },
+    {
+      "id": "h043",
+      "label": "Revolving plugging and remediation fund proposed at two barrels per well per year",
+      "quote": "let’s set up a revolving\n\n       fund for plugging and remediating. The producers would fund this to the tune of two\n\n        barrels per well per year.",
+      "weight": 3
+    },
+    {
+      "id": "h044",
+      "label": "Cleanup proposed as soon as an individual well goes out of production",
+      "quote": "My feeling is that when a well goes out of production, we ought to\n\n      know that and require cleanup at that time. That would solve part of this bonding\n\n       problem.",
+      "weight": 2
+    },
+    {
+      "id": "h045",
+      "label": "§226.43 discretion to reduce or remove penalties proposed for the Superintendent alongside OMC",
+      "quote": "am hoping we could put something in there that gives some discretion to\n\n       Superintendent, in addition to OMC, to reduce or remove penalties.",
+      "weight": 2
+    },
+    {
+      "id": "h046",
+      "label": "§226.2 direct lease-sale notice opposed as burdensome, with Superintendent posting relied on",
+      "quote": "it would be overly burdensome on the Agency to notify all surface\n\n      owners who would be impacted through lease sales and that the surface owners will\n\n      have the ability to find this information once it is posted by the Superintendent.",
+      "weight": 2
+    },
+    {
+      "id": "h047",
+      "label": "§226.19(d) proposal to link tank fees to commencement fees or make $500 a floor",
+      "quote": "suggestion that the fee for tank placement in §226.19(d) either be linked to\n\n                   commencement fees or changed to read “not less than $500” per tank",
+      "weight": 2
+    },
+    {
+      "id": "h048",
+      "label": "Cumulative increases in fees and penalties challenged over producer costs",
+      "quote": "various prices, fees, penalties in different sections (commencement money, penalties,\n       permitting fees, etc.). All of the little raises in the aggregate, lead to significant raises for\n       producers.",
+      "weight": 2
+    },
+    {
+      "id": "h049",
+      "label": "Doubling well-plugging bonds because the current $5,000 falls short",
+      "quote": "member said that the commenter should know exactly why the Committee is trying to\n       increase bonding amounts. The current $5,000 bond simply does not cover the cost of",
+      "weight": 3
+    },
+    {
+      "id": "h050",
+      "label": "Osage proposal for per-well bonds amid thousands of abandoned wells",
+      "quote": "there are still thousands of abandoned wells\n\n       out there in Osage County. In part, that is because there were no spacing requirements\n\n         in Osage County. So the Osage have proposed, to their credit, that bonding be done by",
+      "weight": 3
+    },
+    {
+      "id": "h051",
+      "label": "Forfeited bonds reserved for emergency plugging on non-working leases",
+      "quote": "currently holds a little above $200,000. The OMC took on the talk of plugging wells on\n\n      non-working leases that become environmental hazards and tapped this fund only for\n\n       these emergency plugging jobs.",
+      "weight": 2
+    },
+    {
+      "id": "h052",
+      "label": "Surface owners’ royalty eligibility as headright holders",
+      "quote": "commenter meant by surface owners not drawing royalty payments, becausea  lot of\n       surface owners do draw royalty payments as head right holders.",
+      "weight": 1
+    },
+    {
+      "id": "h053",
+      "label": "Disputed federal pressure and Osage authorship of most proposals",
+      "quote": "most of the proposals have actually come from the\n\n       Osage. The Osage have been using the government’s expertise, and have consulted with\n\n      them, but other than the legal aspect of how the Reg-Neg works, the Osage have not\n\n      been prodded and pushed at all by the government.",
+      "weight": 2
+    },
+    {
+      "id": "h054",
+      "label": "Request for more time to consult producers, surface owners, and shareholders",
+      "quote": "An Osage representative to the Committee said that he does feel like he has been\n\n       pushed. He expressed a wish to have more time to visit with producers, surface owners,\n\n      and shareholders and wanting more time to talk to all of these people.",
+      "weight": 2
+    },
+    {
+      "id": "h055",
+      "label": "Objections to regulatory burden despite alignment with rules elsewhere in Indian country",
+      "quote": "many of the regulations that are being proposed by the Committee\n\n       are in line with rest of Indian country and that those are the regulations that have been\n\n        called “onerous” by some commenters.",
+      "weight": 2
+    },
+    {
+      "id": "h056",
+      "label": "Operator compliance training costs and free ONRR courses",
+      "quote": "ONRR participates in explaining information, for free, in that course. He also explained\n\n       that ONRR puts on courses for producers, and they are for free [that is, without charge].",
+      "weight": 1
+    },
+    {
+      "id": "h057",
+      "label": "Committee commitment to review and answer late written proposals",
+      "quote": "comments and suggested revisions to the regulations were received from members of the\n\npublic within the past 24 hours and that the Committee would review these suggestions before\n\nthe next meeting and respond to the comments at that time.",
+      "weight": 2
+    },
+    {
+      "id": "h058",
+      "label": "Federal Register publication and a public comment period of at least 30 days",
+      "quote": "internal review and then the revised proposed rules will be posted in the Federal Register, and\n\nthen there will be at least   a 30-day public comment period.",
+      "weight": 2
+    },
+    {
+      "id": "h059",
+      "label": "DOI discretion to revise after comments without further consultation",
+      "quote": "DOI may make its own changes. All of those things will be considered\n\ninternal to the Department and not subject to further consultation or public comment.",
+      "weight": 2
+    },
+    {
+      "id": "h060",
+      "label": "No fixed DOI review timeline despite settlement priority",
+      "quote": "While there is no fixed timeframe for this review, staff members and the facilitator\nnoted that these regulations area priority for the Department as revised regulations are\nrequired under the Settlement Agreement.",
+      "weight": 2
+    }
+  ],
+  "requests": {
+    "hotspots": {
+      "batches": 5,
+      "attempts": 5
+    },
+    "ratings": {
+      "batches": 3,
+      "attempts": 3
+    },
+    "matching": {
+      "batches": 3,
+      "attempts": 3
+    }
+  },
+  "counts": {
+    "points": 105,
+    "grounded": 52,
+    "actionable": 12,
+    "hotspotMatches": 25
+  }
+}

@@ -1,0 +1,859 @@
+{
+  "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+  "model": "gpt-6.2-sol",
+  "inputSha256": "5772ea1b92781a62be5757bdb160183f00f2b9810d2ba2d6abc3cc6d9413847b",
+  "assessments": [
+    {
+      "id": "node:prop:minerals-council-proposal:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:minerals-council-proposal:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:gbc-comment:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p7:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:committee-establishment:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:committee-establishment:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:settlement-section-nine:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:operating-procedures:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:onrr-verification:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:graham-glenn-letters:p9:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:cattlemens-position:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cattlemens-position:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:february-discussion-draft:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cfr-2012-part226:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:c8815d1a112bc961b3ae2f91ace9a22c79cfacce40deea259c821d2dee2ce39f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:914fba76c99b611bbdffb27f2aa59f6afefc72f0f1d3244cf8eaa3effa93f1da",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:d27be4cff14dde6f9227e1df9d8dda1cdb4cd414d0bd8e9f7b41ee394e21b9cf",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:0c6f4631b72c271a1d8daf1a0e06a6d0fd878b2b4a181e0136d798b925b1a320",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cdb42de18532fb36460235a1672ec36c7e246f4d1f9deb66f3183fddedab4057",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:b0368e1255a502312d5f251d0af3e75f0e7fa8db12cd83ab181fd6a72c12a042:move2",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:3709105d6c39eed913179275951d25a4ffeb3b30e808b14e1eadc820ef807499:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:719a69c414f9d1e567dd0d29edda43bbdff313a6a6b6d9460fcaa86a5c289dfd:move2",
+      "grounded": true,
+      "actionable": true
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "node:prop:minerals-council-proposal:p1:0",
+      "hotspotId": "h053",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p2:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p2:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p2:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p4:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p5:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p7:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p7:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p7:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:minerals-council-proposal:p9:0",
+      "hotspotId": "h053",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p2:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p2:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p3:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p3:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p5:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p5:0",
+      "hotspotId": "h055",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p6:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p7:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:gbc-comment:p8:0",
+      "hotspotId": "h054",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:committee-establishment:p4:0",
+      "hotspotId": "h058",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:settlement-section-nine:p2:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:settlement-section-nine:p3:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:settlement-section-nine:p7:0",
+      "hotspotId": "h059",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:onrr-verification:p1:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:onrr-verification:p2:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:onrr-verification:p3:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:onrr-verification:p4:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:onrr-verification:p5:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:onrr-verification:p9:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p2:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p2:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p3:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p4:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p4:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p5:0",
+      "hotspotId": "h054",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p6:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p6:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p7:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p8:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:graham-glenn-letters:p9:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cattlemens-position:p2:0",
+      "hotspotId": "h029",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cattlemens-position:p2:0",
+      "hotspotId": "h054",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cattlemens-position:p7:0",
+      "hotspotId": "h029",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cattlemens-position:p8:0",
+      "hotspotId": "h029",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cattlemens-position:p10:0",
+      "hotspotId": "h029",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:february-discussion-draft:p2:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:february-discussion-draft:p3:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:february-discussion-draft:p3:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:february-discussion-draft:p3:0",
+      "hotspotId": "h037",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:february-discussion-draft:p4:0",
+      "hotspotId": "h001",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:february-discussion-draft:p4:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cfr-2012-part226:p6:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cfr-2012-part226:p7:0",
+      "hotspotId": "h006",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cfr-2012-part226:p7:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cfr-2012-part226:p7:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:d27be4cff14dde6f9227e1df9d8dda1cdb4cd414d0bd8e9f7b41ee394e21b9cf",
+      "hotspotId": "h037",
+      "score": 1
+    }
+  ],
+  "requests": {
+    "ratings": {
+      "batches": 5,
+      "attempts": 5
+    },
+    "matching": {
+      "batches": 3,
+      "attempts": 3
+    }
+  }
+}

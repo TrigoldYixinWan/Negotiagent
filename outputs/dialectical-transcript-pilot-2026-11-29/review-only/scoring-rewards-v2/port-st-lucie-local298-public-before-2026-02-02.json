@@ -1,0 +1,103 @@
+{
+  "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+  "familyId": "port-st-lucie-local298-civilian-2026",
+  "sourceSha256": "3e7de252d7f2d762308a412c37054adf4acde37fdf5f43b62f1c45ac2be1c18a",
+  "candidateSha256": "e3e0e72657cf643e1c2ef46cb0d6c611191530a3a21352d4c9f599fdce99ee29",
+  "transcriptSha256": "73c5f3461c8d13f21d88c3427f1115000b91cb05871fab933865f6ce48d70ce0",
+  "transcriptBytes": 11612,
+  "transcriptChunks": 1,
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "10% wage-freeze catch-up and City opposition to retroactive pay",
+      "quote": "Attorney Collins then stated that they were not in favor\nof the wage freeze retroaction, noting that at that time, they saved jobs and did what was best\nfor the City.",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "10% pay-range increase and 10% adjustment for existing employees over three years",
+      "quote": "Article 10 Section 2: Wages – A 10% increase to the pay ranges and that pay within those ranges\nfor existing employees be adjusted upward of 10% over the course of 3 years.",
+      "weight": 3
+    },
+    {
+      "id": "h003",
+      "label": "Citywide union health plan and City request for analysis of nearly $3 million in savings",
+      "quote": "it would\nbe just under a $3 million savings. Attorney Collins requested to see the analysis that was done\nto determine the savings",
+      "weight": 3
+    },
+    {
+      "id": "h004",
+      "label": "Health trust funding and legal review of closed meetings and absent minutes",
+      "quote": "Attorney Collins expressed concerns about the administration for the health plan and giving\nmoney to a board of trustees that doesn’t meet in Sunshine Law or give minutes, so he wants to\nobtain a legal opinion.",
+      "weight": 3
+    },
+    {
+      "id": "h005",
+      "label": "Retiree eligibility under the proposed plan and Florida coverage requirement",
+      "quote": "Attorney\nCollins inquired if the health plan would be open to retired employees, to which Ms. Preece\nreplied that they would need more information. Attorney Collins advised that they were required\nby Florida Law to cover retirees.",
+      "weight": 2
+    },
+    {
+      "id": "h006",
+      "label": "Employee Health Clinic under the proposed plan and request for contracts and operating costs",
+      "quote": "Attorney Weiner requested to see the agreements and operating costs of the Employee Health\nClinic",
+      "weight": 2
+    },
+    {
+      "id": "h007",
+      "label": "Union access to members at City buildings during working hours",
+      "quote": "Attorney\nWeiner stated that the Union Negotiation Team was not allowed access to Union members, and\nMr. Lubrano asked for reasonable time and accommodation at City buildings to speak to Union\nmembers during working hours.",
+      "weight": 2
+    },
+    {
+      "id": "h008",
+      "label": "Three-year term with flexibility and extensions pending successor negotiations",
+      "quote": "Article 24 Section 4: Duration – Open to variations of the 3 years, with additional periods until\nthe successors negotiate.",
+      "weight": 2
+    },
+    {
+      "id": "h009",
+      "label": "Deferred retirement-plan bargaining through a separate workshop",
+      "quote": "Article 12: Retirement Plans – Attorney Weiner stated that they could hold off on discussions for\nthis and have a separate Workshop.",
+      "weight": 2
+    },
+    {
+      "id": "h010",
+      "label": "Certification pay omissions and City caucus over missing master list",
+      "quote": "Attorney   Weiner   stated that   there were   multiple\ncertifications not included, and he inquired if the City had a master list, to which Attorney Collins\nresponded in the negative, but stated that they would caucus on this.",
+      "weight": 2
+    },
+    {
+      "id": "h011",
+      "label": "Member roster for dues outreach given discipline risk from work email",
+      "quote": "Article 23: Service to Local 298 – Request for a roster list for the need to communicate to the\nUnion members about dues. Attorney Weiner noted that using their work email subjects the\nemployee to discipline for using that email for Union business.",
+      "weight": 2
+    },
+    {
+      "id": "h012",
+      "label": "Union audit rights if payroll dues deductions are reinstated",
+      "quote": "if the\ndues deduction was reinstated, the Union had the ability to audit/review the City’s deduction\ncalculations to monitor accuracy.",
+      "weight": 1
+    }
+  ],
+  "requests": {
+    "hotspots": {
+      "batches": 1,
+      "attempts": 1
+    },
+    "ratings": {
+      "batches": 5,
+      "attempts": 5
+    },
+    "matching": {
+      "batches": 4,
+      "attempts": 4
+    }
+  },
+  "counts": {
+    "points": 200,
+    "grounded": 101,
+    "actionable": 15,
+    "hotspotMatches": 19
+  }
+}

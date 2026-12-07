@@ -1,0 +1,824 @@
+{
+  "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+  "model": "gpt-6.2-sol",
+  "inputSha256": "d74caa49ca2e90c36283546e77a375664e8f067ceeea6118acd011fd63ce11e0",
+  "assessments": [
+    {
+      "id": "node:prop:predecessor-agreement:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:predecessor-agreement:p13:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:local-298-employee-notice:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-approval-statute:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-fope-approval-docket:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:fope-contract-change-summary:p11:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-personnel-handbook:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:city-budget-ordinance:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-representation-certification:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-dues-deduction:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:florida-bargaining-impasse:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6ba31c0ca927558620f4573a427e6968bf64de859618fa299c9d3f5cbdec04d3",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "edge:edge:13dc2ec77b3ef5ae575f42eaee63c736dee9fd36a6e13eddd22af9328594588c",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:1f5b9f21bfc2da7f61f95a3537426321c9c9b88a8dc937bedcc34bb52a354d5a",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:f00ed6a4d4a9c6de293b19891051262f4ad5b31fda1d5aeb370c1e2f833f75d9",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:3e3a0c1c6c94e3373fe4b3341435cfe2a74f687d05a4433bf0f88c86a41681a7",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:ce155c01054a769ce799b7f5fdf38913dbaff1c7c3f5d681d7ea2778b142de0f",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:8077e92b4966c4b5a6f2d7306116fc86ea1bfffb35b1071e6c96429fd5f65ef0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:9294633bc0d9d9c3a0ca24266a4728f0f986c580a650554548203084c94b9551",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:7381ab55dc21982bed9f07d79b382fa6c679126a7d509b87598ada8681444a02",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:f032f6d45c99e30819bc29f927e8b913201c2f50c464aa6a1cfa7f3e2f2adb92",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6daa8674d8dd13a5cf7ea7a3f6efb79689e56456b48a42534bdb19d0197d98c6",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition4",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:move2",
+      "grounded": false,
+      "actionable": true
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "node:prop:predecessor-agreement:p4:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:predecessor-agreement:p8:0",
+      "hotspotId": "h007",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:predecessor-agreement:p9:0",
+      "hotspotId": "h007",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:predecessor-agreement:p11:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-bargaining-approval-statute:p10:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:city-fope-approval-docket:p4:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:fope-contract-change-summary:p4:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:fope-contract-change-summary:p5:0",
+      "hotspotId": "h002",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:fope-contract-change-summary:p8:0",
+      "hotspotId": "h010",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:fope-contract-change-summary:p9:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p3:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p5:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p6:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p7:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p8:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p9:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p10:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:florida-dues-deduction:p11:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:focus",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition1",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition2",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition3",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:condition4",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:move1",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e56881566828d931e43a7202e7857691c4a6133a7578bd5dd3367fb995c8d6e0:move2",
+      "hotspotId": "h012",
+      "score": 1
+    }
+  ],
+  "requests": {
+    "ratings": {
+      "batches": 6,
+      "attempts": 6
+    },
+    "matching": {
+      "batches": 3,
+      "attempts": 3
+    }
+  }
+}

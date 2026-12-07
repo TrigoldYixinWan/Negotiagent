@@ -1,0 +1,999 @@
+{
+  "snapshotId": "epa-cdr-public-before-2017-09-13",
+  "model": "gpt-6.2-sol",
+  "inputSha256": "41a027b8764702b6a9df6f6c0f68cab18878259334eb3a69d7ebcf23d680436b",
+  "assessments": [
+    {
+      "id": "node:prop:meeting-notice:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:meeting-notice:p10:0",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "node:prop:meeting-notice:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:draft-approaches:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:epa-data-purpose:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:state-data-use:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:pcb-industry-examples:p12:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:precious-metals-comments:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:byproduct-legal-history:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:tsca-amendment:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:cdr-2016-instructions:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p1:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p2:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p3:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p4:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p5:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p6:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p7:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p8:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p9:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p10:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "node:prop:primary-form-u:p11:0",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:846b82b1b5fd02f0ee7776e18807575974faedc7fdf79e3b404e26473812aea3",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:6a5636f8b55d63f4d242cfc9907c35fbbf55f1fc795ca9ab5b20cc4a18931602",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:dee0a4c9fb9e513d46ecbf8709a4e4ac6fafa132a17c137e8ddd5b4cdcc115c9",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:cce0ab1b9832396d436e98bd3460f078f947eca909217a473e6cf2683dc810ed",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:50a954300801e21a13e58e5387f7de75eddea41d9ccb8e63eb0f18c770427e60",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:816acaec7b41b884f1cf3bcaa711d443cf7da6df18b953085805b2142481108c",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:4996e0925f712eddd913f5374e3707dc6a9513e4a47f5e9dc64bae0e756b6e2e",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "edge:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+      "grounded": false,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:focus",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:condition1",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:condition2",
+      "grounded": true,
+      "actionable": false
+    },
+    {
+      "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:move1",
+      "grounded": true,
+      "actionable": true
+    },
+    {
+      "id": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:move2",
+      "grounded": true,
+      "actionable": true
+    }
+  ],
+  "hotspotMatches": [
+    {
+      "atomId": "node:prop:draft-approaches:p3:0",
+      "hotspotId": "h006",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:draft-approaches:p7:0",
+      "hotspotId": "h007",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:draft-approaches:p8:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:epa-data-purpose:p4:0",
+      "hotspotId": "h022",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:epa-data-purpose:p7:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:epa-data-purpose:p7:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:state-data-use:p7:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:state-data-use:p7:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:state-data-use:p7:0",
+      "hotspotId": "h007",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:pcb-industry-examples:p3:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:pcb-industry-examples:p4:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:pcb-industry-examples:p5:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:pcb-industry-examples:p8:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:pcb-industry-examples:p8:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:pcb-industry-examples:p9:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:pcb-industry-examples:p10:0",
+      "hotspotId": "h023",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p1:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p2:0",
+      "hotspotId": "h006",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p2:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p2:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p5:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p6:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p7:0",
+      "hotspotId": "h020",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p8:0",
+      "hotspotId": "h006",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:precious-metals-comments:p8:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p2:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p2:0",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p3:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p3:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p3:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p5:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p5:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p5:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p5:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p6:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p7:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p8:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p9:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p9:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:byproduct-legal-history:p10:0",
+      "hotspotId": "h005",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p2:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p2:0",
+      "hotspotId": "h023",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p2:0",
+      "hotspotId": "h024",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p3:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p4:0",
+      "hotspotId": "h011",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p4:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p5:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p5:0",
+      "hotspotId": "h018",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p7:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p8:0",
+      "hotspotId": "h008",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:tsca-amendment:p8:0",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p2:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p3:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p4:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p5:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p6:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p6:0",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p7:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p9:0",
+      "hotspotId": "h003",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:cdr-2016-instructions:p9:0",
+      "hotspotId": "h004",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p2:0",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p5:0",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p7:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p8:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p9:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p10:0",
+      "hotspotId": "h007",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p10:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p11:0",
+      "hotspotId": "h007",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p11:0",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "node:prop:primary-form-u:p11:0",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:df89836f708a7f0b7dcf1f3d5c5a38697a8822c28ab6b27912a5ef6a63aa1e04",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:99a2b291befbadea1ee91efd51d78866cfa3c275bccc5233fe51e1c7c958ebcb",
+      "hotspotId": "h014",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:6a5636f8b55d63f4d242cfc9907c35fbbf55f1fc795ca9ab5b20cc4a18931602",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:dee0a4c9fb9e513d46ecbf8709a4e4ac6fafa132a17c137e8ddd5b4cdcc115c9",
+      "hotspotId": "h013",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:dee0a4c9fb9e513d46ecbf8709a4e4ac6fafa132a17c137e8ddd5b4cdcc115c9",
+      "hotspotId": "h015",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:4996e0925f712eddd913f5374e3707dc6a9513e4a47f5e9dc64bae0e756b6e2e",
+      "hotspotId": "h016",
+      "score": 1
+    },
+    {
+      "atomId": "edge:edge:2e0f618a2ac074b7f9bcce2a7476972022f97047a0b6209eba4b04588f66fd08",
+      "hotspotId": "h017",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:focus",
+      "hotspotId": "h012",
+      "score": 1
+    },
+    {
+      "atomId": "card:edge:e937cd64e32c6a66cbe78ed1dcea8a8770eab5dce6794923778aaf0d8fa58f8c:condition2",
+      "hotspotId": "h012",
+      "score": 1
+    }
+  ],
+  "requests": {
+    "ratings": {
+      "batches": 5,
+      "attempts": 5
+    },
+    "matching": {
+      "batches": 3,
+      "attempts": 3
+    }
+  }
+}

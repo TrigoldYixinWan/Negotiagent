@@ -1,0 +1,325 @@
+{
+  "collectionDesign": "two-pass-before-documents",
+  "familySplitVersion": "negotiation-pilot-family-splits-1",
+  "cases": [
+    {
+      "query": "Prepare for the industry bia osage minerals negotiation using the provided documents. Focus on these issues:\n- production measurement\n- lease reporting and royalty administration",
+      "snapshot": {
+        "caseId": "bia-osage-minerals-2013-03-13",
+        "familyId": "bia-osage-minerals-negotiation-2012-2013",
+        "roleId": "public-premeeting-view",
+        "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+        "asOfTurn": 9,
+        "documents": [
+          {
+            "id": "minerals-council-proposal",
+            "text": "The Osage Minerals Council presented an overview of the changes it wanted to make to the federal leasing regulation for the Osage mineral estate. For oil royalties, the proposal used average NYMEX daily oil prices at Cushing, Oklahoma, with a premium. For gas it used an Oklahoma Zone 1 monthly index published by the Office of Natural Resources Revenue. The Council called for a minimum royalty rate of 20 percent for both streams. Its gas valuation proposal would use total volume at the well with an energy-content adjustment and the royalty value.\n\nFor reporting, the Council proposed that lessees send detailed statements and individual oil-delivery records electronically each month, with data forwarded to the Council every quarter. For oil measurement, it proposed that lessees notify the Superintendent before telling purchasers that oil could be removed, creating an opportunity to check tank quantities independently. It also proposed advance notice of gas meter inspection, calibration and adjustment and a minimum frequency of twice a year for each well. These are the Council's written proposals for changing the then-existing rules.\n",
+            "availableFromTurn": 3,
+            "roleIds": [
+              "public-premeeting-view"
+            ],
+            "party": "Osage Minerals Council"
+          },
+          {
+            "id": "gbc-comment",
+            "text": "GBC Petroleum wrote to the Bureau of Indian Affairs as a small independent producer in Osage County. The company opposed the proposed revisions, arguing that using a benchmark for royalty payments creates a practical problem when a producer cannot obtain the relevant price information. It made the point about oil and raised the same concern for gas. It also objected to early lease termination on grounds other than indefinite nonproduction, arguing that modest output can matter to smaller firms.\n\nThe letter said that mandatory online filing would add work under local conditions where internet access could be unreliable. It asked why producers' measurement and reporting procedures should change, observing that some gas purchasers provide enclosed meters accessible to the purchaser. Producers and operators in that situation rely on calculations the purchaser supplies. It asked the agency to obtain more operational input from producers, purchasers and other affected private parties before making changes. The issues are presented as one operator's written account and objections.\n",
+            "availableFromTurn": 6,
+            "roleIds": [
+              "public-premeeting-view"
+            ],
+            "party": "GBC Petroleum"
+          },
+          {
+            "id": "committee-establishment",
+            "text": "The Interior Department's July 2012 notice establishes the committee following a June notice of intent. It specifies an advisory task on management and administration of the Osage Mineral Estate, including possible revisions to 25 CFR Part 226, the regulation for leasing Osage lands to produce oil and gas. The immediate process grew out of the 2011 settlement between the United States and the Osage Nation. Under the notice, once the committee reports, BIA would develop a proposed rule for publication. The recommendation and publication stages have distinct legal roles.\n\nThe notice records that the Osage Minerals Council selected its own representatives and that alternates could act as members in place of absent representatives. Interested people outside the committee could attend public meetings and provide written or oral comments. The department explained how it understood representation of holders of the beneficial interests in the mineral estate. That process makes an independent operator's public objection relevant evidence for preparation while leaving the authority to submit a committee recommendation with the appointed body.\n",
+            "availableFromTurn": 2,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "settlement-section-nine",
+            "text": "The United States and the Osage Nation agreed to information-sharing arrangements for management of the mineral estate. For oil, the agreement requires the federal government, upon written request, to supply records left by purchasers for individual deliveries and tank data within 30 days. Other oil evidence, including copies of purchaser statements and information about gauging activity and discrepancies, is provided on a quarterly schedule. For gas, quarterly material includes records of well volumes and heating values, periodic gas analyses and purchaser statements, sales contracts and an account of certain agency monitoring efforts.\n\nNew rules adopted through the negotiation were to govern the information arrangements once effective. The negotiation remit covers needed information from operators, purchasers and payers, standardized reporting, access by the Minerals Council, valuation and rates, on-site inspections and the feasibility of better measurement tools. The agreement also provides for continuing consultation with the Minerals Council, including written agendas and reports. This separates the agency's transmission responsibilities under the agreement from detailed options about who would originate and verify each record under a revised rule.\n",
+            "availableFromTurn": 0,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "operating-procedures",
+            "text": "The August 2012 draft operating procedures limit the committee's remit to recommending changes for the Osage Mineral Estate. The committee was to consider relevant input from headright holders, tribal members, the general public and subcommittees. Its formal authority is advisory, under the cited statutes and its charter. A concession accepted for purposes of the group's discussion would therefore still need to be distinguished from what the agency later publishes as regulatory text.\n\nFor substantive recommendations, the draft calls for concurrence by members or their participating alternates. It treats an abstention as a nonvote and states how to treat absences when a member and alternate are unavailable. It asks members who oppose a proposal to try to bring forward an alternative and reserves obstruction of consensus for serious objections. The draft distinguishes a member's acceptance of a workable compromise from enthusiasm for the outcome. Arrangements are provisional until formal consensus. Consequently, a draft clause, public criticism and final assent have different standing even when all appear in the same administrative proceeding.\n",
+            "availableFromTurn": 3,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "onrr-verification",
+            "text": "The Office of Natural Resources Revenue supplied a diagram showing different levels of data checking for royalty and production records. It places payments and production reports at the beginning of a process with automated system checks. Subsequent data analysis can look for missing filings, compare volume reports and flag anomalies in sales values, royalty values or adjustments. More focused compliance reviews and audits follow when warranted. The presentation shows the intensity and precision of review increasing as the number of records reviewed narrows.\n\nThe timing scale distinguishes initial checks in the near term from review activities taking months and audits taking longer. Enforcement may follow at different stages. The diagram gives an administrative reason to consider standardized upstream data. Early checks depend on the information being reported systematically, whereas a later audit can seek more detailed underlying records. The time markers illustrate a general approach and do not establish turnaround commitments for a particular Osage operator or case.\n",
+            "availableFromTurn": 4,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "graham-glenn-letters",
+            "text": "Two public comment letters from companies operating in Osage County indicate that industry concerns did not all imply the same practical remedy. Graham Oil argued that the proposed benchmark prices did not represent prices a producer could obtain. It also considered electronic reporting burdensome and suggested that the Bureau of Indian Affairs handle that work internally. It asked that changes to tank gauging and meter calibration avoid increasing producer labor. The letter favored seeking more technical and operational input from the private sector.\n\nGlenn Supply similarly objected to paying royalties on what the company regarded as unattainable index prices. It wrote that existing paper reporting could be burdensome, and said that some electronic reporting might be helpful if requirements were clearer. It cautioned that additional equipment or labor for gauging would put pressure on margins in a market where operators already had equipment in place. The two firms' views therefore support checking the scope and implementation burden of an electronic requirement, with different preferences about who should bear the work.\n",
+            "availableFromTurn": 5,
+            "roleIds": [
+              "public-premeeting-view"
+            ],
+            "party": "Graham Oil Company and Glenn Supply Company"
+          },
+          {
+            "id": "cattlemens-position",
+            "text": "The Osage County Cattlemen's Association filed a written position about an earlier draft. The group said the proposal gave inadequate attention to effects on health, resources and property and argued that surface owners and technical specialists should have more input. Its proposals show that some requests to measure or report conditions relate to the land rather than to royalty account balances. It asked for baseline water testing near new development and improved information on groundwater resources. It also called for wider publication of information about some production activities.\n\nThe association requested an outside assessment of Osage County oversight, followed by recommendations and an opportunity for public comment. It advocated coordination across federal and state agencies to clarify responsibility. It also proposed moving land-protection enforcement to a different agency from the one collecting royalties, citing a concern about institutional incentives and staffing. These are arguments and requested changes from the association. They establish an additional constituency's verification priorities and the reasons it wanted to distinguish environmental monitoring from collecting mineral revenues.\n",
+            "availableFromTurn": 7,
+            "roleIds": [
+              "public-premeeting-view"
+            ],
+            "party": "Osage County Cattlemen’s Association"
+          },
+          {
+            "id": "february-discussion-draft",
+            "text": "The February 27 draft shows how broad proposals might be specified in regulation. It proposes a minimum oil royalty of 20 percent. Subject to specified payment conditions, it would value oil at the greater of a gravity-adjusted monthly market benchmark and a gravity-adjusted actual selling price. It also describes making the benchmark and relevant adjustment scale available from the Superintendent. The draft distinguishes alternative ways to determine the value of gas, including a calculation using well volume, heating value and a published index. It gives the Superintendent a role if no comparable published index is available.\n\nThe reporting proposal shifts the standard deadline to the end of the following month, with a business-day rule when the deadline falls on a weekend or holiday. Oil and gas reports have different specified fields. Electronic records would use a designated file format or accepted equivalent, and the Superintendent could specify their destination within the department. The proposal provides for copies to the Minerals Council at least quarterly. All provisions in this brief are premeeting draft language, subject to change.\n",
+            "availableFromTurn": 8,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "cfr-2012-part226",
+            "text": "The April 2012 federal regulations distinguished responsibility for royalty payments from responsibility for operational reports. Section 226.13 generally set the 25th of the following month as the reporting deadline. A purchaser or a lessee could pay royalties, subject to the regulation, while the lessee had to provide certified operations reports even when the lease had not produced that month. Section 226.14 allowed buyers to pay under approved arrangements, but the lessee retained responsibility if the buyer did not pay. It also required purchasers to supply a monthly volume statement to the Superintendent through arrangements the lessee was responsible for ensuring.\n\nSection 226.38 required oil measurement by approved devices and methods and permitted the Superintendent to require accuracy tests. Section 226.39 generally required meters for gas and specified pressure and temperature benchmarks for standardizing measured volumes, with departures subject to authorization. These provisions separate the approved method of measurement, the duties to check its accuracy, and the duties to deliver or certify periodic reports.\n",
+            "availableFromTurn": 1,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "Prepare for the industry epa cdr byproducts negotiation using the provided documents. Focus on these issues:\n- recycled inorganic byproduct reporting\n- allocation of downstream information duties",
+      "snapshot": {
+        "caseId": "epa-cdr-byproducts-2017-09-13",
+        "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+        "roleId": "public-premeeting-view",
+        "snapshotId": "epa-cdr-public-before-2017-09-13",
+        "asOfTurn": 7,
+        "documents": [
+          {
+            "id": "meeting-notice",
+            "text": "The Environmental Protection Agency constituted a negotiated rulemaking committee under the amended Toxic Substances Control Act. Its assignment concerns manufacturers of inorganic byproducts that are subsequently recycled, reused or reprocessed. It is a targeted review of chemical data reporting requirements for that class. The August 18 public notice identifies September 13 and 14 as the committee's third meeting and states that the committee will work toward consensus on proposed regulatory language. The charges stated in the notice are procedural and statutory. Recommendations from this process would precede publication of a proposal through the rulemaking process.\n\nPotentially affected parties include chemical manufacturers and importers as well as users and processors whose operations can create byproducts. The notice gives examples across chemical manufacturing, petroleum refining, utilities, paper, metals and electronics. Firms that manufacture byproducts can thus fall within the reporting regime even if selling chemicals is not their main business. The committee's meeting and public docket also give interested parties a channel to observe or submit material. The listed sectors illustrate possible applicability, which depends on the relevant manufacturing or import activity and applicable reporting rules.\n",
+            "availableFromTurn": 6,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "draft-approaches",
+            "text": "The committee's August working packet records alternative proposals under consideration. The EPA-led approach would simplify reporting for qualifying recycled, reused or reprocessed inorganic byproducts. It proposes allowing categories in place of some determinations about individual substances and reducing required processing and use detail. That trades some detail for a simpler reporting process. The North American Metals Council's approach would expand the exemption for qualifying materials when a reaction changes the original inorganic ingredient into a different chemical or molecular form. Its proposed boundary is narrower than a blanket exemption for all recyclable material.\n\nThe Utility Solid Waste Activities Group proposes keeping the first two parts of the reporting form for affected materials but generally dropping the third part unless EPA identifies a reason for full use reporting. The National Pollution Prevention Roundtable instead proposes that manufacturers identify recipients and that processors report downstream use under Part III. This proposal reallocates information duties to the entity the proponent thinks can best supply them. These proposals are dated working positions. The paper does not adopt one of them as a final rule.\n",
+            "availableFromTurn": 5,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "epa-data-purpose",
+            "text": "EPA's August background paper distinguishes a byproduct's origin from its later use. A material can arise without a separate commercial intention and still enter commerce when it is recovered or put to a different use. A reporting exemption would affect what the agency can observe about the substance and its disposition. EPA argued that material generated as a byproduct is not inherently associated with less exposure than material generated by a primary manufacturing process.\n\nThe agency described reporting data as an initial source for screening existing chemicals against TSCA responsibilities. Manufacturing volumes and sites show how widely a substance is produced. Processing and commercial use fields help identify possible recipients and exposed workers or consumers, and distinguish recycling from other stages of a chemical's life cycle. EPA described using such data in work-plan screening and in developing exposure scenarios. The agency's rationale is that combining manufacturing and use information helps prioritize further research and risk evaluation. These records establish where to investigate, with particulars of actual exposure and risk determined in subsequent work.\n",
+            "availableFromTurn": 5,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "state-data-use",
+            "text": "The state and local perspective submitted by the Minnesota Pollution Control Agency begins with the limits of the data then available. Inorganic byproducts had been covered in only three reporting cycles, and users could not search for byproducts as a separately flagged class. The speaker understood the 2016 amendments to give states a path to better access, including some confidential information, and a greater potential role in federal risk evaluations. State expertise and federal-state procedures for using the new opportunities were still developing.\n\nThe presentation identifies possible uses at the state level. These include emergency planning, facility permitting and siting, compliance work, pollution prevention, worker protection and technical assistance. It also points to questions about material disposed of on land, burned, used for soil enrichment or handled without a commercial use when such material falls under an exemption. The slides say the data could become more valuable with time and argue for preserving reliable information. They distinguish use cases already available from capabilities that states might develop in the future.\n",
+            "availableFromTurn": 4,
+            "roleIds": [
+              "public-premeeting-view"
+            ],
+            "party": "Minnesota Pollution Control Agency"
+          },
+          {
+            "id": "pcb-industry-examples",
+            "text": "TTM Technologies supplied printed-circuit board manufacturing examples to explain why a reporting decision depends on chemical identification. The company described spent etchant and wastewater treatment filter cake. Measuring the aggregate amount of copper is feasible in the company's examples. Identifying the exact fraction of every copper compound in the changing material can be much harder. The quantity attributed to an individual compound would affect whether it reaches a reporting threshold. Sludge handled as a waste may be sent to a landfill or sent for recovery, which adds a distinction about what ultimately happens to the material.\n\nThe company described two approaches to characterization. Reporters could identify the individual substances, or in some circumstances characterize the stream as a complex substance whose composition varies. It cautioned that the second approach could entail an inventory notification and that differing treatments may complicate its use between plants. The company also argued that some data were already reported elsewhere. These are the firm's practical and legal concerns. They supply real examples against which to assess simplified reporting or consistent categories.\n",
+            "availableFromTurn": 3,
+            "roleIds": [
+              "public-premeeting-view"
+            ],
+            "party": "TTM Technologies"
+          },
+          {
+            "id": "precious-metals-comments",
+            "text": "The International Precious Metals Institute argued that records for isolated recycling intermediates are hard to assemble, particularly when material repeatedly passes through different operations. Its presentation contrasted different record systems and terms used to describe material streams and said operators may lack precise quantities and component identifications. It estimated that preparation can take more than a month at an affected location. The estimate represents the institute's account of reporting burden.\n\nIt proposed exempting recovery of an already formed inorganic substance while keeping reporting on new compounds manufactured for sale. It also proposed a broader meaning of extraction, and a boundary under which sold products would be reported but intermediate materials would be omitted. Other suggestions concerned existing inventory chemicals imported as recycler feed, and streams that become separately identifiable temporarily while remaining at the same site. Where exposure relates to a mixture as a whole, the institute suggested a shared vocabulary for variable-composition streams. The proposals illustrate several independently adjustable ways to reduce reporting obligations for recyclers.\n",
+            "availableFromTurn": 3,
+            "roleIds": [
+              "public-premeeting-view"
+            ],
+            "party": "International Precious Metals Institute"
+          },
+          {
+            "id": "byproduct-legal-history",
+            "text": "EPA's Office of General Counsel supplied a legal history of prior byproduct exemptions. Under the 1977 inventory rule process, EPA considered how reporting might discourage recovery and reuse. The exceptions involved distinctions among using material as fuel, disposing of it as waste and extracting a component substance. The 1983 premanufacture notification rules defined byproducts more broadly and retained particular exemptions. Later inventory updates incorporated the notification exemptions into reporting rules by reference.\n\nThe briefing traces a specific historical interpretation of component extraction to an EPA letter from 1991. Under that interpretation, the component being extracted must already exist in the waste stream as a distinct substance. EPA later discussed applying its interpretation across a wider range of wastes. The briefing also shows how the counting of inorganic materials was phased in from the 2006 reporting cycle and how the chemical data reporting rule retained references to earlier exemptions in 2011. This is the historical basis for distinguishing an existing component's recovery from a process that creates a different substance.\n",
+            "availableFromTurn": 4,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "tsca-amendment",
+            "text": "Congress amended section 8(a) of TSCA in 2016. It directed EPA, where feasible, to avoid unnecessary or duplicative reporting, limit the costs imposed on small manufacturers and processors, and assign reporting duties to people likely to have the information needed to administer the law. The feasibility qualifier is important when applying these principles to a process involving both the producer of a byproduct and firms later receiving it.\n\nCongress also directed the Administrator to use the federal negotiated rulemaking procedure to develop a rule limiting reporting by manufacturers when inorganic byproducts are subsequently recycled, reused or reprocessed. The qualifying later activity may be done by the original manufacturer or another person. The law provided for development and publication of proposed and final rules on schedules measured from enactment. These provisions establish the committee's remit. They permit discussion of how the chain of responsibility affects data quality and compliance costs, within the expressly described class of inorganic byproducts.\n",
+            "availableFromTurn": 0,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "cdr-2016-instructions",
+            "text": "The instructions for the 2016 reporting cycle describe a sequence of classification and quantity checks. Manufacturers, including importers, generally check whether a nonexempt substance reaches 25,000 pounds at any single site in one of the relevant calendar years. A 2,500-pound threshold applies to substances subject to specified TSCA actions. Separate sites are assessed separately, while domestically manufactured and imported amounts assigned to the same site can be combined. The instructions distinguish identifying a substance subject to a reduced threshold from finding that production reached the threshold.\n\nThe guide illustrates how a complex material can be characterized as a mixture of individual substances or in certain circumstances as a chemical substance of variable composition. When data about a component are unavailable, the possibility of a downstream commercial use can affect whether an exemption can be assumed. The operational decision therefore draws on both knowledge of material composition and knowledge of where it goes. The instructions also distinguish exempt disposal or fuel use from a separate commercial use that may trigger a report.\n",
+            "availableFromTurn": 2,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "primary-form-u",
+            "text": "EPA's sample of the primary Chemical Data Reporting form for 2016 makes the division between manufacturing and downstream information concrete. Part II includes the identity of the chemical and the relevant manufacturing information. Its manufacturing section includes field 2.B.12 for whether a chemical is being recycled. Separate fields ask for site-level quantities, including domestic manufacture or import, on-site use and exports. The form gives confidentiality fields alongside a number of individual answers.\n\nPart III distinguishes industrial processing and use from use in consumer or commercial products. Industrial entries can record the type of use, industrial sector and function, the proportion of production in the entry and counts of relevant sites or workers. Product-use entries can identify the product category, intended users, concentration and exposure-related information. Filling out Part II can therefore establish the presence of recycling while leaving unanswered where material goes or how people may encounter it downstream. The Part III fields define what information would be reduced, selectively maintained or assigned to processors under the separate written options.\n",
+            "availableFromTurn": 1,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "Prepare for the labor port st lucie representation negotiation using the provided documents. Focus on these issues:\n- bargaining representation\n- collective agreement approval procedure",
+      "snapshot": {
+        "caseId": "port-st-lucie-local298-feb2-2026",
+        "familyId": "port-st-lucie-local298-civilian-2026",
+        "roleId": "public-premeeting-view",
+        "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+        "asOfTurn": 5,
+        "documents": [
+          {
+            "id": "predecessor-agreement",
+            "text": "City of Port St. Lucie and Federation of Public Employees, 2025–2026 general employees agreement. Source-grounded brief of the cover and Articles 1, 4, 5 and 24.\n\nThe parties’ dated cover records a 2025–2026 term and ratification by the bargaining unit on October 10 and the city council on October 13, 2025. Article 1 names FOPE as the exclusive representative of the unit certified by the state commission. Appendix A gives classifications. Joint filing procedures address unit clarification, and the City must give notice if it changes the list.\n\nArticle 4 addresses participation in grievances and labor-management meetings, supervisor permission for union business, and flexible schedules for attendance at mutually scheduled negotiations. It permits use of an available union leave bank under certain conditions. Article 5 refers to rights under Florida’s public employee bargaining statute. Article 24 sets May 15 as the written successor request deadline and provides a one-year extension when neither party requests bargaining by that date. These are FOPE-era terms. The incoming organization’s certification and any successor provisions require their own evidence.\n",
+            "availableFromTurn": 2,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "local-298-employee-notice",
+            "text": "Eastern States Joint Board and Amalgamated Local 298 notice to Port St. Lucie civilian employees, December 4, 2025. Source-grounded brief of the notice’s public announcement, service scope and announced preparations.\n\nThe notice publicly welcomes the City of Port St. Lucie’s civilian employees to Amalgamated Local 298 and the Eastern States Joint Board. It presents Local 298 as the worker-side organization and identifies its concerns as benefits, workplace issues, and contract matters. It announces that representatives will collect employee input through meetings across departments while preparing for upcoming bargaining with the city. It also directs employees to forthcoming negotiation updates, member resources, and contact information. This establishes the organization’s public account of the representation transition and its pre-bargaining consultation plan. The notice supplies neither a substantive position on any term nor the text or docket number of an official state certification order. Its claims about remit are attributed to the union.\n",
+            "availableFromTurn": 3,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "florida-bargaining-approval-statute",
+            "text": "Florida Legislature, 2025 Florida Statutes section 447.309. Source-grounded brief of subsections (1) through (5), within the statutory part identified in the predecessor agreement’s recognition article.\n\nThe statute puts the certified bargaining agent and the public employer’s chief executive or designated representative at the bargaining table to deal jointly with wages, hours and other employment terms. The employer representative is expected to consult the employer’s legislative body and attempt to represent its views. Negotiators are required to reduce a reached agreement to signed writing. Signature and legal effect are distinct: the law describes ratification by the public employer and bargaining-unit employees, with particular provisions for statewide units and for funding. It directs the chief executive to request the appropriations required to fund the agreement. If a provision conflicts with an external enactment the executive cannot amend, that provision cannot take effect before the proper amending authority makes the change effective. Rejection by either ratifying side sends the agreement back for further negotiation. The section also limits an agreement to a maximum of three years. This is general procedural background and supplies no case-specific certification or ratification outcome.\n",
+            "availableFromTurn": 4,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "city-fope-approval-docket",
+            "text": "City of Port St. Lucie Human Resources, Council file 2025-848, October 13, 2025. Source-grounded brief of the staff recommendation, background, financial information and action history.\n\nThe Human Resources submission asks council to approve a one-year employment agreement for the civilian FOPE bargaining unit. Staff describes the unit as approximately 667 employees, primarily rank-and-file, and identifies the prior agreement’s September 30 expiration. The document indicates that a proposed agreement was ready for the staff to present to the Council, and records the earlier membership ratification. It separately lists routes for the Council to approve it, amend the recommendation, or give further direction.\n\nThe financial analysis says that the cost of the submitted economic package was within the parameters the Council had authorized. It does not identify an unrestricted allocation for a later successor. The text names the agreement and change summary as separate attachments and identifies the City Clerk as repository for the file. The action history independently records the public Council approval. The packet illustrates the division between negotiating the terms, obtaining employee approval, and getting municipal authorization.\n",
+            "availableFromTurn": 2,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "fope-contract-change-summary",
+            "text": "Port St. Lucie Human Resources, Summary of Changes Made to the FOPE CBA, attachment to Council file 2025-848. Source-grounded brief of the change table for fiscal year 2025–2026.\n\nThe City comparison sheet lists a seven-percent increase to pay-range floors and ceilings and a seven-percent rate increase beginning with the first full October pay period. The portion that would put a member above the range maximum becomes a single payment rather than part of base wages. Shift differential rates changed for two defined evening and overnight work windows. The medical plan rates rise by eight percent overall while the listed dental and vision rates were unchanged. Certification incentives exclude probationary employees, and extending an advance approval beyond twelve months requires prior written agreement with the City.\n\nThe chart also notes changes to the choice of representation at grievance or investigatory meetings, the handling of donated sick time, and the successor-request deadline. The source explains the modifications selected for the prior agreement. Those changes are a baseline against which a new proposal could be compared if later supported by independent documents.\n",
+            "availableFromTurn": 2,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "city-personnel-handbook",
+            "text": "City of Port St. Lucie, Personnel Rules and Regulations handbook, approved June 14, 2021. Source-grounded brief of the introduction and Section 19.\n\nThe handbook separates City Council policy and budget responsibility from the City Manager’s overall administration of personnel rules. The Human Resources Director administers the personnel system, while departments implement its procedures. The introduction sets a hierarchy: the handbook takes precedence over conflicting departmental procedures, and its provisions ordinarily apply unless an employment or collective agreement provides a contrary rule.\n\nThe default grievance process is directed to individual issues concerning City personnel rules. It starts with an oral discussion with the immediate supervisor and allows written escalation to the department head and a further appeal to the City Manager. Certain suspension and demotion decisions can advance to the Civil Service Appeals Board. The handbook separately addresses dismissal and provides explicit deadlines for steps. Section 19 defers to conflicting collective agreement language for employees covered by such an agreement. This is the City’s administrative baseline against which contract-specific representation and grievance terms operate.\n",
+            "availableFromTurn": 0,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "city-budget-ordinance",
+            "text": "City of Port St. Lucie, Ordinance 25-50, adopted September 22, 2025. Source-grounded brief of the appropriations and transfer rules in sections 1 through 4.\n\nThe ordinance adopts the budget and appropriates $869,811,393 for the fiscal year from October 1, 2025 through September 30, 2026. The attached schedule divides the total among City funds. Spending and disbursements are subject to each fund’s appropriation rather than a single citywide ceiling usable for any purpose. The City Manager can move appropriations between departmental budgets, with that delegation stopping at the boundary between different funds. A properly convened City Council meeting provides the authorization route when a fund limit would be exceeded, subject to the stated emergency exception. The ordinance itself became effective October 1.\n\nThis distinction is relevant to the predecessor bargaining packet’s claim that its economic package stayed within an authorized envelope. The budget rule identifies the decision-maker for expenditures that require a change in appropriation. An approved citywide budget cannot by itself specify the fund or available authority for an individual employment proposal.\n",
+            "availableFromTurn": 1,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "florida-representation-certification",
+            "text": "Florida Senate, 2025 Florida Statutes section 447.307. Source-grounded brief of the pathways for recognition, unit determination and certification.\n\nThe process distinguishes a public employer’s recognition of a majority organization from the commission’s certification. If the employer recognizes the organization, the organization petitions the commission, which reviews whether the proposed unit is appropriate. If the employer declines recognition, the proposed representative may petition with signed support from at least thirty percent of employees. A registered competing organization may seek intervention with at least ten percent support. The commission investigates sufficiency, defines the unit and eligible voters, and may order a secret-ballot election. Certification based on an election goes to the choice with a majority of votes cast, subject to the applicable final-order or appeal rules.\n\nThe law also limits the windows for petitions involving employees covered by an existing valid agreement. Relevant unit criteria include organizational structure, classification and wage administration, employee interests, work relationships, and prior bargaining arrangements. These rules identify what a commission record would establish. A union announcement alone cannot document which statutory route applied.\n",
+            "availableFromTurn": 4,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "florida-dues-deduction",
+            "text": "Florida Senate, 2025 Florida Statutes section 447.303. Source-grounded brief of dues payment routes and statutory exceptions.\n\nThe default rule bars a certified bargaining agent from having its dues and uniform assessments withheld by the public employer, unless a statutory exception or waiver applies. Employees can pay the certified organization directly. The main listed occupational exception looks to the makeup of the bargaining unit: a majority of eligible employees must work in specified public-safety or emergency occupations. Examples include law enforcement, correctional work, firefighting, emergency medical services and 911 telecommunication.\n\nFor a qualifying unit, withholding depends on individual authorization and a written request from the bargaining agent. The employee can revoke authorization by giving thirty days’ written notice to the employer and organization. Reasonable employer costs associated with permitted deductions may be bargained; authority to withhold is connected to continued certification. Employers cannot help collect fines, penalties or special assessments. These distinctions supply legal context for Article 2 of the earlier contract, where payroll deductions are contingent on a change in the legal status of Senate Bill 256.\n",
+            "availableFromTurn": 4,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          },
+          {
+            "id": "florida-bargaining-impasse",
+            "text": "Florida Senate, 2025 Florida Statutes section 447.403. Source-grounded brief of the municipal impasse pathway, subsections (1)–(4).\n\nAfter a reasonable period of collective negotiation, unresolved employment terms can be declared at impasse through written notice to the other party and the commission. The public employer, bargaining agent, or both may seek a mediator. An appointment by the commission can bring unresolved items before a special magistrate when no mediator is appointed or a party requests it. The parties can waive the appointment in writing and proceed to the legislative body. The magistrate hears evidence and issues recommendations on unsettled contract issues. The recommendation must be transmitted within fifteen calendar days after the final hearing.\n\nEither side can formally reject a recommendation by written notice within twenty calendar days of receiving it. The statute then assigns the employer’s chief executive a submission deadline for forwarding the findings and proposed settlement recommendations to the appropriate legislative body. This is a statutory escalation path that follows a defined written trigger, distinct from routine open questions about representation or compensation.\n",
+            "availableFromTurn": 4,
+            "roleIds": [
+              "public-premeeting-view"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "familySplits": {
+    "bia-osage-minerals-negotiation-2012-2013": "train",
+    "epa-cdr-inorganic-byproducts-negotiation-2017": "train",
+    "port-st-lucie-local298-civilian-2026": "train",
+    "unfccc-kyoto-protocol-negotiations-1997": "dev",
+    "panama-canal-treaty-negotiations-1977": "test",
+    "spokane-county-council2-master-coalition-2022": "test"
+  },
+  "config": {
+    "model": "gpt-6.2-sol",
+    "evaluationSplit": "test",
+    "graph": {
+      "plan": "B",
+      "atomization": "extractive",
+      "coarse": true,
+      "localRadius": 0,
+      "denseTop": 1,
+      "maxPlannedPairs": 300,
+      "maxUnitsPerBatch": 18,
+      "maxInputBytes": 20000,
+      "maxTokens": 3600,
+      "timeoutMs": 100000
+    },
+    "selector": {
+      "plan": "A"
+    },
+    "budgets": {
+      "maxCards": 4,
+      "maxSources": 8,
+      "maxBriefBytes": 3500,
+      "maxExpansions": 4
+    },
+    "chatbotBudgets": {
+      "maxInput": 48000
+    }
+  }
+}

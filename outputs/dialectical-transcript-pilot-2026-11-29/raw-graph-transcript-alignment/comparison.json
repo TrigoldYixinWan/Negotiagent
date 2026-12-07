@@ -1,0 +1,590 @@
+{
+  "split": "train",
+  "model": "gpt-6.2-sol",
+  "frozenCandidatesSha256": "78753407393297520a71b5911a79494c61ee6e6220f3095751812c38d6b0562a",
+  "transcriptTextReadForAdjudication": false,
+  "finalStrategy": "subgraph-value-1 L2S Greedy train-only LOFO",
+  "rows": [
+    {
+      "name": "Osage",
+      "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+      "requests": {
+        "ratings": {
+          "batches": 5,
+          "attempts": 5
+        },
+        "matching": {
+          "batches": 3,
+          "attempts": 3
+        }
+      },
+      "finalSelectedAliases": [
+        "B000005",
+        "B000002",
+        "B000001"
+      ],
+      "stages": {
+        "allNodes": {
+          "displayedPoints": 93,
+          "groundedPoints": 93,
+          "matchedHotspots": 16,
+          "referenceHotspots": 60,
+          "recall": 0.26666666666666666,
+          "weightedRecall": 0.27586206896551735,
+          "precision": 0.17204301075268819,
+          "f1": 0.21192052980132456,
+          "groundedEdgeHotspotIds": [
+            "h001",
+            "h002",
+            "h005",
+            "h006",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h029",
+            "h037",
+            "h053",
+            "h054",
+            "h055",
+            "h058",
+            "h059"
+          ]
+        },
+        "resolvedNodes": {
+          "displayedPoints": 50,
+          "groundedPoints": 50,
+          "matchedHotspots": 11,
+          "referenceHotspots": 60,
+          "recall": 0.18333333333333332,
+          "weightedRecall": 0.19310344827586215,
+          "precision": 0.22,
+          "f1": 0.20567612687813028,
+          "groundedEdgeHotspotIds": [
+            "h001",
+            "h002",
+            "h005",
+            "h006",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h037",
+            "h054",
+            "h058",
+            "h059"
+          ]
+        },
+        "allGraph": {
+          "displayedPoints": 101,
+          "groundedPoints": 100,
+          "matchedHotspots": 16,
+          "referenceHotspots": 60,
+          "recall": 0.26666666666666666,
+          "weightedRecall": 0.27586206896551735,
+          "precision": 0.15841584158415842,
+          "f1": 0.20125786163522014,
+          "groundedEdgeHotspotIds": [
+            "h001",
+            "h002",
+            "h005",
+            "h006",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h029",
+            "h037",
+            "h053",
+            "h054",
+            "h055",
+            "h058",
+            "h059"
+          ]
+        },
+        "resolvedGraph": {
+          "displayedPoints": 58,
+          "groundedPoints": 57,
+          "matchedHotspots": 11,
+          "referenceHotspots": 60,
+          "recall": 0.18333333333333332,
+          "weightedRecall": 0.19310344827586215,
+          "precision": 0.1896551724137931,
+          "f1": 0.19136377757067413,
+          "groundedEdgeHotspotIds": [
+            "h001",
+            "h002",
+            "h005",
+            "h006",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h037",
+            "h054",
+            "h058",
+            "h059"
+          ]
+        },
+        "allCards": {
+          "displayedPoints": 105,
+          "groundedPoints": 52,
+          "matchedHotspots": 7,
+          "referenceHotspots": 60,
+          "recall": 0.11666666666666667,
+          "weightedRecall": 0.11724137931034488,
+          "precision": 0.06666666666666667,
+          "f1": 0.085,
+          "groundedEdgeHotspotIds": [
+            "h001",
+            "h002",
+            "h016",
+            "h037",
+            "h054",
+            "h058",
+            "h059"
+          ]
+        },
+        "reachableCards": {
+          "displayedPoints": 75,
+          "groundedPoints": 39,
+          "matchedHotspots": 4,
+          "referenceHotspots": 60,
+          "recall": 0.06666666666666667,
+          "weightedRecall": 0.06206896551724139,
+          "precision": 0.05333333333333334,
+          "f1": 0.05737051792828685,
+          "groundedEdgeHotspotIds": [
+            "h016",
+            "h037",
+            "h058",
+            "h059"
+          ]
+        },
+        "finalArchived": {
+          "displayedPoints": 11,
+          "groundedPoints": 11,
+          "matchedHotspots": 1,
+          "referenceHotspots": 60,
+          "recall": 0.016666666666666666,
+          "weightedRecall": 0.0206896551724138,
+          "precision": 0.09090909090909091,
+          "f1": 0.03370786516853933,
+          "groundedEdgeHotspotIds": [
+            "h037"
+          ]
+        },
+        "finalRescored": {
+          "displayedPoints": 11,
+          "groundedPoints": 11,
+          "matchedHotspots": 0,
+          "referenceHotspots": 60,
+          "recall": 0,
+          "weightedRecall": 0,
+          "precision": 0,
+          "f1": 0,
+          "groundedEdgeHotspotIds": []
+        }
+      }
+    },
+    {
+      "name": "EPA",
+      "snapshotId": "epa-cdr-public-before-2017-09-13",
+      "requests": {
+        "ratings": {
+          "batches": 5,
+          "attempts": 5
+        },
+        "matching": {
+          "batches": 3,
+          "attempts": 3
+        }
+      },
+      "finalSelectedAliases": [
+        "B000002"
+      ],
+      "stages": {
+        "allNodes": {
+          "displayedPoints": 100,
+          "groundedPoints": 100,
+          "matchedHotspots": 18,
+          "referenceHotspots": 24,
+          "recall": 0.75,
+          "weightedRecall": 0.7457627118644066,
+          "precision": 0.18,
+          "f1": 0.2900036616623947,
+          "groundedEdgeHotspotIds": [
+            "h003",
+            "h004",
+            "h005",
+            "h006",
+            "h007",
+            "h008",
+            "h011",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h018",
+            "h020",
+            "h022",
+            "h023",
+            "h024"
+          ]
+        },
+        "resolvedNodes": {
+          "displayedPoints": 62,
+          "groundedPoints": 62,
+          "matchedHotspots": 13,
+          "referenceHotspots": 24,
+          "recall": 0.5416666666666666,
+          "weightedRecall": 0.5423728813559322,
+          "precision": 0.20967741935483872,
+          "f1": 0.3024354780079971,
+          "groundedEdgeHotspotIds": [
+            "h003",
+            "h004",
+            "h005",
+            "h006",
+            "h007",
+            "h008",
+            "h011",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h018"
+          ]
+        },
+        "allGraph": {
+          "displayedPoints": 111,
+          "groundedPoints": 108,
+          "matchedHotspots": 18,
+          "referenceHotspots": 24,
+          "recall": 0.75,
+          "weightedRecall": 0.7457627118644066,
+          "precision": 0.16216216216216217,
+          "f1": 0.26639757820383453,
+          "groundedEdgeHotspotIds": [
+            "h003",
+            "h004",
+            "h005",
+            "h006",
+            "h007",
+            "h008",
+            "h011",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h018",
+            "h020",
+            "h022",
+            "h023",
+            "h024"
+          ]
+        },
+        "resolvedGraph": {
+          "displayedPoints": 73,
+          "groundedPoints": 70,
+          "matchedHotspots": 13,
+          "referenceHotspots": 24,
+          "recall": 0.5416666666666666,
+          "weightedRecall": 0.5423728813559322,
+          "precision": 0.1780821917808219,
+          "f1": 0.26812761843377375,
+          "groundedEdgeHotspotIds": [
+            "h003",
+            "h004",
+            "h005",
+            "h006",
+            "h007",
+            "h008",
+            "h011",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h018"
+          ]
+        },
+        "allCards": {
+          "displayedPoints": 135,
+          "groundedPoints": 61,
+          "matchedHotspots": 11,
+          "referenceHotspots": 24,
+          "recall": 0.4583333333333333,
+          "weightedRecall": 0.4237288135593221,
+          "precision": 0.08148148148148149,
+          "f1": 0.1366799204771372,
+          "groundedEdgeHotspotIds": [
+            "h005",
+            "h006",
+            "h011",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h016",
+            "h017",
+            "h019",
+            "h020"
+          ]
+        },
+        "reachableCards": {
+          "displayedPoints": 99,
+          "groundedPoints": 51,
+          "matchedHotspots": 9,
+          "referenceHotspots": 24,
+          "recall": 0.375,
+          "weightedRecall": 0.35593220338983056,
+          "precision": 0.09090909090909091,
+          "f1": 0.14482758620689654,
+          "groundedEdgeHotspotIds": [
+            "h005",
+            "h011",
+            "h012",
+            "h013",
+            "h014",
+            "h015",
+            "h017",
+            "h019",
+            "h020"
+          ]
+        },
+        "finalArchived": {
+          "displayedPoints": 5,
+          "groundedPoints": 5,
+          "matchedHotspots": 1,
+          "referenceHotspots": 24,
+          "recall": 0.041666666666666664,
+          "weightedRecall": 0.016949152542372878,
+          "precision": 0.2,
+          "f1": 0.031249999999999993,
+          "groundedEdgeHotspotIds": [
+            "h012"
+          ]
+        },
+        "finalRescored": {
+          "displayedPoints": 5,
+          "groundedPoints": 5,
+          "matchedHotspots": 1,
+          "referenceHotspots": 24,
+          "recall": 0.041666666666666664,
+          "weightedRecall": 0.016949152542372878,
+          "precision": 0.2,
+          "f1": 0.031249999999999993,
+          "groundedEdgeHotspotIds": [
+            "h012"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Port St. Lucie",
+      "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+      "requests": {
+        "ratings": {
+          "batches": 6,
+          "attempts": 6
+        },
+        "matching": {
+          "batches": 3,
+          "attempts": 3
+        }
+      },
+      "finalSelectedAliases": [
+        "B000010"
+      ],
+      "stages": {
+        "allNodes": {
+          "displayedPoints": 116,
+          "groundedPoints": 116,
+          "matchedHotspots": 5,
+          "referenceHotspots": 12,
+          "recall": 0.4166666666666667,
+          "weightedRecall": 0.37037037037037024,
+          "precision": 0.04310344827586207,
+          "f1": 0.07722007722007722,
+          "groundedEdgeHotspotIds": [
+            "h002",
+            "h007",
+            "h008",
+            "h010",
+            "h012"
+          ]
+        },
+        "resolvedNodes": {
+          "displayedPoints": 89,
+          "groundedPoints": 89,
+          "matchedHotspots": 5,
+          "referenceHotspots": 12,
+          "recall": 0.4166666666666667,
+          "weightedRecall": 0.37037037037037024,
+          "precision": 0.056179775280898875,
+          "f1": 0.09756097560975609,
+          "groundedEdgeHotspotIds": [
+            "h002",
+            "h007",
+            "h008",
+            "h010",
+            "h012"
+          ]
+        },
+        "allGraph": {
+          "displayedPoints": 128,
+          "groundedPoints": 128,
+          "matchedHotspots": 5,
+          "referenceHotspots": 12,
+          "recall": 0.4166666666666667,
+          "weightedRecall": 0.37037037037037024,
+          "precision": 0.0390625,
+          "f1": 0.0706713780918728,
+          "groundedEdgeHotspotIds": [
+            "h002",
+            "h007",
+            "h008",
+            "h010",
+            "h012"
+          ]
+        },
+        "resolvedGraph": {
+          "displayedPoints": 101,
+          "groundedPoints": 101,
+          "matchedHotspots": 5,
+          "referenceHotspots": 12,
+          "recall": 0.4166666666666667,
+          "weightedRecall": 0.37037037037037024,
+          "precision": 0.04950495049504951,
+          "f1": 0.08733624454148473,
+          "groundedEdgeHotspotIds": [
+            "h002",
+            "h007",
+            "h008",
+            "h010",
+            "h012"
+          ]
+        },
+        "allCards": {
+          "displayedPoints": 200,
+          "groundedPoints": 101,
+          "matchedHotspots": 4,
+          "referenceHotspots": 12,
+          "recall": 0.3333333333333333,
+          "weightedRecall": 0.2592592592592592,
+          "precision": 0.02,
+          "f1": 0.03713527851458886,
+          "groundedEdgeHotspotIds": [
+            "h007",
+            "h008",
+            "h011",
+            "h012"
+          ]
+        },
+        "reachableCards": {
+          "displayedPoints": 162,
+          "groundedPoints": 86,
+          "matchedHotspots": 3,
+          "referenceHotspots": 12,
+          "recall": 0.25,
+          "weightedRecall": 0.18518518518518512,
+          "precision": 0.018518518518518517,
+          "f1": 0.03367003367003367,
+          "groundedEdgeHotspotIds": [
+            "h007",
+            "h008",
+            "h012"
+          ]
+        },
+        "finalArchived": {
+          "displayedPoints": 7,
+          "groundedPoints": 6,
+          "matchedHotspots": 1,
+          "referenceHotspots": 12,
+          "recall": 0.08333333333333333,
+          "weightedRecall": 0.03703703703703703,
+          "precision": 0.14285714285714285,
+          "f1": 0.0588235294117647,
+          "groundedEdgeHotspotIds": [
+            "h012"
+          ]
+        },
+        "finalRescored": {
+          "displayedPoints": 7,
+          "groundedPoints": 6,
+          "matchedHotspots": 1,
+          "referenceHotspots": 12,
+          "recall": 0.08333333333333333,
+          "weightedRecall": 0.03703703703703703,
+          "precision": 0.14285714285714285,
+          "f1": 0.0588235294117647,
+          "groundedEdgeHotspotIds": [
+            "h012"
+          ]
+        }
+      }
+    }
+  ],
+  "macro": {
+    "allNodes": {
+      "recall": 0.4777777777777778,
+      "weightedRecall": 0.4639983837334314,
+      "precision": 0.1317154863428501,
+      "f1": 0.19304808956126548
+    },
+    "resolvedNodes": {
+      "recall": 0.38055555555555554,
+      "weightedRecall": 0.3686155666673882,
+      "precision": 0.16195239821191254,
+      "f1": 0.20189086016529448
+    },
+    "allGraph": {
+      "recall": 0.4777777777777778,
+      "weightedRecall": 0.4639983837334314,
+      "precision": 0.1198801679154402,
+      "f1": 0.17944227264364251
+    },
+    "resolvedGraph": {
+      "recall": 0.38055555555555554,
+      "weightedRecall": 0.3686155666673882,
+      "precision": 0.1390807715632215,
+      "f1": 0.18227588018197752
+    },
+    "allCards": {
+      "recall": 0.30277777777777776,
+      "weightedRecall": 0.26674315070964205,
+      "precision": 0.056049382716049374,
+      "f1": 0.08627173299724201
+    },
+    "reachableCards": {
+      "recall": 0.23055555555555554,
+      "weightedRecall": 0.20106211803075236,
+      "precision": 0.054253647586980924,
+      "f1": 0.07862271260173902
+    },
+    "finalArchived": {
+      "recall": 0.04722222222222222,
+      "weightedRecall": 0.024891948250607903,
+      "precision": 0.14458874458874457,
+      "f1": 0.04126046486010134
+    },
+    "finalRescored": {
+      "recall": 0.041666666666666664,
+      "weightedRecall": 0.01799539652646997,
+      "precision": 0.11428571428571428,
+      "f1": 0.030024509803921563
+    }
+  }
+}

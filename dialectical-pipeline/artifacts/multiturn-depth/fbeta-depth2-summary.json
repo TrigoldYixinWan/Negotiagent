@@ -1,0 +1,314 @@
+{
+  "sourceReport": "dialectical-pipeline/artifacts/multiturn-depth/multiturn-depth-report.json",
+  "gateKey": "full_with_citations:standard",
+  "slices": {
+    "labor2": {
+      "stage1_pareto_knee": {
+        "macroPR": {
+          "precision": 0.044,
+          "weightedRecall": 0.2778,
+          "f0_5": 0.0529,
+          "f1": 0.076,
+          "f2": 0.1347
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.0529,
+          "f1": 0.076,
+          "f2": 0.1345,
+          "reportedSliceF1": 0.076
+        }
+      },
+      "chatbot:long_context_default": {
+        "macroPR": {
+          "precision": 0.1548,
+          "weightedRecall": 0.0926,
+          "f0_5": 0.1365,
+          "f1": 0.1159,
+          "f2": 0.1007
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.136,
+          "f1": 0.1154,
+          "f2": 0.1005,
+          "reportedSliceF1": 0.1154
+        }
+      },
+      "chatbot:long_context_matched4": {
+        "macroPR": {
+          "precision": 0.25,
+          "weightedRecall": 0.0926,
+          "f0_5": 0.1866,
+          "f1": 0.1351,
+          "f2": 0.1059
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.1848,
+          "f1": 0.1341,
+          "f2": 0.1056,
+          "reportedSliceF1": 0.1341
+        }
+      },
+      "chatbot:hybrid_rag_matched4": {
+        "macroPR": {
+          "precision": 0.125,
+          "weightedRecall": 0.0556,
+          "f0_5": 0.1,
+          "f1": 0.077,
+          "f2": 0.0625
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.1,
+          "f1": 0.0769,
+          "f2": 0.0625,
+          "reportedSliceF1": 0.0769
+        }
+      },
+      "dialectical:raw_retrieval": {
+        "macroPR": {
+          "precision": 0.375,
+          "weightedRecall": 0.1296,
+          "f0_5": 0.272,
+          "f1": 0.1926,
+          "f2": 0.1491
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.2695,
+          "f1": 0.1912,
+          "f2": 0.1487,
+          "reportedSliceF1": 0.1912
+        }
+      },
+      "dialectical:graph_only_purified": {
+        "macroPR": {
+          "precision": 0.325,
+          "weightedRecall": 0.1852,
+          "f0_5": 0.2824,
+          "f1": 0.2359,
+          "f2": 0.2026
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.3568,
+          "f1": 0.2498,
+          "f2": 0.1923,
+          "reportedSliceF1": 0.2273
+        }
+      }
+    },
+    "blindOod2": {
+      "stage1_pareto_knee": {
+        "macroPR": {
+          "precision": 0.0983,
+          "weightedRecall": 0.5763,
+          "f0_5": 0.1178,
+          "f1": 0.168,
+          "f2": 0.2922
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.1129,
+          "f1": 0.1463,
+          "f2": 0.2176,
+          "reportedSliceF1": 0.1463
+        }
+      },
+      "chatbot:long_context_default": {
+        "macroPR": {
+          "precision": 0.1666,
+          "weightedRecall": 0.0225,
+          "f0_5": 0.073,
+          "f1": 0.0396,
+          "f2": 0.0272
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.0729,
+          "f1": 0.0396,
+          "f2": 0.0271,
+          "reportedSliceF1": 0.0396
+        }
+      },
+      "chatbot:long_context_matched4": {
+        "macroPR": {
+          "precision": 0,
+          "weightedRecall": 0,
+          "f0_5": 0,
+          "f1": 0,
+          "f2": 0
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0,
+          "f1": 0,
+          "f2": 0,
+          "reportedSliceF1": 0
+        }
+      },
+      "chatbot:hybrid_rag_matched4": {
+        "macroPR": {
+          "precision": 0,
+          "weightedRecall": 0,
+          "f0_5": 0,
+          "f1": 0,
+          "f2": 0
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0,
+          "f1": 0,
+          "f2": 0,
+          "reportedSliceF1": 0
+        }
+      },
+      "dialectical:raw_retrieval": {
+        "macroPR": {
+          "precision": 0.375,
+          "weightedRecall": 0.1653,
+          "f0_5": 0.2991,
+          "f1": 0.2295,
+          "f2": 0.1861
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.2108,
+          "f1": 0.1746,
+          "f2": 0.1663,
+          "reportedSliceF1": 0.1746
+        }
+      },
+      "dialectical:graph_only_purified": {
+        "macroPR": {
+          "precision": 0.5,
+          "weightedRecall": 0.2536,
+          "f0_5": 0.4186,
+          "f1": 0.3365,
+          "f2": 0.2813
+        },
+        "perCaseMacro": {
+          "cases": 2,
+          "f0_5": 0.2749,
+          "f1": 0.2291,
+          "f2": 0.2354,
+          "reportedSliceF1": 0.2291
+        }
+      }
+    },
+    "all6Combined": {
+      "stage1_pareto_knee": {
+        "macroPR": {
+          "precision": 0.0954,
+          "weightedRecall": 0.4055,
+          "f0_5": 0.1126,
+          "f1": 0.1545,
+          "f2": 0.2457
+        },
+        "perCaseMacro": {
+          "cases": 6,
+          "f0_5": 0.1087,
+          "f1": 0.1397,
+          "f2": 0.2057,
+          "reportedSliceF1": 0.1397
+        }
+      },
+      "chatbot:long_context_default": {
+        "macroPR": {
+          "precision": 0.131,
+          "weightedRecall": 0.044,
+          "f0_5": 0.0939,
+          "f1": 0.0659,
+          "f2": 0.0507
+        },
+        "perCaseMacro": {
+          "cases": 6,
+          "f0_5": 0.0842,
+          "f1": 0.0608,
+          "f2": 0.0492,
+          "reportedSliceF1": 0.0608
+        }
+      },
+      "chatbot:long_context_matched4": {
+        "macroPR": {
+          "precision": 0.125,
+          "weightedRecall": 0.0365,
+          "f0_5": 0.0842,
+          "f1": 0.0565,
+          "f2": 0.0425
+        },
+        "perCaseMacro": {
+          "cases": 6,
+          "f0_5": 0.0799,
+          "f1": 0.0546,
+          "f2": 0.042,
+          "reportedSliceF1": 0.0546
+        }
+      },
+      "chatbot:hybrid_rag_matched4": {
+        "macroPR": {
+          "precision": 0.0833,
+          "weightedRecall": 0.0242,
+          "f0_5": 0.056,
+          "f1": 0.0375,
+          "f2": 0.0282
+        },
+        "perCaseMacro": {
+          "cases": 6,
+          "f0_5": 0.0516,
+          "f1": 0.0356,
+          "f2": 0.0277,
+          "reportedSliceF1": 0.0356
+        }
+      },
+      "dialectical:raw_retrieval": {
+        "macroPR": {
+          "precision": 0.3333,
+          "weightedRecall": 0.1062,
+          "f0_5": 0.2335,
+          "f1": 0.1611,
+          "f2": 0.123
+        },
+        "perCaseMacro": {
+          "cases": 6,
+          "f0_5": 0.1878,
+          "f1": 0.1362,
+          "f2": 0.1147,
+          "reportedSliceF1": 0.1362
+        }
+      },
+      "dialectical:graph_only_purified": {
+        "macroPR": {
+          "precision": 0.4167,
+          "weightedRecall": 0.1481,
+          "f0_5": 0.3058,
+          "f1": 0.2185,
+          "f2": 0.17
+        },
+        "perCaseMacro": {
+          "cases": 6,
+          "f0_5": 0.2099,
+          "f1": 0.1665,
+          "f2": 0.1546,
+          "reportedSliceF1": 0.1739
+        }
+      }
+    }
+  },
+  "ratiosOursOverChatbotLongContext": {
+    "macroPR": {
+      "labor2": 2.01,
+      "blindOod2": 10.34,
+      "all6Combined": 3.35
+    },
+    "perCaseMacro": {
+      "labor2": 1.91,
+      "blindOod2": 8.69,
+      "all6Combined": 3.14
+    },
+    "macroPRRange": "2.01x-10.34x",
+    "perCaseMacroRange": "1.91x-8.69x"
+  }
+}

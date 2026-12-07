@@ -1,0 +1,777 @@
+{
+  "schemaVersion": "plan-a-transcript-review-1",
+  "records": [
+    {
+      "caseId": "bia-osage-minerals-2013-03-13",
+      "familyId": "bia-osage-minerals-negotiation-2012-2013",
+      "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+      "sha256": "900f288e2448e7f059c7d88a82d59a75790ba3aaeb922f918fa8b1420930dd6e",
+      "provenance": {
+        "officialUrl": "https://www.bia.gov/sites/default/files/dup/assets/public/pdf/idc1-021636.pdf",
+        "retrievalUrl": "https://www.bia.gov/sites/default/files/dup/assets/public/pdf/idc1-021636.pdf",
+        "localFile": "records/bia-osage-minerals-2013-03-13.ocr.txt",
+        "acquisition": "local-ocr-from-official-pdf",
+        "declaredIntegrityVerified": true,
+        "sourcePdfSha256": "1710a31de26f8b065cfdbd9e8a125faafe08a68ce49e87fe58c00c703e4b1a7a",
+        "sourcePdfFile": "records/bia-osage-minerals-2013-03-13.pdf",
+        "ocrEngine": "PyMuPDF 1.27.2.2 + Tesseract eng tessdata_fast at 210 dpi",
+        "title": "Osage Negotiated Rulemaking Committee, Meeting 7 Summary",
+        "publisher": "Bureau of Indian Affairs",
+        "date": "2013-03-13",
+        "endDate": "2013-03-14",
+        "recordKind": "official committee meeting summary",
+        "recordPageRange": [
+          1,
+          39
+        ]
+      }
+    },
+    {
+      "caseId": "epa-cdr-byproducts-2017-09-13",
+      "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+      "snapshotId": "epa-cdr-public-before-2017-09-13",
+      "sha256": "35622e62e7ae9c841eaa4733b0733fe5d8eee69ddacd70a374a3dbd15b754a0e",
+      "provenance": {
+        "officialUrl": "https://downloads.regulations.gov/EPA-HQ-OPPT-2016-0597-0073/content.pdf",
+        "retrievalUrl": "https://r.jina.ai/https://downloads.regulations.gov/EPA-HQ-OPPT-2016-0597-0073/content.pdf",
+        "localFile": "records/epa-sept-13-14-2017-summary.rendered.txt",
+        "acquisition": "official-source-text-rendering",
+        "declaredIntegrityVerified": true,
+        "title": "Chemical Data Reporting Inorganic Byproducts Negotiated Rulemaking Committee, September 2017 Meeting Summary",
+        "publisher": "U.S. Environmental Protection Agency",
+        "date": "2017-09-13",
+        "endDate": "2017-09-14",
+        "recordKind": "official committee meeting summary"
+      }
+    },
+    {
+      "caseId": "port-st-lucie-local298-feb2-2026",
+      "familyId": "port-st-lucie-local298-civilian-2026",
+      "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+      "sha256": "6a1faae145bc076202639a546b13d63130bfabac4f87f03256bdb685a5c3991b",
+      "provenance": {
+        "officialUrl": "https://psl.legistar.com/View.ashx?GUID=B95634E9-0A0F-4FC6-BEF5-02C3A5B9C3D5&ID=1374868&M=M",
+        "retrievalUrl": "https://psl.legistar.com/View.ashx?GUID=B95634E9-0A0F-4FC6-BEF5-02C3A5B9C3D5&ID=1374868&M=M",
+        "localFile": "records/port-st-lucie-local298-feb2-2026.pdf",
+        "acquisition": "official-pdf",
+        "declaredIntegrityVerified": true,
+        "title": "City of Port St. Lucie and Amalgamated Local 298 Contract Negotiations Meeting Minutes, February 2, 2026",
+        "publisher": "City of Port St. Lucie Clerk",
+        "date": "2026-02-02",
+        "recordKind": "official-bargaining-minutes",
+        "recordPageRange": [
+          1,
+          5
+        ]
+      }
+    }
+  ],
+  "diagnostics": {
+    "schemaVersion": "train-transcript-scoring-review-1",
+    "frozenCandidatesSha256": "404e86f8d03bed2c5e40b6a92cce1b2574b5e87ffeddd99f62c6eb9df11b0e45",
+    "rubricRevision": "transcript-separate-scoring-2",
+    "scorerModel": "gpt-6.2-sol",
+    "status": "llm_adjudicated",
+    "scoredSnapshotIds": [
+      "bia-osage-minerals-public-before-2013-03-13",
+      "epa-cdr-public-before-2017-09-13",
+      "port-st-lucie-local298-public-before-2026-02-02"
+    ],
+    "unscoredSnapshotIds": [],
+    "calibration": {
+      "method": "training-plan-b-nearest-rank-p75",
+      "positiveFloor": 1,
+      "examples": [
+        {
+          "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+          "displayTextBytes": 574,
+          "verificationUnits": 2,
+          "documentHops": 1
+        },
+        {
+          "snapshotId": "epa-cdr-public-before-2017-09-13",
+          "displayTextBytes": 1233,
+          "verificationUnits": 4,
+          "documentHops": 2
+        },
+        {
+          "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+          "displayTextBytes": 2115,
+          "verificationUnits": 4,
+          "documentHops": 0
+        }
+      ]
+    },
+    "bySnapshot": {
+      "bia-osage-minerals-public-before-2013-03-13": {
+        "snapshotId": "bia-osage-minerals-public-before-2013-03-13",
+        "familyId": "bia-osage-minerals-negotiation-2012-2013",
+        "sourceSha256": "51977156b0828e6ebb20a817dc150447d754d19a63e9d2cf45bb995249af17b5",
+        "candidateSha256": "c2fa263c4e3fffb107e401493ee55395dd80cd644f2b24fdc4ee5173ddeacf26",
+        "transcriptSha256": "a8bf3143c26fa6fc1a450d43c0f027e17304388908d22d4c2c2fdadb4b842d0d",
+        "transcriptBytes": 131136,
+        "transcriptChunks": 5,
+        "hotspots": [
+          {
+            "id": "h001",
+            "label": "Cushing NYMEX oil royalty benchmark despite producers’ lower realized prices",
+            "quote": "The NYMEX price is administratively easier to implement than the\n\npre-1994 systems. The Committee has heard from members of the public that producers often\n\ncannot get the NYMEX price.",
+            "weight": 3
+          },
+          {
+            "id": "h002",
+            "label": "15% royalty proposal for wells producing under 10 barrels per day",
+            "quote": "dropping the royalty on wells that produce less\n\n       than 10 barrels per day to a 15% royalty rate. This is an incentive that you need to\n\n       encourage the smaller operators to continue producing.",
+            "weight": 3
+          },
+          {
+            "id": "h003",
+            "label": "§226.5 deemed sufficient to keep existing leases outside the new 20% rate",
+            "quote": "Committee members discussed whether it would be necessary to clarify that existing leases\n\nwould not be subject to a royalty rate of 20% as a result of the adoption of the new regulations.\n\nThe Committee decided that the current language in §226.5 fully conveys this meaning",
+            "weight": 3
+          },
+          {
+            "id": "h004",
+            "label": "Federal gas-processing cost fallback with Superintendent approval when actual reasonable cost is unavailable",
+            "quote": "If the actual reasonable cost of processing cannot be obtained, upon approval by the\n\nSuperintendent, the lessee may determine such cost in accordance with the alternative\n\nmethodology and procedures set forth in 30 C.F.R. 1206.173.",
+            "weight": 3
+          },
+          {
+            "id": "h005",
+            "label": "LACT meter inspection and calibration twice yearly at least five months apart",
+            "quote": "Lessee must ensure that each\n\n      LACT meter is inspected, calibrated, and adjusted at least twice in each calendar year,\n\n       no less than five months apart.",
+            "weight": 3
+          },
+          {
+            "id": "h006",
+            "label": "Gas measurement under BLM Onshore Order 5 and its amendments",
+            "quote": "All gas, required to be measured,\n\n         shall be measured in accordance with the standards, procedures, and practices set forth\n\n          in Bureau of Land Management Onshore Oil and Gas Order 5, Measurement of Gas, and\n\n       any amendments thereto.",
+            "weight": 2
+          },
+          {
+            "id": "h007",
+            "label": "Other marketable product definition limited to non-hydrocarbons with a market",
+            "quote": "Other marketable product means a non-hydrocarbon product, including but not\n\nlimited to helium, nitrogen, and carbon-dioxide, for which there is a market.",
+            "weight": 2
+          },
+          {
+            "id": "h008",
+            "label": "Liability from oral Superintendent orders despite written confirmation within 10 working days",
+            "quote": "order has to be confirmed in writing within 10 working days. The staff member asked   a member\n\nof the public whether a time period shorter than 10 days would address the stated concern\nabout legal liability.",
+            "weight": 2
+          },
+          {
+            "id": "h009",
+            "label": "§226.11(c) volume and quality judgments require investigation and stated reasons",
+            "quote": "In the case of this\nclause, the Superintendent would have to do an investigation and articulate the reasoning for\nthe volume and quality judgment  that he or she is making.",
+            "weight": 2
+          },
+          {
+            "id": "h010",
+            "label": "Objection to raising gas lease rentals when oil exceeds $100 per barrel",
+            "quote": "and $20 per acres and adjusted  if oil is priced over $100/barrel.   | just want to know what\n\n       the price of oil has to do with gas wells.  It seems pretty severe to adjust gas lease rentals\n\n      upwards due to the price of oil. The two markets are different.",
+            "weight": 2
+          },
+          {
+            "id": "h011",
+            "label": "Feasibility of a 48-hour valve closure after oil removal at high-volume wells",
+            "quote": "shutting of production valves for 48 hours after removal of oil in order to address concerns\n\nfrom field inspectors. A suggestion was made that it may not be possible to close valves for\n\nwells with high production volumes.",
+            "weight": 2
+          },
+          {
+            "id": "h012",
+            "label": "Lessees perform gauging and give the Superintendent advance notice",
+            "quote": "clarified that it is the responsibility of the lessee to perform the gauging and to inform the\n\nSuperintendent in advance of any gauging.",
+            "weight": 2
+          },
+          {
+            "id": "h013",
+            "label": "§226.38 sale notice and penalties for missed calls",
+            "quote": "| accidentally screw up and don’t tell the Agency that I’m going to move the oil, then     |\n       don’t deserve a penalty for trying to sell oil.",
+            "weight": 3
+          },
+          {
+            "id": "h014",
+            "label": "§226.38 notice system with phone intake and prospective real-time electronic reporting",
+            "quote": "Right now, this will probably have to be a phone bank. But, the\n\n     OMC is hoping that the BIA will get up to date and people will be able to do it by\n\n      computer in real time.",
+            "weight": 2
+          },
+          {
+            "id": "h015",
+            "label": "NYMEX royalty pricing set monthly to reduce reporting burden",
+            "quote": "the Committee has refrained\n\n      from imposing daily NYMEX pricing and instead decided to implement monthly NYMEX\n\n        pricing so that it would be less of an administrative burden for producers.",
+            "weight": 3
+          },
+          {
+            "id": "h016",
+            "label": "§226.39 scope of the proposed measurement method for all gas",
+            "quote": "versus Section b of §226.39. Question about all gas being measured. Would all gas be\n\n      measured in the way that you’re proposing?",
+            "weight": 2
+          },
+          {
+            "id": "h017",
+            "label": "§226.39 priority for Osage rules when BLM Order 5 conflicts",
+            "quote": "“To the extent that Onshore Oil and Gas Order 5 conflicts with any provision of\n\nthese regulations, these regulations shall control.”",
+            "weight": 3
+          },
+          {
+            "id": "h018",
+            "label": "§226.6(c) 20-well cap applied across an operator’s leases",
+            "quote": "“...number of wells on the lessee’s leases, up to a\n\nmaximum of 20 wells” in order to clarify that the bonding requirement applies to the operator,\n\nnot to each lease that the operator holds.",
+            "weight": 3
+          },
+          {
+            "id": "h019",
+            "label": "Lessee liability for existing wellbores taken on with a lease",
+            "quote": "There are   a number of times when the Superintendent has given the\n\n       option of taking on existing well bores when you lease the land. The lessee should not\n\n       be liable for these existing wells.",
+            "weight": 2
+          },
+          {
+            "id": "h020",
+            "label": "$10,000-per-well bond availability and full collateral requirement",
+            "quote": "going to be almost impossible to get a performance bond for the amount of $10,000 per\n        well unless   | put up $10,000 in collateral myself.",
+            "weight": 3
+          },
+          {
+            "id": "h021",
+            "label": "Producer-funded bonding alternative at $100 per well",
+            "quote": "Or maybe give us an opportunity to get a fund together among the\n       producers, so that each producer puts up $100 per well.",
+            "weight": 2
+          },
+          {
+            "id": "h022",
+            "label": "Proposed bond-release deadline after delays of up to 14 months",
+            "quote": "they add a clause that speaks to the release of bonds.  It would specify timeframe.",
+            "weight": 2
+          },
+          {
+            "id": "h023",
+            "label": "Bonding cap at the lesser of 20 wells or a share of the operator’s wells",
+            "quote": "Would propose to the\n\n      committee to adopt an either/or provision so that operators would be required to bond\n\n        either 20 wells or X% (such as 50%), whichever is less.",
+            "weight": 3
+          },
+          {
+            "id": "h024",
+            "label": "Per-lease bond alternative for operators with multiple wells on a lease",
+            "quote": "If we could get language so that the bonding was per lease, then\n\n     we would be much better. The problem is coming in when we have multiple wells on a\n\n        lease.",
+            "weight": 3
+          },
+          {
+            "id": "h025",
+            "label": "Proposed $7,500 per quarter section falls short of well-plugging costs",
+            "quote": "$7500 per quarter section, explained that this latter amount would\n\n       not come close to raising sufficient funds for plugging the number of wells that need to\n\n       be plugged.",
+            "weight": 3
+          },
+          {
+            "id": "h026",
+            "label": "Per-well bonding replaces nationwide and per-lease coverage, with a contested 20-well cap",
+            "quote": "Removal of the 20-well cap on bonding.",
+            "weight": 3
+          },
+          {
+            "id": "h027",
+            "label": "Producers could pool risk to meet the bond required to operate",
+            "quote": "they would be open to having producers come together to create some sort of\n\n        collective bonding entity that would presumably lower the cost of bonding for each\n\n       producer by pooling risk.",
+            "weight": 2
+          },
+          {
+            "id": "h028",
+            "label": "BIA commits to releasing individual well bonds within 45 days of equipment removal",
+            "quote": "the Agency has 45 days after equipment is removed to release\nthe bond. A BIA official said that, if the regulations give the Agency 45 days to release the bond,\nthen the Agency will commit to meeting this timeframe.",
+            "weight": 3
+          },
+          {
+            "id": "h029",
+            "label": "OCCA habitat and air protections face federal objections over overlapping standards and public questions about enforcement",
+            "quote": "habitat or air quality. Those sorts of amendments would be contrary to the purpose of\n\n      §226 and could create different standards between the regulations and other applicable\n\n        laws.",
+            "weight": 3
+          },
+          {
+            "id": "h030",
+            "label": "Surface-owner approval of lessee actions challenged on mineral-estate dominance",
+            "quote": "approval by the surface owner. From the federal perspective, that sort of provision is a\n\n       cause for concern because the mineral estate is the dominant estate",
+            "weight": 3
+          },
+          {
+            "id": "h031",
+            "label": "Explicit adoption of Onshore Order #6 for hydrogen sulfide amid disputed local compliance",
+            "quote": "is proposing adopting onshore order #6 and has some proposed language about\n\n           when it applies and what needs to be done when it is applied.",
+            "weight": 2
+          },
+          {
+            "id": "h032",
+            "label": "Lease notice by agency posting within 30 business days versus direct or online notice",
+            "quote": "own office, then that’s not really notification. A list of landowners and their addresses\n\n       can be accessed over the internet on an Osage County website, and  it shouldn’t be\n\n       overly burdensome to send out a notice to these land owners.",
+            "weight": 2
+          },
+          {
+            "id": "h033",
+            "label": "Expanded pre-operation notice with proposed authority to proceed after owner silence and a requested 30-day deadline",
+            "quote": "authorize the lessee to proceed with development if the surface owner does not\n       respond to the meeting request from the producer.",
+            "weight": 3
+          },
+          {
+            "id": "h034",
+            "label": "Per-tank fee language retained despite competing siting, commencement, and $500 minimum proposals",
+            "quote": "We would like to see the $500 fee per tank in\n       §226.19(d) phrased as “no less than $500” or have it pegged to commencement fees.",
+            "weight": 2
+          },
+          {
+            "id": "h035",
+            "label": "Commencement fee due before operations, with $1,500 proposed instead of $2,500",
+            "quote": "Committee members agreed that this fee should be paid before\n\n       beginning operations, not at the time of permitting, and that this operational issue\n\n      would be resolved.",
+            "weight": 3
+          },
+          {
+            "id": "h036",
+            "label": "Same-day auction payment burden versus Treasury check-clearance delays",
+            "quote": "open to addressing the issue of needing to submit a cashier’s check or have a wire\n\n        transfer or   a money order on the day of sale in §226.2(b) as that would present an\n\n      undue burden.",
+            "weight": 2
+          },
+          {
+            "id": "h037",
+            "label": "NYMEX royalty benchmark challenged in favor of stronger BIA audits",
+            "quote": "What they do is have audit teams that constantly audit and monitor oil and gas\n\n       producers.   | spoke with Oklahoma Gas Commission office and they said that  if they did\n\n        as little auditing as the BIA does, then their prices would drift down.",
+            "weight": 3
+          },
+          {
+            "id": "h038",
+            "label": "§226.19(b) amended to require commencement payments before exploration or development",
+            "quote": "The Committee amended that language of §226.19(b) such that commencement money will be\n\npaid before exploration or development begins.",
+            "weight": 3
+          },
+          {
+            "id": "h039",
+            "label": "Separate BIA permit fee proposed to begin compliance work before the $2,500 commencement payment",
+            "quote": "specifically the $2500 commencement fee. There is no process to start the permit\n\n       without the commencement money. So   | recommend that we have a permit fee paid to\n\n       the BIA and that would allow us to complete required regulatory compliance",
+            "weight": 3
+          },
+          {
+            "id": "h040",
+            "label": "§226.18(e) gives surface owners 30 calendar days to respond, concurrent with permitting",
+            "quote": "the surface owner to respond would add 30 days to the current 90-day permitting\n       process, said that the 30-day period would run concurrently with the permitting period.",
+            "weight": 3
+          },
+          {
+            "id": "h041",
+            "label": "Removal of the $150,000 nationwide bond option challenged against a $200,000 maximum",
+            "quote": "If the most that you’re\n       going to ask for is $200,000, and a nationwide bond is for $150,000, then why would\n\n      you take that out?",
+            "weight": 3
+          },
+          {
+            "id": "h042",
+            "label": "Applicability of new bonding requirements to existing wells questioned",
+            "quote": "is this bonding requirement going to be retroactive on existing wells?",
+            "weight": 2
+          },
+          {
+            "id": "h043",
+            "label": "Revolving plugging and remediation fund proposed at two barrels per well per year",
+            "quote": "let’s set up a revolving\n\n       fund for plugging and remediating. The producers would fund this to the tune of two\n\n        barrels per well per year.",
+            "weight": 3
+          },
+          {
+            "id": "h044",
+            "label": "Cleanup proposed as soon as an individual well goes out of production",
+            "quote": "My feeling is that when a well goes out of production, we ought to\n\n      know that and require cleanup at that time. That would solve part of this bonding\n\n       problem.",
+            "weight": 2
+          },
+          {
+            "id": "h045",
+            "label": "§226.43 discretion to reduce or remove penalties proposed for the Superintendent alongside OMC",
+            "quote": "am hoping we could put something in there that gives some discretion to\n\n       Superintendent, in addition to OMC, to reduce or remove penalties.",
+            "weight": 2
+          },
+          {
+            "id": "h046",
+            "label": "§226.2 direct lease-sale notice opposed as burdensome, with Superintendent posting relied on",
+            "quote": "it would be overly burdensome on the Agency to notify all surface\n\n      owners who would be impacted through lease sales and that the surface owners will\n\n      have the ability to find this information once it is posted by the Superintendent.",
+            "weight": 2
+          },
+          {
+            "id": "h047",
+            "label": "§226.19(d) proposal to link tank fees to commencement fees or make $500 a floor",
+            "quote": "suggestion that the fee for tank placement in §226.19(d) either be linked to\n\n                   commencement fees or changed to read “not less than $500” per tank",
+            "weight": 2
+          },
+          {
+            "id": "h048",
+            "label": "Cumulative increases in fees and penalties challenged over producer costs",
+            "quote": "various prices, fees, penalties in different sections (commencement money, penalties,\n       permitting fees, etc.). All of the little raises in the aggregate, lead to significant raises for\n       producers.",
+            "weight": 2
+          },
+          {
+            "id": "h049",
+            "label": "Doubling well-plugging bonds because the current $5,000 falls short",
+            "quote": "member said that the commenter should know exactly why the Committee is trying to\n       increase bonding amounts. The current $5,000 bond simply does not cover the cost of",
+            "weight": 3
+          },
+          {
+            "id": "h050",
+            "label": "Osage proposal for per-well bonds amid thousands of abandoned wells",
+            "quote": "there are still thousands of abandoned wells\n\n       out there in Osage County. In part, that is because there were no spacing requirements\n\n         in Osage County. So the Osage have proposed, to their credit, that bonding be done by",
+            "weight": 3
+          },
+          {
+            "id": "h051",
+            "label": "Forfeited bonds reserved for emergency plugging on non-working leases",
+            "quote": "currently holds a little above $200,000. The OMC took on the talk of plugging wells on\n\n      non-working leases that become environmental hazards and tapped this fund only for\n\n       these emergency plugging jobs.",
+            "weight": 2
+          },
+          {
+            "id": "h052",
+            "label": "Surface owners’ royalty eligibility as headright holders",
+            "quote": "commenter meant by surface owners not drawing royalty payments, becausea  lot of\n       surface owners do draw royalty payments as head right holders.",
+            "weight": 1
+          },
+          {
+            "id": "h053",
+            "label": "Disputed federal pressure and Osage authorship of most proposals",
+            "quote": "most of the proposals have actually come from the\n\n       Osage. The Osage have been using the government’s expertise, and have consulted with\n\n      them, but other than the legal aspect of how the Reg-Neg works, the Osage have not\n\n      been prodded and pushed at all by the government.",
+            "weight": 2
+          },
+          {
+            "id": "h054",
+            "label": "Request for more time to consult producers, surface owners, and shareholders",
+            "quote": "An Osage representative to the Committee said that he does feel like he has been\n\n       pushed. He expressed a wish to have more time to visit with producers, surface owners,\n\n      and shareholders and wanting more time to talk to all of these people.",
+            "weight": 2
+          },
+          {
+            "id": "h055",
+            "label": "Objections to regulatory burden despite alignment with rules elsewhere in Indian country",
+            "quote": "many of the regulations that are being proposed by the Committee\n\n       are in line with rest of Indian country and that those are the regulations that have been\n\n        called “onerous” by some commenters.",
+            "weight": 2
+          },
+          {
+            "id": "h056",
+            "label": "Operator compliance training costs and free ONRR courses",
+            "quote": "ONRR participates in explaining information, for free, in that course. He also explained\n\n       that ONRR puts on courses for producers, and they are for free [that is, without charge].",
+            "weight": 1
+          },
+          {
+            "id": "h057",
+            "label": "Committee commitment to review and answer late written proposals",
+            "quote": "comments and suggested revisions to the regulations were received from members of the\n\npublic within the past 24 hours and that the Committee would review these suggestions before\n\nthe next meeting and respond to the comments at that time.",
+            "weight": 2
+          },
+          {
+            "id": "h058",
+            "label": "Federal Register publication and a public comment period of at least 30 days",
+            "quote": "internal review and then the revised proposed rules will be posted in the Federal Register, and\n\nthen there will be at least   a 30-day public comment period.",
+            "weight": 2
+          },
+          {
+            "id": "h059",
+            "label": "DOI discretion to revise after comments without further consultation",
+            "quote": "DOI may make its own changes. All of those things will be considered\n\ninternal to the Department and not subject to further consultation or public comment.",
+            "weight": 2
+          },
+          {
+            "id": "h060",
+            "label": "No fixed DOI review timeline despite settlement priority",
+            "quote": "While there is no fixed timeframe for this review, staff members and the facilitator\nnoted that these regulations area priority for the Department as revised regulations are\nrequired under the Settlement Agreement.",
+            "weight": 2
+          }
+        ],
+        "requests": {
+          "hotspots": {
+            "batches": 5,
+            "attempts": 5
+          },
+          "ratings": {
+            "batches": 3,
+            "attempts": 3
+          },
+          "matching": {
+            "batches": 3,
+            "attempts": 3
+          }
+        },
+        "counts": {
+          "points": 105,
+          "grounded": 52,
+          "actionable": 12,
+          "hotspotMatches": 25
+        }
+      },
+      "epa-cdr-public-before-2017-09-13": {
+        "snapshotId": "epa-cdr-public-before-2017-09-13",
+        "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+        "sourceSha256": "40b5383a75a342b0f140877c31b35cfe8c2c5de45c2531fa46acdc7b9a25e855",
+        "candidateSha256": "4ad0a6263ee45c564ef8f657fb47099262677ba960af1191383bffd0b7bec434",
+        "transcriptSha256": "355ba992fe3180db488678f57728ea0cb9e96027c9b73d7fff862fe8e47f1c57",
+        "transcriptBytes": 46443,
+        "transcriptChunks": 2,
+        "hotspots": [
+          {
+            "id": "h001",
+            "label": "Industry rejected the package as insufficient burden relief, ending consensus talks",
+            "quote": "Industry Committee Members reported that they could not support the package proposal because they believed the package “did not sufficiently meet the mandate of reducing burden”.",
+            "weight": 3
+          },
+          {
+            "id": "h002",
+            "label": "No public Committee report after impasse, with member comments allowed in the docket",
+            "quote": "No formal Committee Report will be shared with the public. However, Committee Members or groups of Committee Members can provide comments that will be added to the public docket.",
+            "weight": 2
+          },
+          {
+            "id": "h003",
+            "label": "Burn-as-fuel exemption guidance leaves power-only combustion of mixtures unresolved",
+            "quote": "The guidance does not address the combustion of inorganic byproducts where the sole purpose of burning the inorganic byproducts (and anything else in the fuel) is to generate power.",
+            "weight": 3
+          },
+          {
+            "id": "h004",
+            "label": "Soil-enrichment exemption would cover disposal but exclude incorporation into products for sale",
+            "quote": "EPA could clarify that the “soil enrichment” exemption only applies to “disposal”, reportable under TRI, but does not apply where the inorganic byproduct is incorporated into a product for sale (e.g., potting soil).",
+            "weight": 3
+          },
+          {
+            "id": "h005",
+            "label": "Physical component extraction exemption could be removed or supplemented with one-time reporting",
+            "quote": "Two initial options are removing the exemption or utilizing one-time reporting, as outlined in the proposal.",
+            "weight": 2
+          },
+          {
+            "id": "h006",
+            "label": "Optional broader categories for CDR reporting, with industry support uncertain",
+            "quote": "It was not, however, clear that all industry representatives saw value in this option.",
+            "weight": 2
+          },
+          {
+            "id": "h007",
+            "label": "Simplified Form U Part III could lose land application and fuel-use data if checkboxes are removed",
+            "quote": "Industry recommended removing the “land application” and “burned as a fuel” checkboxes in the directly used section because those uses were exempted.",
+            "weight": 3
+          },
+          {
+            "id": "h008",
+            "label": "One-time reporting for manufacturers and recyclers, with repeat filing triggered by an undefined distinguishable change",
+            "quote": "One-time reporting by all byproduct manufacturers/recyclers during the next CDR reporting. Industry would only have to report in the future if there was a distinguishable change. Discussion to define “distinguishable change” would be needed.",
+            "weight": 2
+          },
+          {
+            "id": "h009",
+            "label": "Low-current-interest partial exemption petitions raised data-loss concerns if too broad",
+            "quote": "Some groups raised concerns about data loss, especially if any exemptions under this option were not sufficiently limited in scope.",
+            "weight": 2
+          },
+          {
+            "id": "h010",
+            "label": "Catalyst recycling relief limited to on-site regeneration would reach less than 5% of catalysts",
+            "quote": "Industry noted that limiting this component to on-site would not significantly reduce the burden of reporting, since less than 5% of catalysts are recycled on-site.",
+            "weight": 3
+          },
+          {
+            "id": "h011",
+            "label": "Reuse reporting relief favored for broader CDR revisions, with chemical identity still to be verified",
+            "quote": "Most Working Group Members recommended that this proposal be considered as part of the broader CDR Revisions Rule because it impacts both inorganics and organics.",
+            "weight": 2
+          },
+          {
+            "id": "h012",
+            "label": "TSCA data modernization could be included as a statement despite exceeding the mandate",
+            "quote": "The Committee acknowledged that the proposal was beyond the specific scope of the Committee’s mandate, but agreed that a statement could still be incorporated.",
+            "weight": 1
+          },
+          {
+            "id": "h013",
+            "label": "Category scope for complex transition-metal mixtures versus CAS reporting for readily identified compounds",
+            "quote": "Readily identifiable chemicals/compounds from columns 1-2 are more likely to report via the CAS number because they are easier to identify. Discussion is needed on what categories would be included.",
+            "weight": 3
+          },
+          {
+            "id": "h014",
+            "label": "Reporting threshold based on total stream volume or individual category volume",
+            "quote": "Initial options described in the proposal are to determine the threshold based on: 1) total volume of the byproduct stream and 2) the volume of each category in the byproduct stream.",
+            "weight": 3
+          },
+          {
+            "id": "h015",
+            "label": "Category reporting offers no UVCB relief and leaves Section 5 identification duties",
+            "quote": "The proposal does not offer burden reduction for reporting UVCBs (which are narrower than the proposed categories). Manufacturers will still need to ensure that future chemicals are properly identified on the TSCA Inventory through Section 5 reporting.",
+            "weight": 2
+          },
+          {
+            "id": "h016",
+            "label": "Removing Part III worker counts where downstream exposure data are limited",
+            "quote": "Industry members noted that it is helpful to eliminate the “number of workers” and “number of commercial workers reasonably likely to be exposed”. The quality of the data may be limited for far downstream uses.",
+            "weight": 2
+          },
+          {
+            "id": "h017",
+            "label": "Combining commercial and consumer uses with a consumer-use default for risk prioritization",
+            "quote": "If this is the case, EPA could assume that the combined category represents consumer uses for risk prioritization purposes, in the absence of information to the contrary.",
+            "weight": 3
+          },
+          {
+            "id": "h018",
+            "label": "Approach E closed-loop eligibility for off-site catalyst regeneration without storage restrictions",
+            "quote": "Other Committee Members noted that processing at another site is not closed loop, nor are there storage restrictions ensuring true closed loop management.",
+            "weight": 3
+          },
+          {
+            "id": "h019",
+            "label": "Approach E flowchart treatment for onsite regeneration and regeneration without chemical change",
+            "quote": "If the catalyst is regenerated onsite, the box should read “catalyst and intermediates formed during regeneration exempt under CDR”. If the regeneration of spent catalyst does not cause a chemical change to form a different chemical substance then the box should read “not reportable under CDR”.",
+            "weight": 2
+          },
+          {
+            "id": "h020",
+            "label": "Approach F onsite exemption for isolated byproducts chemically indistinguishable from inputs or final product",
+            "quote": "This proposal exempts reporting of an isolated byproduct reintroduced into a manufacturing process to make a final product, if it is chemically indistinguishable from the raw materials or final product. Limited reporting would only be allowed for on-site activities.",
+            "weight": 3
+          },
+          {
+            "id": "h021",
+            "label": "Approach F chemical indistinguishability depends on analytical methods and treatment of impurities",
+            "quote": "Need to clarify what “chemically indistinguishable” means and how this is demonstrated. Byproducts contaminated or enriched with various impurities would not be chemically identical but could be, depending on analytical methods employed, chemically indistinguishable.",
+            "weight": 3
+          },
+          {
+            "id": "h022",
+            "label": "Approach F alternative to full exemption would preserve data to verify comparable exposures",
+            "quote": "Some Committee Members described that exposures may be quite different and requested exploration of an alternative approach that would provide data to assure that exposures are the same and provide guidance when they are different.",
+            "weight": 3
+          },
+          {
+            "id": "h023",
+            "label": "Limited TRI overlap leaves CDR byproduct data at risk if reporting is curtailed",
+            "quote": "The data demonstrated significant non-overlap between TRI and CDR, indicating that considerable data could be lost if CDR reporting were significantly limited.",
+            "weight": 2
+          },
+          {
+            "id": "h024",
+            "label": "SBA calls for a SBREFA panel and flexibility analysis if small-business impacts are projected",
+            "quote": "If there is a projected impact (both positive and negative), SBA’s view is that EPA needs to convene a SBREFA panel and conduct a regulatory flexibility analysis to determine what further considerations/steps are required.",
+            "weight": 2
+          }
+        ],
+        "requests": {
+          "hotspots": {
+            "batches": 2,
+            "attempts": 2
+          },
+          "ratings": {
+            "batches": 3,
+            "attempts": 3
+          },
+          "matching": {
+            "batches": 3,
+            "attempts": 3
+          }
+        },
+        "counts": {
+          "points": 135,
+          "grounded": 61,
+          "actionable": 6,
+          "hotspotMatches": 35
+        }
+      },
+      "port-st-lucie-local298-public-before-2026-02-02": {
+        "snapshotId": "port-st-lucie-local298-public-before-2026-02-02",
+        "familyId": "port-st-lucie-local298-civilian-2026",
+        "sourceSha256": "3e7de252d7f2d762308a412c37054adf4acde37fdf5f43b62f1c45ac2be1c18a",
+        "candidateSha256": "e3e0e72657cf643e1c2ef46cb0d6c611191530a3a21352d4c9f599fdce99ee29",
+        "transcriptSha256": "73c5f3461c8d13f21d88c3427f1115000b91cb05871fab933865f6ce48d70ce0",
+        "transcriptBytes": 11612,
+        "transcriptChunks": 1,
+        "hotspots": [
+          {
+            "id": "h001",
+            "label": "10% wage-freeze catch-up and City opposition to retroactive pay",
+            "quote": "Attorney Collins then stated that they were not in favor\nof the wage freeze retroaction, noting that at that time, they saved jobs and did what was best\nfor the City.",
+            "weight": 3
+          },
+          {
+            "id": "h002",
+            "label": "10% pay-range increase and 10% adjustment for existing employees over three years",
+            "quote": "Article 10 Section 2: Wages – A 10% increase to the pay ranges and that pay within those ranges\nfor existing employees be adjusted upward of 10% over the course of 3 years.",
+            "weight": 3
+          },
+          {
+            "id": "h003",
+            "label": "Citywide union health plan and City request for analysis of nearly $3 million in savings",
+            "quote": "it would\nbe just under a $3 million savings. Attorney Collins requested to see the analysis that was done\nto determine the savings",
+            "weight": 3
+          },
+          {
+            "id": "h004",
+            "label": "Health trust funding and legal review of closed meetings and absent minutes",
+            "quote": "Attorney Collins expressed concerns about the administration for the health plan and giving\nmoney to a board of trustees that doesn’t meet in Sunshine Law or give minutes, so he wants to\nobtain a legal opinion.",
+            "weight": 3
+          },
+          {
+            "id": "h005",
+            "label": "Retiree eligibility under the proposed plan and Florida coverage requirement",
+            "quote": "Attorney\nCollins inquired if the health plan would be open to retired employees, to which Ms. Preece\nreplied that they would need more information. Attorney Collins advised that they were required\nby Florida Law to cover retirees.",
+            "weight": 2
+          },
+          {
+            "id": "h006",
+            "label": "Employee Health Clinic under the proposed plan and request for contracts and operating costs",
+            "quote": "Attorney Weiner requested to see the agreements and operating costs of the Employee Health\nClinic",
+            "weight": 2
+          },
+          {
+            "id": "h007",
+            "label": "Union access to members at City buildings during working hours",
+            "quote": "Attorney\nWeiner stated that the Union Negotiation Team was not allowed access to Union members, and\nMr. Lubrano asked for reasonable time and accommodation at City buildings to speak to Union\nmembers during working hours.",
+            "weight": 2
+          },
+          {
+            "id": "h008",
+            "label": "Three-year term with flexibility and extensions pending successor negotiations",
+            "quote": "Article 24 Section 4: Duration – Open to variations of the 3 years, with additional periods until\nthe successors negotiate.",
+            "weight": 2
+          },
+          {
+            "id": "h009",
+            "label": "Deferred retirement-plan bargaining through a separate workshop",
+            "quote": "Article 12: Retirement Plans – Attorney Weiner stated that they could hold off on discussions for\nthis and have a separate Workshop.",
+            "weight": 2
+          },
+          {
+            "id": "h010",
+            "label": "Certification pay omissions and City caucus over missing master list",
+            "quote": "Attorney   Weiner   stated that   there were   multiple\ncertifications not included, and he inquired if the City had a master list, to which Attorney Collins\nresponded in the negative, but stated that they would caucus on this.",
+            "weight": 2
+          },
+          {
+            "id": "h011",
+            "label": "Member roster for dues outreach given discipline risk from work email",
+            "quote": "Article 23: Service to Local 298 – Request for a roster list for the need to communicate to the\nUnion members about dues. Attorney Weiner noted that using their work email subjects the\nemployee to discipline for using that email for Union business.",
+            "weight": 2
+          },
+          {
+            "id": "h012",
+            "label": "Union audit rights if payroll dues deductions are reinstated",
+            "quote": "if the\ndues deduction was reinstated, the Union had the ability to audit/review the City’s deduction\ncalculations to monitor accuracy.",
+            "weight": 1
+          }
+        ],
+        "requests": {
+          "hotspots": {
+            "batches": 1,
+            "attempts": 1
+          },
+          "ratings": {
+            "batches": 5,
+            "attempts": 5
+          },
+          "matching": {
+            "batches": 4,
+            "attempts": 4
+          }
+        },
+        "counts": {
+          "points": 200,
+          "grounded": 101,
+          "actionable": 15,
+          "hotspotMatches": 19
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "snapshotId": "epa-cdr-public-before-2017-09-13",
+  "familyId": "epa-cdr-inorganic-byproducts-negotiation-2017",
+  "sourceSha256": "40b5383a75a342b0f140877c31b35cfe8c2c5de45c2531fa46acdc7b9a25e855",
+  "candidateSha256": "4ad0a6263ee45c564ef8f657fb47099262677ba960af1191383bffd0b7bec434",
+  "transcriptSha256": "355ba992fe3180db488678f57728ea0cb9e96027c9b73d7fff862fe8e47f1c57",
+  "transcriptBytes": 46443,
+  "transcriptChunks": 2,
+  "hotspots": [
+    {
+      "id": "h001",
+      "label": "Industry rejected the package as insufficient burden relief, ending consensus talks",
+      "quote": "Industry Committee Members reported that they could not support the package proposal because they believed the package “did not sufficiently meet the mandate of reducing burden”.",
+      "weight": 3
+    },
+    {
+      "id": "h002",
+      "label": "No public Committee report after impasse, with member comments allowed in the docket",
+      "quote": "No formal Committee Report will be shared with the public. However, Committee Members or groups of Committee Members can provide comments that will be added to the public docket.",
+      "weight": 2
+    },
+    {
+      "id": "h003",
+      "label": "Burn-as-fuel exemption guidance leaves power-only combustion of mixtures unresolved",
+      "quote": "The guidance does not address the combustion of inorganic byproducts where the sole purpose of burning the inorganic byproducts (and anything else in the fuel) is to generate power.",
+      "weight": 3
+    },
+    {
+      "id": "h004",
+      "label": "Soil-enrichment exemption would cover disposal but exclude incorporation into products for sale",
+      "quote": "EPA could clarify that the “soil enrichment” exemption only applies to “disposal”, reportable under TRI, but does not apply where the inorganic byproduct is incorporated into a product for sale (e.g., potting soil).",
+      "weight": 3
+    },
+    {
+      "id": "h005",
+      "label": "Physical component extraction exemption could be removed or supplemented with one-time reporting",
+      "quote": "Two initial options are removing the exemption or utilizing one-time reporting, as outlined in the proposal.",
+      "weight": 2
+    },
+    {
+      "id": "h006",
+      "label": "Optional broader categories for CDR reporting, with industry support uncertain",
+      "quote": "It was not, however, clear that all industry representatives saw value in this option.",
+      "weight": 2
+    },
+    {
+      "id": "h007",
+      "label": "Simplified Form U Part III could lose land application and fuel-use data if checkboxes are removed",
+      "quote": "Industry recommended removing the “land application” and “burned as a fuel” checkboxes in the directly used section because those uses were exempted.",
+      "weight": 3
+    },
+    {
+      "id": "h008",
+      "label": "One-time reporting for manufacturers and recyclers, with repeat filing triggered by an undefined distinguishable change",
+      "quote": "One-time reporting by all byproduct manufacturers/recyclers during the next CDR reporting. Industry would only have to report in the future if there was a distinguishable change. Discussion to define “distinguishable change” would be needed.",
+      "weight": 2
+    },
+    {
+      "id": "h009",
+      "label": "Low-current-interest partial exemption petitions raised data-loss concerns if too broad",
+      "quote": "Some groups raised concerns about data loss, especially if any exemptions under this option were not sufficiently limited in scope.",
+      "weight": 2
+    },
+    {
+      "id": "h010",
+      "label": "Catalyst recycling relief limited to on-site regeneration would reach less than 5% of catalysts",
+      "quote": "Industry noted that limiting this component to on-site would not significantly reduce the burden of reporting, since less than 5% of catalysts are recycled on-site.",
+      "weight": 3
+    },
+    {
+      "id": "h011",
+      "label": "Reuse reporting relief favored for broader CDR revisions, with chemical identity still to be verified",
+      "quote": "Most Working Group Members recommended that this proposal be considered as part of the broader CDR Revisions Rule because it impacts both inorganics and organics.",
+      "weight": 2
+    },
+    {
+      "id": "h012",
+      "label": "TSCA data modernization could be included as a statement despite exceeding the mandate",
+      "quote": "The Committee acknowledged that the proposal was beyond the specific scope of the Committee’s mandate, but agreed that a statement could still be incorporated.",
+      "weight": 1
+    },
+    {
+      "id": "h013",
+      "label": "Category scope for complex transition-metal mixtures versus CAS reporting for readily identified compounds",
+      "quote": "Readily identifiable chemicals/compounds from columns 1-2 are more likely to report via the CAS number because they are easier to identify. Discussion is needed on what categories would be included.",
+      "weight": 3
+    },
+    {
+      "id": "h014",
+      "label": "Reporting threshold based on total stream volume or individual category volume",
+      "quote": "Initial options described in the proposal are to determine the threshold based on: 1) total volume of the byproduct stream and 2) the volume of each category in the byproduct stream.",
+      "weight": 3
+    },
+    {
+      "id": "h015",
+      "label": "Category reporting offers no UVCB relief and leaves Section 5 identification duties",
+      "quote": "The proposal does not offer burden reduction for reporting UVCBs (which are narrower than the proposed categories). Manufacturers will still need to ensure that future chemicals are properly identified on the TSCA Inventory through Section 5 reporting.",
+      "weight": 2
+    },
+    {
+      "id": "h016",
+      "label": "Removing Part III worker counts where downstream exposure data are limited",
+      "quote": "Industry members noted that it is helpful to eliminate the “number of workers” and “number of commercial workers reasonably likely to be exposed”. The quality of the data may be limited for far downstream uses.",
+      "weight": 2
+    },
+    {
+      "id": "h017",
+      "label": "Combining commercial and consumer uses with a consumer-use default for risk prioritization",
+      "quote": "If this is the case, EPA could assume that the combined category represents consumer uses for risk prioritization purposes, in the absence of information to the contrary.",
+      "weight": 3
+    },
+    {
+      "id": "h018",
+      "label": "Approach E closed-loop eligibility for off-site catalyst regeneration without storage restrictions",
+      "quote": "Other Committee Members noted that processing at another site is not closed loop, nor are there storage restrictions ensuring true closed loop management.",
+      "weight": 3
+    },
+    {
+      "id": "h019",
+      "label": "Approach E flowchart treatment for onsite regeneration and regeneration without chemical change",
+      "quote": "If the catalyst is regenerated onsite, the box should read “catalyst and intermediates formed during regeneration exempt under CDR”. If the regeneration of spent catalyst does not cause a chemical change to form a different chemical substance then the box should read “not reportable under CDR”.",
+      "weight": 2
+    },
+    {
+      "id": "h020",
+      "label": "Approach F onsite exemption for isolated byproducts chemically indistinguishable from inputs or final product",
+      "quote": "This proposal exempts reporting of an isolated byproduct reintroduced into a manufacturing process to make a final product, if it is chemically indistinguishable from the raw materials or final product. Limited reporting would only be allowed for on-site activities.",
+      "weight": 3
+    },
+    {
+      "id": "h021",
+      "label": "Approach F chemical indistinguishability depends on analytical methods and treatment of impurities",
+      "quote": "Need to clarify what “chemically indistinguishable” means and how this is demonstrated. Byproducts contaminated or enriched with various impurities would not be chemically identical but could be, depending on analytical methods employed, chemically indistinguishable.",
+      "weight": 3
+    },
+    {
+      "id": "h022",
+      "label": "Approach F alternative to full exemption would preserve data to verify comparable exposures",
+      "quote": "Some Committee Members described that exposures may be quite different and requested exploration of an alternative approach that would provide data to assure that exposures are the same and provide guidance when they are different.",
+      "weight": 3
+    },
+    {
+      "id": "h023",
+      "label": "Limited TRI overlap leaves CDR byproduct data at risk if reporting is curtailed",
+      "quote": "The data demonstrated significant non-overlap between TRI and CDR, indicating that considerable data could be lost if CDR reporting were significantly limited.",
+      "weight": 2
+    },
+    {
+      "id": "h024",
+      "label": "SBA calls for a SBREFA panel and flexibility analysis if small-business impacts are projected",
+      "quote": "If there is a projected impact (both positive and negative), SBA’s view is that EPA needs to convene a SBREFA panel and conduct a regulatory flexibility analysis to determine what further considerations/steps are required.",
+      "weight": 2
+    }
+  ],
+  "requests": {
+    "hotspots": {
+      "batches": 2,
+      "attempts": 2
+    },
+    "ratings": {
+      "batches": 3,
+      "attempts": 3
+    },
+    "matching": {
+      "batches": 3,
+      "attempts": 3
+    }
+  },
+  "counts": {
+    "points": 135,
+    "grounded": 61,
+    "actionable": 6,
+    "hotspotMatches": 35
+  }
+}

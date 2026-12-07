@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "plan-a-training-report-1",
+  "policy": {
+    "requested": "A",
+    "effective": "A",
+    "rewardSource": "train-split-downstream-utility",
+    "calibration": {
+      "displayTextBytes": 3500,
+      "verificationUnits": 8,
+      "documentHops": 8
+    },
+    "scoredTrainSnapshots": 3,
+    "frozenCandidatesSha256": "78753407393297520a71b5911a79494c61ee6e6220f3095751812c38d6b0562a"
+  },
+  "trainedPolicy": {
+    "version": "subgraph-value-1",
+    "algorithm": "l2s",
+    "seed": 1,
+    "iterations": 50,
+    "samples": 6,
+    "weights": [
+      -0.12162616135090175,
+      0.7980737728192027,
+      1.0160446390190478,
+      -0.3364724114036303,
+      -0.4062881870419549,
+      -0.07467219082739344,
+      -0.6815638161807986,
+      0.2798428988017901,
+      0.42641196317801605,
+      0.15018962204084765,
+      -0.01828502479042351,
+      -0.05977539219135588,
+      -0.15837091491302602,
+      0.20326991169554978,
+      0.2532838488569237
+    ],
+    "featureNames": [
+      "selectBias",
+      "dHotspotCoverage",
+      "dMeanAction",
+      "dMeanCertainty",
+      "dRepeatedTopics",
+      "dDocumentHops",
+      "dBriefBytes",
+      "expandBias",
+      "expandLookaheadGain",
+      "expandSourceHotspot",
+      "expandProximity",
+      "expandNovelty",
+      "stopBias",
+      "stopHasPicked",
+      "stopProgress"
+    ],
+    "rewardSource": "train-split-downstream-utility",
+    "trainingFamilyIds": [
+      "bia-osage-minerals-negotiation-2012-2013",
+      "epa-cdr-inorganic-byproducts-negotiation-2017",
+      "port-st-lucie-local298-civilian-2026"
+    ],
+    "meanTrainReward": [
+      0.7017802197802198,
+      0.7017802197802198,
+      0.7221159951159951,
+      0.7221159951159951
+    ],
+    "deployment": {
+      "emptyStopBias": 0,
+      "meanGreedyReward": 0.7221159951159951,
+      "rawMeanGreedyReward": 0.7221159951159951,
+      "scope": "train",
+      "candidateBiases": 7
+    }
+  },
+  "evaluationRuns": 0
+}
