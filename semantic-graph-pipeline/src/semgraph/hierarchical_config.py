@@ -65,7 +65,7 @@ class Expansion(Strict):
 
 
 class UI(Strict):
-    title: str = "句元与反事实主题图"
+    title: str = "Sentence & Counterfactual Topic Graph"
     initial_sentence_limit: int = Field(40, ge=1, le=500)
 
 

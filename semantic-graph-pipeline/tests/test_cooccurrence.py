@@ -27,10 +27,10 @@ def test_case_and_minimum_token_length():
     assert table(["one xy machine"], min_token_length=4) == []
 
 
-def test_unicode_runs_are_not_a_chinese_word_segmenter():
-    result = by_pair(table(["传感器已校准 power"], min_token_length=2))
-    assert result[("power", "传感器已校准")]["count"] == 1
-    assert not any("传感器" in pair for pair in result)
+def test_unicode_runs_are_not_word_segmented():
+    result = by_pair(table(["αβγδεζη power"], min_token_length=2))
+    assert result[("power", "αβγδεζη")]["count"] == 1
+    assert not any("αβγ" in pair for pair in result)
 
 
 def test_punctuation_and_short_only_windows_still_count():

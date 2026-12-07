@@ -8,13 +8,13 @@
   "sources": [
     {
       "id": "owner-proposal",
-      "text": "🧭甲方：同意周三交付。\n仅限收到许可后。",
+      "text": "🧭Party A: Agreed on Wednesday.\nOnly if permit.",
       "availableAtTurn": 1,
       "roleIds": ["owner"]
     },
     {
       "id": "other-proposal",
-      "text": "乙方：建议改到周四。",
+      "text": "Party B: Proposes Thursday.",
       "availableAtTurn": 2,
       "roleIds": ["owner", "other"]
     }
@@ -29,34 +29,34 @@
       "anchors": [
         {
           "documentId": "owner-proposal",
-          "start": 4,
-          "end": 11,
-          "quote": "同意周三交付。"
+          "start": 10,
+          "end": 30,
+          "quote": "Agreed on Wednesday."
         },
         {
           "documentId": "other-proposal",
-          "start": 3,
-          "end": 10,
-          "quote": "建议改到周四。"
+          "start": 9,
+          "end": 27,
+          "quote": "Proposes Thursday."
         }
       ],
       "actors": [
         {
-          "label": "甲方",
+          "label": "Party A",
           "anchor": {
             "documentId": "owner-proposal",
             "start": 1,
-            "end": 3,
-            "quote": "甲方"
+            "end": 8,
+            "quote": "Party A"
           }
         },
         {
-          "label": "乙方",
+          "label": "Party B",
           "anchor": {
             "documentId": "other-proposal",
             "start": 0,
-            "end": 2,
-            "quote": "乙方"
+            "end": 7,
+            "quote": "Party B"
           }
         }
       ]
@@ -67,9 +67,9 @@
         "status": "open_dependency",
         "anchor": {
           "documentId": "owner-proposal",
-          "start": 12,
-          "end": 20,
-          "quote": "仅限收到许可后。"
+          "start": 31,
+          "end": 46,
+          "quote": "Only if permit."
         }
       }
     ],
@@ -80,9 +80,9 @@
         "anchors": [
           {
             "documentId": "other-proposal",
-            "start": 3,
-            "end": 10,
-            "quote": "建议改到周四。"
+            "start": 9,
+            "end": 27,
+            "quote": "Proposes Thursday."
           }
         ]
       },
@@ -91,17 +91,17 @@
         "baseline": [
           {
             "documentId": "owner-proposal",
-            "start": 4,
-            "end": 11,
-            "quote": "同意周三交付。"
+            "start": 10,
+            "end": 30,
+            "quote": "Agreed on Wednesday."
           }
         ],
         "trigger": [
           {
             "documentId": "owner-proposal",
-            "start": 12,
-            "end": 20,
-            "quote": "仅限收到许可后。"
+            "start": 31,
+            "end": 46,
+            "quote": "Only if permit."
           }
         ]
       }

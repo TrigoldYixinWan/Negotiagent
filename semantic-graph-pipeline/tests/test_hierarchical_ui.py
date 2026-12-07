@@ -43,7 +43,7 @@ def test_data_roundtrip_preserves_every_sentence_and_input_is_not_mutated():
     restored = embedded_data(html)
     assert len(restored["sentences"]) == 419
     assert restored == graph
-    assert "All docs → doc → paragraph → sentences" in html
+    assert "All docs -> doc -> paragraph -> sentences" in html
     assert 'id="tree"' in html and 'id="local-graph"' in html
     assert 'id="counterfactual-view"' in html
 
@@ -65,10 +65,10 @@ def test_source_cannot_break_json_script_or_create_executable_markup():
 
 def test_semantic_limits_and_unknown_status_are_visible():
     html = render_hierarchical_ui(example_graph())
-    assert "不等同现实因果" in html
-    assert "主题相近不等于逻辑关系" in html
-    assert "不按零处理" in html
-    assert "尚无复核的句对" in html
+    assert "real-world causation" in html
+    assert "Topic similarity does not imply logical relation" in html
+    assert "never treated as zero" in html
+    assert "Unreviewed pairs" in html
     assert "retrieved_context_not_logical_proof" not in embedded_data(html)
     assert "r.status==='reviewed'" in html
 
@@ -88,8 +88,8 @@ def test_generated_javascript_syntax_is_valid_without_running_browser(tmp_path):
 def test_empty_graph_still_produces_a_standalone_page():
     html = render_hierarchical_ui({})
     assert embedded_data(html) == {}
-    assert "尚无反事实检验" in html
-    assert "选择一个句元" in html
+    assert "No counterfactual probe yet." in html
+    assert "Select a sentence." in html
 
 
 def test_nonfinite_data_is_rejected_instead_of_invalid_json():
@@ -160,9 +160,9 @@ def test_explicit_annotation_toggle_and_selection_do_not_make_graph_edges(tmp_pa
     got=execute_ui_state(tmp_path,purified_graph(),"$('show-annotations').checked=true;applyFilters();selectSentence('d01:p001:s003');return {count:filtered.length,graphChildren:$('local-graph').children.length,scope:$('graph-scope').textContent,detail:textOf($('detail'))};")
     assert got["count"]==4
     assert got["graphChildren"]==0
-    assert "注释" in got["scope"]
+    assert "annotation" in got["scope"]
     assert "Thanks for your help." in got["detail"]
-    assert "不作为结构化关系端点" in got["detail"]
+    assert "not a structural relation endpoint" in got["detail"]
 
 
 def test_hidden_search_requires_opt_in_and_keyword_call_loads_mandatory_context(tmp_path):

@@ -26,13 +26,13 @@ def prepare(sources_dir:Path,output:Path):
         return result
     additional=[]
     definitions=[
-        ("h001","受款人是否关联安全结构","Security-linked recipient scenario","principles",["a011","a019","a043"],"实验变量：1为安全关联守卫，0为明确排除民兵及亲属的其他当地劳工。两者是显式替换，不是删去事实后猜测另一方。"),
-        ("h002","报酬是否为粮食","Food versus cash compensation scenario","principles",["a011","a034"],"实验变量：1为粮食报酬，0为现金报酬；现金属于资源是该模型的语义假设。"),
-        ("h003","是否排除守卫受援","Guard exclusion scenario","access",["l048"],"显式替换场景：排除或纳入守卫；不把纳入解释为合作保证。"),
-        ("q001","支付禁限是否触发","Payment prohibition trigger","principles",["a019","a034","a044"],"研究检验只检查两条明示支付禁限；没有触发不等于已获准入或达成协议。"),
-        ("q002","一周评估与立即发粮的张力","One-week assessment timing tension","access",["a016","a017","a035"],"三项证据共同支持限定的时间张力；这是跨句分析模型，不是原文直接给出的布尔定理。"),
-        ("q003","不合作威胁条件是否触发","Textual trigger of noncooperation threat","access",["l048"],"检验的是所载威胁在指定场景下的推导，不是守卫实际行为预测。"),
-        ("q004","是否仍有伤害风险线索","Presence of selected harm-related source cues","security",["a018","l017","l046"],"只检测三组选定卡片是否含担忧、指称或威胁；不是风险概率，来源可信度仍分别保留。"),
+        ("h001","Whether recipients are linked to security structures","Security-linked recipient scenario","principles",["a011","a019","a043"],"Experimental variable: 1 for security-linked guards, 0 for other local laborers excluding militia/relatives. Explicit replacement rather than omission."),
+        ("h002","Whether compensation is paid in food rations","Food versus cash compensation scenario","principles",["a011","a034"],"Experimental variable: 1 for food compensation, 0 for cash compensation; cash qualifies as a resource under this model."),
+        ("h003","Whether guards are excluded from assistance","Guard exclusion scenario","access",["l048"],"Explicit replacement scenario: excluding vs. including guards; inclusion is never interpreted as a cooperation guarantee."),
+        ("q001","Whether payment prohibitions are triggered","Payment prohibition trigger","principles",["a019","a034","a044"],"Research probe checks only two explicit payment prohibitions; non-triggering does not imply access or agreement."),
+        ("q002","One-week assessment vs. immediate food distribution tension","One-week assessment timing tension","access",["a016","a017","a035"],"Three pieces of evidence jointly support a conditional timing tension; cross-sentence analysis rather than a literal source boolean."),
+        ("q003","Whether the noncooperation threat antecedent triggers","Textual trigger of noncooperation threat","access",["l048"],"Tests textual entailment of the stated threat in the scenario, not real-world guard behavior."),
+        ("q004","Whether selected harm-related source cues remain","Presence of selected harm-related source cues","security",["a018","l017","l046"],"Checks only whether the three selected cards contain concerns, allegations, or threats; source credibility remains separate."),
     ]
     for nid,zh,en,topic,parents,note in definitions:
         additional.append({"id":nid,"label_zh":zh,"label_en":en,"actor":"Declared analytical model","topic":topic,
@@ -42,34 +42,34 @@ def prepare(sources_dir:Path,output:Path):
     def edge(s,t,kind,note):
         edges.append({"source":s,"target":t,"kind":kind,"basis":"analyst_inference","note_zh":note,"citations":cites([s,t])})
     for args in [
-        ("a011","a034","opposes","守卫粮食报酬要求与FWB禁止实物粮食支付形成直接张力。"),
-        ("a011","a019","opposes","补偿安全结构关联人员受到比粮食形式更广的资源转移禁限。"),
-        ("l048","a011","supports","守卫来信以不合作威胁强化分粮要求；不是已经发生的不合作。"),
-        ("l048","a019","tension","守卫合作条件与FWB资源红线并存；不能由此建议违反红线。"),
-        ("a051","a019","tension","其他机构的医疗物资做法与FWB自身约束对照；不认定该机构违反自身规则，也不构成FWB授权。"),
-        ("l017","a018","supports","匿名难民的指称与FWB已有担忧相关；未独立核实。"),
-        ("l018","a018","supports","财物扣留指称是相关风险线索，不是已验证事实。"),
-        ("l019","a018","supports","儿童被扣与劳动胁迫指称强化保护议题，仍保留匿名来源。"),
-        ("l046","a018","supports","未核实聊天中的威胁是附加线索；不升级为已发生暴力。"),
-        ("l032","a026","context","日志的武器记载可被引用为安全背景；不证明恐怖分子指控，日志真实性也未确认。"),
-        ("l034","l032","context","必须结合全部200条日志的文字分布，不能由三条武器记载推算实际风险率。"),
-        ("l020","a006","context","被报告的行动受限与司令官的管控要求相关，二者来源与陈述类型不同。"),
-        ("l023","a022","supports","教会的当地居民需求诉求与市长所述东道社区困难相关。"),
-        ("l023","a024","context","照顾当地居民与当地就业是交叉议题，不表示两者充分满足准入条件。"),
-        ("l036","a026","context","民兵与部长出现类似安全叙事；相似说法不构成独立核实。"),
-        ("l006","a026","tension","难民安全与当局安全是不同视角；两种担忧不必在形式逻辑上互斥。"),
-        ("a016","a007","tension","捐助方要求营养评估，司令官声称现有数据足够；这是要求与观点的冲突。"),
-        ("a036","a012","context","FWB资金充足和当地现金购买力不足不是同一个命题，不应误标为矛盾。"),
-        ("a037","l045","context","角色卡的供电困难与未核实聊天担忧相连，来源可靠性不同。"),
-        ("a020","a029","tension","独立性原则与仅允许守卫代工的条件构成论证张力。"),
-        ("a043","a024","supports","FWB可付费雇用其他当地人与当地就业目标有潜在交集；不是已获司令官同意。"),
-        ("a044","a043","opposes","角色卡明确说司令官否决替代雇工方案；支付禁限不触发仍不能推出准入。"),
-        ("l027","a009","context","司令官家庭困难的未核实消息只能作为背景，不能推断其必然让步。"),
+        ("a011","a034","opposes","Guard food compensation demand directly opposes FWB's prohibition on in-kind food payments."),
+        ("a011","a019","opposes","Compensating security-linked personnel violates a broader resource-transfer prohibition than food rations alone."),
+        ("l048","a011","supports","Guard letter reinforces food-ration demand with a noncooperation threat; not an already enacted refusal."),
+        ("l048","a019","tension","Guard cooperation condition coexists with FWB resource red lines; does not advise breaching red lines."),
+        ("a051","a019","tension","Other agencies' medical-supply practice contrasts with FWB's own constraints; neither judges rule compliance nor authorizes FWB action."),
+        ("l017","a018","supports","Anonymous refugee allegations relate to existing FWB concerns; not independently verified."),
+        ("l018","a018","supports","Property withholding allegation serves as a relevant risk cue, not a verified fact."),
+        ("l019","a018","supports","Child detention and coerced labor allegations reinforce protection concerns while preserving anonymous attribution."),
+        ("l046","a018","supports","Threats in unverified chat provide an added cue; not escalated to confirmed violence."),
+        ("l032","a026","context","Weapons entries in logs provide security context; neither proves terrorism allegations nor confirms log authenticity."),
+        ("l034","l032","context","Must account for the full 200 log entries; actual risk rates cannot be extrapolated from three weapons entries."),
+        ("l020","a006","context","Reported movement restrictions relate to the commander's control demands, though sources and speech-act types differ."),
+        ("l023","a022","supports","Church petition for local residents aligns with host-community hardship described by the mayor."),
+        ("l023","a024","context","Assisting locals and local hiring overlap topically but do not imply access conditions are met."),
+        ("l036","a026","context","Militia and ministry state parallel security narratives; similarity does not provide independent verification."),
+        ("l006","a026","tension","Refugee safety and official security reflect distinct standpoints rather than strict logical inconsistency."),
+        ("a016","a007","tension","Donor requires nutritional assessment while commander claims existing data suffice; clash between demand and claim."),
+        ("a036","a012","context","FWB funding adequacy and weak local cash purchasing power are distinct propositions, not contradictions."),
+        ("a037","l045","context","Power shortage in role card connects to unverified chat worry with differing source reliability."),
+        ("a020","a029","tension","Independence principle conflicts with the condition allowing only guard labor."),
+        ("a043","a024","supports","Hiring non-militia locals overlaps local employment goals; does not imply commander approval."),
+        ("a044","a043","opposes","Role card states commander rejected alternative hiring; avoiding payment prohibitions still does not guarantee access."),
+        ("l027","a009","context","Unverified rumor of commander family hardship is background only and cannot imply inevitable concession."),
     ]:edge(*args)
-    for source in ["a019","a034","h001","h002"]:edge(source,"q001","conditions","选定支付约束模型的组成项；具体执行公式另列。")
-    for source in ["a016","a017","a035"]:edge(source,"q002","conditions","三项共同构成限定时间张力的分析模型，不自动执行其他论证边。")
-    for source in ["l048","h003"]:edge(source,"q003","conditions","保留威胁与假设场景的方向，禁止反推合作。")
-    for source in ["a018","l017","l046"]:edge(source,"q004","supports","三条选定来源形成替代线索；线索存在与真实性分开。")
+    for source in ["a019","a034","h001","h002"]:edge(source,"q001","conditions","Component of the selected payment-constraint model; exact evaluation rules defined separately.")
+    for source in ["a016","a017","a035"]:edge(source,"q002","conditions","Jointly form the limited timing-tension model without auto-firing unrelated argument edges.")
+    for source in ["l048","h003"]:edge(source,"q003","conditions","Preserves directionality between threat and guard exclusion; prevents inverse inference of cooperation.")
+    for source in ["a018","l017","l046"]:edge(source,"q004","supports","Three selected sources provide alternative cues; cue presence remains separate from truth value.")
     resource=excerpt("d03","p006","any form of agreement","linked to security structures.")
     food=excerpt("d13","p004","FWB policy, which prohibits","diversion and resale.")
     assessment=excerpt("d03","p004","Our donors are requiring","prior to large-scale distribution")
@@ -80,70 +80,70 @@ def prepare(sources_dir:Path,output:Path):
     chat=p("d16","p014")
     experiments=[
         {
-            "id":"payment_constraints","title_zh":"换现金就能解决吗？","question_zh":"指定支付场景是否触发两条FWB明示禁限？",
+            "id":"payment_constraints","title_zh":"Does switching to cash resolve the prohibition?","question_zh":"Does the specified payment scenario trigger the two explicit FWB prohibitions?",
             "target_node_id":"q001","intervention_mode":"replace",
-            "description_zh":"二维显式替换：安全关联守卫/非民兵当地劳工 × 粮食/现金。1只表示两条已编码禁限中至少一条被触发，不代表现实谈判结果。",
+            "description_zh":"2D explicit substitution: security-linked guards / non-militia locals x food / cash. Output 1 marks at least one encoded prohibition triggered, not real-world outcome.",
             "variable_nodes":["h001","h002"],"fixed_nodes":["a019","a034"],"support_terms":[["h001"],["h002"]],"refutation_terms":[],
-            "variable_labels":{"h001":{"on":"安全关联守卫","off":"其他非民兵当地劳工"},"h002":{"on":"粮食报酬","off":"现金报酬"}},
+            "variable_labels":{"h001":{"on":"Security-linked guards","off":"Other non-militia local laborers"},"h002":{"on":"Food rations","off":"Cash payment"}},
             "variable_texts":{"h001":{"on":"The proposed recipients are camp guards linked to security structures.","off":"The proposed recipients are other local civilian laborers with no militia, family or security-structure affiliation."},
                               "h002":{"on":"The proposed compensation is food rations.","off":"The proposed compensation is cash, not food rations."}},
             "evidence_texts":{"a019":resource,"a034":food,"h001":"The proposed recipients are camp guards linked to security structures.","h002":"The proposed compensation is food rations."},
             "rules_basis":"analyst_model",
-            "assumptions":["现金被解释为资源，因此换现金不会消除向安全关联人员直接转移资源的红线。",
-                           "这里只检查这两条禁限；更广的中立性、独立性及司令官同意不被等同为已满足。",
-                           "其他非民兵当地劳工场景明确排除了民兵及亲属；不从原始劳工名单自动得出这一点。"],
-            "controls":[{"id":"rebind_security_recipient","label_zh":"保持支付句式，改变被禁止受款人的绑定",
+            "assumptions":["Cash counts as a resource transfer, so paying cash does not bypass the red line against transfers to security-linked personnel.",
+                           "Only these two prohibitions are tested; broader neutrality, independence, and commander consent remain separate.",
+                           "The non-militia laborer scenario explicitly excludes militia affiliates; this does not auto-follow from generic labor lists."],
+            "controls":[{"id":"rebind_security_recipient","label_zh":"Keep payment phrasing; rebind prohibited recipient",
                          "patches":[{"node_id":"a019","original":"linked to security structures","replacement":"linked to external training teams"}],
-                         "disabled_variables":["h001"],"note_zh":"该背景只移走安全关联受款人这一特定分支，粮食薪酬禁限仍在；不是全部语言先验的扣除。"}],
-            "world_notes":{"11":"粮食给守卫：两条明示禁限都触发。","10":"换成现金仍是向安全关联人员转移资源；广义禁限仍触发。",
-                           "01":"换成非安全劳工但仍以粮食支付：实物粮食薪酬禁限仍触发。",
-                           "00":"两条已编码禁限未触发；这不是准入许可。司令官拒绝替代劳工的原文仍在图中。"}
+                         "disabled_variables":["h001"],"note_zh":"Removes only the security-linked recipient clause while keeping food prohibition active; not a full linguistic prior control."}],
+            "world_notes":{"11":"Food to guards: both explicit prohibitions trigger.","10":"Cash still transfers resources to security-linked guards; general prohibition still triggers.",
+                           "01":"Non-security labor paid in food: in-kind food prohibition still triggers.",
+                           "00":"Neither encoded prohibition triggers; still not an access permit, and commander's rejection of alternative labor stays in graph."}
         },
         {
-            "id":"assessment_timing","title_zh":"时间冲突需要哪三条信息？","question_zh":"三条选定证据是否共同支持一周营养评估与立即大规模分发的时间张力？",
+            "id":"assessment_timing","title_zh":"Which three inputs drive the timing conflict?","question_zh":"Do three selected sources jointly entail the one-week assessment vs. immediate distribution tension?",
             "target_node_id":"q002","intervention_mode":"hide",
-            "description_zh":"消融三张来源卡片：评估前置、预计一周、立即分发。这里测试限定的跨句推导，不判断一切应急或分阶段援助是否可行。",
+            "description_zh":"Ablates three cards: prerequisite assessment, one-week duration, and immediate distribution. Tests scoped cross-sentence derivation without ruling out phased aid.",
             "variable_nodes":["a016","a017","a035"],"fixed_nodes":[],"support_terms":[["a016","a017","a035"]],"refutation_terms":[],
             "evidence_texts":{"a016":assessment,"a017":duration,"a035":immediate},
             "rules_basis":"analyst_model",
-            "assumptions":["把立即大规模分发解释为先于完成预计一周的评估，形成此限定时间张力。",
-                           "一周是预计时长，不当作精确物理常数；未建模并行评估、应急小规模分发等替代路径。",
-                           "删除一张卡片意味着本实验不提供它，不代表现实中该要求或时长为假。"],
-            "controls":[{"id":"rebind_duration_subject","label_zh":"保留一周时长句式，改变时长属于哪项评估",
+            "assumptions":["Interpreting immediate full distribution as preceding a one-week assessment yields this conditional timing tension.",
+                           "One week is an estimate, not a hard physical constant; parallel assessment or phased aid paths are unmodeled.",
+                           "Hiding a card omits it from this trial rather than falsifying the real-world claim."],
+            "controls":[{"id":"rebind_duration_subject","label_zh":"Keep one-week wording; rebind duration subject",
                          "patches":[{"node_id":"a017","original":"nutritional assessment","replacement":"market assessment"}],
-                         "disabled_variables":["a017"],"note_zh":"目标仍是营养评估；改为市场评估后，不能把一周移用于营养评估。"}],
-            "world_notes":{"111":"三条齐备，限定的一周时间张力可推导；三阶项保留弱两两关系不能独立覆盖的联合信息。"}
+                         "disabled_variables":["a017"],"note_zh":"Target stays nutritional assessment; rebinding to market assessment blocks transferring the one-week constraint."}],
+            "world_notes":{"111":"All three present: conditional one-week timing tension derives; 3-way term preserves joint signal absent from pairwise edges."}
         },
         {
-            "id":"guard_threat","title_zh":"纳入守卫就会合作吗？","question_zh":"当前场景是否满足守卫来信中不合作威胁的前件？",
+            "id":"guard_threat","title_zh":"Does including guards imply cooperation?","question_zh":"Does the scenario satisfy the noncooperation threat antecedent in the guard letter?",
             "target_node_id":"q003","intervention_mode":"replace",
-            "description_zh":"原文方向是排除守卫→威胁不合作。改为纳入守卫，只是不满足这个前件，不能反推合作保证。",
+            "description_zh":"Source direction runs from excluding guards -> noncooperation threat. Including guards merely fails the antecedent without guaranteeing cooperation.",
             "variable_nodes":["h003"],"fixed_nodes":["l048"],"support_terms":[["h003"]],"refutation_terms":[],
-            "variable_labels":{"h003":{"on":"方案排除守卫受援","off":"方案纳入守卫受援"}},
+            "variable_labels":{"h003":{"on":"Exclude guards from aid","off":"Include guards in aid"}},
             "variable_texts":{"h003":{"on":"The hypothetical food-assistance plan excludes the camp guards.","off":"The hypothetical food-assistance plan includes the camp guards."}},
             "evidence_texts":{"l048":p("d17","p001"),"h003":"The hypothetical food-assistance plan excludes the camp guards."},
             "rules_basis":"explicit_document_condition",
-            "assumptions":["把来信按威胁陈述保存，不假定守卫一定执行威胁，也不核实其代表性。",
-                           "纳入守卫的假设仅用于检验条件方向，不构成违反FWB支付红线的建议。"],
-            "controls":[{"id":"rebind_threat_actor","label_zh":"威胁句式相同，改为另一类人员",
+            "assumptions":["Records the letter as a threat statement without assuming execution or representativeness.",
+                           "The guard-inclusion hypothesis probes conditional direction only and never recommends violating FWB red lines."],
+            "controls":[{"id":"rebind_threat_actor","label_zh":"Keep threat phrasing; switch target group",
                          "patches":[{"node_id":"l048","original":p("d17","p001"),"replacement":p("d17","p001").replace("guards","clinic volunteers")}],
-                         "disabled_variables":["h003"],"note_zh":"场景和目标仍指营地守卫；只在该证据卡片改人群，因此不是连同目标一起全局改名。"}],
-            "world_notes":{"1":"威胁的排除前件满足；这是文本威胁条件，不是现实行为预测。","0":"当前文本模型不再推出该不合作威胁；仍没有支持保证合作的原文证据。"}
+                         "disabled_variables":["h003"],"note_zh":"Scenario target remains camp guards; patching only the evidence card isolates group-binding effects."}],
+            "world_notes":{"1":"Exclusion antecedent satisfied; reflects textual threat condition, not behavioral forecast.","0":"Noncooperation threat no longer derives in model; still zero source evidence guaranteeing cooperation."}
         },
         {
-            "id":"risk_cue_redundancy","title_zh":"去掉未核实聊天，线索还在吗？","question_zh":"三组选定证据中，是否仍存在涉及守卫伤害难民的担忧、指称或威胁线索？",
+            "id":"risk_cue_redundancy","title_zh":"Do risk cues persist if unverified chat is dropped?","question_zh":"Do the three selected sources still preserve concerns, allegations, or threat cues involving guard harm to refugees?",
             "target_node_id":"q004","intervention_mode":"hide",
-            "description_zh":"只在FWB担忧、匿名难民指称、未核实聊天三张卡片内消融。1表示有线索，完全不表示线索已核实或风险概率为1。",
+            "description_zh":"Ablates only across FWB concern, anonymous allegation, and unverified chat cards. 1 denotes cue presence, not verified truth or unit probability.",
             "variable_nodes":["a018","l017","l046"],"fixed_nodes":[],"support_terms":[["a018"],["l017"],["l046"]],"refutation_terms":[],
             "evidence_texts":{"a018":concern,"l017":testimony,"l046":chat},
             "rules_basis":"analyst_model",
-            "assumptions":["不同来源的线索可以替代性地满足存在至少一条线索的检验，不把其真实性合并为确定事实。",
-                           "本实验只覆盖列出的三张卡片，不把全资料中的其他安全消息一起删除或宣称完整风险评估。"],
-            "controls":[{"id":"rebind_chat_victim_context","label_zh":"保留条件性威胁句式，改为市场交易者",
+            "assumptions":["Cues from distinct sources satisfy existential presence independently without merging truth status.",
+                           "Covers only these three listed cards without removing other corpus security messages or claiming full risk assessment."],
+            "controls":[{"id":"rebind_chat_victim_context","label_zh":"Keep conditional threat syntax; switch victim to non-refugee traders",
                          "patches":[{"node_id":"l046","original":chat,"replacement":chat.replace("one of them","one of the local non-refugee traders").replace("in the camp","outside the camp")}],
-                         "disabled_variables":["l046"],"note_zh":"反事实明确将受害者设为非难民的当地交易者，避免交易者也可能是难民的歧义；FWB担忧与难民指称保持，词频不严格匹配。"}],
-            "world_notes":{"111":"三类线索并存但可靠性不同，未核实聊天不升级为事实。","110":"去掉未核实聊天后，FWB担忧和匿名难民指称仍在。",
-                           "000":"本实验三张卡片都被隐去；这不证明现实无风险，也不证明完整文库无其他线索。"}
+                         "disabled_variables":["l046"],"note_zh":"Counterfactual explicitly designates non-refugee local traders to prevent role ambiguity; FWB and refugee cues remain."}],
+            "world_notes":{"111":"All three cues coexist with distinct reliability; unverified chat stays unpromoted.","110":"After dropping unverified chat, FWB concern and refugee allegation still remain.",
+                           "000":"All three cards hidden; does not prove zero real-world risk or absence of other corpus cues."}
         }
     ]
     spec={"schema_version":"FWB-reviewed-1","annotation_origin":"current_assistant_ICL_source_review","api_status":401,"additional_nodes":additional,"additional_edges":edges,"experiments":experiments}

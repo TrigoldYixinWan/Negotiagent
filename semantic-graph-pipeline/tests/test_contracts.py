@@ -172,9 +172,9 @@ def test_stage_registry_has_all_eight_task_contracts():
 
 
 def test_source_span_is_unicode_character_span():
-    assert Segment(source_id="s1", text="仪器A", start=2, end=5).end == 5
+    assert Segment(source_id="s1", text="Dev", start=2, end=5).end == 5
     with pytest.raises(ValidationError):
-        Segment(source_id="s1", text="仪器A", start=2, end=6)
+        Segment(source_id="s1", text="Dev", start=2, end=6)
 
 
 def test_reusable_defaults_do_not_share_lists():

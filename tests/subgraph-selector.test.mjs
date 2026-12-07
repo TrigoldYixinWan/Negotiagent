@@ -367,9 +367,9 @@ const selectionGeneration = {
   temperature: 0,
 };
 const topicSummaries = {
-  T000000: '角色甲询问可核实的准入门槛。',
-  T000001: '角色乙要求确定下一步审核流程。',
-  T000004: '其他议题。',
+  T000000: 'Role A asks about verifiable admission thresholds.',
+  T000001: 'Role B requests defining the next review step.',
+  T000004: 'Other topics.',
 };
 
 function modelWith(respond) {
@@ -450,8 +450,8 @@ test('selection skill evolution reflects on the deployed view and validates expl
     snapshotId: 'pre-turn-two',
     familyId: 'validation-family',
   }).view;
-  const trainSummary = { ...topicSummaries, T000000: '训练摘要。' };
-  const devSummary = { ...topicSummaries, T000000: '验证摘要。' };
+  const trainSummary = { ...topicSummaries, T000000: 'Training summary.' };
+  const devSummary = { ...topicSummaries, T000000: 'Validation summary.' };
   const options = {
     reflectionCases: [{ view: train, topicSummaries: trainSummary }],
     validationCases: [{ view: dev, topicSummaries: devSummary }],
@@ -472,7 +472,7 @@ test('selection skill evolution reflects on the deployed view and validates expl
         buildSelectionSkillView(train, trainSummary),
       );
       assert.deepEqual(input.traces[0].actions, [{ action: 'STOP' }]);
-      assert.ok(!JSON.stringify(input).includes('验证摘要'));
+      assert.ok(!JSON.stringify(input).includes('Validation summary'));
       return { instruction: 'Pick the available actionable check.' };
     }),
     evaluate: ({ bundleIds, trace }) => {
@@ -508,7 +508,7 @@ test('Plan C classifies invalid model responses and only falls back on explicit 
     selectionTopics: {
       deidentificationReviewed: true,
       byTopic: Object.fromEntries(
-        Object.values(topicIdByAlias).map((id) => [id, '审核后的议题摘要。']),
+        Object.values(topicIdByAlias).map((id) => [id, 'Reviewed topic summary.']),
       ),
     },
   };

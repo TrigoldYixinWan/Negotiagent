@@ -19,66 +19,66 @@ def save(path, obj):
 def markdown_report(result, report, comparison):
     """Render only validated structural output; never accept a raw graph argument."""
     audit, metrics = report["adapter_audit"], report["policy_metrics"]
-    lines = ["# 真实图 Skill 结构诊断", "",
-             "本次按用户选择执行不绑定角色的结构诊断。没有原文输出、外部模型调用或真实谈判收益评分。",
-             "起点来自类型分层抽样，不是用户目标；priority 为示例参数。所有主体引用仅表示原图的一条归属标注，尚未合并为参与方。", "",
-             f"输入：{audit['documents']} 个文档、{audit['source_units']} 个源单元、{audit['functions']} 个言语行为、{audit['semantic_edges']} 条语义边。",
-             f"预算：{result['task']['source_budget']} 个源单元，{result['task']['character_budget']} 个源字符，{result['task']['max_plans']} 条计划。",
-             f"结果：检查 {metrics['inspected_edges']} 条语义边，构建 {metrics['candidates']} 个候选包，选择 {metrics['selected_plans']} 条计划，共用 {metrics['displayed_source_units']} 个源单元、{metrics['displayed_characters']} 个源字符。",
-             "源字符预算只核算引用的原始内容，不声称等于生成后建议的总字数。", "",
-             "## 图操作轨迹", "", "| 步骤 | 操作 | 结构结果 |", "|---|---|---|"]
+    lines = ["# Real Graph Skill Structural Diagnostic", "",
+             "Executed a role-unbound structural diagnostic per configuration. No raw source text, external model calls, or real negotiation utility scores were produced.",
+             "Seeds come from type-stratified sampling rather than user goals; priorities are example parameters. All actor references represent source-bound attributions and are not merged into canonical parties.", "",
+             f"Inputs: {audit['documents']} documents, {audit['source_units']} source units, {audit['functions']} speech-act functions, {audit['semantic_edges']} semantic edges.",
+             f"Budgets: {result['task']['source_budget']} source units, {result['task']['character_budget']} source characters, {result['task']['max_plans']} plans.",
+             f"Results: inspected {metrics['inspected_edges']} semantic edges, built {metrics['candidates']} candidate bundles, selected {metrics['selected_plans']} plans using {metrics['displayed_source_units']} source units and {metrics['displayed_characters']} source characters.",
+             "Source-character budget accounts only for quoted source spans and does not equate to rendered response word counts.", "",
+             "## Graph Operation Trace", "", "| Step | Operation | Structural Result |", "|---|---|---|"]
     for t in result["trace"]:
         if t["op"] == "sample_seed_stratum":
-            info = f"{t['pattern']}: {t['eligible']} 个候选，抽取 {len(t['selected_refs'])} 个"
+            info = f"{t['pattern']}: {t['eligible']} candidates, sampled {len(t['selected_refs'])}"
         elif t["op"] == "seed":
-            info = f"{len(t['returned_refs'])} 个匿名起点；目标相关性未知"
+            info = f"{len(t['returned_refs'])} anonymous seeds; goal relevance unknown"
         elif t["op"] == "expand":
-            info = f"{t['phase']}: 返回 {t['returned_count']} 条新边，预算省略 {t['budget_omitted']} 条"
+            info = f"{t['phase']}: returned {t['returned_count']} new edges, budget omitted {t['budget_omitted']}"
         elif t["op"] == "lookup_functions":
-            info = f"找到 {len(t['function_refs'])} 个 source functions，其中 {t['registered_candidate_functions']} 个匹配当前意图规则"
+            info = f"found {len(t['function_refs'])} source functions ({t['registered_candidate_functions']} matched current intent rules)"
         elif t["op"] == "assemble_bundle":
-            info = f"`{t['anchor_ref']}` → {t['intent']}；{t['source_cost']} 源单元；{t['status']}"
+            info = f"`{t['anchor_ref']}` -> {t['intent']}; {t['source_cost']} source units; {t['status']}"
         elif t["op"] == "select":
-            info = f"`{t['anchor_ref']}`：{t['outcome']}；拟议并集成本 {t['proposed_union_cost']}"
+            info = f"`{t['anchor_ref']}`: {t['outcome']}; proposed union cost {t['proposed_union_cost']}"
         elif t["op"] == "emit":
             info = f"{t['intent']} / `{t['anchor_ref']}`"
         else:
             info = t["reason"]
         lines.append(f"| {t['step']} | {t['op']} | {info} |")
-    lines += ["", "完整边引用与方向见 [operation-trace.json](operation-trace.json)。", "",
-              "## 选出的证据包", "", "| 包 | 意图 | 焦点 | 独立源单元 | 新增源单元 | 独立源字符 |", "|---|---|---|---:|---:|---:|"]
+    lines += ["", "Full edge references and directions are in [operation-trace.json](operation-trace.json).", "",
+              "## Selected Evidence Bundles", "", "| Bundle | Intent | Focus | Unique Source Units | Added Source Units | Unique Source Chars |", "|---|---|---|---:|---:|---:|"]
     used = set()
     for i,b in enumerate(result["selected_bundles"],1):
         added = set(b["source_refs"]) - used
         used.update(b["source_refs"])
         lines.append(f"| B{i} | {b['intent']} | {', '.join(b['focus_refs'])} | {b['source_cost']} | {len(added)} | {b['character_cost']} |")
-    lines += ["", "共享来源按并集计费。scope/context 节点不是额外的独立证据，也不自动表示条件。", "",
-              "## 建议计划", ""]
+    lines += ["", "Shared sources are billed by union. Scope/context nodes are not extra independent evidence and do not automatically denote conditions.", "",
+              "## Advice Plans", ""]
     for i,p in enumerate(result["plans"],1):
         lines += [f"### P{i}", "", "```json", json.dumps(p,ensure_ascii=False,indent=2), "```", ""]
         if p["intent"] == "reconcile_requirements":
-            lines += [f"匿名模板：核实 `{p['focus_refs'][0]}` 与 `{p['focus_refs'][1]}` 两端要求的适用范围和兼容性，并保留包内条件、来源与归属；本次不识别我方，也不建议任何一方让步。", ""]
+            lines += [f"Anonymous template: verify the scope and compatibility of requirements at `{p['focus_refs'][0]}` and `{p['focus_refs'][1]}` while preserving bundle conditions, provenance, and attribution; neither party is identified nor urged to concede.", ""]
         else:
-            lines += [f"匿名模板：按 `{p['template_id']}` 对焦点引用进行来源限定的核实，具体措辞须由内部文本生成器生成。", ""]
-    lines += ["## 条件扩展规则检查", "",
-              f"同一结构视图比较 v0.1 与 v0.2：新增候选 {comparison['new_candidate_count']} 个，选中计划改变 {comparison['selected_plans_changed']}。",
-              "这是控制路径的检查，没有人工议题标签，不能推导覆盖率或收益改善。", "",
-              "## 观测到的字段与规则缺口", "",
-              "- 没有当前角色、目标与每角色文档权限；本次仅为获准读取研究快照的诊断。",
-              "- 主体归属是 source-bound 标注，没有实体合并和角色映射。",
-              f"- 条件绑定结果：`{json.dumps(audit['condition_bindings'],ensure_ascii=False)}`；本次未出现歧义时不能声称发现了条件绑定错误。",
-              f"- 输出单元类型：`{json.dumps(metrics['displayed_unit_kinds'],ensure_ascii=False)}`；片段是否足够可读仍需内部文本审查。",
-              f"- 本次候选意图：`{json.dumps(metrics['candidate_intents'],ensure_ascii=False)}`。现有意图权重可能挤出条件和时间确认；尚无角色效用依据。",
-              "- 包选择缺少语义级重复判定与议题多样性目标；共享节点只减少成本，不代表信息没有重复。",
-              "- 保守 scope 闭包需区分必要／可选上下文后才能安全缩减。",
-              "- CF 仅输出数量和通道校验结果；没有固定 probe 的抽象语义时不据此推荐行动。",
-              "- 没有人工核验的议题标签或建议质量标签；task_coverage 与 utility 保持未测量。", "",
-              "## 文件", "",
-              "- [结构视图](structural-view.json)", "- [全部候选证据包](candidate-bundles.json)",
-              "- [选中证据包](selected-bundles.json)", "- [建议计划](advice-plans.json)",
-              "- [优化器可见的聚合反馈](optimizer-feedback.json)", "- [运行报告](run-report.json)",
-              "- [单规则比较](rule-comparison.json)", "",
-              "原始 ID 对照保存在输出目录之外的本地 _private 目录，只供内部溯源，不交给控制器或优化器；没有保存原文副本。"]
+            lines += [f"Anonymous template: run source-scoped verification on focus refs using `{p['template_id']}`; exact wording must be rendered by an internal text generator.", ""]
+    lines += ["## Conditional Expansion Rule Check", "",
+              f"Comparing v0.1 vs v0.2 on the same structural view: {comparison['new_candidate_count']} new candidates, selected_plans_changed={comparison['selected_plans_changed']}.",
+              "This checks the control path only; without human topic labels, coverage or utility gains cannot be inferred.", "",
+              "## Observed Fields & Rule Gaps", "",
+              "- No active role, goal, or per-role document ACL; this diagnostic runs only on an authorized research snapshot.",
+              "- Actor attributions are source-bound labels without entity resolution or role mapping.",
+              f"- Condition bindings: `{json.dumps(audit['condition_bindings'],ensure_ascii=False)}`; zero ambiguity here does not establish universal binding correctness.",
+              f"- Displayed unit kinds: `{json.dumps(metrics['displayed_unit_kinds'],ensure_ascii=False)}`; readability still requires internal text review.",
+              f"- Candidate intents: `{json.dumps(metrics['candidate_intents'],ensure_ascii=False)}`. Current intent weights may crowd out conditional/temporal checks without role utility evidence.",
+              "- Bundle selection lacks semantic deduplication and topic-diversity objectives; shared nodes reduce cost only and do not guarantee non-redundancy.",
+              "- Conservative scope closure needs required-vs-optional context distinction before safe trimming.",
+              "- CF outputs counts and channel checks only; without fixed probe semantics, actions cannot be recommended.",
+              "- No human-verified topic labels or advice-quality labels; task_coverage and utility remain unmeasured.", "",
+              "## Files", "",
+              "- [Structural View](structural-view.json)", "- [All Candidate Bundles](candidate-bundles.json)",
+              "- [Selected Bundles](selected-bundles.json)", "- [Advice Plans](advice-plans.json)",
+              "- [Optimizer-Visible Aggregate Feedback](optimizer-feedback.json)", "- [Run Report](run-report.json)",
+              "- [Single-Rule Comparison](rule-comparison.json)", "",
+              "Original ID mappings are stored outside the output directory in local `_private/` purely for internal provenance (never exposed to the controller or optimizer); no raw source copies are stored."]
     return "\n".join(lines) + "\n"
 
 

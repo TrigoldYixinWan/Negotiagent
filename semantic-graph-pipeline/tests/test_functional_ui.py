@@ -32,15 +32,15 @@ def test_additive_roundtrip_and_function_navigation(tmp_path):
 def test_folded_unresolved_functions_keep_candidates_but_no_confirmed_edge(tmp_path):
     g=graph_fixture(); sid=g["sentences"][2]["id"]
     r=execute_ui_state(tmp_path,g,"$('show-functions').checked=true;$('function-status').value='unresolved';renderFunctionList();selectSentence('"+sid+"');return {list:textOf($('functional-list')),detail:textOf($('detail')),scope:$('graph-scope').textContent,dashed:$('local-graph').children.some(e=>e.attrs['stroke-dasharray'])};")
-    assert "未决" in r["list"] and "possible_feedback" in r["detail"]
-    assert "候选" in r["scope"] and r["dashed"]
+    assert "unresolved" in r["list"] and "possible_feedback" in r["detail"]
+    assert "unresolved candidates" in r["scope"] and r["dashed"]
 
 
 def test_resolved_binding_renders_separately_from_legacy_relation_types(tmp_path):
     r=execute_ui_state(tmp_path,graph_fixture(),"$('show-functions').checked=true;selectSentence('d01:p001:s002');return {graph:textOf($('local-graph')),scope:$('graph-scope').textContent,detail:textOf($('detail'))};")
-    assert "接受" in r["graph"]
-    assert "功能绑定" in r["scope"] and "现实因果" in r["scope"]
-    assert "作用域" in r["detail"]
+    assert "Acceptance" in r["graph"]
+    assert "Functional bindings" in r["scope"] and "real-world causation" in r["scope"]
+    assert "Scope" in r["detail"]
 
 
 def test_world_shows_actual_edits_and_invalid_status(tmp_path):
@@ -78,5 +78,5 @@ def test_edited_world_labels_and_conditional_effect_rows_are_explicit(tmp_path):
     g["effects"]=[dict(g["effects"][0],cohort="functional_text_counterfactual",fixed_factor_states={"refinement":"on"}),
                   dict(g["effects"][0],cohort="functional_text_counterfactual",fixed_factor_states={"refinement":"off"})]
     r=execute_ui_state(tmp_path,g,"$('probe').value='p1';renderProbe();return {buttons:textOf($('world-buttons')),rows:textOf($('effect-rows'))};")
-    assert "编辑 / 10" in r["buttons"] and "原始" not in r["buttons"]
+    assert "edit / 10" in r["buttons"] and "Original" not in r["buttons"]
     assert "refinement=on" in r["rows"] and "refinement=off" in r["rows"]

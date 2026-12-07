@@ -209,7 +209,7 @@ test('training-only identity and an explicitly selected subset are checked befor
 test('scoring preserves all large transcript characters and all requested point ratings', async () => {
   const { rows, ...base } = await fixture();
   const snapshotId = rows[0].snapshotId;
-  const transcript = `${'🧪 会议正文。\n'.repeat(200)}${quote}\n${'👩‍🔬 Agenda details.\n'.repeat(200)}`;
+  const transcript = `${'🧪 Meeting body.\n'.repeat(200)}${quote}\n${'👩‍🔬 Agenda details.\n'.repeat(200)}`;
   const api = mock();
   const maxInputBytes = 3300;
   const { reference, diagnostics } = await scoreFrozenTrainingCandidates({

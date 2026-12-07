@@ -153,14 +153,14 @@ def build_reviewed_graph(sources_path:Path,annotation_paths:list[Path],spec_path
     experiments=[];text_rows=[]
     for spec in specs["experiments"]:
         experiment,texts=compile_experiment(spec,lookup);experiments.append(experiment);text_rows.extend(texts)
-    metadata={"title":"FWB 谈判资料逻辑图","documents_count":len(documents),
+    metadata={"title":"FWB Negotiation Corpus Logical Graph","documents_count":len(documents),
               "annotation_mode":specs.get("annotation_origin","reviewed_annotations"),"scoring_mode":"explicit_source_grounded_rule_sensitivity_not_live_LLM",
               "api_status":specs.get("api_status","not_attempted"),"raw_claims":len(nodes),"raw_relations":len(edges),
-              "limitations":[("外部API认证返回401；语义整理来自当前助手，不是已完成的外部模型盲判。" if specs.get("api_status")==401 else "本运行使用已审阅注释与声明规则模型，不是外部LLM盲判。"),
-                             "数字是已声明规则模型的文本敏感性，不是现实因果效应、风险概率或谈判成功率。",
-                             "资料全文保留；原始论证边和假设模型分开，未声明的边不自动执行。",
-                             "匹配背景只打断指定绑定，不能解释为扣除了全部通用语言先验。",
-                             "0表示当前模型未推出该通道，不表示相反结论成立。"]}
+              "limitations":[("External API authentication returned 401; semantic structuring came from the current assistant rather than a blind external model judgment." if specs.get("api_status")==401 else "This run uses reviewed annotations and a declared rule model rather than a blind external LLM judgment."),
+                             "Numbers reflect text sensitivity under the declared rule model, not real-world causal effects, risk probabilities, or negotiation success rates.",
+                             "Full source text is preserved; raw argument edges and hypothetical models remain separate, and undeclared edges do not auto-execute.",
+                             "Matched background context interrupts only the specified bindings and should not be interpreted as subtracting all general linguistic priors.",
+                             "A zero score means the current model did not trigger that channel, not that the opposite conclusion holds."]}
     source_nodes=[{"id":d["doc_id"]+":"+p["paragraph_id"],"kind":"source_paragraph","doc_id":d["doc_id"],"filename":d["filename"],**p} for d in documents for p in d["paragraphs"]]
     source_links=[{"source":n["id"],"target":c["doc_id"]+":"+c["paragraph_id"],"kind":"cites"} for n in nodes for c in n["citations"]]
     graph={"schema_version":"FWB-reviewed-1","metadata":metadata,"documents":documents,"nodes":nodes,"edges":edges,

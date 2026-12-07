@@ -66,14 +66,14 @@ test('freezing emits separate blank adjudication, scopes to train and retains pe
   const options = setup();
   const [, second, heldOut] = options.cases;
   const doc = second.snapshot.documents[1];
-  doc.text = '坏'.repeat(Array.from(doc.text).length);
+  doc.text = 'X'.repeat(Array.from(doc.text).length);
   const artifact = await freezeSelectionCandidates({
     ...options,
     workers: 2,
     builder: {
       ...options.builder,
       async generate(request) {
-        if (request.user.includes('坏坏坏'))
+        if (request.user.includes('XXX'))
           throw new Error('test a failing case');
         return fixtureGenerate(request);
       },
@@ -180,7 +180,7 @@ test('Plan A reuses prepared points without model calls and rejects stale catalo
     /configuration/,
   );
   const changed = structuredClone(options.cases);
-  changed[0].snapshot.documents[1].text = '坏'.repeat(
+  changed[0].snapshot.documents[1].text = 'X'.repeat(
     Array.from(changed[0].snapshot.documents[1].text).length,
   );
   await assert.rejects(

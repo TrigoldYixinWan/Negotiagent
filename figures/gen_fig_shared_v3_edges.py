@@ -17,33 +17,33 @@ BUNDLE = ROOT / "semantic-graph-pipeline/exports/shared_negotiation_graph_v3"
 OUTPUT = ROOT / "exports/shared_graded_v3_edge_types"
 INK, MUTED, PAPER, LINE = "#19313a", "#50646b", "#fcfcf8", "#d5dedc"
 TYPES = {
-    "contextual_link": ("上下文联系", "#52677e"),
-    "topic_association": ("主题关联", "#008269"),
-    "elaboration": ("补充说明", "#0072b2"),
-    "temporal": ("时间关系", "#486677"),
-    "explanation": ("解释", "#b65708"),
-    "attribution": ("归属", "#98577f"),
-    "agreement": ("同意", "#487d66"),
-    "answer": ("应答", "#62549c"),
-    "incompatible_requirements": ("要求不相容", "#985030"),
-    "condition": ("条件", "#72712f"),
-    "requirement": ("要求", "#536e89"),
-    "rejection": ("拒绝", "#a24d60"),
-    "contradiction": ("矛盾", "#953f37"),
-    "correction": ("纠正", "#62678a"),
-    "commitment": ("承诺", "#59765c"),
+    "contextual_link": ("Contextual link", "#52677e"),
+    "topic_association": ("Topic association", "#008269"),
+    "elaboration": ("Elaboration", "#0072b2"),
+    "temporal": ("Temporal relation", "#486677"),
+    "explanation": ("Explanation", "#b65708"),
+    "attribution": ("Attribution", "#98577f"),
+    "agreement": ("Agreement", "#487d66"),
+    "answer": ("Answer", "#62549c"),
+    "incompatible_requirements": ("Incompatible reqs", "#985030"),
+    "condition": ("Condition", "#72712f"),
+    "requirement": ("Requirement", "#536e89"),
+    "rejection": ("Rejection", "#a24d60"),
+    "contradiction": ("Contradiction", "#953f37"),
+    "correction": ("Correction", "#62678a"),
+    "commitment": ("Commitment", "#59765c"),
 }
-# Short Chinese paraphrases of the cited source units. Coordinates are for this
+# Short English paraphrases of the cited source units. Coordinates are for this
 # editorial selection only. All links, directions, states and counts come from data.
 NODES = {
-    "d01:p001:s001": (0, 0, "电台节目标题", "Central City FM 98.4"),
-    "d06:p002:s001": (1, 0, "另一家地方媒体", "《Northville Voice》的资金来源"),
-    "d01:p002:s001": (0, 1, "电台简介", "私营电台，由广告和赞助资助"),
-    "d01:p003:s002": (1, 1, "主持人接通来电", "邀请二号线听众发言"),
-    "d01:p002:s002": (0, 2, "来电者怎样入选", "制作团队挑选，主持人引导讨论"),
-    "d01:p004:s001": (1, 2, "来电者 E. 女士", "向主持人问好"),
-    "d01:p002:s003": (0, 3, "来电观点的代表性", "播出意见不构成代表性调查"),
-    "d01:p004:s004": (1, 3, "E. 女士的个人叙述", "她说药房两次没有吸入器"),
+    "d01:p001:s001": (0, 0, "Show Title", "Central City FM 98.4"),
+    "d06:p002:s001": (1, 0, "Peer Local Outlet", "Northville Voice funding model"),
+    "d01:p002:s001": (0, 1, "Station Overview", "Private radio funded by ads & sponsors"),
+    "d01:p003:s002": (1, 1, "Host Takes Call", "Invites Line 2 caller on air"),
+    "d01:p002:s002": (0, 2, "Caller Selection", "Producer screen; host guides chat"),
+    "d01:p004:s001": (1, 2, "Caller Ms. E.", "Greets the show host"),
+    "d01:p002:s003": (0, 3, "Representativeness", "Broadcast views are non-scientific"),
+    "d01:p004:s004": (1, 3, "Ms. E. Account", "Pharmacy lacked inhaler twice"),
 }
 LINKS = [
     ("d01:p001:s001", "d06:p002:s001", "topic_association"),
@@ -62,24 +62,19 @@ def records(name):
 
 
 def draw(edges, focus, counts):
-    families = {f.name for f in font_manager.fontManager.ttflist}
-    font = next((f for f in ("Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC",
-                             "PingFang SC") if f in families), None)
-    if font is None:
-        raise RuntimeError("A Simplified Chinese font is required to export the figure.")
-    mpl.rcParams.update({"font.family": font, "pdf.fonttype": 42, "svg.fonttype": "path",
+    mpl.rcParams.update({"font.family": "DejaVu Sans", "pdf.fonttype": 42, "svg.fonttype": "path",
                          "axes.unicode_minus": False})
     fig = plt.figure(figsize=(14.2, 8.2), facecolor=PAPER)
-    fig.text(.045, .930, "Shared 谈判文档中的语义边", size=27, weight="bold", color=INK)
-    fig.text(.045, .887, f"15 份文档    /    {len(edges):,} 条语义边    /    {len(counts)} 种关系",
+    fig.text(.045, .930, "Semantic Edges in Shared Negotiation Corpus", size=25, weight="bold", color=INK)
+    fig.text(.045, .887, f"15 Documents    /    {len(edges):,} Semantic Edges    /    {len(counts)} Relation Types",
              size=12.3, color=MUTED)
     fig.text(.957, .933, "SHARED  v3", ha="right", size=12, weight="bold", color=MUTED)
     fig.add_artist(plt.Line2D([.045, .96], [.855, .855], transform=fig.transFigure, color=LINE))
     fig.add_artist(plt.Line2D([.592, .592], [.14, .816], transform=fig.transFigure, color=LINE))
-    fig.text(.045, .798, "从电台节目标题沿边读原文", size=16.5, weight="bold", color=INK)
-    fig.text(.045, .760, "选取 8 个原文单元、7 条发布记录。每个节点附原句 ID。", size=10.3, color=MUTED)
-    fig.text(.623, .798, "全图各类型有多少条边", size=16.5, weight="bold", color=INK)
-    fig.text(.623, .760, "点的位置按对数刻度排列，右栏为准确条数。", size=10.3, color=MUTED)
+    fig.text(.045, .798, "Trace Source Units from Broadcast Title", size=16.5, weight="bold", color=INK)
+    fig.text(.045, .760, "8 selected source units and 7 released edge records; sentence ID shown per node.", size=10.3, color=MUTED)
+    fig.text(.623, .798, "Edge Counts Across Full Graph", size=16.5, weight="bold", color=INK)
+    fig.text(.623, .760, "Positions plotted on log scale; exact counts shown on right.", size=10.3, color=MUTED)
     ax = fig.add_axes([.047, .137, .518, .592])
     ax.set(xlim=(0, 1), ylim=(0, 1))
     ax.axis("off")
@@ -140,10 +135,10 @@ def draw(edges, focus, counts):
         axr.add_patch(Rectangle((.006,j-.47), 30999, .94, facecolor="white", alpha=0,
                                 gid="hit-type-"+kind, zorder=6))
     fig.add_artist(plt.Line2D([.045,.96], [.112,.112], transform=fig.transFigure,color=LINE))
-    fig.text(.045, .071, "实线箭头表示记录的语义方向，无箭头虚线表示对称关系。节点文字为原句的中文摘要。",
+    fig.text(.045, .071, "Solid arrows denote recorded semantic direction; dashed lines denote symmetric relations. Node text summarizes source units.",
              size=10.1, color=INK)
     pending=sum(e["status"]=="unresolved" for e in edges)
-    fig.text(.045, .035, f"数据来自 shared_graded_release_v3 / semantic_edges.jsonl，含 {pending} 条未决语义边。文档层级、功能绑定及反事实分数另行记录。",
+    fig.text(.045, .035, f"Data from shared_graded_release_v3 / semantic_edges.jsonl ({pending} unresolved edges). Hierarchy, functional bindings, and counterfactuals logged separately.",
              size=9, color=MUTED)
     return fig
 
@@ -159,7 +154,7 @@ def main():
     focus=[lookup[link] for link in LINKS]
     fig = draw(edges, focus, counts)
     fig.savefig(OUTPUT.with_suffix(".png"), dpi=300)
-    fig.savefig(OUTPUT.with_suffix(".pdf"), metadata={"Title":"Shared v3 语义边类型"})
+    fig.savefig(OUTPUT.with_suffix(".pdf"), metadata={"Title":"Shared v3 Semantic Edge Types"})
     svg=io.StringIO()
     fig.savefig(svg,format="svg")
     plt.close(fig)

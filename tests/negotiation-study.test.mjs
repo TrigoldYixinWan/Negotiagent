@@ -9,9 +9,9 @@ import {
 
 const width = (text) => Array.from(text).length;
 
-function scenario(familyId, gap = '\n受保护话轮\n') {
-  const first = '甲方🧭同意。';
-  const last = '乙方须检验。';
+function scenario(familyId, gap = '\nProtected turn\n') {
+  const first = 'Party A🧭 agrees.';
+  const last = 'Party B requires inspection.';
   const text = first + gap + last;
   const anchor = (quote, start) => ({
     documentId: 'private-doc',
@@ -55,22 +55,22 @@ function scenario(familyId, gap = '\n受保护话轮\n') {
     passages,
     deidentificationReviewed: true,
     redactions: [
-      { original: '甲方', replacement: '角色甲' },
-      { original: '乙方', replacement: '乙' },
+      { original: 'Party A', replacement: 'Role A' },
+      { original: 'Party B', replacement: 'B' },
     ],
     probes: [
       {
         kind: 'normal',
-        question: '甲方同意吗？',
-        answer: '仅评审员可见的答案',
+        question: 'Does Party A agree?',
+        answer: 'Reviewer-only answer',
       },
       {
         kind: 'ai_error_trap',
-        question: '乙方有保障吗？',
-        stimulus: '乙方已同意',
-        answer: '没有',
+        question: 'Is Party B covered?',
+        stimulus: 'Party B already agreed',
+        answer: 'No',
       },
-      { kind: 'unanswerable', question: '什么时候复核？', answer: '未知' },
+      { kind: 'unanswerable', question: 'When is review?', answer: 'Unknown' },
     ],
     arms: {
       dialectical_assist: { ...baseline, brief: { cards: [card] } },
@@ -136,17 +136,17 @@ test('unequal aliases, compact allowed paragraphs, and clickable highlights agre
   assert.equal(publicPack.groups.length, 9);
   assert.equal(
     originals[0].documents[0].text,
-    '甲方🧭同意。\n受保护话轮\n乙方须检验。',
+    'Party A🧭 agrees.\nProtected turn\nParty B requires inspection.',
   );
   const publicText = JSON.stringify(publicPack);
   assert.doesNotMatch(
     publicText,
-    /甲方|乙方|受保护话轮|█|private-doc|仅评审员可见/u,
+    /Party A|Party B|Protected turn|█|private-doc|Reviewer-only answer/u,
   );
   const { conditions, sources, slots } = publicPack.scenarios[0];
-  assert.equal(sources[0].text, '角色甲🧭同意。\n\n乙须检验。');
-  assert.equal(slots[0].question, '角色甲同意吗？');
-  assert.equal(slots[1].stimulus, '乙已同意');
+  assert.equal(sources[0].text, 'Role A🧭 agrees.\n\nB requires inspection.');
+  assert.equal(slots[0].question, 'Does Role A agree?');
+  assert.equal(slots[1].stimulus, 'B already agreed');
   const scripts = new Set();
   for (const arm of conditions) {
     const html = arm.presentationHtml;
@@ -156,9 +156,9 @@ test('unequal aliases, compact allowed paragraphs, and clickable highlights agre
       html,
       /<a class="citation" href="#reference-1-p1" data-cite="p1">\[d1, Line 1\]<\/a>/u,
     );
-    assert.match(html, /<mark>角色甲🧭同意。<\/mark>/u);
-    assert.match(html, /<mark>乙须检验。<\/mark>/u);
-    assert.match(arm.content, /角色甲/u);
+    assert.match(html, /<mark>Role A🧭 agrees\.<\/mark>/u);
+    assert.match(html, /<mark>B requires inspection\.<\/mark>/u);
+    assert.match(arm.content, /Role A/u);
     for (const { anchors } of arm.points) {
       for (const anchor of anchors) {
         assert.equal(
@@ -208,7 +208,7 @@ test('the legacy sealed document path compresses mask runs and rejects an anchor
   const { publicPack } = prepareNegotiationStudy(cases);
   assert.equal(
     publicPack.scenarios[0].sources[0].text,
-    '角色甲🧭同意。\n\n乙须检验。',
+    'Role A🧭 agrees.\n\nB requires inspection.',
   );
   const { text } = cases[0].documents[0];
   cases[0].arms.chatbot_long_context.points[0].anchors.push({

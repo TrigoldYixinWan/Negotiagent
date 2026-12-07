@@ -1,7 +1,7 @@
-"""Build a Chinese report from the reviewed Markdown source.
+"""Build a report from the reviewed Markdown source.
 
-Run --prepare with the normal Python (matplotlib available), then --pdf with
-the bundled Python (reportlab available). No real graph or transcript is read.
+Run --prepare with standard Python (matplotlib available), then --pdf with
+a Python environment that has reportlab. No real graph or transcript is read.
 """
 from __future__ import annotations
 
@@ -44,8 +44,8 @@ def prepare() -> None:
                     pad_inches=.10, facecolor=fig.get_facecolor())
         plt.close(fig)
     for stem, title, caption in [
-        ('checkpoint2-anonymous-graph', '匿名信息图示意', '合成示意。实线为语义关系，虚线为检索或记录关联；不含真实原文。'),
-        ('checkpoint2-graph-exploration', '图操作与强化学习反馈闭环', '合成示意。第一版固定候选发现，训练选择与停止；第二阶段才学习探索。'),
+        ('checkpoint2-anonymous-graph', 'Anonymous Information Graph Diagram', 'Synthetic diagram. Solid lines show semantic relations; dashed lines show retrieval or record links; contains no real source text.'),
+        ('checkpoint2-graph-exploration', 'Graph Operations and RL Feedback Loop', 'Synthetic diagram. Phase 1 fixes candidate discovery and trains select/stop; Phase 2 learns graph exploration.'),
     ]:
         src = (ROOT / 'figures' / (stem + '.mmd')).read_text(encoding='utf-8')
         (ROOT / 'figures' / (stem + '.md')).write_text(
@@ -172,7 +172,7 @@ def build_pdf() -> None:
         while i<len(lines) and lines[i].strip() and not lines[i].lstrip().startswith(('#','|','$$','<!--','![')):
             para.append(lines[i].strip());i+=1
         text=' '.join(para)
-        style=styles['small'] if refs else styles['caption'] if text.startswith('图 ') else styles['p']
+        style=styles['small'] if refs else styles['caption'] if text.startswith(('Figure ', 'Fig. ')) else styles['p']
         story.append(Paragraph(inline(text),style))
 
     def page_chrome(canvas, doc):
@@ -181,15 +181,15 @@ def build_pdf() -> None:
         canvas.setLineWidth(.6);canvas.line(46, A4[1]-37,A4[0]-46,A4[1]-37)
         canvas.setFont('CJK',8)
         canvas.setFillColor(muted)
-        canvas.drawString(46,A4[1]-27,'研究设计 / Checkpoint2 → 匿名信息图 → RL 控制')
-        canvas.drawString(46,25,'2026-11-18  |  图示为合成示意；不包含真实谈判原文')
+        canvas.drawString(46,A4[1]-27,'Research Design / Checkpoint 2 -> Anonymous Graph -> RL Control')
+        canvas.drawString(46,25,'2026-11-18  |  Synthetic illustrative diagrams; contains no real negotiation transcripts')
         canvas.drawRightString(A4[0]-46,25,str(doc.page))
         canvas.restoreState()
 
     OUT.parent.mkdir(parents=True,exist_ok=True)
     doc=SimpleDocTemplate(str(OUT),pagesize=A4,rightMargin=46,leftMargin=46,
-                          topMargin=51,bottomMargin=43,title='从 Skill 编辑到匿名信息图控制',
-                          author='研究设计报告',subject='Checkpoint2 反思、信息图管线与轻量 RL 训练')
+                          topMargin=51,bottomMargin=43,title='From Skill Editing to Anonymous Information Graph Control',
+                          author='Research Design Report',subject='Checkpoint 2 Reflection, Graph Pipeline, and Lightweight RL Training')
     doc.build(story,onFirstPage=page_chrome,onLaterPages=page_chrome)
     print('Built',OUT)
 

@@ -48,7 +48,7 @@ test('raw candidates are balanced within documents and rank positive overlap by 
 
 test('UTF-8 byte caps preserve whole units and reject oversized focal sources', () => {
   const graph = {
-    sentences: ['a', 'b'].map((id) => ({ id, doc_id: 'doc', text: '🙂 许可\n' })),
+    sentences: ['a', 'b'].map((id) => ({ id, doc_id: 'doc', text: '🙂 Permit\n' })),
   };
   const expected = graph.sentences.map(({ id, text }) => ({
     items: [{ sourceId: id, candidateIds: [] }],

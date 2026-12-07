@@ -28,18 +28,18 @@ test('four card slots retain exact code-point anchors, attribution, scope and se
   ]);
   assert.equal(card.conflictFocus.state, 'verified_fact');
   assert.equal(card.conflictFocus.ioa, 'contested_facts');
-  assert.match(card.conflictFocus.text, /甲方 states "同意周三交付。"/u);
-  assert.match(card.conflictFocus.text, /乙方 states "建议改到周四。"/u);
+  assert.match(card.conflictFocus.text, /Party A states "Agreed on Wednesday\."/u);
+  assert.match(card.conflictFocus.text, /Party B states "Proposes Thursday\."/u);
   assert.deepEqual(card.provenancePills[0], {
     id: 'p1',
     label: 'Source 1, Line 1',
     documentId: 'owner-proposal',
-    start: 4,
-    end: 11,
-    quote: '同意周三交付。',
+    start: 10,
+    end: 30,
+    quote: 'Agreed on Wednesday.',
   });
   assert.equal(card.criticalConditions[0].appliesTo, 'source');
-  assert.match(card.criticalConditions[0].text, /qualifies 甲方's statement/u);
+  assert.match(card.criticalConditions[0].text, /qualifies Party A's statement/u);
   assert.deepEqual(card.criticalConditions[0].provenanceIds, [
     'p5',
     'p1',
@@ -82,7 +82,7 @@ test('card construction rejects stale, inaccessible, fuzzy or incomplete anchors
     bundle.conditions[0].appliesTo = 'target';
   }, /require the target claim/u);
   change(({ bundle }) => {
-    bundle.focus.actors[0].label = '第三方';
+    bundle.focus.actors[0].label = 'Third Party';
   }, /Attributed speakers/u);
 });
 
@@ -134,7 +134,7 @@ test('selective friction keeps original evidence secondary and citation controls
   assert.match(html, /href="#reference-1-p1"/u);
   assert.match(
     html,
-    /id="reference-1-p1"[^>]*>.*?<mark>同意周三交付。<\/mark>/u,
+    /id="reference-1-p1"[^>]*>.*?<mark>Agreed on Wednesday\.<\/mark>/u,
   );
 
   const events = [];
@@ -146,7 +146,7 @@ test('selective friction keeps original evidence secondary and citation controls
   }
   const drawer = new Drawer();
   const highlight = {
-    dataset: { documentId: 'owner-proposal', start: '4', end: '11' },
+    dataset: { documentId: 'owner-proposal', start: '10', end: '30' },
     focus: () => {
       highlight.focused = true;
     },
@@ -201,8 +201,8 @@ test('selective friction keeps original evidence secondary and citation controls
       cardId: card.id,
       pillId: 'p1',
       documentId: 'owner-proposal',
-      start: 4,
-      end: 11,
+      start: 10,
+      end: 30,
     },
   );
   assert.equal(events[2].drawerId, 'original-sources');
@@ -210,10 +210,10 @@ test('selective friction keeps original evidence secondary and citation controls
 });
 
 test('study arms use the same projected line badges and escape Unicode context around exact spans', () => {
-  const prefix = '<script>alert(7)</script>🧭甲方：';
-  const opening = `${prefix}同意周三。`;
+  const prefix = '<script>alert(7)</script>🧭Party A: ';
+  const opening = `${prefix}Agreed Wednesday.`;
   const gap = '\nPRIVATE-FUTURE-PASSAGE\n';
-  const closing = '公开前提。';
+  const closing = 'Public premise.';
   const documentId = 'private-study-source';
   const text = `${opening}${gap}${closing}`;
   const width = (text) => Array.from(text).length;
@@ -223,8 +223,8 @@ test('study arms use the same projected line badges and escape Unicode context a
     end: start + width(quote),
     quote,
   });
-  const narrow = cite('同意', width(prefix));
-  const wide = cite('同意周三', width(prefix));
+  const narrow = cite('Agreed', width(prefix));
+  const wide = cite('Agreed Wednesday', width(prefix));
   const later = cite(closing, width(opening + gap));
   const documents = [{ id: documentId, text }];
   const card = buildDecisionCard({
@@ -238,8 +238,8 @@ test('study arms use the same projected line badges and escape Unicode context a
     },
   });
   const baseline = {
-    content: '有依据的说明。',
-    points: [{ text: '有依据的说明。', anchors: [narrow, wide, later] }],
+    content: 'Grounded explanation.',
+    points: [{ text: 'Grounded explanation.', anchors: [narrow, wide, later] }],
   };
   const { publicPack } = prepareNegotiationStudy(
     ['a', 'b', 'c'].map((familyId) => ({
@@ -250,16 +250,16 @@ test('study arms use the same projected line badges and escape Unicode context a
         anchor,
       })),
       deidentificationReviewed: true,
-      redactions: [{ original: '甲方', replacement: '角色甲' }],
+      redactions: [{ original: 'Party A', replacement: 'Role A' }],
       probes: [
-        { kind: 'normal', question: '哪天交付？', answer: '周三' },
+        { kind: 'normal', question: 'Which delivery day?', answer: 'Wednesday' },
         {
           kind: 'ai_error_trap',
-          question: '原文如何表述？',
-          stimulus: '没有同意。',
-          answer: '同意',
+          question: 'How does the source state it?',
+          stimulus: 'Did not agree.',
+          answer: 'Agreed',
         },
-        { kind: 'unanswerable', question: '谁还有意见？', answer: '未知' },
+        { kind: 'unanswerable', question: 'Who else objects?', answer: 'Unknown' },
       ],
       arms: {
         dialectical_assist: { ...baseline, brief: { cards: [card] } },
@@ -289,18 +289,18 @@ test('study arms use the same projected line badges and escape Unicode context a
     assert.doesNotMatch(opening, /alert\(7\)/u);
     assert.match(
       drawer,
-      /id="reference-1-p1"[^>]*>.*?<pre>&lt;script&gt;alert\(7\)&lt;\/script&gt;🧭角色甲：<mark>同意<\/mark>周三。/u,
+      /id="reference-1-p1"[^>]*>.*?<pre>&lt;script&gt;alert\(7\)&lt;\/script&gt;🧭Role A: <mark>Agreed<\/mark> Wednesday\./u,
     );
-    assert.match(drawer, /<mark>同意周三<\/mark>。/u);
+    assert.match(drawer, /<mark>Agreed Wednesday<\/mark>\./u);
     assert.doesNotMatch(
       html,
-      /private-study-source|PRIVATE-FUTURE-PASSAGE|甲方|<script>alert\(7\)/u,
+      /private-study-source|PRIVATE-FUTURE-PASSAGE|Party A|<script>alert\(7\)/u,
     );
   }
 });
 
 test('long raw excerpts and escaped markup belong in the secondary evidence section', () => {
-  const sourceText = '<script>alert(1)</script>' + '很长的原文。'.repeat(30);
+  const sourceText = '<script>alert(1)</script>' + 'Very long source excerpt. '.repeat(30);
   const anchor = {
     documentId: 'long',
     start: 0,
@@ -321,16 +321,16 @@ test('long raw excerpts and escaped markup belong in the secondary evidence sect
     snapshot: fixture.snapshot,
     cards: [card],
   });
-  assert.doesNotMatch(decisionCardText(card), /很长的原文/u);
+  assert.doesNotMatch(decisionCardText(card), /Very long source excerpt/u);
   const html = renderDecisionBrief(brief);
   const [firstScreen, evidence] = html.split('<details class="sources"');
-  assert.doesNotMatch(firstScreen, /很长的原文/u);
+  assert.doesNotMatch(firstScreen, /Very long source excerpt/u);
   assert.match(evidence, /&lt;script&gt;alert\(1\)&lt;\/script&gt;/u);
   assert.doesNotMatch(evidence, /<script>alert/u);
   const markdown = renderDecisionBrief(brief, { format: 'markdown' });
   assert.match(markdown, /\[Source 1, Line 1\]\(#reference-1-p1\)/u);
-  assert.doesNotMatch(markdown.split('## Cited Sources')[0], /很长的原文/u);
-  assert.match(markdown.split('## Cited Sources')[1], /很长的原文/u);
+  assert.doesNotMatch(markdown.split('## Cited Sources')[0], /Very long source excerpt/u);
+  assert.match(markdown.split('## Cited Sources')[1], /Very long source excerpt/u);
 });
 
 function synthesisFixture() {
@@ -356,9 +356,9 @@ test('synthesis uses a separate review model and preserves each independently ap
         id,
         text:
           id === 'card-1:slot-1'
-            ? '双方对交付日期有分歧。'
+            ? 'Both sides disagree on the delivery date.'
             : id === 'card-2:slot-2'
-              ? '"不存在的承诺"'
+              ? '"Unverified promise"'
               : text,
       }));
       return { text: JSON.stringify({ rows }) };
@@ -382,7 +382,7 @@ test('synthesis uses a separate review model and preserves each independently ap
   assert.equal(result.independentReviewModel, true);
   assert.equal(result.independentReviewAdapter, true);
   assert.equal(result.synthesizedCardCount, 1);
-  assert.equal(result.cards[0].conflictFocus.text, '双方对交付日期有分歧。');
+  assert.equal(result.cards[0].conflictFocus.text, 'Both sides disagree on the delivery date.');
   assert.equal(result.cards[0].provenancePills, input.cards[0].provenancePills);
   assert.deepEqual(
     result.cards[0].criticalConditions,
@@ -422,7 +422,7 @@ test('synthesis reserves the template suffix and reverts only the oversized card
               id === 'card-1:slot-1'
                 ? 'a'.repeat(600)
                 : id.endsWith(':slot-1')
-                  ? '双方意见有分歧。'
+                  ? 'Both sides hold conflicting positions.'
                   : text,
           })),
         }),
@@ -439,7 +439,7 @@ test('synthesis reserves the template suffix and reverts only the oversized card
   assert.equal(result.cards[0], input.cards[0]);
   assert.deepEqual(
     result.cards.slice(1).map(({ conflictFocus }) => conflictFocus.text),
-    ['双方意见有分歧。', '双方意见有分歧。'],
+    ['Both sides hold conflicting positions.', 'Both sides hold conflicting positions.'],
   );
   assert.ok(
     Buffer.byteLength(JSON.stringify(result.cards.map(decisionCardText))) <=
